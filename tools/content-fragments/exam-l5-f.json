@@ -1,0 +1,2036 @@
+{
+  "level": 5,
+  "unitId": "hsk5-u1",
+  "lessons": [
+    {
+      "id": "exam-l5-l26",
+      "title": "Secrets, Stars and Sensitive Matters",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson the pinyin mǎnzú means to satisfy. Máobǐ is a hair brush, and máobìng is a small fault or ailment.",
+          "say": "In this lesson the pinyin man-zoo means to satisfy. Mao-bee is a hair brush, and mao-bing is a small fault or ailment.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l26-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他用毛笔写字，老师很满足。",
+          "pinyin": "Tā yòng máobǐ xiě zì, lǎoshī hěn mǎnzú.",
+          "translation": "He writes with a brush, and the teacher is very pleased.",
+          "audio": "exam-l5-l26-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Máodùn means contradiction, and méifǎr is the spoken way to say there is no way. Use them when plans fall apart.",
+          "say": "Mao-dun means contradiction, and may-far is the spoken way to say there is no way. Use them when plans fall apart.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l26-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他的话有矛盾，我没法儿相信。",
+          "pinyin": "Tā de huà yǒu máodùn, wǒ méifǎr xiāngxìn.",
+          "translation": "There is a contradiction in his words, so I cannot believe it.",
+          "audio": "exam-l5-l26-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Méigui is the rose, and mèilì is charm. Méitǐ means the media, and měiwèi describes food that tastes wonderful.",
+          "say": "May-gway is the rose, and may-lee is charm. May-tee means the media, and may-way describes food that tastes wonderful.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l26-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "玫瑰很有魅力，媒体说这道菜很美味。",
+          "pinyin": "Méigui hěn yǒu mèilì, méitǐ shuō zhè dào cài hěn měiwèi.",
+          "translation": "The roses are charming, and the media say this dish is delicious.",
+          "audio": "exam-l5-l26-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Miàn can mean face, flour, or surface; miànjī is area. Miànlín means to face a situation and miànxiàng means aimed at a group.",
+          "say": "Myen can mean face, flour, or surface; myen-jee is area. Myen-lin means to face a situation and myen-syang means aimed at a group.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l26-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我们面向大家，介绍这里的面积。",
+          "pinyin": "Wǒmen miànxiàng dàjiā, jièshào zhèlǐ de miànjī.",
+          "translation": "We speak to everyone and introduce the area here.",
+          "audio": "exam-l5-l26-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Miáoshù means to describe, and mílù is to lose your way. Mìmì is a secret and mǐngǎn means sensitive, so some people choose words carefully.",
+          "say": "Myao-shu means to describe, and mee-loo is to lose your way. Mee-mee is a secret and ming-an means sensitive, so some people choose words carefully.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l26-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他迷路了，描述这件事时很敏感。",
+          "pinyin": "Tā mílù le, miáoshù zhè jiàn shì shí hěn mǐngǎn.",
+          "translation": "He lost his way and was sensitive when describing the matter.",
+          "audio": "exam-l5-l26-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Míngpiàn is a business card, míngpái a famous brand, and míngquè means clear. Míngxīng is a star, mìngyùn is destiny, and mìqiè means close.",
+          "say": "Ming-pyen is a business card, ming-pie a famous brand, and ming-chweh means clear. Ming-sing is a star, ming-yun is destiny, and mee-chyeh means close.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l26-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "明星递来名片，我们谈得很密切。",
+          "pinyin": "Míngxīng dì lái míngpiàn, wǒmen tán de hěn mìqiè.",
+          "translation": "The celebrity handed over a business card, and we talked closely.",
+          "audio": "exam-l5-l26-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "满足",
+          "pinyin": "mǎnzú",
+          "english": "to satisfy; to feel content",
+          "audio": "exam-l5-l26-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "毛笔",
+          "pinyin": "máobǐ",
+          "english": "a brush pen made with animal hair",
+          "audio": "exam-l5-l26-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "毛病",
+          "pinyin": "máobìng",
+          "english": "a defect; a minor illness",
+          "audio": "exam-l5-l26-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "矛盾",
+          "pinyin": "máodùn",
+          "english": "a contradiction; a clash of ideas",
+          "audio": "exam-l5-l26-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "没法儿",
+          "pinyin": "méifǎr",
+          "english": "to have no way; cannot manage",
+          "audio": "exam-l5-l26-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "玫瑰",
+          "pinyin": "méigui",
+          "english": "a rose, the flower",
+          "audio": "exam-l5-l26-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "魅力",
+          "pinyin": "mèilì",
+          "english": "charm; personal attraction",
+          "audio": "exam-l5-l26-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "美术",
+          "pinyin": "měishù",
+          "english": "fine arts; drawing and painting",
+          "audio": "exam-l5-l26-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "媒体",
+          "pinyin": "méitǐ",
+          "english": "the media; news organizations",
+          "audio": "exam-l5-l26-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "美味",
+          "pinyin": "měiwèi",
+          "english": "tasty food; a delicacy",
+          "audio": "exam-l5-l26-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "门诊",
+          "pinyin": "ménzhěn",
+          "english": "an outpatient clinic",
+          "audio": "exam-l5-l26-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "迷",
+          "pinyin": "mí",
+          "english": "to be fascinated; to be lost in",
+          "audio": "exam-l5-l26-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "面",
+          "pinyin": "miàn",
+          "english": "face; surface; flour",
+          "audio": "exam-l5-l26-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "面积",
+          "pinyin": "miànjī",
+          "english": "the size of a surface; area",
+          "audio": "exam-l5-l26-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "面临",
+          "pinyin": "miànlín",
+          "english": "to face; to be confronted by",
+          "audio": "exam-l5-l26-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "面向",
+          "pinyin": "miànxiàng",
+          "english": "to face toward; aimed at",
+          "audio": "exam-l5-l26-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "描述",
+          "pinyin": "miáoshù",
+          "english": "to describe in words",
+          "audio": "exam-l5-l26-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "迷路",
+          "pinyin": "mílù",
+          "english": "to lose one's way",
+          "audio": "exam-l5-l26-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "秘密",
+          "pinyin": "mìmì",
+          "english": "a secret; hidden from others",
+          "audio": "exam-l5-l26-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "命",
+          "pinyin": "mìng",
+          "english": "life; fate; a command",
+          "audio": "exam-l5-l26-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "敏感",
+          "pinyin": "mǐngǎn",
+          "english": "quick to react; sensitive",
+          "audio": "exam-l5-l26-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "名称",
+          "pinyin": "míngchēng",
+          "english": "a name or title",
+          "audio": "exam-l5-l26-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "名牌",
+          "pinyin": "míngpái",
+          "english": "a well-known brand",
+          "audio": "exam-l5-l26-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "名片",
+          "pinyin": "míngpiàn",
+          "english": "a small card with contact details",
+          "audio": "exam-l5-l26-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "明确",
+          "pinyin": "míngquè",
+          "english": "clear; to state clearly",
+          "audio": "exam-l5-l26-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "明显",
+          "pinyin": "míngxiǎn",
+          "english": "easy to see; obvious",
+          "audio": "exam-l5-l26-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "明星",
+          "pinyin": "míngxīng",
+          "english": "a famous entertainer; a star",
+          "audio": "exam-l5-l26-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "命运",
+          "pinyin": "mìngyùn",
+          "english": "one's fate or lot in life",
+          "audio": "exam-l5-l26-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "密切",
+          "pinyin": "mìqiè",
+          "english": "close; tightly connected",
+          "audio": "exam-l5-l26-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "秘书",
+          "pinyin": "mìshū",
+          "english": "a secretary",
+          "audio": "exam-l5-l26-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这个秘密很明显，大家早就看出来了。",
+          "pinyin": "Zhège mìmì hěn míngxiǎn, dàjiā zǎo jiù kàn chūlái le.",
+          "english": "The secret was so obvious that everyone noticed it.",
+          "audio": "exam-l5-l26-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "她用毛笔写字，美术老师看了很满足。",
+          "pinyin": "Tā yòng máobǐ xiě zì, měishù lǎoshī kàn le hěn mǎnzú.",
+          "english": "She writes with a calligraphy brush, and her art teacher is very pleased.",
+          "audio": "exam-l5-l26-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "那束玫瑰很有魅力，媒体也在报道。",
+          "pinyin": "Nà shù méigui hěn yǒu mèilì, méitǐ yě zài bàodào.",
+          "english": "That bouquet of roses is very charming, and the media are reporting on it too.",
+          "audio": "exam-l5-l26-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这道菜很美味，可是有点小毛病。",
+          "pinyin": "Zhè dào cài hěn měiwèi, kěshì yǒudiǎn xiǎo máobìng.",
+          "english": "This dish is delicious, but it has a small flaw.",
+          "audio": "exam-l5-l26-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他的话里有矛盾，我没法儿相信。",
+          "pinyin": "Tā de huà lǐ yǒu máodùn, wǒ méifǎr xiāngxìn.",
+          "english": "There is a contradiction in his words, so I cannot believe it.",
+          "audio": "exam-l5-l26-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "从门诊回来后，我面临选择，方向还不明确。",
+          "pinyin": "Cóng ménzhěn huílái hòu, wǒ miànlín xuǎnzé, fāngxiàng hái bù míngquè.",
+          "english": "After returning from the clinic I face a choice, and the direction is still unclear.",
+          "audio": "exam-l5-l26-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他递给我一张名牌公司的名片，上面有名称。",
+          "pinyin": "Tā dì gěi wǒ yì zhāng míngpái gōngsī de míngpiàn, shàngmiàn yǒu míngchēng.",
+          "english": "He handed me a business card from a famous-brand company, with the name on it.",
+          "audio": "exam-l5-l26-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "那个大厅的面积很大，面向花园。",
+          "pinyin": "Nà ge dàtīng de miànjī hěn dà, miànxiàng huāyuán.",
+          "english": "That hall has a large area and faces the garden.",
+          "audio": "exam-l5-l26-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他买了点面，想自己做面条。",
+          "pinyin": "Tā mǎi le diǎn miàn, xiǎng zìjǐ zuò miàntiáo.",
+          "english": "He bought some flour and wants to make noodles himself.",
+          "audio": "exam-l5-l26-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "那位明星说，命运要靠自己，不是靠命。",
+          "pinyin": "Nà wèi míngxīng shuō, mìngyùn yào kào zìjǐ, bú shì kào mìng.",
+          "english": "That star says destiny depends on yourself, not on fate.",
+          "audio": "exam-l5-l26-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他和秘书关系密切，还迷上了摄影。",
+          "pinyin": "Tā hé mìshū guānxì mìqiè, hái mí shàng le shèyǐng.",
+          "english": "He is close to his secretary and has become fascinated with photography.",
+          "audio": "exam-l5-l26-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他敏感又常迷路，却能把风景描述得很美。",
+          "pinyin": "Tā mǐngǎn yòu cháng mílù, què néng bǎ fēngjǐng miáoshù de hěn měi.",
+          "english": "He is sensitive and often loses his way, yet he can describe scenery beautifully.",
+          "audio": "exam-l5-l26-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l27",
+      "title": "First Impressions and Everyday Patterns",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Mō means to touch, and móhu means blurry. Mòshēng is unfamiliar and móshì is a pattern or model you can copy.",
+          "say": "Moh means to touch, and moh-hoo means blurry. Moh-seng is unfamiliar and moh-shih is a pattern or model you can copy.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l27-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我摸了摸木头，字还是有点模糊。",
+          "pinyin": "Wǒ mō le mō mùtou, zì háishì yǒudiǎn móhu.",
+          "translation": "I touched the wood; the writing was still a bit blurry.",
+          "audio": "exam-l5-l27-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Mǒu means a certain someone, and nánzǐ is a man. Mùguāng is a gaze; when you niàn, you read aloud or miss someone.",
+          "say": "Moh means a certain someone, and nan-dz is a man. Moo-gwang is a gaze; when you nyen, you read aloud or miss someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l27-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "某位男子的目光让我有点陌生。",
+          "pinyin": "Mǒu wèi nánzǐ de mùguāng ràng wǒ yǒudiǎn mòshēng.",
+          "translation": "A certain man's gaze felt a bit unfamiliar to me.",
+          "audio": "exam-l5-l27-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Nándé means rare, and nándù is difficulty. Nányǐ means hard to do; a tough job may be nányǐ to finish.",
+          "say": "Nan-duh means rare, and nan-doo is difficulty. Nan-ee means hard to do; a tough job may be nan-ee to finish.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l27-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "机会难得，难度不小，他难以放弃。",
+          "pinyin": "Jīhuì nándé, nándù bù xiǎo, tā nányǐ fàngqì.",
+          "translation": "The chance is rare, the difficulty is great, and he can hardly give it up.",
+          "audio": "exam-l5-l27-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Nào means to make a fuss, and nàozhōng is an alarm clock. Nǎpà means even if; place it before a condition that will not change the result.",
+          "say": "Now means to make a fuss, and now-jong is an alarm clock. Nah-pah means even if; place it before a condition that will not change the result.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l27-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "哪怕闹钟响了，孩子还在闹。",
+          "pinyin": "Nǎpà nàozhōng xiǎng le, háizi hái zài nào.",
+          "translation": "Even though the alarm rang, the child kept fussing.",
+          "audio": "exam-l5-l27-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Nèibù means inside or internal, and nénggàn describes a capable person. Niánchū is the start of the year and niándài means a decade.",
+          "say": "Nay-boo means inside or internal, and neng-gan describes a capable person. Nyen-choo is the start of the year and nyen-die means a decade.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l27-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "内部消息说，他能干又年轻。",
+          "pinyin": "Nèibù xiāoxi shuō, tā nénggàn yòu niánqīng.",
+          "translation": "Internal news says he is capable and young.",
+          "audio": "exam-l5-l27-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Niányèfàn is the New Year's Eve meal and niúzǎikù are jeans. Nóng means strong or thick; nóngmín and nóngyè mean farmer and agriculture.",
+          "say": "Nyen-yeh-fan is the New Year's Eve meal and nyoo-dzai-koo are jeans. Nong means strong or thick; nong-min and nong-yeh mean farmer and agriculture.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l27-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "年夜饭上，农民穿牛仔裤，茶很浓。",
+          "pinyin": "Niányèfàn shàng, nóngmín chuān niúzǎikù, chá hěn nóng.",
+          "translation": "At the New Year meal the farmer wears jeans and the tea is strong.",
+          "audio": "exam-l5-l27-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "摸",
+          "pinyin": "mō",
+          "english": "to touch or feel with the hand",
+          "audio": "exam-l5-l27-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "模糊",
+          "pinyin": "móhu",
+          "english": "unclear; blurred",
+          "audio": "exam-l5-l27-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "陌生",
+          "pinyin": "mòshēng",
+          "english": "not familiar; strange",
+          "audio": "exam-l5-l27-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "模式",
+          "pinyin": "móshì",
+          "english": "a model or standard pattern",
+          "audio": "exam-l5-l27-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "某",
+          "pinyin": "mǒu",
+          "english": "a certain; some unnamed person",
+          "audio": "exam-l5-l27-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "目光",
+          "pinyin": "mùguāng",
+          "english": "the look in one's eyes; gaze",
+          "audio": "exam-l5-l27-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "木头",
+          "pinyin": "mùtou",
+          "english": "wood; a piece of timber",
+          "audio": "exam-l5-l27-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "难得",
+          "pinyin": "nándé",
+          "english": "rare; hard to obtain",
+          "audio": "exam-l5-l27-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "难度",
+          "pinyin": "nándù",
+          "english": "the degree of difficulty",
+          "audio": "exam-l5-l27-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "难以",
+          "pinyin": "nányǐ",
+          "english": "hard to; difficult to",
+          "audio": "exam-l5-l27-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "男子",
+          "pinyin": "nánzǐ",
+          "english": "a male; a man",
+          "audio": "exam-l5-l27-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "闹",
+          "pinyin": "nào",
+          "english": "to make a noise; to fuss",
+          "audio": "exam-l5-l27-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "闹钟",
+          "pinyin": "nàozhōng",
+          "english": "a clock that rings to wake you",
+          "audio": "exam-l5-l27-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "哪怕",
+          "pinyin": "nǎpà",
+          "english": "even if; no matter how",
+          "audio": "exam-l5-l27-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "内部",
+          "pinyin": "nèibù",
+          "english": "the inside; internal affairs",
+          "audio": "exam-l5-l27-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "能干",
+          "pinyin": "nénggàn",
+          "english": "able and efficient",
+          "audio": "exam-l5-l27-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "念",
+          "pinyin": "niàn",
+          "english": "to read aloud; to long for",
+          "audio": "exam-l5-l27-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "年初",
+          "pinyin": "niánchū",
+          "english": "the beginning of the year",
+          "audio": "exam-l5-l27-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "年代",
+          "pinyin": "niándài",
+          "english": "a decade; a period of time",
+          "audio": "exam-l5-l27-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "年纪",
+          "pinyin": "niánjì",
+          "english": "a person's age",
+          "audio": "exam-l5-l27-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "年夜饭",
+          "pinyin": "niányèfàn",
+          "english": "the meal on New Year's Eve",
+          "audio": "exam-l5-l27-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "牛仔裤",
+          "pinyin": "niúzǎikù",
+          "english": "denim trousers; jeans",
+          "audio": "exam-l5-l27-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "浓",
+          "pinyin": "nóng",
+          "english": "strong; thick; dense",
+          "audio": "exam-l5-l27-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "农民",
+          "pinyin": "nóngmín",
+          "english": "a person who farms the land",
+          "audio": "exam-l5-l27-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "农业",
+          "pinyin": "nóngyè",
+          "english": "farming; agriculture",
+          "audio": "exam-l5-l27-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "女子",
+          "pinyin": "nǚzǐ",
+          "english": "a female; a woman",
+          "audio": "exam-l5-l27-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "哦",
+          "pinyin": "ò",
+          "english": "oh, a sound of surprise",
+          "audio": "exam-l5-l27-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "偶然",
+          "pinyin": "ǒurán",
+          "english": "by chance; not planned",
+          "audio": "exam-l5-l27-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "欧洲",
+          "pinyin": "Ōuzhōu",
+          "english": "the continent of Europe",
+          "audio": "exam-l5-l27-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "派",
+          "pinyin": "pài",
+          "english": "to send; to assign duties",
+          "audio": "exam-l5-l27-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我摸了摸这张旧桌子，木头表面很光滑。",
+          "pinyin": "Wǒ mō le mō zhè zhāng jiù zhuōzi, mùtou biǎomiàn hěn guānghuá.",
+          "english": "I touched this old table and felt the wood surface was smooth.",
+          "audio": "exam-l5-l27-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "照片有点模糊，我看不清那个人的脸。",
+          "pinyin": "Zhàopiàn yǒudiǎn móhu, wǒ kàn bù qīng nà ge rén de liǎn.",
+          "english": "The photo is a bit blurry, so I cannot see that person's face.",
+          "audio": "exam-l5-l27-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "初来这里，一次偶然的相遇让我觉得不再陌生。",
+          "pinyin": "Chū lái zhèlǐ, yí cì ǒurán de xiāngyù ràng wǒ juéde bú zài mòshēng.",
+          "english": "A chance meeting made this unfamiliar place feel less strange to me.",
+          "audio": "exam-l5-l27-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这家店换了新的经营模式。",
+          "pinyin": "Zhè jiā diàn huàn le xīn de jīngyíng móshì.",
+          "english": "This shop switched to a new operating model.",
+          "audio": "exam-l5-l27-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "某位男子一直盯着门口看。",
+          "pinyin": "Mǒu wèi nánzǐ yìzhí dīng zhe ménkǒu kàn.",
+          "english": "A certain man kept staring at the doorway.",
+          "audio": "exam-l5-l27-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他的目光落在窗外，好像在念什么。",
+          "pinyin": "Tā de mùguāng luò zài chuāng wài, hǎoxiàng zài niàn shénme.",
+          "english": "His gaze fell outside the window, as if he were reciting something.",
+          "audio": "exam-l5-l27-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这个机会难得，难度却不小。",
+          "pinyin": "Zhè ge jīhuì nándé, nándù què bù xiǎo.",
+          "english": "This chance is rare, but the difficulty is not small.",
+          "audio": "exam-l5-l27-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他年纪大了，难以忘记年轻时的年代。",
+          "pinyin": "Tā niánjì dà le, nányǐ wàngjì niánqīng shí de niándài.",
+          "english": "He is old now and can hardly forget the era of his youth.",
+          "audio": "exam-l5-l27-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "孩子一早就在闹，闹钟还没响。",
+          "pinyin": "Háizi yì zǎo jiù zài nào, nàozhōng hái méi xiǎng.",
+          "english": "The child was fussing early, but the alarm had not rung.",
+          "audio": "exam-l5-l27-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "哪怕路再远，他也要去欧洲。",
+          "pinyin": "Nǎpà lù zài yuǎn, tā yě yào qù Ōuzhōu.",
+          "english": "Even if the journey is far, he still wants to go to Europe.",
+          "audio": "exam-l5-l27-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "内部通知说，一位能干的女子被派去管农业。",
+          "pinyin": "Nèibù tōngzhī shuō, yí wèi nénggàn de nǚzǐ bèi pài qù guǎn nóngyè.",
+          "english": "An internal notice says a capable woman was sent to manage agriculture.",
+          "audio": "exam-l5-l27-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "年初的年夜饭上，农民穿着牛仔裤，哦，茶很浓。",
+          "pinyin": "Niánchū de niányèfàn shàng, nóngmín chuān zhe niúzǎikù, ò, chá hěn nóng.",
+          "english": "At the New Year meal the farmer wore jeans, and oh, the tea was strong.",
+          "audio": "exam-l5-l27-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l28",
+      "title": "Station, Screen and Fair Deals",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Pàichūsuǒ is a local police station. Páiliè means to line things up, pāishè means to film, and a pǎodào is a running track.",
+          "say": "Pie-choo-soh is a local police station. Pie-lee-yeh means to line things up, pie-sheh means to film, and a pow-dow is a running track.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l28-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "派出所在跑道旁边，我们在那里拍摄。",
+          "pinyin": "Pàichūsuǒ zài pǎodào pángbiān, wǒmen zài nàlǐ pāishè.",
+          "translation": "The police station is beside the running track, where we are filming.",
+          "audio": "exam-l5-l28-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Péi means to pay for damage, and pèi means to match or equip. Péibàn means to keep company, while pèihé means to cooperate.",
+          "say": "Pay means to pay for damage, and pay means to match or equip. Pay-ban means to keep company, while pay-neh means to cooperate.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l28-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他赔了钱，还配合配送。",
+          "pinyin": "Tā péi le qián, hái pèihé pèisòng.",
+          "translation": "He paid for the damage and also cooperated with the delivery.",
+          "audio": "exam-l5-l28-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Péixùn is staff training, and péiyǎng means to cultivate a skill or a person. Pén is a basin and pèng is to touch lightly.",
+          "say": "Pay-shyun is staff training, and pay-yang means to cultivate a skill or a person. Pen is a basin and peng is to touch lightly.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l28-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "培训时，他用手碰了碰盆。",
+          "pinyin": "Péixùn shí, tā yòng shǒu pèng le pèng pén.",
+          "translation": "During training, he touched the basin with his hand.",
+          "audio": "exam-l5-l28-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Pǐ is a measure word for horses, and pī can be a batch or to criticize. Piàn means to cheat and pǐn is a product or a quality suffix.",
+          "say": "Pee is a measure word for horses, and pee can be a batch or to criticize. Pyen means to cheat and pin is a product or a quality suffix.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l28-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这一批食品不能骗人。",
+          "pinyin": "Zhè yì pī shípǐn bùnéng piàn rén.",
+          "translation": "You cannot cheat people with this batch of food.",
+          "audio": "exam-l5-l28-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Pīn means to put pieces together and píng means flat. Píng'ān is safety, pínghéng is balance, and píngjūn means average.",
+          "say": "Pin means to put pieces together and ping means flat. Ping-an is safety, ping-heng is balance, and ping-jyun means average.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l28-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "把木板拼平，大家平均分配，一路平安。",
+          "pinyin": "Bǎ mùbǎn pīn píng, dàjiā píngjūn fēnpeì, yílù píng'ān.",
+          "translation": "Join and flatten the boards, share things evenly, and travel safely.",
+          "audio": "exam-l5-l28-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Píngjià means to evaluate and píngjiè means by virtue of. Píngjìng is calm, and píngmù is a screen that can show a calm scene.",
+          "say": "Ping-jyah means to evaluate and ping-jyeh means by virtue of. Ping-jing is calm, and ping-moo is a screen that can show a calm scene.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l28-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他平静地评价，凭借屏幕上的数据。",
+          "pinyin": "Tā píngjìng de píngjià, píngjiè píngmù shàng de shùjù.",
+          "translation": "He evaluated calmly, relying on the data on the screen.",
+          "audio": "exam-l5-l28-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "派出所",
+          "pinyin": "pàichūsuǒ",
+          "english": "a local police station",
+          "audio": "exam-l5-l28-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "排列",
+          "pinyin": "páiliè",
+          "english": "to put in order; to line up",
+          "audio": "exam-l5-l28-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "拍摄",
+          "pinyin": "pāishè",
+          "english": "to film or take pictures",
+          "audio": "exam-l5-l28-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "跑道",
+          "pinyin": "pǎodào",
+          "english": "a track for running",
+          "audio": "exam-l5-l28-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "赔",
+          "pinyin": "péi",
+          "english": "to pay compensation for loss",
+          "audio": "exam-l5-l28-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "配",
+          "pinyin": "pèi",
+          "english": "to match; to equip",
+          "audio": "exam-l5-l28-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "陪伴",
+          "pinyin": "péibàn",
+          "english": "to spend time with; to accompany",
+          "audio": "exam-l5-l28-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "配合",
+          "pinyin": "pèihé",
+          "english": "to work together; to coordinate",
+          "audio": "exam-l5-l28-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "配送",
+          "pinyin": "pèisòng",
+          "english": "to deliver goods",
+          "audio": "exam-l5-l28-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "培训",
+          "pinyin": "péixùn",
+          "english": "training to learn a skill",
+          "audio": "exam-l5-l28-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "培养",
+          "pinyin": "péiyǎng",
+          "english": "to develop or train over time",
+          "audio": "exam-l5-l28-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "盆",
+          "pinyin": "pén",
+          "english": "a basin or deep bowl",
+          "audio": "exam-l5-l28-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "碰",
+          "pinyin": "pèng",
+          "english": "to touch; to bump gently",
+          "audio": "exam-l5-l28-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "碰见",
+          "pinyin": "pèngjiàn",
+          "english": "to meet by chance",
+          "audio": "exam-l5-l28-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "匹",
+          "pinyin": "pǐ",
+          "english": "a measure word for horses and cloth",
+          "audio": "exam-l5-l28-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "批",
+          "pinyin": "pī",
+          "english": "a batch; a measure word for lots",
+          "audio": "exam-l5-l28-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "批",
+          "pinyin": "pī",
+          "english": "to criticize; to approve in bulk",
+          "audio": "exam-l5-l28-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "骗",
+          "pinyin": "piàn",
+          "english": "to deceive; to swindle",
+          "audio": "exam-l5-l28-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "品",
+          "pinyin": "pǐn",
+          "english": "an item; a quality suffix",
+          "audio": "exam-l5-l28-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "拼",
+          "pinyin": "pīn",
+          "english": "to join pieces; to spell; to strive",
+          "audio": "exam-l5-l28-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "平",
+          "pinyin": "píng",
+          "english": "flat; even; calm",
+          "audio": "exam-l5-l28-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "评",
+          "pinyin": "píng",
+          "english": "to comment; to judge",
+          "audio": "exam-l5-l28-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "凭",
+          "pinyin": "píng",
+          "english": "to rely on; based on",
+          "audio": "exam-l5-l28-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "平安",
+          "pinyin": "píng'ān",
+          "english": "safe and sound",
+          "audio": "exam-l5-l28-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "平衡",
+          "pinyin": "pínghéng",
+          "english": "a balanced state; to balance",
+          "audio": "exam-l5-l28-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "评价",
+          "pinyin": "píngjià",
+          "english": "an assessment; to appraise",
+          "audio": "exam-l5-l28-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "凭借",
+          "pinyin": "píngjiè",
+          "english": "by means of; relying on",
+          "audio": "exam-l5-l28-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "平静",
+          "pinyin": "píngjìng",
+          "english": "calm; undisturbed",
+          "audio": "exam-l5-l28-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "平均",
+          "pinyin": "píngjūn",
+          "english": "on average; to share evenly",
+          "audio": "exam-l5-l28-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "屏幕",
+          "pinyin": "píngmù",
+          "english": "a display screen",
+          "audio": "exam-l5-l28-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "派出所门口的自行车排列整齐，我还碰见了老朋友。",
+          "pinyin": "Pàichūsuǒ ménkǒu de zìxíngchē páiliè zhěngqí, wǒ hái pèngjiàn le lǎo péngyou.",
+          "english": "The bicycles outside the police station were neatly lined up, and I ran into an old friend.",
+          "audio": "exam-l5-l28-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他们在跑道上拍摄比赛。",
+          "pinyin": "Tāmen zài pǎodào shàng pāishè bǐsài.",
+          "english": "They are filming the race on the running track.",
+          "audio": "exam-l5-l28-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "弄坏了东西要赔钱。",
+          "pinyin": "Nòng huài le dōngxi yào péi qián.",
+          "english": "If you break something, you have to pay for it.",
+          "audio": "exam-l5-l28-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这个零件配不上那台机器。",
+          "pinyin": "Zhè ge língjiàn pèi bù shàng nà tái jīqì.",
+          "english": "This part does not fit that machine.",
+          "audio": "exam-l5-l28-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "女儿陪伴母亲去看病，一路平安。",
+          "pinyin": "Nǚ'ér péibàn mǔqīn qù kànbìng, yílù píng'ān.",
+          "english": "The daughter accompanied her mother to see a doctor, and the trip was safe.",
+          "audio": "exam-l5-l28-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "大家配合得很好，平均每人配送三单。",
+          "pinyin": "Dàjiā pèihé de hěn hǎo, píngjūn měi rén pèisòng sān dān.",
+          "english": "Everyone cooperated well, and on average each person made three deliveries.",
+          "audio": "exam-l5-l28-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "公司培训员工，也培养新人。",
+          "pinyin": "Gōngsī péixùn yuángōng, yě péiyǎng xīnrén.",
+          "english": "The company trains staff and also cultivates newcomers.",
+          "audio": "exam-l5-l28-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我在盆里碰了碰水，心也平静下来。",
+          "pinyin": "Wǒ zài pén lǐ pèng le pèng shuǐ, xīn yě píngjìng xiàlái.",
+          "english": "I touched the water in the basin, and my heart calmed down.",
+          "audio": "exam-l5-l28-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他买了一匹马，又买了一批货。",
+          "pinyin": "Tā mǎi le yì pǐ mǎ, yòu mǎi le yì pī huò.",
+          "english": "He bought a horse and a batch of goods.",
+          "audio": "exam-l5-l28-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "别骗人，这批食品的味道不错。",
+          "pinyin": "Bié piàn rén, zhè pī shípǐn de wèidào búcuò.",
+          "english": "Do not lie; this batch of food tastes good.",
+          "audio": "exam-l5-l28-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他把木板拼在一起，表面很平。",
+          "pinyin": "Tā bǎ mùbǎn pīn zài yìqǐ, biǎomiàn hěn píng.",
+          "english": "He joined the boards together; the surface is very flat.",
+          "audio": "exam-l5-l28-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他凭着经验评价说，这个方案很平衡；凭借屏幕上的数据，大家评得公平。",
+          "pinyin": "Tā píng zhe jīngyàn píngjià shuō, zhè ge fāng'àn hěn pínghéng; píngjiè píngmù shàng de shùjù, dàjiā píng de gōngpíng.",
+          "english": "Judging by experience, he called the plan well balanced; using the screen data, everyone assessed it fairly.",
+          "audio": "exam-l5-l28-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l29",
+      "title": "Signatures, Strong Moves and New Platforms",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Píngtái is a platform and pǐnpái is a brand. Pìnqǐng means to hire, while pīnyīn is the romanized spelling of Chinese sounds.",
+          "say": "Ping-tie is a platform and pin-pie is a brand. Pin-ching means to hire, while pin-yin is the romanized spelling of Chinese sounds.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l29-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这个平台聘请他教拼音。",
+          "pinyin": "Zhè ge píngtái pìnqǐng tā jiāo pīnyīn.",
+          "translation": "This platform hired him to teach pinyin.",
+          "audio": "exam-l5-l29-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Pǐnzhì is quality and pǐnzhǒng is a variety. Pīzhǔn means to approve, and pòhuài means to damage or destroy.",
+          "say": "Pin-jih is quality and pin-jong is a variety. Pee-jun means to approve, and poh-hwai means to damage or destroy.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l29-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "品种好，品质高，计划才批准。",
+          "pinyin": "Pǐnzhǒng hǎo, pǐnzhì gāo, jìhuà cái pīzhǔn.",
+          "translation": "Only when the variety is good and the quality high is the plan approved.",
+          "audio": "exam-l5-l29-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Pǔjí means to make something widespread, and qí means all together or neat. Qízhōng means among them and qiàn means to owe.",
+          "say": "Poo-jee means to make something widespread, and chee means all together or neat. Chee-jong means among them and chen means to owe.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l29-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "服务普及了，其中没人欠钱。",
+          "pinyin": "Fúwù pǔjí le, qízhōng méi rén qiàn qián.",
+          "translation": "The service is widespread, and no one among them owes money.",
+          "audio": "exam-l5-l29-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Qiǎn means shallow or light in color, and qiān is to sign. Qiāndìng is to sign an agreement and qiáng is a wall.",
+          "say": "Chen means shallow or light in color, and chen is to sign. Chen-ding is to sign an agreement and cheng is a wall.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l29-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他在浅色墙上签了字。",
+          "pinyin": "Tā zài qiǎnsè qiáng shàng qiān le zì.",
+          "translation": "He signed his name on the light-colored wall.",
+          "audio": "exam-l5-l29-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Qiángdà means powerful and qiángdiào means to emphasize. Qiángdù is intensity, qiǎngjiù is a rescue, and qiángliè means intense.",
+          "say": "Cheng-da means powerful and cheng-diao means to emphasize. Cheng-doo is intensity, cheng-jiu is a rescue, and cheng-lee-yeh means intense.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l29-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "强大的队伍强调抢救的强度。",
+          "pinyin": "Qiángdà de duìwu qiángdiào qiǎngjiù de qiángdù.",
+          "translation": "The strong team emphasizes the intensity of the rescue.",
+          "audio": "exam-l5-l29-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Qiánjìn is to advance and qiánlái means to come forward. Qiántú is your future prospects and qiánwǎng means to head for a place.",
+          "say": "Chen-jin is to advance and chen-lie means to come forward. Chen-too is your future prospects and chen-wang means to head for a place.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l29-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "大家前来，前往车站，期待前途。",
+          "pinyin": "Dàjiā qiánlái, qiánwǎng chēzhàn, qīdài qiántú.",
+          "translation": "Everyone comes forward and heads to the station, looking forward to the future.",
+          "audio": "exam-l5-l29-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "平台",
+          "pinyin": "píngtái",
+          "english": "a platform or online service",
+          "audio": "exam-l5-l29-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "品牌",
+          "pinyin": "pǐnpái",
+          "english": "a brand name",
+          "audio": "exam-l5-l29-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "聘请",
+          "pinyin": "pìnqǐng",
+          "english": "to hire someone for a job",
+          "audio": "exam-l5-l29-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "拼音",
+          "pinyin": "pīnyīn",
+          "english": "pinyin; to spell out sounds",
+          "audio": "exam-l5-l29-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "品质",
+          "pinyin": "pǐnzhì",
+          "english": "the quality of a thing",
+          "audio": "exam-l5-l29-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "品种",
+          "pinyin": "pǐnzhǒng",
+          "english": "a variety or breed",
+          "audio": "exam-l5-l29-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "批准",
+          "pinyin": "pīzhǔn",
+          "english": "to give official approval",
+          "audio": "exam-l5-l29-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "破坏",
+          "pinyin": "pòhuài",
+          "english": "to damage; to wreck",
+          "audio": "exam-l5-l29-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "普及",
+          "pinyin": "pǔjí",
+          "english": "to spread widely; popular",
+          "audio": "exam-l5-l29-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "齐",
+          "pinyin": "qí",
+          "english": "even; all together; complete",
+          "audio": "exam-l5-l29-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "其",
+          "pinyin": "qí",
+          "english": "his, her, its; that",
+          "audio": "exam-l5-l29-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "欠",
+          "pinyin": "qiàn",
+          "english": "to owe money; to lack",
+          "audio": "exam-l5-l29-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "浅",
+          "pinyin": "qiǎn",
+          "english": "shallow; pale in color",
+          "audio": "exam-l5-l29-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "签",
+          "pinyin": "qiān",
+          "english": "to write one's name; to sign",
+          "audio": "exam-l5-l29-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "签订",
+          "pinyin": "qiāndìng",
+          "english": "to sign an agreement",
+          "audio": "exam-l5-l29-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "墙",
+          "pinyin": "qiáng",
+          "english": "a wall",
+          "audio": "exam-l5-l29-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "抢",
+          "pinyin": "qiǎng",
+          "english": "to seize; to rush to do",
+          "audio": "exam-l5-l29-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "强大",
+          "pinyin": "qiángdà",
+          "english": "powerful and strong",
+          "audio": "exam-l5-l29-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "强调",
+          "pinyin": "qiángdiào",
+          "english": "to stress; to emphasize",
+          "audio": "exam-l5-l29-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "强度",
+          "pinyin": "qiángdù",
+          "english": "strength; intensity",
+          "audio": "exam-l5-l29-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "抢救",
+          "pinyin": "qiǎngjiù",
+          "english": "to rescue in an emergency",
+          "audio": "exam-l5-l29-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "强烈",
+          "pinyin": "qiángliè",
+          "english": "strong; intense",
+          "audio": "exam-l5-l29-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "前进",
+          "pinyin": "qiánjìn",
+          "english": "to go forward; to advance",
+          "audio": "exam-l5-l29-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "前来",
+          "pinyin": "qiánlái",
+          "english": "to come toward a place",
+          "audio": "exam-l5-l29-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "签名",
+          "pinyin": "qiānmíng",
+          "english": "a signature; to sign one's name",
+          "audio": "exam-l5-l29-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "前途",
+          "pinyin": "qiántú",
+          "english": "one's prospects ahead",
+          "audio": "exam-l5-l29-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "前往",
+          "pinyin": "qiánwǎng",
+          "english": "to travel to; to head for",
+          "audio": "exam-l5-l29-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "签字",
+          "pinyin": "qiānzì",
+          "english": "to sign a name on a document",
+          "audio": "exam-l5-l29-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "悄悄",
+          "pinyin": "qiāoqiāo",
+          "english": "quietly; without making noise",
+          "audio": "exam-l5-l29-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "期待",
+          "pinyin": "qīdài",
+          "english": "to look forward to",
+          "audio": "exam-l5-l29-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这个平台上有许多品牌。",
+          "pinyin": "Zhè ge píngtái shàng yǒu xǔduō pǐnpái.",
+          "english": "There are many brands on this platform.",
+          "audio": "exam-l5-l29-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "公司聘请他教拼音。",
+          "pinyin": "Gōngsī pìnqǐng tā jiāo pīnyīn.",
+          "english": "The company hired him to teach pinyin.",
+          "audio": "exam-l5-l29-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这个品种的品质很好。",
+          "pinyin": "Zhè ge pǐnzhǒng de pǐnzhì hěn hǎo.",
+          "english": "This variety is of good quality.",
+          "audio": "exam-l5-l29-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "领导批准了计划，还派人去破坏它。",
+          "pinyin": "Lǐngdǎo pīzhǔn le jìhuà, hái pài rén qù pòhuài tā.",
+          "english": "The leader approved the plan, but also sent people to undermine it.",
+          "audio": "exam-l5-l29-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这种服务很普及，大家齐声称赞。",
+          "pinyin": "Zhè zhǒng fúwù hěn pǔjí, dàjiā qíshēng chēngzàn.",
+          "english": "This service is widespread, and everyone praises it together.",
+          "audio": "exam-l5-l29-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "其中一人欠了钱，签了字。",
+          "pinyin": "Qízhōng yì rén qiàn le qián, qiān le zì.",
+          "english": "One of them owed money and signed.",
+          "audio": "exam-l5-l29-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他在墙上签了名，颜色有点浅。",
+          "pinyin": "Tā zài qiáng shàng qiān le míng, yánsè yǒudiǎn qiǎn.",
+          "english": "He signed his name on the wall; the color is a bit light.",
+          "audio": "exam-l5-l29-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他们签订了协议，抢着前进。",
+          "pinyin": "Tāmen qiāndìng le xiéyì, qiǎng zhe qiánjìn.",
+          "english": "They signed the agreement and rushed forward.",
+          "audio": "exam-l5-l29-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这支队伍很强大，强调安全。",
+          "pinyin": "Zhè zhī duìwu hěn qiángdà, qiángdiào ānquán.",
+          "english": "This team is strong and emphasizes safety.",
+          "audio": "exam-l5-l29-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "抢救时强度很大，气氛强烈。",
+          "pinyin": "Qiǎngjiù shí qiángdù hěn dà, qìfēn qiángliè.",
+          "english": "During the rescue the intensity was high and the atmosphere was intense.",
+          "audio": "exam-l5-l29-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "前来的人前往车站，对前途很期待。",
+          "pinyin": "Qiánlái de rén qiánwǎng chēzhàn, duì qiántú hěn qīdài.",
+          "english": "The people who came are heading to the station, hopeful about the future.",
+          "audio": "exam-l5-l29-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他悄悄签了字，没人注意到。",
+          "pinyin": "Tā qiāoqiāo qiān le zì, méi rén zhùyì dào.",
+          "english": "He quietly signed his name; nobody noticed.",
+          "audio": "exam-l5-l29-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l30",
+      "title": "Family Ties, Full Effort and Miracles",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Qiē means to cut or slice and qíjì is a miracle. Qījiān means during a period, so a miracle can happen during a trip.",
+          "say": "Chee means to cut or slice and chee-jee is a miracle. Chee-chen means during a period, so a miracle can happen during a trip.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l30-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "期间他切水果，发生了奇迹。",
+          "pinyin": "Qījiān tā qiē shuǐguǒ, fāshēng le qíjì.",
+          "translation": "During that time he cut fruit, and a miracle happened.",
+          "audio": "exam-l5-l30-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Qīn means close or dear and qīn'ài is a warm way to say dear. Qínfèn means diligent, and qīng is the green-blue color.",
+          "say": "Chin means close or dear and chin-eye is a warm way to say dear. Chin-fen means diligent, and ching is the green-blue color.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l30-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "亲爱的你勤奋又年轻。",
+          "pinyin": "Qīn'ài de nǐ qínfèn yòu niánqīng.",
+          "translation": "Dear one, you are diligent and young.",
+          "audio": "exam-l5-l30-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Qínggǎn is emotion and qíngxù is mood. Qǐngjiào means to ask a teacher for advice, and qíngjǐng is the scene in front of you.",
+          "say": "Ching-gan is emotion and ching-syoo is mood. Ching-jow means to ask a teacher for advice, and ching-jing is the scene in front of you.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l30-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我请教老师，请求解释这个情景。",
+          "pinyin": "Wǒ qǐngjiào lǎoshī, qǐngqiú jiěshì zhè ge qíngjǐng.",
+          "translation": "I asked the teacher for advice and requested an explanation of the scene.",
+          "audio": "exam-l5-l30-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Qīngyì means easily and qīngzhòng is weight or importance. Qīnpéng-hǎoyǒu means relatives and friends, while qīnqiè means warm and kind.",
+          "say": "Ching-ee means easily and ching-jong is weight or importance. Chin-peng-how-yo means relatives and friends, while chin-chyeh means warm and kind.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l30-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "亲朋好友很亲切，亲情很近。",
+          "pinyin": "Qīnpéng-hǎoyǒu hěn qīnqiè, qīnqíng hěn jìn.",
+          "translation": "Relatives and friends are warm, and family affection is close.",
+          "audio": "exam-l5-l30-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Qīnrén is a loved one and qīnzì means in person. Qióng is poor, qìqiú is a balloon, and qǐyè is a company or enterprise.",
+          "say": "Chin-ren is a loved one and chin-dz means in person. Chong is poor, chee-choo is a balloon, and chee-yeh is a company or enterprise.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l30-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他亲自带着气球去看亲人。",
+          "pinyin": "Tā qīnzì dài zhe qìqiú qù kàn qīnrén.",
+          "translation": "He personally brought balloons to visit his loved ones.",
+          "audio": "exam-l5-l30-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Qìyóu is gasoline and qíyú means the rest. Quán is power or a right, and quàn means to persuade someone.",
+          "say": "Chee-yo is gasoline and chee-yoo means the rest. Chwan is power or a right, and chwan means to persuade someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l30-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "其余的人劝他，大家全力支持。",
+          "pinyin": "Qíyú de rén quàn tā, dàjiā quánlì zhīchí.",
+          "translation": "The others persuaded him, and everyone gave full support.",
+          "audio": "exam-l5-l30-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "切",
+          "pinyin": "qiē",
+          "english": "to cut or slice",
+          "audio": "exam-l5-l30-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "奇迹",
+          "pinyin": "qíjì",
+          "english": "an extraordinary event; a miracle",
+          "audio": "exam-l5-l30-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "期间",
+          "pinyin": "qījiān",
+          "english": "during a certain time",
+          "audio": "exam-l5-l30-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "亲",
+          "pinyin": "qīn",
+          "english": "close; dear; to kiss",
+          "audio": "exam-l5-l30-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "亲爱",
+          "pinyin": "qīn'ài",
+          "english": "dear; beloved",
+          "audio": "exam-l5-l30-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "勤奋",
+          "pinyin": "qínfèn",
+          "english": "hardworking; diligent",
+          "audio": "exam-l5-l30-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "青",
+          "pinyin": "qīng",
+          "english": "green or blue; young",
+          "audio": "exam-l5-l30-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "情感",
+          "pinyin": "qínggǎn",
+          "english": "a feeling; emotional bond",
+          "audio": "exam-l5-l30-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "请教",
+          "pinyin": "qǐngjiào",
+          "english": "to ask someone for advice",
+          "audio": "exam-l5-l30-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "情景",
+          "pinyin": "qíngjǐng",
+          "english": "a scene; a situation",
+          "audio": "exam-l5-l30-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "请求",
+          "pinyin": "qǐngqiú",
+          "english": "to request; a polite ask",
+          "audio": "exam-l5-l30-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "情绪",
+          "pinyin": "qíngxù",
+          "english": "a mood; an emotional state",
+          "audio": "exam-l5-l30-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "轻易",
+          "pinyin": "qīngyì",
+          "english": "with little effort; easily",
+          "audio": "exam-l5-l30-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "轻重",
+          "pinyin": "qīngzhòng",
+          "english": "weight; relative importance",
+          "audio": "exam-l5-l30-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "亲朋好友",
+          "pinyin": "qīnpéng-hǎoyǒu",
+          "english": "relatives and close friends",
+          "audio": "exam-l5-l30-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "亲切",
+          "pinyin": "qīnqiè",
+          "english": "warm and friendly",
+          "audio": "exam-l5-l30-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "亲情",
+          "pinyin": "qīnqíng",
+          "english": "affection within a family",
+          "audio": "exam-l5-l30-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "亲人",
+          "pinyin": "qīnrén",
+          "english": "a family member; a loved one",
+          "audio": "exam-l5-l30-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "亲自",
+          "pinyin": "qīnzì",
+          "english": "personally; in person",
+          "audio": "exam-l5-l30-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "穷",
+          "pinyin": "qióng",
+          "english": "having little money; poor",
+          "audio": "exam-l5-l30-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "气球",
+          "pinyin": "qìqiú",
+          "english": "an inflatable balloon",
+          "audio": "exam-l5-l30-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "企业",
+          "pinyin": "qǐyè",
+          "english": "a business; an enterprise",
+          "audio": "exam-l5-l30-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "汽油",
+          "pinyin": "qìyóu",
+          "english": "fuel for cars; gasoline",
+          "audio": "exam-l5-l30-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "其余",
+          "pinyin": "qíyú",
+          "english": "the remaining ones; the rest",
+          "audio": "exam-l5-l30-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "权",
+          "pinyin": "quán",
+          "english": "power; a right",
+          "audio": "exam-l5-l30-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "劝",
+          "pinyin": "quàn",
+          "english": "to urge; to persuade",
+          "audio": "exam-l5-l30-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "权利",
+          "pinyin": "quánlì",
+          "english": "a legal right or entitlement",
+          "audio": "exam-l5-l30-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "全力",
+          "pinyin": "quánlì",
+          "english": "all one's effort; full strength",
+          "audio": "exam-l5-l30-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "全面",
+          "pinyin": "quánmiàn",
+          "english": "covering everything; overall",
+          "audio": "exam-l5-l30-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "全体",
+          "pinyin": "quántǐ",
+          "english": "the whole group; everybody",
+          "audio": "exam-l5-l30-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他把蛋糕切成小块。",
+          "pinyin": "Tā bǎ dàngāo qiē chéng xiǎo kuài.",
+          "english": "He cut the cake into small pieces.",
+          "audio": "exam-l5-l30-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "期间发生了奇迹。",
+          "pinyin": "Qījiān fāshēng le qíjì.",
+          "english": "A miracle happened during that period.",
+          "audio": "exam-l5-l30-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "亲爱的家人们，你们是我最亲的人。",
+          "pinyin": "Qīn'ài de jiārén men, nǐmen shì wǒ zuì qīn de rén.",
+          "english": "Dear family, you are the people closest to me.",
+          "audio": "exam-l5-l30-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他勤奋又年轻，喜欢青色。",
+          "pinyin": "Tā qínfèn yòu niánqīng, xǐhuan qīngsè.",
+          "english": "He is diligent and young, and likes the color green.",
+          "audio": "exam-l5-l30-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "她的情感丰富，情绪也很稳定。",
+          "pinyin": "Tā de qínggǎn fēngfù, qíngxù yě hěn wěndìng.",
+          "english": "Her feelings are rich and her mood is steady.",
+          "audio": "exam-l5-l30-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我请教了老师，请求他解释这个情景。",
+          "pinyin": "Wǒ qǐngjiào le lǎoshī, qǐngqiú tā jiěshì zhè ge qíngjǐng.",
+          "english": "I asked the teacher for advice and requested an explanation of this scene.",
+          "audio": "exam-l5-l30-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他轻易就分不清轻重。",
+          "pinyin": "Tā qīngyì jiù fēn bù qīng qīngzhòng.",
+          "english": "He easily fails to tell what matters more.",
+          "audio": "exam-l5-l30-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "亲朋好友都来了，亲情让人亲切。",
+          "pinyin": "Qīnpéng-hǎoyǒu dōu lái le, qīnqíng ràng rén qīnqiè.",
+          "english": "Relatives and friends all came; family affection feels warm.",
+          "audio": "exam-l5-l30-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他亲自去看望亲人。",
+          "pinyin": "Tā qīnzì qù kànwàng qīnrén.",
+          "english": "He went in person to visit his loved ones.",
+          "audio": "exam-l5-l30-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他以前很穷，现在开着气球店。",
+          "pinyin": "Tā yǐqián hěn qióng, xiànzài kāi zhe qìqiú diàn.",
+          "english": "He used to be poor; now he runs a balloon shop.",
+          "audio": "exam-l5-l30-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "企业加了汽油，其余的人继续劝说。",
+          "pinyin": "Qǐyè jiā le qìyóu, qíyú de rén jìxù quànshuō.",
+          "english": "The company filled up with gas, and the others kept advising.",
+          "audio": "exam-l5-l30-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他有权提出权利，大家全力支持，全面通过了全体决定。",
+          "pinyin": "Tā yǒu quán tíchū quánlì, dàjiā quánlì zhīchí, quánmiàn tōngguò le quántǐ juédìng.",
+          "english": "He has the right to raise the issue, everyone gave full support, and the whole group approved it comprehensively.",
+          "audio": "exam-l5-l30-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4205 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "hanzi": "剁手",
+      "pinyin": "duò shǒu",
+      "english": "to chop off one's hands (shopping addiction); to shop compulsively",
+      "register": "slang",
+      "note": "Joking about regret after overspending"
+    },
+    {
+      "hanzi": "吃土",
+      "pinyin": "chī tǔ",
+      "english": "to eat soil (broke after shopping); to be penniless",
+      "register": "slang",
+      "note": "Hyperbolic way to say one has no money left"
+    },
+    {
+      "hanzi": "尬聊",
+      "pinyin": "gà liáo",
+      "english": "awkward small talk; to chat with nothing to say",
+      "register": "informal",
+      "note": "Blend of awkward and chat"
+    },
+    {
+      "hanzi": "躺平",
+      "pinyin": "tǎng píng",
+      "english": "to lie flat; to stop striving and accept a simple life",
+      "register": "slang",
+      "note": "Attitude of opting out of competition"
+    },
+    {
+      "hanzi": "内卷",
+      "pinyin": "nèi juǎn",
+      "english": "involution; cutthroat internal competition with no real gain",
+      "register": "slang",
+      "note": "Used about overwork and exam or job races"
+    },
+    {
+      "hanzi": "破防",
+      "pinyin": "pò fáng",
+      "english": "to have one's defenses broken; to be emotionally overwhelmed",
+      "register": "slang",
+      "note": "From gaming, now about being moved or upset"
+    },
+    {
+      "hanzi": "凡尔赛",
+      "pinyin": "fán ěr sài",
+      "english": "Versailles; a humblebrag disguised as a complaint",
+      "register": "slang",
+      "note": "Refers to understated boasting"
+    },
+    {
+      "hanzi": "社死",
+      "pinyin": "shè sǐ",
+      "english": "social death; to be utterly embarrassed in public",
+      "register": "slang",
+      "note": "Short for social death"
+    },
+    {
+      "hanzi": "摸鱼",
+      "pinyin": "mō yú",
+      "english": "to touch fish; to slack off while appearing busy",
+      "register": "slang",
+      "note": "Playful way to say goofing off at work"
+    },
+    {
+      "hanzi": "种草",
+      "pinyin": "zhòng cǎo",
+      "english": "to plant grass; to recommend a product and make others want it",
+      "register": "slang",
+      "note": "Online shopping slang"
+    },
+    {
+      "hanzi": "拔草",
+      "pinyin": "bá cǎo",
+      "english": "to pull up grass; to finally buy a recommended item, or to lose interest",
+      "register": "slang",
+      "note": "Opposite of planting grass"
+    },
+    {
+      "hanzi": "网红",
+      "pinyin": "wǎng hóng",
+      "english": "internet celebrity; online influencer",
+      "register": "informal",
+      "note": "Neutral to slightly dismissive"
+    },
+    {
+      "hanzi": "弹幕",
+      "pinyin": "dàn mù",
+      "english": "bullet screen; scrolling viewer comments over a video",
+      "register": "informal",
+      "note": "Borrowed from Japanese video sites"
+    },
+    {
+      "hanzi": "梗",
+      "pinyin": "gěng",
+      "english": "meme; running joke; punchline or reference",
+      "register": "informal",
+      "note": "Used of a gag people keep repeating"
+    },
+    {
+      "hanzi": "水军",
+      "pinyin": "shuǐ jūn",
+      "english": "water army; paid fake commenters or trolls",
+      "register": "informal",
+      "note": "Refers to hired online posters"
+    },
+    {
+      "hanzi": "键盘侠",
+      "pinyin": "jiàn pán xiá",
+      "english": "keyboard warrior; someone brave only online",
+      "register": "slang",
+      "note": "Critical of people who Only criticize behind a screen"
+    },
+    {
+      "hanzi": "杠精",
+      "pinyin": "gàng jīng",
+      "english": "argumentative nitpicker; someone who argues for the sake of it",
+      "register": "slang",
+      "note": "Combines argue and spirit"
+    },
+    {
+      "hanzi": "佛系",
+      "pinyin": "fó xì",
+      "english": "Buddhist-style; laid-back and indifferent to outcomes",
+      "register": "slang",
+      "note": "Describes a carefree, low-effort attitude"
+    },
+    {
+      "hanzi": "渣男",
+      "pinyin": "zhā nán",
+      "english": "scumbag guy; a man who toys with partners",
+      "register": "slang",
+      "note": "Strongly negative about men who cheat"
+    },
+    {
+      "hanzi": "心机女",
+      "pinyin": "xīn jī nǚ",
+      "english": "scheming woman; a woman seen as manipulative",
+      "register": "slang",
+      "note": "Negative label, use with care"
+    },
+    {
+      "hanzi": "小鲜肉",
+      "pinyin": "xiǎo xiān ròu",
+      "english": "fresh meat; a young, handsome male celebrity",
+      "register": "slang",
+      "note": "Mostly about young actors or idols"
+    },
+    {
+      "hanzi": "老司机",
+      "pinyin": "lǎo sī jī",
+      "english": "old driver; an experienced, savvy person",
+      "register": "slang",
+      "note": "Can hint at someone with risqué experience"
+    },
+    {
+      "hanzi": "萌新",
+      "pinyin": "méng xīn",
+      "english": "cute newbie; a fresh, inexperienced user",
+      "register": "slang",
+      "note": "Common in gaming and online forums"
+    },
+    {
+      "hanzi": "大佬",
+      "pinyin": "dà lǎo",
+      "english": "big shot; an expert or person of high status",
+      "register": "slang",
+      "note": "Admiring or joking depending on tone"
+    },
+    {
+      "hanzi": "小白",
+      "pinyin": "xiǎo bái",
+      "english": "newbie; someone clueless in a field",
+      "register": "slang",
+      "note": "Short for small white, meaning novice"
+    },
+    {
+      "hanzi": "大牛",
+      "pinyin": "dà niú",
+      "english": "big bull; a top expert or ace",
+      "register": "slang",
+      "note": "Admiring term for a skilled person"
+    },
+    {
+      "hanzi": "坑爹",
+      "pinyin": "kēng diē",
+      "english": "to rip off; to betray or let someone down badly",
+      "register": "slang",
+      "note": "Literally to cheat one's own father"
+    },
+    {
+      "hanzi": "靠谱",
+      "pinyin": "kào pǔ",
+      "english": "reliable; dependable; grounded",
+      "register": "informal",
+      "note": "Opposite of unreliable"
+    },
+    {
+      "hanzi": "不靠谱",
+      "pinyin": "bù kào pǔ",
+      "english": "unreliable; not dependable; off the mark",
+      "register": "informal",
+      "note": "Used of people or plans"
+    },
+    {
+      "hanzi": "没谱",
+      "pinyin": "méi pǔ",
+      "english": "off the mark; without any reliable basis",
+      "register": "informal",
+      "note": "Says a claim or idea has no foundation"
+    },
+    {
+      "hanzi": "奇葩",
+      "pinyin": "qí pā",
+      "english": "oddball; weirdo; something bizarre and wonderful",
+      "register": "slang",
+      "note": "Can be amused or critical"
+    },
+    {
+      "hanzi": "给力",
+      "pinyin": "gěi lì",
+      "english": "awesome; powerful; to give one's all",
+      "register": "informal",
+      "note": "Lively word of praise"
+    },
+    {
+      "hanzi": "怂",
+      "pinyin": "sǒng",
+      "english": "cowardly; to chicken out",
+      "register": "informal",
+      "note": "Used to tease someone timid"
+    },
+    {
+      "hanzi": "萌",
+      "pinyin": "méng",
+      "english": "cute; adorable",
+      "register": "informal",
+      "note": "From anime fandom into everyday speech"
+    },
+    {
+      "hanzi": "土气",
+      "pinyin": "tǔ qì",
+      "english": "tacky; unfashionable; country-style",
+      "register": "informal",
+      "note": "Mild criticism of someone's taste"
+    },
+    {
+      "hanzi": "掉价",
+      "pinyin": "diào jià",
+      "english": "to drop in price; to lower one's standing",
+      "register": "informal",
+      "note": "Says something makes one look less impressive"
+    },
+    {
+      "hanzi": "上档次",
+      "pinyin": "shàng dàng cì",
+      "english": "classy; high-end; upscale",
+      "register": "informal",
+      "note": "Opposite of tacky"
+    },
+    {
+      "hanzi": "有范儿",
+      "pinyin": "yǒu fànr",
+      "english": "to have style; to look the part",
+      "register": "informal",
+      "note": "Says someone dresses or acts with flair"
+    },
+    {
+      "hanzi": "高大上",
+      "pinyin": "gāo dà shàng",
+      "english": "high-end, classy, upmarket; lofty and impressive",
+      "register": "slang",
+      "note": "From high, big, top, often joking"
+    },
+    {
+      "hanzi": "接地气",
+      "pinyin": "jiē dì qì",
+      "english": "down-to-earth; close to ordinary people",
+      "register": "informal",
+      "note": "Praise for being unpretentious"
+    },
+    {
+      "hanzi": "撸串",
+      "pinyin": "lǔ chuàn",
+      "english": "to eat grilled skewers; to have a skewer night",
+      "register": "slang",
+      "note": "Casual street-food outing with friends"
+    },
+    {
+      "hanzi": "下馆子",
+      "pinyin": "xià guǎn zi",
+      "english": "to eat out at a restaurant",
+      "register": "informal",
+      "note": "Says one is treating oneself to a meal out"
+    },
+    {
+      "hanzi": "搓一顿",
+      "pinyin": "cuō yí dùn",
+      "english": "to have a hearty meal; to feast",
+      "register": "informal",
+      "note": "Literally to rub one meal together"
+    },
+    {
+      "hanzi": "买单",
+      "pinyin": "mǎi dān",
+      "english": "to pay the bill; to pick up the tab",
+      "register": "informal",
+      "note": "Also used figuratively for taking responsibility"
+    },
+    {
+      "hanzi": "蹭饭",
+      "pinyin": "cèng fàn",
+      "english": "to freeload a meal; to mooch food",
+      "register": "informal",
+      "note": "Says one eats at someone else's expense"
+    },
+    {
+      "hanzi": "蹭吃蹭喝",
+      "pinyin": "cèng chī cèng hē",
+      "english": "to freeload food and drink",
+      "register": "informal",
+      "note": "Teasing about living off others"
+    },
+    {
+      "hanzi": "下酒菜",
+      "pinyin": "xià jiǔ cài",
+      "english": "food to go with liquor; a drinking snack",
+      "register": "neutral",
+      "note": "Dishes eaten while drinking"
+    },
+    {
+      "hanzi": "大排档",
+      "pinyin": "dà pái dàng",
+      "english": "open-air food stall; casual outdoor eatery",
+      "register": "informal",
+      "note": "Popular for cheap late-night food"
+    },
+    {
+      "hanzi": "狗粮",
+      "pinyin": "gǒu liáng",
+      "english": "dog food; public displays of affection seen as feeding singles",
+      "register": "slang",
+      "note": "Used jokingly by single people"
+    },
+    {
+      "hanzi": "撒狗粮",
+      "pinyin": "sā gǒu liáng",
+      "english": "to scatter dog food; to show off one's relationship",
+      "register": "slang",
+      "note": "Joking about couples posting sweet content"
+    },
+    {
+      "hanzi": "秀恩爱",
+      "pinyin": "xiù ēn ài",
+      "english": "to show off affection as a couple",
+      "register": "informal",
+      "note": "Slightly critical of public displays"
+    },
+    {
+      "hanzi": "不爽",
+      "pinyin": "bù shuǎng",
+      "english": "unhappy; annoyed; not satisfied",
+      "register": "informal",
+      "note": "Everyday way to say something rubs one wrong"
+    },
+    {
+      "hanzi": "窝火",
+      "pinyin": "wō huǒ",
+      "english": "to be furious but unable to vent; to seethe",
+      "register": "informal",
+      "note": "Anger bottled up inside"
+    },
+    {
+      "hanzi": "憋屈",
+      "pinyin": "biē qū",
+      "english": "wronged and stifled; feeling treated unfairly",
+      "register": "informal",
+      "note": "Mix of suppressed and aggrieved"
+    },
+    {
+      "hanzi": "心塞",
+      "pinyin": "xīn sāi",
+      "english": "heart-blocked; frustrated or upset",
+      "register": "slang",
+      "note": "Feeling stuck and unable to vent"
+    },
+    {
+      "hanzi": "闹心",
+      "pinyin": "nào xīn",
+      "english": "upsetting; annoying; to feel bothered",
+      "register": "informal",
+      "note": "Used about nagging worries"
+    },
+    {
+      "hanzi": "糟心",
+      "pinyin": "zāo xīn",
+      "english": "vexing; heartbreakingly annoying",
+      "register": "informal",
+      "note": "Stronger than merely annoying"
+    },
+    {
+      "hanzi": "烦心",
+      "pinyin": "fán xīn",
+      "english": "worrying; irritating; to be vexed",
+      "register": "informal",
+      "note": "About things that weigh on the mind"
+    },
+    {
+      "hanzi": "纠结",
+      "pinyin": "jiū jié",
+      "english": "to be torn; to vacillate; a knot in decision-making",
+      "register": "informal",
+      "note": "Used when one cannot make up one's mind"
+    },
+    {
+      "hanzi": "抓狂",
+      "pinyin": "zhuā kuáng",
+      "english": "to go crazy with frustration; to tear one's hair out",
+      "register": "informal",
+      "note": "Exaggerated way to say one is stressed"
+    },
+    {
+      "hanzi": "无语",
+      "pinyin": "wú yǔ",
+      "english": "speechless; at a loss for words",
+      "register": "informal",
+      "note": "Often implies mild disbelief or annoyance"
+    },
+    {
+      "hanzi": "泪奔",
+      "pinyin": "lèi bēn",
+      "english": "to run away crying; to be moved to tears",
+      "register": "slang",
+      "note": "Often used jokingly about being touched"
+    },
+    {
+      "hanzi": "桑心",
+      "pinyin": "sāng xīn",
+      "english": "sad, in a cute mispronunciation",
+      "register": "slang",
+      "note": "Playful baby-talk version of sad"
+    },
+    {
+      "hanzi": "气炸",
+      "pinyin": "qì zhà",
+      "english": "to be furious; to explode with anger",
+      "register": "informal",
+      "note": "Hyperbole for being very angry"
+    },
+    {
+      "hanzi": "炸毛",
+      "pinyin": "zhà máo",
+      "english": "fur standing on end; to get angry or spooked suddenly",
+      "register": "slang",
+      "note": "From a cat's puffed-up fur"
+    },
+    {
+      "hanzi": "急眼",
+      "pinyin": "jí yǎn",
+      "english": "to suddenly lose one's temper; to get worked up",
+      "register": "informal",
+      "note": "Common in northern spoken Chinese"
+    },
+    {
+      "hanzi": "酸了",
+      "pinyin": "suān le",
+      "english": "to feel jealous; to be sour with envy",
+      "register": "slang",
+      "note": "Used when others show off something enviable"
+    },
+    {
+      "hanzi": "柠檬精",
+      "pinyin": "níng méng jīng",
+      "english": "lemon spirit; a jealous, sour person",
+      "register": "slang",
+      "note": "Joking label for green-eyed people"
+    },
+    {
+      "hanzi": "羡慕嫉妒恨",
+      "pinyin": "xiàn mù jí dù hèn",
+      "english": "envy, jealousy and resentment; a cocktail of sour feelings",
+      "register": "informal",
+      "note": "Fixed phrase for mixed envy and hate"
+    },
+    {
+      "hanzi": "土豪",
+      "pinyin": "tǔ háo",
+      "english": "local tycoon; a rich, flashy person",
+      "register": "slang",
+      "note": "Can be joking or dismissive"
+    },
+    {
+      "hanzi": "有钱任性",
+      "pinyin": "yǒu qián rèn xìng",
+      "english": "rich and willful; doing as one pleases because one can afford it",
+      "register": "slang",
+      "note": "Mocks extravagant behavior"
+    },
+    {
+      "hanzi": "烧钱",
+      "pinyin": "shāo qián",
+      "english": "to burn money; to spend lavishly",
+      "register": "informal",
+      "note": "Used of costly hobbies or businesses"
+    },
+    {
+      "hanzi": "砸钱",
+      "pinyin": "zá qián",
+      "english": "to throw money at something; to spend big",
+      "register": "informal",
+      "note": "Emphasizes heavy spending"
+    },
+    {
+      "hanzi": "血拼",
+      "pinyin": "xuè pīn",
+      "english": "shopping spree; to shop until one drops",
+      "register": "slang",
+      "note": "From the word shopping"
+    },
+    {
+      "hanzi": "月光族",
+      "pinyin": "yuè guāng zú",
+      "english": "moonlight clan; people who spend their whole salary each month",
+      "register": "slang",
+      "note": "For those who save nothing"
+    },
+    {
+      "hanzi": "啃老族",
+      "pinyin": "kěn lǎo zú",
+      "english": "freeloader clan; adults living off their parents",
+      "register": "slang",
+      "note": "Critical of dependent adult children"
+    },
+    {
+      "hanzi": "房奴",
+      "pinyin": "fáng nú",
+      "english": "mortgage slave; someone burdened by home loans",
+      "register": "slang",
+      "note": "Emphasizes the weight of debt"
+    },
+    {
+      "hanzi": "车奴",
+      "pinyin": "chē nú",
+      "english": "car slave; someone weighed down by car payments",
+      "register": "slang",
+      "note": "Parallel to mortgage slave"
+    },
+    {
+      "hanzi": "负翁",
+      "pinyin": "fù wēng",
+      "english": "negative-rich; a person deeply in debt",
+      "register": "slang",
+      "note": "Play on rich man with opposite meaning"
+    },
+    {
+      "hanzi": "毛爷爷",
+      "pinyin": "máo yéye",
+      "english": "Grandpa Mao; a nickname for banknotes",
+      "register": "slang",
+      "note": "Joking name for cash"
+    },
+    {
+      "hanzi": "银子",
+      "pinyin": "yín zi",
+      "english": "silver; money in a colloquial way",
+      "register": "informal",
+      "note": "Old-fashioned but still heard jokingly"
+    },
+    {
+      "hanzi": "大洋",
+      "pinyin": "dà yáng",
+      "english": "silver dollar; money in old-style speech",
+      "register": "informal",
+      "note": "Refers to old silver coins"
+    },
+    {
+      "hanzi": "划水",
+      "pinyin": "huá shuǐ",
+      "english": "to paddle water; to slack off without being noticed",
+      "register": "slang",
+      "note": "Like going through the motions"
+    },
+    {
+      "hanzi": "装忙",
+      "pinyin": "zhuāng máng",
+      "english": "to pretend to be busy",
+      "register": "informal",
+      "note": "Acting busy to avoid work"
+    },
+    {
+      "hanzi": "卷王",
+      "pinyin": "juǎn wáng",
+      "english": "king of the rat race; an overachiever who outcompetes others",
+      "register": "slang",
+      "note": "From involution"
+    },
+    {
+      "hanzi": "打工人",
+      "pinyin": "dǎ gōng rén",
+      "english": "wage earner; working stiff; a self-deprecating label",
+      "register": "slang",
+      "note": "Used by office workers to bond"
+    },
+    {
+      "hanzi": "社畜",
+      "pinyin": "shè chù",
+      "english": "corporate slave; an employee who endures constant overwork",
+      "register": "slang",
+      "note": "Borrowed from Japanese"
+    },
+    {
+      "hanzi": "搬砖",
+      "pinyin": "bān zhuān",
+      "english": "to move bricks; to do dull, hard work for little pay",
+      "register": "slang",
+      "note": "Self-mocking about one's job"
+    },
+    {
+      "hanzi": "码农",
+      "pinyin": "mǎ nóng",
+      "english": "code farmer; a programmer doing repetitive coding",
+      "register": "slang",
+      "note": "Self-deprecating among developers"
+    },
+    {
+      "hanzi": "背锅",
+      "pinyin": "bèi guō",
+      "english": "to carry the pot; to take the blame for someone else",
+      "register": "slang",
+      "note": "Common in workplace talk"
+    },
+    {
+      "hanzi": "甩锅",
+      "pinyin": "shuǎi guō",
+      "english": "to throw the pot; to shift blame onto others",
+      "register": "slang",
+      "note": "Used when someone dodges responsibility"
+    },
+    {
+      "hanzi": "穿小鞋",
+      "pinyin": "chuān xiǎo xié",
+      "english": "to wear small shoes; to make life difficult for someone subtly",
+      "register": "informal",
+      "note": "Refers to underhanded retaliation"
+    },
+    {
+      "hanzi": "走关系",
+      "pinyin": "zǒu guān xì",
+      "english": "to use connections; to pull strings",
+      "register": "informal",
+      "note": "Getting things done through networks"
+    },
+    {
+      "hanzi": "走后门",
+      "pinyin": "zǒu hòu mén",
+      "english": "to go through the back door; to use influence improperly",
+      "register": "informal",
+      "note": "Getting favors quietly"
+    },
+    {
+      "hanzi": "画大饼",
+      "pinyin": "huà dà bǐng",
+      "english": "to draw a big pie; to make grand but empty promises",
+      "register": "slang",
+      "note": "About bosses promising future rewards"
+    },
+    {
+      "hanzi": "灌鸡汤",
+      "pinyin": "guàn jī tāng",
+      "english": "to force-feed chicken soup; to push cheesy motivation",
+      "register": "slang",
+      "note": "Refers to tiresome inspirational talks"
+    },
+    {
+      "hanzi": "打鸡血",
+      "pinyin": "dǎ jī xuè",
+      "english": "to inject chicken blood; to pump oneself up with excitement",
+      "register": "slang",
+      "note": "Describes sudden, overthe-top enthusiasm"
+    },
+    {
+      "hanzi": "鸡汤",
+      "pinyin": "jī tāng",
+      "english": "chicken soup; sappy motivational writing",
+      "register": "informal",
+      "note": "Often in the phrase for the soul"
+    },
+    {
+      "hanzi": "毒鸡汤",
+      "pinyin": "dú jī tāng",
+      "english": "poisonous chicken soup; toxic positivity or bad advice",
+      "register": "slang",
+      "note": "Mock-inspirational quotes with a bitter edge"
+    },
+    {
+      "hanzi": "处对象",
+      "pinyin": "chǔ duì xiàng",
+      "english": "to date; to be in a relationship",
+      "register": "informal",
+      "note": "Everyday way of saying to go out with"
+    },
+    {
+      "hanzi": "搞对象",
+      "pinyin": "gǎo duì xiàng",
+      "english": "to date; to look for a partner",
+      "register": "informal",
+      "note": "Colloquial way of saying to date"
+    },
+    {
+      "hanzi": "甩了",
+      "pinyin": "shuǎi le",
+      "english": "to dump someone; to break up with a partner",
+      "register": "informal",
+      "note": "Says one partner ended it"
+    },
+    {
+      "hanzi": "被甩",
+      "pinyin": "bèi shuǎi",
+      "english": "to be dumped; to be left by a partner",
+      "register": "informal",
+      "note": "On the receiving end of a breakup"
+    },
+    {
+      "hanzi": "单相思",
+      "pinyin": "dān xiāng sī",
+      "english": "one-sided love; unrequited affection",
+      "register": "neutral",
+      "note": "Loving someone who does not return it"
+    },
+    {
+      "hanzi": "暗恋",
+      "pinyin": "àn liàn",
+      "english": "secret love; to have a crush on someone quietly",
+      "register": "informal",
+      "note": "Feelings kept unspoken"
+    },
+    {
+      "hanzi": "撩",
+      "pinyin": "liáo",
+      "english": "to flirt; to chat someone up; to tease",
+      "register": "slang",
+      "note": "Very common in dating talk"
+    },
+    {
+      "hanzi": "撩妹",
+      "pinyin": "liáo mèi",
+      "english": "to chat up girls; to flirt with women",
+      "register": "slang",
+      "note": "Can sound smooth or sleazy"
+    },
+    {
+      "hanzi": "泡妞",
+      "pinyin": "pào niū",
+      "english": "to pick up girls; to chase women",
+      "register": "slang",
+      "note": "Rougher than chatting up"
+    },
+    {
+      "hanzi": "勾搭",
+      "pinyin": "gōu dā",
+      "english": "to hook up with; to get involved with someone",
+      "register": "slang",
+      "note": "Sometimes implies an improper liaison"
+    },
+    {
+      "hanzi": "脚踏两条船",
+      "pinyin": "jiǎo tà liǎng tiáo chuán",
+      "english": "to have one foot in two boats; to date two people at once",
+      "register": "informal",
+      "note": "Condemns playing the field"
+    },
+    {
+      "hanzi": "出轨",
+      "pinyin": "chū guǐ",
+      "english": "to go off the rails; to cheat in a relationship",
+      "register": "informal",
+      "note": "Refers to infidelity"
+    },
+    {
+      "hanzi": "劈腿",
+      "pinyin": "pǐ tuǐ",
+      "english": "to split one's legs; to cheat on a partner",
+      "register": "slang",
+      "note": "Direct way to say someone is unfaithful"
+    },
+    {
+      "hanzi": "绿帽子",
+      "pinyin": "lǜ mào zi",
+      "english": "green hat; the mark of a cuckold",
+      "register": "slang",
+      "note": "Says a man's partner cheated"
+    },
+    {
+      "hanzi": "备胎",
+      "pinyin": "bèi tāi",
+      "english": "spare tire; a backup romantic option",
+      "register": "slang",
+      "note": "Critical of keeping someone on hold"
+    },
+    {
+      "hanzi": "舔狗",
+      "pinyin": "tiǎn gǒu",
+      "english": "licking dog; a hopeless simp who fawns over someone",
+      "register": "slang",
+      "note": "Harsh label for desperate admirers"
+    },
+    {
+      "hanzi": "恋爱脑",
+      "pinyin": "liàn ài nǎo",
+      "english": "love brain; someone who loses all reason in romance",
+      "register": "slang",
+      "note": "Mocked as being ruled by love"
+    },
+    {
+      "hanzi": "直男",
+      "pinyin": "zhí nán",
+      "english": "straight man; a guy seen as unromantic or clueless",
+      "register": "slang",
+      "note": "Often about failing to read hints"
+    },
+    {
+      "hanzi": "熊孩子",
+      "pinyin": "xióng hái zi",
+      "english": "bratty kid; a badly behaved child",
+      "register": "slang",
+      "note": "Blames the child and often the parents"
+    },
+    {
+      "hanzi": "巨婴",
+      "pinyin": "jù yīng",
+      "english": "giant baby; an adult who acts like a child",
+      "register": "slang",
+      "note": "Critical of immature grown-ups"
+    },
+    {
+      "hanzi": "妈宝男",
+      "pinyin": "mā bǎo nán",
+      "english": "mama's boy; a man overly attached to his mother",
+      "register": "slang",
+      "note": "Suggests he cannot decide for himself"
+    },
+    {
+      "hanzi": "辣妈",
+      "pinyin": "là mā",
+      "english": "hot mom; a stylish, energetic mother",
+      "register": "informal",
+      "note": "Complimentary, slightly playful"
+    },
+    {
+      "hanzi": "二胎",
+      "pinyin": "èr tāi",
+      "english": "second child; a family's second baby",
+      "register": "informal",
+      "note": "Common in family-policy talk"
+    },
+    {
+      "hanzi": "空巢老人",
+      "pinyin": "kōng cháo lǎo rén",
+      "english": "empty-nest elderly; parents whose children have left home",
+      "register": "neutral",
+      "note": "A social term for older people living alone"
+    },
+    {
+      "hanzi": "老顽童",
+      "pinyin": "lǎo wán tóng",
+      "english": "old child; a playful, young-at-heart elder",
+      "register": "informal",
+      "note": "Affectionate description"
+    },
+    {
+      "hanzi": "老好人",
+      "pinyin": "lǎo hǎo rén",
+      "english": "pushover; a nice person who cannot say no",
+      "register": "informal",
+      "note": "Can be mildly critical"
+    },
+    {
+      "hanzi": "老油条",
+      "pinyin": "lǎo yóu tiáo",
+      "english": "old oil stick; a shifty, experienced person",
+      "register": "slang",
+      "note": "Suggests someone is slick and hard to pin down"
+    },
+    {
+      "hanzi": "老狐狸",
+      "pinyin": "lǎo hú li",
+      "english": "old fox; a cunning, experienced person",
+      "register": "informal",
+      "note": "Admires or warns about cunning"
+    },
+    {
+      "hanzi": "老江湖",
+      "pinyin": "lǎo jiāng hú",
+      "english": "old traveler; a worldly, street-smart person",
+      "register": "informal",
+      "note": "Experienced in the ways of the world"
+    },
+    {
+      "hanzi": "高富帅",
+      "pinyin": "gāo fù shuài",
+      "english": "tall, rich and handsome; an ideal catch",
+      "register": "slang",
+      "note": "Envious or joking label"
+    },
+    {
+      "hanzi": "白富美",
+      "pinyin": "bái fù měi",
+      "english": "fair, rich and beautiful; an ideal woman",
+      "register": "slang",
+      "note": "Female version of tall-rich-handsome"
+    },
+    {
+      "hanzi": "矮穷矬",
+      "pinyin": "ǎi qióng cuó",
+      "english": "short, poor and ugly; the opposite of an ideal catch",
+      "register": "slang",
+      "note": "Self-deprecating or mocking"
+    },
+    {
+      "hanzi": "逆袭",
+      "pinyin": "nì xí",
+      "english": "to make a stunning comeback; to turn the tables on the odds",
+      "register": "slang",
+      "note": "About turning the tables on odds"
+    },
+    {
+      "hanzi": "整容",
+      "pinyin": "zhěng róng",
+      "english": "to have cosmetic surgery; to fix one's appearance",
+      "register": "neutral",
+      "note": "Neutral term for plastic surgery"
+    },
+    {
+      "hanzi": "颜值",
+      "pinyin": "yán zhí",
+      "english": "looks rating; level of good looks",
+      "register": "slang",
+      "note": "How attractive someone is"
+    },
+    {
+      "hanzi": "大叔",
+      "pinyin": "dà shū",
+      "english": "uncle; a middle-aged man",
+      "register": "informal",
+      "note": "Also used flirtatiously by young women"
+    },
+    {
+      "hanzi": "剩女",
+      "pinyin": "shèng nǚ",
+      "english": "leftover woman; an unmarried woman over thirty",
+      "register": "slang",
+      "note": "Contested and somewhat rude label"
+    },
+    {
+      "hanzi": "剩男",
+      "pinyin": "shèng nán",
+      "english": "leftover man; an unmarried man past thirty",
+      "register": "slang",
+      "note": "Rough male version of leftover woman"
+    },
+    {
+      "hanzi": "光棍",
+      "pinyin": "guāng gùn",
+      "english": "bare stick; a single man, often older",
+      "register": "informal",
+      "note": "Related to the single's day holiday"
+    },
+    {
+      "hanzi": "单身狗",
+      "pinyin": "dān shēn gǒu",
+      "english": "single dog; a single person, usually male",
+      "register": "slang",
+      "note": "Self-mocking about being unattached"
+    },
+    {
+      "hanzi": "小姐姐",
+      "pinyin": "xiǎo jiě jie",
+      "english": "little sister; a friendly address for a young woman",
+      "register": "slang",
+      "note": "Popularized by online video culture"
+    },
+    {
+      "hanzi": "小哥哥",
+      "pinyin": "xiǎo gē ge",
+      "english": "little brother; a cute address for a young man",
+      "register": "slang",
+      "note": "Used playfully toward a young man"
+    },
+    {
+      "hanzi": "小仙女",
+      "pinyin": "xiǎo xiān nǚ",
+      "english": "little fairy; a cute, pretty young woman",
+      "register": "slang",
+      "note": "Affectionate or flattering address"
+    },
+    {
+      "hanzi": "大长腿",
+      "pinyin": "dà cháng tuǐ",
+      "english": "long legs; a leggy person",
+      "register": "slang",
+      "note": "Compliment on a person's figure"
+    },
+    {
+      "hanzi": "微胖",
+      "pinyin": "wēi pàng",
+      "english": "slightly chubby; softly curvy",
+      "register": "informal",
+      "note": "Gentler way to say someone is overweight"
+    },
+    {
+      "hanzi": "菜鸟",
+      "pinyin": "cài niǎo",
+      "english": "newbie; a clueless beginner",
+      "register": "slang",
+      "note": "From a rookie bird metaphor"
+    },
+    {
+      "hanzi": "菜鸡",
+      "pinyin": "cài jī",
+      "english": "noob chicken; a weak or unskilled player",
+      "register": "slang",
+      "note": "Common in gaming, can be insulting"
+    },
+    {
+      "hanzi": "咸鱼",
+      "pinyin": "xián yú",
+      "english": "salted fish; a lazy, unmotivated person",
+      "register": "slang",
+      "note": "Self-mocking about being a deadbeat"
+    },
+    {
+      "hanzi": "咸鱼翻身",
+      "pinyin": "xián yú fān shēn",
+      "english": "salted fish turns over; an unlikely comeback",
+      "register": "slang",
+      "note": "From a dying fish coming back to life"
+    },
+    {
+      "hanzi": "榆木脑袋",
+      "pinyin": "yú mù nǎo dài",
+      "english": "elm-wood head; a slow-witted person",
+      "register": "informal",
+      "note": "Says someone is dense or stubborn"
+    },
+    {
+      "hanzi": "猪脑子",
+      "pinyin": "zhū nǎo zi",
+      "english": "pig brain; a stupid person",
+      "register": "slang",
+      "note": "Bluntly calls someone dumb"
+    },
+    {
+      "hanzi": "傻帽",
+      "pinyin": "shǎ mào",
+      "english": "fool; dork",
+      "register": "slang",
+      "note": "More mocking than simply calling someone silly"
+    },
+    {
+      "hanzi": "二货",
+      "pinyin": "èr huò",
+      "english": "goof; an idiot or clown",
+      "register": "slang",
+      "note": "Rude among friends, insulting to strangers"
+    },
+    {
+      "hanzi": "逗比",
+      "pinyin": "dòu bǐ",
+      "english": "funny goof; a comical or silly person",
+      "register": "slang",
+      "note": "Mildly rude, best used with friends"
+    },
+    {
+      "hanzi": "二愣子",
+      "pinyin": "èr lèng zi",
+      "english": "blockhead; a rash, clueless fool",
+      "register": "slang",
+      "note": "Northern dialect-style insult"
+    },
+    {
+      "hanzi": "愣头青",
+      "pinyin": "lèng tóu qīng",
+      "english": "hotheaded youth; a rash, impulsive person",
+      "register": "slang",
+      "note": "Warns about acting without thinking"
+    },
+    {
+      "hanzi": "马大哈",
+      "pinyin": "mǎ dà hā",
+      "english": "careless person; someone always losing things",
+      "register": "informal",
+      "note": "Affectionate name for a scatterbrain"
+    },
+    {
+      "hanzi": "马屁精",
+      "pinyin": "mǎ pì jīng",
+      "english": "brown-noser; an expert flatterer",
+      "register": "slang",
+      "note": "Critical of someone who kisses up"
+    },
+    {
+      "hanzi": "应声虫",
+      "pinyin": "yìng shēng chóng",
+      "english": "yes-man; someone who just echoes others",
+      "register": "informal",
+      "note": "Mocks a person with no independent view"
+    },
+    {
+      "hanzi": "墙头草",
+      "pinyin": "qiáng tóu cǎo",
+      "english": "fence-sitter; someone who sways with the crowd",
+      "register": "informal",
+      "note": "Criticizes lack of firm principles"
+    },
+    {
+      "hanzi": "两面派",
+      "pinyin": "liǎng miàn pài",
+      "english": "two-faced person; someone acting differently to different people",
+      "register": "informal",
+      "note": "Condemns duplicity"
+    },
+    {
+      "hanzi": "变色龙",
+      "pinyin": "biàn sè lóng",
+      "english": "chameleon; a person who changes with the situation",
+      "register": "informal",
+      "note": "Can be admiring or critical"
+    },
+    {
+      "hanzi": "纸老虎",
+      "pinyin": "zhǐ lǎo hǔ",
+      "english": "paper tiger; something that looks fierce but is weak",
+      "register": "informal",
+      "note": "Says a threat is not real"
+    },
+    {
+      "hanzi": "够意思",
+      "pinyin": "gòu yì si",
+      "english": "decent; friendly; to do right by someone",
+      "register": "informal",
+      "note": "Praise for a friend's loyalty or generosity"
+    },
+    {
+      "hanzi": "不够意思",
+      "pinyin": "bù gòu yì si",
+      "english": "not decent; unfriendly; to let someone down",
+      "register": "informal",
+      "note": "Mild criticism of a friend's behavior"
+    },
+    {
+      "hanzi": "讲义气",
+      "pinyin": "jiǎng yì qì",
+      "english": "to value loyalty; to stick up for friends",
+      "register": "informal",
+      "note": "Praise for standing by one's word"
+    },
+    {
+      "hanzi": "够朋友",
+      "pinyin": "gòu péng you",
+      "english": "to be a true friend; to act like a real friend",
+      "register": "informal",
+      "note": "Says someone came through"
+    },
+    {
+      "hanzi": "有眼色",
+      "pinyin": "yǒu yǎn sè",
+      "english": "observant; tactful; able to read the room",
+      "register": "informal",
+      "note": "Praise for noticing what others need"
+    },
+    {
+      "hanzi": "没眼色",
+      "pinyin": "méi yǎn sè",
+      "english": "tactless; unobservant; slow to read the room",
+      "register": "informal",
+      "note": "Criticism for missing obvious cues"
+    },
+    {
+      "hanzi": "识趣",
+      "pinyin": "shí qù",
+      "english": "to know what is appropriate; to take a hint",
+      "register": "informal",
+      "note": "Says someone knows when to back off"
+    },
+    {
+      "hanzi": "不识趣",
+      "pinyin": "bù shí qù",
+      "english": "tactless; not taking a hint",
+      "register": "informal",
+      "note": "Criticizes someone who overstays"
+    },
+    {
+      "hanzi": "懂事儿",
+      "pinyin": "dǒng shìr",
+      "english": "sensible; understanding; well-behaved",
+      "register": "informal",
+      "note": "Praise for a child or considerate adult"
+    },
+    {
+      "hanzi": "不懂事儿",
+      "pinyin": "bù dǒng shìr",
+      "english": "thoughtless; naive; badly behaved",
+      "register": "informal",
+      "note": "Criticism for acting without consideration"
+    },
+    {
+      "hanzi": "会来事儿",
+      "pinyin": "huì lái shìr",
+      "english": "socially savvy; good at handling people",
+      "register": "informal",
+      "note": "Praise for smoothing things over"
+    },
+    {
+      "hanzi": "来事儿",
+      "pinyin": "lái shìr",
+      "english": "to be proactive socially; to make things happen",
+      "register": "informal",
+      "note": "Can mean smoothing relations or stirring things up"
+    },
+    {
+      "hanzi": "事儿精",
+      "pinyin": "shìr jīng",
+      "english": "fuss-budget; someone who makes a big deal of everything",
+      "register": "slang",
+      "note": "Critical of a nitpicky person"
+    },
+    {
+      "hanzi": "事儿妈",
+      "pinyin": "shìr mā",
+      "english": "fussy person; a mother hen who fusses",
+      "register": "slang",
+      "note": "Can be teasing or critical"
+    },
+    {
+      "hanzi": "作",
+      "pinyin": "zuō",
+      "english": "to be demanding; to act up; to make a fuss",
+      "register": "informal",
+      "note": "Describes someone creating drama over small things"
+    },
+    {
+      "hanzi": "作妖",
+      "pinyin": "zuō yāo",
+      "english": "to act up; to stir up trouble for attention",
+      "register": "slang",
+      "note": "Says someone is being difficult on purpose"
+    },
+    {
+      "hanzi": "作死",
+      "pinyin": "zuō sǐ",
+      "english": "to court death; to ask for trouble",
+      "register": "slang",
+      "note": "Exaggerated warning about reckless behavior"
+    },
+    {
+      "hanzi": "找事儿",
+      "pinyin": "zhǎo shìr",
+      "english": "to look for trouble; to pick a fight",
+      "register": "informal",
+      "note": "Says someone is asking for conflict"
+    },
+    {
+      "hanzi": "惹事儿",
+      "pinyin": "rě shìr",
+      "english": "to stir up trouble; to cause a scene",
+      "register": "informal",
+      "note": "Used when someone provokes a problem"
+    },
+    {
+      "hanzi": "摊上事儿",
+      "pinyin": "tān shàng shìr",
+      "english": "to get into trouble; to land in a mess",
+      "register": "informal",
+      "note": "Says someone has landed in difficulty"
+    },
+    {
+      "hanzi": "平事儿",
+      "pinyin": "píng shìr",
+      "english": "to settle a matter; to smooth things over",
+      "register": "informal",
+      "note": "Getting a problem resolved quietly"
+    },
+    {
+      "hanzi": "搞定",
+      "pinyin": "gǎo dìng",
+      "english": "to get it done; to settle a matter",
+      "register": "informal",
+      "note": "Casual way to say something is handled"
+    },
+    {
+      "hanzi": "办妥",
+      "pinyin": "bàn tuǒ",
+      "english": "to handle properly; to arrange things well",
+      "register": "informal",
+      "note": "Says a task is fully taken care of"
+    },
+    {
+      "hanzi": "妥了",
+      "pinyin": "tuǒ le",
+      "english": "all set; done and settled",
+      "register": "informal",
+      "note": "Short way to confirm something is finished"
+    },
+    {
+      "hanzi": "完事儿",
+      "pinyin": "wán shìr",
+      "english": "to be finished; to be all over",
+      "register": "informal",
+      "note": "Says an activity or task has ended"
+    },
+    {
+      "hanzi": "没门儿",
+      "pinyin": "méi ménr",
+      "english": "no way; not a chance",
+      "register": "informal",
+      "note": "Firm refusal in spoken Chinese"
+    },
+    {
+      "hanzi": "没戏",
+      "pinyin": "méi xì",
+      "english": "no chance; nothing doing",
+      "register": "informal",
+      "note": "Says a plan or hope is hopeless"
+    },
+    {
+      "hanzi": "有戏",
+      "pinyin": "yǒu xì",
+      "english": "promising; there is a chance",
+      "register": "informal",
+      "note": "Says something might actually work out"
+    },
+    {
+      "hanzi": "悬乎",
+      "pinyin": "xuán hu",
+      "english": "uncertain; risky; up in the air",
+      "register": "informal",
+      "note": "Doubtful about an outcome"
+    },
+    {
+      "hanzi": "八九不离十",
+      "pinyin": "bā jiǔ bù lí shí",
+      "english": "more or less; pretty close to the truth",
+      "register": "informal",
+      "note": "Says a guess is nearly right"
+    },
+    {
+      "hanzi": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "english": "nine times out of ten; very likely",
+      "register": "informal",
+      "note": "Strong probability in everyday speech"
+    },
+    {
+      "hanzi": "保不齐",
+      "pinyin": "bǎo bù qí",
+      "english": "maybe; perhaps; cannot be ruled out",
+      "register": "informal",
+      "note": "Northern way of expressing uncertainty"
+    },
+    {
+      "hanzi": "兴许",
+      "pinyin": "xīng xǔ",
+      "english": "perhaps; maybe",
+      "register": "informal",
+      "note": "Soft way to suggest a possibility"
+    },
+    {
+      "hanzi": "指不定",
+      "pinyin": "zhǐ bù dìng",
+      "english": "who knows; there is no telling",
+      "register": "informal",
+      "note": "Says something is unpredictable"
+    },
+    {
+      "hanzi": "说不准",
+      "pinyin": "shuō bù zhǔn",
+      "english": "cannot say for sure; hard to predict",
+      "register": "informal",
+      "note": "Expresses doubt about a prediction"
+    },
+    {
+      "hanzi": "看情况",
+      "pinyin": "kàn qíng kuàng",
+      "english": "it depends; depends on the situation",
+      "register": "informal",
+      "note": "Standard way to avoid a firm answer"
+    },
+    {
+      "hanzi": "看缘分",
+      "pinyin": "kàn yuán fèn",
+      "english": "it depends on fate; leave it to chance",
+      "register": "informal",
+      "note": "Used about relationships and opportunities"
+    },
+    {
+      "hanzi": "随缘",
+      "pinyin": "suí yuán",
+      "english": "to go with the flow; to leave things to fate",
+      "register": "informal",
+      "note": "Careful, unforced attitude"
+    },
+    {
+      "hanzi": "凑乎",
+      "pinyin": "còu hu",
+      "english": "to make do; roughly the same as make do",
+      "register": "informal",
+      "note": "Variant pronunciation of the same idea"
+    },
+    {
+      "hanzi": "糊弄",
+      "pinyin": "hù nòng",
+      "english": "to fool; to do a sloppy job; to gloss over",
+      "register": "informal",
+      "note": "Criticism of careless or deceptive work"
+    },
+    {
+      "hanzi": "凑数",
+      "pinyin": "còu shù",
+      "english": "to make up the numbers; to fill a quota",
+      "register": "informal",
+      "note": "Refers to someone included just to reach a count"
+    },
+    {
+      "hanzi": "滥竽充数",
+      "pinyin": "làn yú chōng shù",
+      "english": "to fill the ranks without real ability",
+      "register": "neutral",
+      "note": "From the fable of the fake musician"
+    },
+    {
+      "hanzi": "装样子",
+      "pinyin": "zhuāng yàng zi",
+      "english": "to put on a show; to go through the motions",
+      "register": "informal",
+      "note": "Doing something only for appearance"
+    },
+    {
+      "hanzi": "装模作样",
+      "pinyin": "zhuāng mó zuò yàng",
+      "english": "to put on airs; to strike a pose",
+      "register": "informal",
+      "note": "Critical of someone pretending"
+    },
+    {
+      "hanzi": "摆样子",
+      "pinyin": "bǎi yàng zi",
+      "english": "to make a display; to arrange for show",
+      "register": "informal",
+      "note": "Emphasizes superficial presentation"
+    },
+    {
+      "hanzi": "做样子",
+      "pinyin": "zuò yàng zi",
+      "english": "to go through the motions; to do it for show",
+      "register": "informal",
+      "note": "Says effort is only superficial"
+    },
+    {
+      "hanzi": "装傻",
+      "pinyin": "zhuāng shǎ",
+      "english": "to play dumb; to pretend not to know",
+      "register": "informal",
+      "note": "Avoiding responsibility by feigning ignorance"
+    },
+    {
+      "hanzi": "装糊涂",
+      "pinyin": "zhuāng hú tu",
+      "english": "to pretend not to understand",
+      "register": "informal",
+      "note": "Deliberately missing the point"
+    },
+    {
+      "hanzi": "装蒜",
+      "pinyin": "zhuāng suàn",
+      "english": "to play dumb; literally to pretend to be garlic",
+      "register": "slang",
+      "note": "Northern saying for feigned ignorance"
+    },
+    {
+      "hanzi": "装腔",
+      "pinyin": "zhuāng qiāng",
+      "english": "to put on airs; to affect a tone",
+      "register": "informal",
+      "note": "Criticizes an affected manner"
+    },
+    {
+      "hanzi": "拿架子",
+      "pinyin": "ná jià zi",
+      "english": "to put on airs; to act superior",
+      "register": "informal",
+      "note": "Says someone is acting important"
+    },
+    {
+      "hanzi": "摆架子",
+      "pinyin": "bǎi jià zi",
+      "english": "to put on airs; to be condescending",
+      "register": "informal",
+      "note": "Disapproval of an aloof attitude"
+    },
+    {
+      "hanzi": "端着",
+      "pinyin": "duān zhe",
+      "english": "to hold oneself stiffly; to stay aloof",
+      "register": "informal",
+      "note": "Says someone is not being natural"
+    },
+    {
+      "hanzi": "低姿态",
+      "pinyin": "dī zī tài",
+      "english": "low profile; a humble stance",
+      "register": "informal",
+      "note": "Used in politics and everyday dealings"
+    },
+    {
+      "hanzi": "高姿态",
+      "pinyin": "gāo zī tài",
+      "english": "high profile; a lofty, superior stance",
+      "register": "informal",
+      "note": "Can be praise or criticism"
+    },
+    {
+      "hanzi": "给面子",
+      "pinyin": "gěi miàn zi",
+      "english": "to give face; to do someone a favor publicly",
+      "register": "informal",
+      "note": "About showing respect to someone"
+    },
+    {
+      "hanzi": "不给面子",
+      "pinyin": "bù gěi miàn zi",
+      "english": "to refuse to show respect; to embarrass someone openly",
+      "register": "informal",
+      "note": "A social slight"
+    },
+    {
+      "hanzi": "留面子",
+      "pinyin": "liú miàn zi",
+      "english": "to save face for someone; to avoid public embarrassment",
+      "register": "informal",
+      "note": "Sparing someone's dignity"
+    },
+    {
+      "hanzi": "要面子",
+      "pinyin": "yào miàn zi",
+      "english": "to care about face; to be image-conscious",
+      "register": "informal",
+      "note": "Describes sensitivity to reputation"
+    },
+    {
+      "hanzi": "死要面子",
+      "pinyin": "sǐ yào miàn zi",
+      "english": "to cling to face at all costs",
+      "register": "slang",
+      "note": "Criticizes stubborn pride"
+    },
+    {
+      "hanzi": "丢面子",
+      "pinyin": "diū miàn zi",
+      "english": "to lose face; to be embarrassed",
+      "register": "informal",
+      "note": "About a blow to one's standing"
+    },
+    {
+      "hanzi": "有面子",
+      "pinyin": "yǒu miàn zi",
+      "english": "to have face; to be respected",
+      "register": "informal",
+      "note": "Says something brings prestige"
+    },
+    {
+      "hanzi": "没面子",
+      "pinyin": "méi miàn zi",
+      "english": "to lose face; to be left embarrassed",
+      "register": "informal",
+      "note": "Opposite of having face"
+    },
+    {
+      "hanzi": "面子工程",
+      "pinyin": "miàn zi gōng chéng",
+      "english": "face project; a vanity project for show",
+      "register": "informal",
+      "note": "Criticizes superficial public works"
+    },
+    {
+      "hanzi": "讲排场",
+      "pinyin": "jiǎng pái chǎng",
+      "english": "to go in for pomp and display",
+      "register": "informal",
+      "note": "Criticizes ostentatious events"
+    },
+    {
+      "hanzi": "铺张",
+      "pinyin": "pū zhāng",
+      "english": "extravagant; ostentatious in spending",
+      "register": "informal",
+      "note": "Usually in criticism of waste"
+    },
+    {
+      "hanzi": "摆阔",
+      "pinyin": "bǎi kuò",
+      "english": "to show off wealth; to flash one's cash",
+      "register": "informal",
+      "note": "Disapproval of showing off money"
+    },
+    {
+      "hanzi": "显摆",
+      "pinyin": "xiǎn bai",
+      "english": "to show off; to flaunt",
+      "register": "informal",
+      "note": "Mildly critical of displaying possessions"
+    },
+    {
+      "hanzi": "嘚瑟",
+      "pinyin": "dè se",
+      "english": "to strut; to show off smugly",
+      "register": "slang",
+      "note": "Northern word for cocky display"
+    },
+    {
+      "hanzi": "臭显摆",
+      "pinyin": "chòu xiǎn bai",
+      "english": "to show off obnoxiously",
+      "register": "slang",
+      "note": "Harsher version of show off"
+    },
+    {
+      "hanzi": "牛气",
+      "pinyin": "niú qì",
+      "english": "cocky; arrogant; impressive",
+      "register": "slang",
+      "note": "Can praise or criticize swagger"
+    },
+    {
+      "hanzi": "牛气冲天",
+      "pinyin": "niú qì chōng tiān",
+      "english": "sky-high arrogance; extremely cocky",
+      "register": "slang",
+      "note": "Exaggerated description of swagger"
+    },
+    {
+      "hanzi": "傲气",
+      "pinyin": "ào qì",
+      "english": "arrogance; a superior air",
+      "register": "informal",
+      "note": "Mild criticism of pride"
+    },
+    {
+      "hanzi": "傲娇",
+      "pinyin": "ào jiāo",
+      "english": "tsundere; proud but secretly affectionate",
+      "register": "slang",
+      "note": "From character types in anime"
+    },
+    {
+      "hanzi": "耍酷",
+      "pinyin": "shuǎ kù",
+      "english": "to act cool; to strike a cool pose",
+      "register": "informal",
+      "note": "Playful description of showing off"
+    },
+    {
+      "hanzi": "扮酷",
+      "pinyin": "bàn kù",
+      "english": "to dress or act cool",
+      "register": "informal",
+      "note": "About adopting a cool image"
+    },
+    {
+      "hanzi": "耍帅",
+      "pinyin": "shuǎ shuài",
+      "english": "to try to look handsome or dashing",
+      "register": "informal",
+      "note": "Says someone is showing off their looks"
+    },
+    {
+      "hanzi": "卖萌",
+      "pinyin": "mài méng",
+      "english": "to act cute; to play the cute card",
+      "register": "slang",
+      "note": "Using cuteness to win others over"
+    },
+    {
+      "hanzi": "撒娇",
+      "pinyin": "sā jiāo",
+      "english": "to act coquettish; to play the coquette",
+      "register": "informal",
+      "note": "Can be charming or manipulative"
+    },
+    {
+      "hanzi": "撒泼",
+      "pinyin": "sā pō",
+      "english": "to throw a tantrum; to make a scene",
+      "register": "informal",
+      "note": "Strongly critical of public outbursts"
+    },
+    {
+      "hanzi": "心里美",
+      "pinyin": "xīn lǐ měi",
+      "english": "secretly pleased; quietly delighted",
+      "register": "informal",
+      "note": "Happiness kept to oneself"
+    },
+    {
+      "hanzi": "乐呵",
+      "pinyin": "lè he",
+      "english": "happy; cheerful; enjoying oneself",
+      "register": "informal",
+      "note": "Northern colloquial way to say happy"
+    },
+    {
+      "hanzi": "乐哈哈",
+      "pinyin": "lè hā hā",
+      "english": "laughing happily; chuckling",
+      "register": "informal",
+      "note": "Describes a cheerful laugh"
+    },
+    {
+      "hanzi": "偷着乐",
+      "pinyin": "tōu zhe lè",
+      "english": "to be secretly delighted; to laugh up one's sleeve",
+      "register": "informal",
+      "note": "Joy one does not openly show"
+    },
+    {
+      "hanzi": "偷笑",
+      "pinyin": "tōu xiào",
+      "english": "to laugh quietly to oneself",
+      "register": "informal",
+      "note": "Laughter behind others' backs"
+    },
+    {
+      "hanzi": "笑喷",
+      "pinyin": "xiào pēn",
+      "english": "to spurt out laughing; to laugh so hard one chokes",
+      "register": "slang",
+      "note": "Often used about funny posts online"
+    },
+    {
+      "hanzi": "笑死",
+      "pinyin": "xiào sǐ",
+      "english": "to die laughing; hilarious",
+      "register": "slang",
+      "note": "Hyperbole for something very funny"
+    },
+    {
+      "hanzi": "笑掉大牙",
+      "pinyin": "xiào diào dà yá",
+      "english": "to laugh one's teeth out",
+      "register": "informal",
+      "note": "Says something is absurdly funny"
+    },
+    {
+      "hanzi": "逗乐",
+      "pinyin": "dòu lè",
+      "english": "to amuse; to make people laugh",
+      "register": "informal",
+      "note": "About a funny remark or act"
+    },
+    {
+      "hanzi": "逗笑",
+      "pinyin": "dòu xiào",
+      "english": "to make someone laugh; to joke around",
+      "register": "informal",
+      "note": "Causing amusement"
+    },
+    {
+      "hanzi": "喷饭",
+      "pinyin": "pēn fàn",
+      "english": "to spray one's rice laughing; hilarious",
+      "register": "informal",
+      "note": "From choking on food while laughing"
+    },
+    {
+      "hanzi": "乐极生悲",
+      "pinyin": "lè jí shēng bēi",
+      "english": "joy turned to sorrow; too much fun ends badly",
+      "register": "neutral",
+      "note": "Cautionary idiom"
+    },
+    {
+      "hanzi": "打哈欠",
+      "pinyin": "dǎ hā qian",
+      "english": "to yawn",
+      "register": "neutral",
+      "note": "Everyday action phrase"
+    },
+    {
+      "hanzi": "打嗝",
+      "pinyin": "dǎ gé",
+      "english": "to hiccup; to belch",
+      "register": "neutral",
+      "note": "Everyday bodily action"
+    },
+    {
+      "hanzi": "打呼噜",
+      "pinyin": "dǎ hū lu",
+      "english": "to snore",
+      "register": "informal",
+      "note": "Used about someone sleeping noisily"
+    },
+    {
+      "hanzi": "打瞌睡",
+      "pinyin": "dǎ kē shuì",
+      "english": "to doze off; to nod off",
+      "register": "informal",
+      "note": "Falling asleep briefly"
+    },
+    {
+      "hanzi": "伸懒腰",
+      "pinyin": "shēn lǎn yāo",
+      "english": "to stretch one's arms and back",
+      "register": "neutral",
+      "note": "Action done when tired or waking"
+    },
+    {
+      "hanzi": "揉眼睛",
+      "pinyin": "róu yǎn jing",
+      "english": "to rub one's eyes",
+      "register": "neutral",
+      "note": "Everyday action phrase"
+    },
+    {
+      "hanzi": "挠头",
+      "pinyin": "náo tóu",
+      "english": "to scratch one's head; to be puzzled",
+      "register": "informal",
+      "note": "Shows confusion or embarrassment"
+    },
+    {
+      "hanzi": "摸头",
+      "pinyin": "mō tóu",
+      "english": "to pat someone on the head",
+      "register": "informal",
+      "note": "A gesture of affection or consolation"
+    },
+    {
+      "hanzi": "拍肩膀",
+      "pinyin": "pāi jiān bǎng",
+      "english": "to pat on the shoulder",
+      "register": "neutral",
+      "note": "A gesture of encouragement"
+    },
+    {
+      "hanzi": "跺脚",
+      "pinyin": "duò jiǎo",
+      "english": "to stamp one's foot",
+      "register": "informal",
+      "note": "Shows anger, impatience or cold"
+    },
+    {
+      "hanzi": "甩手",
+      "pinyin": "shuǎi shǒu",
+      "english": "to shake one's hands; to wash one's hands of something",
+      "register": "informal",
+      "note": "Can mean to quit responsibility"
+    },
+    {
+      "hanzi": "摊手",
+      "pinyin": "tān shǒu",
+      "english": "to shrug with palms up",
+      "register": "informal",
+      "note": "Gesture showing helplessness"
+    },
+    {
+      "hanzi": "抠门",
+      "pinyin": "kōu mén",
+      "english": "stingy; tightfisted",
+      "register": "informal",
+      "note": "Mild criticism of a miser"
+    },
+    {
+      "hanzi": "铁公鸡",
+      "pinyin": "tiě gōng jī",
+      "english": "iron rooster; a miser who will not spend",
+      "register": "slang",
+      "note": "Says someone is extremely stingy"
+    },
+    {
+      "hanzi": "抠搜",
+      "pinyin": "kōu sou",
+      "english": "stingy; grudging",
+      "register": "slang",
+      "note": "Northern colloquial word for cheap"
+    },
+    {
+      "hanzi": "秒杀",
+      "pinyin": "miǎo shā",
+      "english": "to buy in a flash sale; to defeat instantly",
+      "register": "slang",
+      "note": "From online shopping and gaming"
+    },
+    {
+      "hanzi": "秒懂",
+      "pinyin": "miǎo dǒng",
+      "english": "to understand in a second; to get it instantly",
+      "register": "slang",
+      "note": "Says something is immediately clear"
+    },
+    {
+      "hanzi": "秒回",
+      "pinyin": "miǎo huí",
+      "english": "to reply instantly; to text back at once",
+      "register": "slang",
+      "note": "About being quick to respond online"
+    },
+    {
+      "hanzi": "刷屏",
+      "pinyin": "shuā píng",
+      "english": "to flood the screen; to post something repeatedly",
+      "register": "informal",
+      "note": "Overwhelming a chat or feed"
+    },
+    {
+      "hanzi": "刷脸",
+      "pinyin": "shuā liǎn",
+      "english": "to use face recognition; to rely on one's looks or connections",
+      "register": "slang",
+      "note": "Can mean entering by face scan"
+    },
+    {
+      "hanzi": "刷存在感",
+      "pinyin": "shuā cún zài gǎn",
+      "english": "to seek attention; to make one's presence felt",
+      "register": "slang",
+      "note": "Refers to attention-seeking posts"
+    },
+    {
+      "hanzi": "存在感",
+      "pinyin": "cún zài gǎn",
+      "english": "sense of presence; need to be noticed",
+      "register": "slang",
+      "note": "Whether someone feels seen by others"
+    },
+    {
+      "hanzi": "求赞",
+      "pinyin": "qiú zàn",
+      "english": "to ask for likes",
+      "register": "slang",
+      "note": "Common on social media"
+    },
+    {
+      "hanzi": "求关注",
+      "pinyin": "qiú guān zhù",
+      "english": "to ask people to follow one's account",
+      "register": "slang",
+      "note": "Social media plea"
+    },
+    {
+      "hanzi": "吸粉",
+      "pinyin": "xī fěn",
+      "english": "to attract followers; to gain fans",
+      "register": "slang",
+      "note": "About content that wins followers"
+    },
+    {
+      "hanzi": "涨粉",
+      "pinyin": "zhǎng fěn",
+      "english": "to gain followers",
+      "register": "slang",
+      "note": "Increase in fan count"
+    },
+    {
+      "hanzi": "掉粉",
+      "pinyin": "diào fěn",
+      "english": "to lose followers",
+      "register": "slang",
+      "note": "Decrease in fan count"
+    },
+    {
+      "hanzi": "打榜",
+      "pinyin": "dǎ bǎng",
+      "english": "to vote for an idol on charts; to boost rankings",
+      "register": "slang",
+      "note": "Fan activity for awards"
+    },
+    {
+      "hanzi": "控评",
+      "pinyin": "kòng píng",
+      "english": "to control the comments; to flood with favorable posts",
+      "register": "slang",
+      "note": "Organized fan comment management"
+    },
+    {
+      "hanzi": "反黑",
+      "pinyin": "fǎn hēi",
+      "english": "to push back against negative comments; to defend an idol",
+      "register": "slang",
+      "note": "Fan activity against criticism"
+    },
+    {
+      "hanzi": "站队",
+      "pinyin": "zhàn duì",
+      "english": "to take sides; to pick a camp",
+      "register": "informal",
+      "note": "Used in disputes and online arguments"
+    },
+    {
+      "hanzi": "带节奏",
+      "pinyin": "dài jié zòu",
+      "english": "to steer the conversation; to sway public opinion",
+      "register": "slang",
+      "note": "Often means manipulating discussion"
+    },
+    {
+      "hanzi": "洗脑",
+      "pinyin": "xǐ nǎo",
+      "english": "to brainwash; to indoctrinate",
+      "register": "informal",
+      "note": "About persistent influence or catchy songs"
+    },
+    {
+      "hanzi": "被洗脑",
+      "pinyin": "bèi xǐ nǎo",
+      "english": "to be brainwashed; to be won over by repetition",
+      "register": "informal",
+      "note": "Says one absorbed an idea uncritically"
+    },
+    {
+      "hanzi": "上头",
+      "pinyin": "shàng tóu",
+      "english": "to get carried away; to be hooked; to feel high",
+      "register": "slang",
+      "note": "Can mean drunk or obsessed"
+    },
+    {
+      "hanzi": "破费",
+      "pinyin": "pò fèi",
+      "english": "to spend money; to put someone to expense",
+      "register": "informal",
+      "note": "Polite way to thank a host"
+    },
+    {
+      "hanzi": "花冤枉钱",
+      "pinyin": "huā yuān wang qián",
+      "english": "to waste money; to pay for something not worth it",
+      "register": "informal",
+      "note": "Regret over a purchase"
+    },
+    {
+      "hanzi": "冤大头",
+      "pinyin": "yuān dà tóu",
+      "english": "a sucker; someone who pays more than needed",
+      "register": "slang",
+      "note": "The person who gets cheated"
+    },
+    {
+      "hanzi": "挨宰",
+      "pinyin": "ái zǎi",
+      "english": "to be ripped off; to be overcharged",
+      "register": "informal",
+      "note": "Says one was charged too much"
+    },
+    {
+      "hanzi": "宰客",
+      "pinyin": "zǎi kè",
+      "english": "to rip off customers; to overcharge visitors",
+      "register": "informal",
+      "note": "Criticizes unethical sellers"
+    },
+    {
+      "hanzi": "被坑",
+      "pinyin": "bèi kēng",
+      "english": "to be ripped off; to be swindled",
+      "register": "informal",
+      "note": "Says one was cheated"
+    },
+    {
+      "hanzi": "坑人",
+      "pinyin": "kēng rén",
+      "english": "to rip people off; to cheat someone",
+      "register": "informal",
+      "note": "Critical of unfair dealing"
+    },
+    {
+      "hanzi": "饭局",
+      "pinyin": "fàn jú",
+      "english": "dinner party; a social or business meal",
+      "register": "informal",
+      "note": "Common in work and social life"
+    },
+    {
+      "hanzi": "酒局",
+      "pinyin": "jiǔ jú",
+      "english": "drinking gathering; a boozy dinner",
+      "register": "informal",
+      "note": "Often implies business drinking"
+    },
+    {
+      "hanzi": "牌局",
+      "pinyin": "pái jú",
+      "english": "card game session; a gathering to play cards",
+      "register": "informal",
+      "note": "A round of cards with friends"
+    },
+    {
+      "hanzi": "攒局",
+      "pinyin": "zǎn jú",
+      "english": "to organize a get-together; to gather people",
+      "register": "informal",
+      "note": "About pulling a group together"
+    },
+    {
+      "hanzi": "组局",
+      "pinyin": "zǔ jú",
+      "english": "to set up a gathering; to organize a game",
+      "register": "informal",
+      "note": "Similar to organizing a night out"
+    },
+    {
+      "hanzi": "客套",
+      "pinyin": "kè tào",
+      "english": "polite conventional talk; to be courteous",
+      "register": "informal",
+      "note": "Says one is being formally polite"
+    },
+    {
+      "hanzi": "客套话",
+      "pinyin": "kè tào huà",
+      "english": "polite platitudes; conventional courtesies",
+      "register": "informal",
+      "note": "Things said to be polite, not heartfelt"
+    },
+    {
+      "hanzi": "套近乎",
+      "pinyin": "tào jìn hu",
+      "english": "to try to get close to someone; to curry favor",
+      "register": "informal",
+      "note": "Slightly critical of ingratiating behavior"
+    },
+    {
+      "hanzi": "套话",
+      "pinyin": "tào huà",
+      "english": "to pump someone for information; stock phrases",
+      "register": "informal",
+      "note": "Getting information through casual talk"
+    },
+    {
+      "hanzi": "打探",
+      "pinyin": "dǎ tàn",
+      "english": "to probe; to sniff out information",
+      "register": "informal",
+      "note": "Looking into something quietly"
+    },
+    {
+      "hanzi": "八卦新闻",
+      "pinyin": "bā guà xīn wén",
+      "english": "gossip news; celebrity rumors",
+      "register": "informal",
+      "note": "Entertainment news about private lives"
+    },
+    {
+      "hanzi": "小道消息",
+      "pinyin": "xiǎo dào xiāo xi",
+      "english": "hearsay; word on the street",
+      "register": "informal",
+      "note": "Information from unofficial channels"
+    },
+    {
+      "hanzi": "内幕消息",
+      "pinyin": "nèi mù xiāo xi",
+      "english": "inside information; privileged tips",
+      "register": "informal",
+      "note": "Can hint at leaks or insider dealing"
+    },
+    {
+      "hanzi": "爆料",
+      "pinyin": "bào liào",
+      "english": "to leak information; to spill the beans",
+      "register": "informal",
+      "note": "Releasing previously unknown facts"
+    },
+    {
+      "hanzi": "猛料",
+      "pinyin": "měng liào",
+      "english": "sensational information; juicy revelations",
+      "register": "slang",
+      "note": "Strong, shocking news or gossip"
+    },
+    {
+      "hanzi": "实锤",
+      "pinyin": "shí chuí",
+      "english": "hard evidence; solid proof",
+      "register": "slang",
+      "note": "From the idea of a hammer blow"
+    },
+    {
+      "hanzi": "锤了",
+      "pinyin": "chuí le",
+      "english": "confirmed with evidence; nailed it",
+      "register": "slang",
+      "note": "Says a rumor is now proven"
+    },
+    {
+      "hanzi": "反转",
+      "pinyin": "fǎn zhuǎn",
+      "english": "a reversal; a plot twist",
+      "register": "informal",
+      "note": "When a story turns out the opposite way"
+    },
+    {
+      "hanzi": "剧情反转",
+      "pinyin": "jù qíng fǎn zhuǎn",
+      "english": "plot twist in the story of events",
+      "register": "informal",
+      "note": "Used of surprising turns in news"
+    },
+    {
+      "hanzi": "吃瓜",
+      "pinyin": "chī guā",
+      "english": "to eat melon; to watch drama as a bystander",
+      "register": "slang",
+      "note": "Being a spectator of others' scandals"
+    },
+    {
+      "hanzi": "吃瓜群众",
+      "pinyin": "chī guā qún zhòng",
+      "english": "the melon-eating crowd; the watching public",
+      "register": "slang",
+      "note": "Self-label for curious onlookers"
+    },
+    {
+      "hanzi": "坐等",
+      "pinyin": "zuò děng",
+      "english": "to sit and wait; to wait for developments",
+      "register": "informal",
+      "note": "Waiting for others to act or for news"
+    },
+    {
+      "hanzi": "躺枪",
+      "pinyin": "tǎng qiāng",
+      "english": "to be shot while lying down; to be unfairly implicated",
+      "register": "slang",
+      "note": "Getting blamed without involvement"
+    },
+    {
+      "hanzi": "中枪",
+      "pinyin": "zhòng qiāng",
+      "english": "to get hit; to be affected or implicated",
+      "register": "slang",
+      "note": "Says one has been caught up in something"
+    },
+    {
+      "hanzi": "躺赢",
+      "pinyin": "tǎng yíng",
+      "english": "to win while lying down; to win without effort",
+      "register": "slang",
+      "note": "Winning thanks to others or luck"
+    },
+    {
+      "hanzi": "背黑锅",
+      "pinyin": "bēi hēi guō",
+      "english": "to wear the black pot; to take the blame for someone else",
+      "register": "informal",
+      "note": "Being framed or shouldering false blame"
+    },
+    {
+      "hanzi": "炮灰",
+      "pinyin": "pào huī",
+      "english": "cannon fodder; an expendable person",
+      "register": "slang",
+      "note": "Someone sacrificed for others' goals"
+    },
+    {
+      "hanzi": "选秀",
+      "pinyin": "xuǎn xiù",
+      "english": "talent show; idol competition",
+      "register": "informal",
+      "note": "Shows that select new stars"
+    },
+    {
+      "hanzi": "海选",
+      "pinyin": "hǎi xuǎn",
+      "english": "open audition; mass selection",
+      "register": "informal",
+      "note": "First round open to everyone"
+    },
+    {
+      "hanzi": "折桂",
+      "pinyin": "zhé guì",
+      "english": "to win first place; to pluck the osmanthus",
+      "register": "neutral",
+      "note": "Literary way to say win"
+    },
+    {
+      "hanzi": "翻车",
+      "pinyin": "fān chē",
+      "english": "to overturn a car; to fail publicly; to screw up",
+      "register": "slang",
+      "note": "Used when a plan or image collapses"
+    },
+    {
+      "hanzi": "人设",
+      "pinyin": "rén shè",
+      "english": "persona; public image or character design",
+      "register": "slang",
+      "note": "The role a celebrity or person projects"
+    },
+    {
+      "hanzi": "塌房",
+      "pinyin": "tā fáng",
+      "english": "house collapse; a celebrity scandal",
+      "register": "slang",
+      "note": "When an idol's image falls apart"
+    },
+    {
+      "hanzi": "脱粉",
+      "pinyin": "tuō fěn",
+      "english": "to stop being a fan; to unfollow an idol",
+      "register": "slang",
+      "note": "Ending support for a star"
+    },
+    {
+      "hanzi": "洗白",
+      "pinyin": "xǐ bái",
+      "english": "to whitewash one's image; to clean up a reputation",
+      "register": "slang",
+      "note": "Trying to erase past wrongdoing"
+    },
+    {
+      "hanzi": "洗地",
+      "pinyin": "xǐ dì",
+      "english": "to spin for someone; to defend despite evidence",
+      "register": "slang",
+      "note": "Criticizes biased defense"
+    },
+    {
+      "hanzi": "带偏",
+      "pinyin": "dài piān",
+      "english": "to lead others astray; to sway in a wrong direction",
+      "register": "slang",
+      "note": "About bad influence on opinion"
+    },
+    {
+      "hanzi": "打脸",
+      "pinyin": "dǎ liǎn",
+      "english": "to slap in the face; to prove someone wrong publicly",
+      "register": "slang",
+      "note": "Says a boast was exposed"
+    },
+    {
+      "hanzi": "圈粉",
+      "pinyin": "quān fěn",
+      "english": "to win over fans; to gain a following",
+      "register": "slang",
+      "note": "About charismatic appeal"
+    },
+    {
+      "hanzi": "吸睛",
+      "pinyin": "xī jīng",
+      "english": "eye-catching; attention-grabbing",
+      "register": "slang",
+      "note": "From attracting eyeballs"
+    },
+    {
+      "hanzi": "盖楼",
+      "pinyin": "gài lóu",
+      "english": "to stack posts; to build up a forum thread",
+      "register": "slang",
+      "note": "Replies that push a thread upward"
+    },
+    {
+      "hanzi": "楼主",
+      "pinyin": "lóu zhǔ",
+      "english": "original poster; thread starter",
+      "register": "informal",
+      "note": "The person who began a forum topic"
+    },
+    {
+      "hanzi": "顶帖",
+      "pinyin": "dǐng tiě",
+      "english": "to bump a thread; to push a post up",
+      "register": "informal",
+      "note": "Replying to keep a post visible"
+    },
+    {
+      "hanzi": "灌水",
+      "pinyin": "guàn shuǐ",
+      "english": "to post filler; to spam a forum",
+      "register": "informal",
+      "note": "Low-value posts in a thread"
+    },
+    {
+      "hanzi": "水帖",
+      "pinyin": "shuǐ tiě",
+      "english": "filler post; a low-content message",
+      "register": "slang",
+      "note": "Post with little substance"
+    },
+    {
+      "hanzi": "冒泡",
+      "pinyin": "mào pào",
+      "english": "to surface; to post after being quiet",
+      "register": "slang",
+      "note": "Coming back after lurking"
+    },
+    {
+      "hanzi": "加戏",
+      "pinyin": "jiā xì",
+      "english": "to add drama; to hog the spotlight",
+      "register": "slang",
+      "note": "Criticizes someone making a scene"
+    },
+    {
+      "hanzi": "抢戏",
+      "pinyin": "qiǎng xì",
+      "english": "to steal the show; to upstage others",
+      "register": "informal",
+      "note": "Drawing attention away from the main act"
+    },
+    {
+      "hanzi": "抢镜",
+      "pinyin": "qiǎng jìng",
+      "english": "to grab the camera; to steal the spotlight",
+      "register": "informal",
+      "note": "Trying to be seen on screen"
+    },
+    {
+      "hanzi": "出镜",
+      "pinyin": "chū jìng",
+      "english": "to appear on camera",
+      "register": "informal",
+      "note": "Being visible in a shot"
+    },
+    {
+      "hanzi": "镜头感",
+      "pinyin": "jìng tóu gǎn",
+      "english": "camera presence; a feel for the camera",
+      "register": "informal",
+      "note": "How photogenic or natural someone is"
+    },
+    {
+      "hanzi": "走心",
+      "pinyin": "zǒu xīn",
+      "english": "heartfelt; sincere; from the heart",
+      "register": "informal",
+      "note": "Praise for genuine effort"
+    },
+    {
+      "hanzi": "走肾",
+      "pinyin": "zǒu shèn",
+      "english": "driven by lust rather than feeling",
+      "register": "slang",
+      "note": "Play on the heart versus kidneys"
+    },
+    {
+      "hanzi": "带感",
+      "pinyin": "dài gǎn",
+      "english": "atmospheric; giving a strong feeling",
+      "register": "slang",
+      "note": "Says a song or scene has impact"
+    },
+    {
+      "hanzi": "上心",
+      "pinyin": "shàng xīn",
+      "english": "to put one's heart into; to take something seriously",
+      "register": "informal",
+      "note": "About being attentive to a task"
+    },
+    {
+      "hanzi": "不上心",
+      "pinyin": "bù shàng xīn",
+      "english": "not to care enough; to be half-hearted",
+      "register": "informal",
+      "note": "Criticism of low attention"
+    },
+    {
+      "hanzi": "走神",
+      "pinyin": "zǒu shén",
+      "english": "to be absent-minded; to let the mind wander",
+      "register": "informal",
+      "note": "Losing focus for a moment"
+    },
+    {
+      "hanzi": "开小差",
+      "pinyin": "kāi xiǎo chāi",
+      "english": "to be distracted; to daydream on the job",
+      "register": "informal",
+      "note": "Literally to slip away from duty"
+    },
+    {
+      "hanzi": "回过神来",
+      "pinyin": "huí guò shén lái",
+      "english": "to come to one's senses; to snap out of it",
+      "register": "informal",
+      "note": "Realizing what happened after a daze"
+    },
+    {
+      "hanzi": "蒙圈",
+      "pinyin": "mēng quān",
+      "english": "to be dazed; to be out of it",
+      "register": "slang",
+      "note": "Northern way of saying confused"
+    },
+    {
+      "hanzi": "晕菜",
+      "pinyin": "yūn cài",
+      "english": "to be dizzy or muddled",
+      "register": "slang",
+      "note": "Playful way to say one is lost"
+    },
+    {
+      "hanzi": "懵了",
+      "pinyin": "měng le",
+      "english": "to be stunned; to be at a loss",
+      "register": "slang",
+      "note": "Reacting with confusion"
+    },
+    {
+      "hanzi": "懵懂",
+      "pinyin": "měng dǒng",
+      "english": "naive; inexperienced; wide-eyed",
+      "register": "informal",
+      "note": "Describes youth or innocence"
+    },
+    {
+      "hanzi": "晕乎",
+      "pinyin": "yūn hu",
+      "english": "dizzy; muddled; tipsy",
+      "register": "informal",
+      "note": "A mildly dazed state"
+    },
+    {
+      "hanzi": "找不着北",
+      "pinyin": "zhǎo bù zháo běi",
+      "english": "to lose one's bearings; to be totally lost",
+      "register": "informal",
+      "note": "Literally unable to find north"
+    },
+    {
+      "hanzi": "摸不着头脑",
+      "pinyin": "mō bù zháo tóu nǎo",
+      "english": "to be completely baffled",
+      "register": "informal",
+      "note": "Unable to make head or tail of it"
+    },
+    {
+      "hanzi": "一头雾水",
+      "pinyin": "yì tóu wù shuǐ",
+      "english": "to be in a fog; completely confused",
+      "register": "informal",
+      "note": "A head full of fog"
+    },
+    {
+      "hanzi": "云里雾里",
+      "pinyin": "yún lǐ wù lǐ",
+      "english": "in a cloud of confusion; all at sea",
+      "register": "informal",
+      "note": "Not understanding a thing"
+    },
+    {
+      "hanzi": "稀里糊涂",
+      "pinyin": "xī lǐ hú tú",
+      "english": "muddled; in a daze; carelessly",
+      "register": "informal",
+      "note": "Doing something without clear thought"
+    },
+    {
+      "hanzi": "糊里糊涂",
+      "pinyin": "hú lǐ hú tú",
+      "english": "in a muddle; confused and careless",
+      "register": "informal",
+      "note": "Variant of muddled"
+    },
+    {
+      "hanzi": "不明觉厉",
+      "pinyin": "bù míng jué lì",
+      "english": "do not understand but feel it is impressive",
+      "register": "slang",
+      "note": "Online abbreviation of a longer phrase"
+    },
+    {
+      "hanzi": "细思极恐",
+      "pinyin": "xì sī jí kǒng",
+      "english": "the more one thinks, the scarier it gets",
+      "register": "slang",
+      "note": "Used about chilling details"
+    },
+    {
+      "hanzi": "累觉不爱",
+      "pinyin": "lèi jué bù ài",
+      "english": "too tired to love anymore; done with it",
+      "register": "slang",
+      "note": "Online phrase about exhaustion"
+    },
+    {
+      "hanzi": "人艰不拆",
+      "pinyin": "rén jiān bù chā",
+      "english": "life is hard, so do not expose it",
+      "register": "slang",
+      "note": "Plea not to reveal harsh truths"
+    },
+    {
+      "hanzi": "吓死宝宝了",
+      "pinyin": "xià sǐ bǎo bǎo le",
+      "english": "scared the baby half to death",
+      "register": "slang",
+      "note": "Cute way to say one was startled"
+    },
+    {
+      "hanzi": "宝宝心里苦",
+      "pinyin": "bǎo bǎo xīn lǐ kǔ",
+      "english": "the baby is hurting inside",
+      "register": "slang",
+      "note": "Cute way to complain about hardship"
+    },
+    {
+      "hanzi": "本宝宝",
+      "pinyin": "běn bǎo bǎo",
+      "english": "this baby; a cute way to refer to oneself",
+      "register": "slang",
+      "note": "Playful self-reference"
+    },
+    {
+      "hanzi": "萌萌哒",
+      "pinyin": "méng méng dā",
+      "english": "cute; adorable",
+      "register": "slang",
+      "note": "Cute slang with a suffix"
+    },
+    {
+      "hanzi": "棒棒哒",
+      "pinyin": "bàng bàng dā",
+      "english": "awesome; great",
+      "register": "slang",
+      "note": "Cheerful way to say excellent"
+    },
+    {
+      "hanzi": "备考",
+      "pinyin": "bèi kǎo",
+      "english": "to prepare for an exam; to study for a test",
+      "register": "neutral",
+      "note": "Common before exams or certificate tests"
+    },
+    {
+      "hanzi": "赶工",
+      "pinyin": "gǎn gōng",
+      "english": "to rush work; to race against a deadline",
+      "register": "informal",
+      "note": "Working at the last minute"
+    },
+    {
+      "hanzi": "赶稿",
+      "pinyin": "gǎn gǎo",
+      "english": "to rush a manuscript; to meet a writing deadline",
+      "register": "informal",
+      "note": "Used by writers and reporters"
+    },
+    {
+      "hanzi": "早起",
+      "pinyin": "zǎo qǐ",
+      "english": "to get up early",
+      "register": "neutral",
+      "note": "The habit of rising early"
+    },
+    {
+      "hanzi": "赖床",
+      "pinyin": "lài chuáng",
+      "english": "to linger in bed; to refuse to get up",
+      "register": "informal",
+      "note": "Playful way to say one is still in bed"
+    },
+    {
+      "hanzi": "睡懒觉",
+      "pinyin": "shuì lǎn jiào",
+      "english": "to sleep in; to have a long lazy sleep",
+      "register": "informal",
+      "note": "Sleeping past the usual time"
+    },
+    {
+      "hanzi": "回笼觉",
+      "pinyin": "huí lóng jiào",
+      "english": "a second sleep after waking; a return to bed",
+      "register": "informal",
+      "note": "Short nap after getting up once"
+    },
+    {
+      "hanzi": "午睡",
+      "pinyin": "wǔ shuì",
+      "english": "an afternoon nap; to nap at noon",
+      "register": "neutral",
+      "note": "Common after lunch"
+    },
+    {
+      "hanzi": "销假",
+      "pinyin": "xiāo jià",
+      "english": "to report back after leave; to end a leave",
+      "register": "neutral",
+      "note": "Formal workplace term"
+    },
+    {
+      "hanzi": "返岗",
+      "pinyin": "fǎn gǎng",
+      "english": "to return to one's post; to go back to work",
+      "register": "neutral",
+      "note": "Used after holidays or illness"
+    },
+    {
+      "hanzi": "轮班",
+      "pinyin": "lún bān",
+      "english": "to work in shifts; to take turns on duty",
+      "register": "neutral",
+      "note": "Shift work arrangement"
+    },
+    {
+      "hanzi": "倒班",
+      "pinyin": "dǎo bān",
+      "english": "to work rotating shifts",
+      "register": "neutral",
+      "note": "Switching between day and night shifts"
+    },
+    {
+      "hanzi": "出勤",
+      "pinyin": "chū qín",
+      "english": "attendance at work; to show up for duty",
+      "register": "neutral",
+      "note": "Tracked by employers"
+    },
+    {
+      "hanzi": "旷工",
+      "pinyin": "kuàng gōng",
+      "english": "to skip work without permission",
+      "register": "neutral",
+      "note": "Formal term for unauthorized absence"
+    },
+    {
+      "hanzi": "早退",
+      "pinyin": "zǎo tuì",
+      "english": "to leave work or school early",
+      "register": "neutral",
+      "note": "Opposite of being late"
+    },
+    {
+      "hanzi": "签退",
+      "pinyin": "qiān tuì",
+      "english": "to sign out; to record leaving work",
+      "register": "neutral",
+      "note": "Done on a timesheet or app"
+    },
+    {
+      "hanzi": "交接班",
+      "pinyin": "jiāo jiē bān",
+      "english": "shift handover; to hand over a shift",
+      "register": "neutral",
+      "note": "Passing duties to the next worker"
+    },
+    {
+      "hanzi": "带教",
+      "pinyin": "dài jiào",
+      "english": "to mentor a newcomer; to coach on the job",
+      "register": "neutral",
+      "note": "Training a junior colleague"
+    },
+    {
+      "hanzi": "带徒弟",
+      "pinyin": "dài tú di",
+      "english": "to train an apprentice",
+      "register": "informal",
+      "note": "Older worker teaching a novice"
+    },
+    {
+      "hanzi": "上手",
+      "pinyin": "shàng shǒu",
+      "english": "to get the hang of; to start using",
+      "register": "informal",
+      "note": "Says a task is now familiar"
+    },
+    {
+      "hanzi": "生手",
+      "pinyin": "shēng shǒu",
+      "english": "a green hand; a novice at a task",
+      "register": "informal",
+      "note": "Someone without practice"
+    },
+    {
+      "hanzi": "熟手",
+      "pinyin": "shú shǒu",
+      "english": "an experienced hand; a practiced worker",
+      "register": "informal",
+      "note": "Someone skilled through practice"
+    },
+    {
+      "hanzi": "搭把手",
+      "pinyin": "dā bǎ shǒu",
+      "english": "to lend a hand; to give a bit of help",
+      "register": "informal",
+      "note": "Casual request for assistance"
+    },
+    {
+      "hanzi": "搭伙",
+      "pinyin": "dā huǒ",
+      "english": "to team up; to share meals or costs",
+      "register": "informal",
+      "note": "Living or eating together"
+    },
+    {
+      "hanzi": "搭伴",
+      "pinyin": "dā bàn",
+      "english": "to partner up for a trip or activity",
+      "register": "informal",
+      "note": "Going somewhere together"
+    },
+    {
+      "hanzi": "散伙",
+      "pinyin": "sàn huǒ",
+      "english": "to break up a partnership; to disband",
+      "register": "informal",
+      "note": "Ending a joint arrangement"
+    },
+    {
+      "hanzi": "单干",
+      "pinyin": "dān gàn",
+      "english": "to work alone; to go solo",
+      "register": "informal",
+      "note": "Choosing not to partner with others"
+    },
+    {
+      "hanzi": "转行",
+      "pinyin": "zhuǎn háng",
+      "english": "to change careers; to switch industries",
+      "register": "neutral",
+      "note": "Moving to a different line of work"
+    },
+    {
+      "hanzi": "转岗",
+      "pinyin": "zhuǎn gǎng",
+      "english": "to change posts; to be reassigned",
+      "register": "neutral",
+      "note": "Moving to a different role in a company"
+    },
+    {
+      "hanzi": "下岗",
+      "pinyin": "xià gǎng",
+      "english": "to be laid off; to lose one's post",
+      "register": "neutral",
+      "note": "Common in restructuring"
+    },
+    {
+      "hanzi": "待业",
+      "pinyin": "dài yè",
+      "english": "awaiting employment; between jobs",
+      "register": "neutral",
+      "note": "Registered as seeking work"
+    },
+    {
+      "hanzi": "复试",
+      "pinyin": "fù shì",
+      "english": "a second interview; a re-examination",
+      "register": "neutral",
+      "note": "Stage after the first interview"
+    },
+    {
+      "hanzi": "转正",
+      "pinyin": "zhuǎn zhèng",
+      "english": "to become a permanent employee",
+      "register": "neutral",
+      "note": "After a probation period"
+    },
+    {
+      "hanzi": "见习",
+      "pinyin": "jiàn xí",
+      "english": "to work as a trainee; an internship period",
+      "register": "neutral",
+      "note": "Learning on the job"
+    },
+    {
+      "hanzi": "月薪",
+      "pinyin": "yuè xīn",
+      "english": "monthly salary",
+      "register": "neutral",
+      "note": "Pay received each month"
+    },
+    {
+      "hanzi": "日薪",
+      "pinyin": "rì xīn",
+      "english": "daily wage",
+      "register": "neutral",
+      "note": "Pay calculated by the day"
+    },
+    {
+      "hanzi": "时薪",
+      "pinyin": "shí xīn",
+      "english": "hourly wage",
+      "register": "neutral",
+      "note": "Pay calculated by the hour"
+    },
+    {
+      "hanzi": "提成",
+      "pinyin": "tí chéng",
+      "english": "commission; a cut of sales",
+      "register": "neutral",
+      "note": "Extra pay tied to performance"
+    },
+    {
+      "hanzi": "涨薪",
+      "pinyin": "zhǎng xīn",
+      "english": "a pay raise; to increase salary",
+      "register": "neutral",
+      "note": "Salary going up"
+    },
+    {
+      "hanzi": "加薪",
+      "pinyin": "jiā xīn",
+      "english": "to raise a salary; a pay increase",
+      "register": "neutral",
+      "note": "Often requested by employees"
+    },
+    {
+      "hanzi": "降薪",
+      "pinyin": "jiàng xīn",
+      "english": "a pay cut; to reduce salary",
+      "register": "neutral",
+      "note": "Salary going down"
+    },
+    {
+      "hanzi": "发薪",
+      "pinyin": "fā xīn",
+      "english": "to pay out salaries; payday",
+      "register": "neutral",
+      "note": "When wages are distributed"
+    },
+    {
+      "hanzi": "伙计",
+      "pinyin": "huǒ ji",
+      "english": "fellow; buddy; a worker or helper",
+      "register": "informal",
+      "note": "Friendly address in shops or among peers"
+    },
+    {
+      "hanzi": "工友",
+      "pinyin": "gōng yǒu",
+      "english": "coworker; workmate",
+      "register": "informal",
+      "note": "Fellow manual or factory worker"
+    },
+    {
+      "hanzi": "工头",
+      "pinyin": "gōng tóu",
+      "english": "foreman; a worker in charge of a crew",
+      "register": "informal",
+      "note": "Supervisor at a construction site"
+    },
+    {
+      "hanzi": "小工",
+      "pinyin": "xiǎo gōng",
+      "english": "unskilled laborer; a helper",
+      "register": "informal",
+      "note": "Entry-level manual worker"
+    },
+    {
+      "hanzi": "包工",
+      "pinyin": "bāo gōng",
+      "english": "contract work; to take a job on contract",
+      "register": "informal",
+      "note": "Paid by the project"
+    },
+    {
+      "hanzi": "包工头",
+      "pinyin": "bāo gōng tóu",
+      "english": "labor contractor; a boss who hires workers",
+      "register": "informal",
+      "note": "Middleman on building sites"
+    },
+    {
+      "hanzi": "充电宝",
+      "pinyin": "chōng diàn bǎo",
+      "english": "power bank; portable charger",
+      "register": "neutral",
+      "note": "Used to charge phones on the go"
+    },
+    {
+      "hanzi": "数据线",
+      "pinyin": "shù jù xiàn",
+      "english": "data cable; charging cord",
+      "register": "neutral",
+      "note": "Connects a device to a computer or charger"
+    },
+    {
+      "hanzi": "耳麦",
+      "pinyin": "ěr mài",
+      "english": "headset with a microphone",
+      "register": "neutral",
+      "note": "Used for calls and gaming"
+    },
+    {
+      "hanzi": "充电头",
+      "pinyin": "chōng diàn tóu",
+      "english": "charging plug; power adapter",
+      "register": "neutral",
+      "note": "The part that fits into the socket"
+    },
+    {
+      "hanzi": "插线板",
+      "pinyin": "chā xiàn bǎn",
+      "english": "power strip; extension board",
+      "register": "neutral",
+      "note": "Multiple sockets in one unit"
+    },
+    {
+      "hanzi": "手电筒",
+      "pinyin": "shǒu diàn tǒng",
+      "english": "flashlight; torch",
+      "register": "neutral",
+      "note": "Portable handheld light"
+    },
+    {
+      "hanzi": "电风扇",
+      "pinyin": "diàn fēng shàn",
+      "english": "electric fan",
+      "register": "neutral",
+      "note": "Common cooling appliance"
+    },
+    {
+      "hanzi": "取暖器",
+      "pinyin": "qǔ nuǎn qì",
+      "english": "heater; a device for warming a room",
+      "register": "neutral",
+      "note": "Used in cold seasons"
+    },
+    {
+      "hanzi": "加湿器",
+      "pinyin": "jiā shī qì",
+      "english": "humidifier",
+      "register": "neutral",
+      "note": "Adds moisture to indoor air"
+    },
+    {
+      "hanzi": "净水器",
+      "pinyin": "jìng shuǐ qì",
+      "english": "water purifier; water filter",
+      "register": "neutral",
+      "note": "Improves tap water quality"
+    },
+    {
+      "hanzi": "烘干机",
+      "pinyin": "hōng gān jī",
+      "english": "clothes dryer",
+      "register": "neutral",
+      "note": "Dries laundry after washing"
+    },
+    {
+      "hanzi": "吸尘器",
+      "pinyin": "xī chén qì",
+      "english": "vacuum cleaner",
+      "register": "neutral",
+      "note": "Used for cleaning floors"
+    },
+    {
+      "hanzi": "扫地机器人",
+      "pinyin": "sǎo dì jī qì rén",
+      "english": "robot vacuum; automatic floor cleaner",
+      "register": "neutral",
+      "note": "A small cleaning robot"
+    },
+    {
+      "hanzi": "垃圾袋",
+      "pinyin": "lā jī dài",
+      "english": "garbage bag; trash bag",
+      "register": "neutral",
+      "note": "Used to line bins"
+    },
+    {
+      "hanzi": "垃圾桶",
+      "pinyin": "lā jī tǒng",
+      "english": "trash can; garbage bin",
+      "register": "neutral",
+      "note": "Container for waste"
+    },
+    {
+      "hanzi": "保鲜膜",
+      "pinyin": "bǎo xiān mó",
+      "english": "cling film; plastic wrap",
+      "register": "neutral",
+      "note": "Keeps food fresh"
+    },
+    {
+      "hanzi": "保鲜盒",
+      "pinyin": "bǎo xiān hé",
+      "english": "food storage box; airtight container",
+      "register": "neutral",
+      "note": "For storing leftovers"
+    },
+    {
+      "hanzi": "烤箱",
+      "pinyin": "kǎo xiāng",
+      "english": "oven",
+      "register": "neutral",
+      "note": "Used for baking and roasting"
+    },
+    {
+      "hanzi": "电磁炉",
+      "pinyin": "diàn cí lú",
+      "english": "induction cooker",
+      "register": "neutral",
+      "note": "A flat electric cooking stove"
+    },
+    {
+      "hanzi": "燃气灶",
+      "pinyin": "rán qì zào",
+      "english": "gas stove; gas cooker",
+      "register": "neutral",
+      "note": "Kitchen stove using gas"
+    },
+    {
+      "hanzi": "锅铲",
+      "pinyin": "guō chǎn",
+      "english": "wok spatula; cooking turner",
+      "register": "neutral",
+      "note": "Tool for stirring and flipping food"
+    },
+    {
+      "hanzi": "菜板",
+      "pinyin": "cài bǎn",
+      "english": "cutting board",
+      "register": "neutral",
+      "note": "Used for chopping vegetables"
+    },
+    {
+      "hanzi": "砧板",
+      "pinyin": "zhēn bǎn",
+      "english": "chopping block; heavy cutting board",
+      "register": "neutral",
+      "note": "Sturdier board for chopping"
+    },
+    {
+      "hanzi": "擀面杖",
+      "pinyin": "gǎn miàn zhàng",
+      "english": "rolling pin",
+      "register": "neutral",
+      "note": "For rolling dough flat"
+    },
+    {
+      "hanzi": "漏勺",
+      "pinyin": "lòu sháo",
+      "english": "slotted spoon; strainer ladle",
+      "register": "neutral",
+      "note": "Drains food from hot water or oil"
+    },
+    {
+      "hanzi": "热水壶",
+      "pinyin": "rè shuǐ hú",
+      "english": "electric kettle; hot water kettle",
+      "register": "neutral",
+      "note": "For boiling drinking water"
+    },
+    {
+      "hanzi": "保温杯",
+      "pinyin": "bǎo wēn bēi",
+      "english": "thermos cup; insulated bottle",
+      "register": "neutral",
+      "note": "Keeps drinks hot or cold"
+    },
+    {
+      "hanzi": "便当",
+      "pinyin": "biàn dāng",
+      "english": "boxed lunch; bento",
+      "register": "informal",
+      "note": "A meal packed in a box"
+    },
+    {
+      "hanzi": "加餐",
+      "pinyin": "jiā cān",
+      "english": "an extra meal; a snack between meals",
+      "register": "neutral",
+      "note": "Eaten in addition to regular meals"
+    },
+    {
+      "hanzi": "宵夜",
+      "pinyin": "xiāo yè",
+      "english": "late-night snack; midnight supper",
+      "register": "informal",
+      "note": "Eaten after dinner"
+    },
+    {
+      "hanzi": "卫衣",
+      "pinyin": "wèi yī",
+      "english": "hoodie; sweatshirt",
+      "register": "informal",
+      "note": "Casual pullover with or without a hood"
+    },
+    {
+      "hanzi": "冲锋衣",
+      "pinyin": "chōng fēng yī",
+      "english": "outdoor shell jacket; windbreaker",
+      "register": "neutral",
+      "note": "Worn for hiking and bad weather"
+    },
+    {
+      "hanzi": "板鞋",
+      "pinyin": "bǎn xié",
+      "english": "skate shoes; flat casual sneakers",
+      "register": "informal",
+      "note": "Flat-soled street shoes"
+    },
+    {
+      "hanzi": "凉鞋",
+      "pinyin": "liáng xié",
+      "english": "sandals",
+      "register": "neutral",
+      "note": "Open shoes worn in summer"
+    },
+    {
+      "hanzi": "墨镜",
+      "pinyin": "mò jìng",
+      "english": "sunglasses",
+      "register": "informal",
+      "note": "Dark glasses worn in sunlight"
+    },
+    {
+      "hanzi": "手链",
+      "pinyin": "shǒu liàn",
+      "english": "bracelet",
+      "register": "neutral",
+      "note": "Jewelry worn on the wrist"
+    },
+    {
+      "hanzi": "胸针",
+      "pinyin": "xiōng zhēn",
+      "english": "brooch; a pin worn on clothing",
+      "register": "neutral",
+      "note": "Decorative fastener"
+    },
+    {
+      "hanzi": "发夹",
+      "pinyin": "fà jiā",
+      "english": "hair clip",
+      "register": "neutral",
+      "note": "Holds hair in place"
+    },
+    {
+      "hanzi": "皮筋",
+      "pinyin": "pí jīn",
+      "english": "hair tie; rubber band",
+      "register": "informal",
+      "note": "Often used to tie a ponytail"
+    },
+    {
+      "hanzi": "发胶",
+      "pinyin": "fā jiāo",
+      "english": "hair gel; hair spray",
+      "register": "neutral",
+      "note": "Used to style hair"
+    },
+    {
+      "hanzi": "洗面奶",
+      "pinyin": "xǐ miàn nǎi",
+      "english": "facial cleanser",
+      "register": "neutral",
+      "note": "Cream or gel for washing the face"
+    },
+    {
+      "hanzi": "护肤品",
+      "pinyin": "hù fū pǐn",
+      "english": "skincare products",
+      "register": "neutral",
+      "note": "Creams and lotions for the skin"
+    },
+    {
+      "hanzi": "防晒霜",
+      "pinyin": "fáng shài shuāng",
+      "english": "sunscreen; sunblock",
+      "register": "neutral",
+      "note": "Applied to protect skin from sun"
+    },
+    {
+      "hanzi": "面膜",
+      "pinyin": "miàn mó",
+      "english": "face mask; sheet mask",
+      "register": "informal",
+      "note": "Applied to the face for skincare"
+    },
+    {
+      "hanzi": "口红",
+      "pinyin": "kǒu hóng",
+      "english": "lipstick",
+      "register": "neutral",
+      "note": "Makeup for the lips"
+    },
+    {
+      "hanzi": "粉底",
+      "pinyin": "fěn dǐ",
+      "english": "foundation makeup",
+      "register": "neutral",
+      "note": "Base layer of makeup"
+    },
+    {
+      "hanzi": "眼影",
+      "pinyin": "yǎn yǐng",
+      "english": "eyeshadow",
+      "register": "neutral",
+      "note": "Makeup applied to eyelids"
+    },
+    {
+      "hanzi": "睫毛膏",
+      "pinyin": "jié máo gāo",
+      "english": "mascara",
+      "register": "neutral",
+      "note": "Makeup for the eyelashes"
+    },
+    {
+      "hanzi": "洗头",
+      "pinyin": "xǐ tóu",
+      "english": "to wash one's hair",
+      "register": "neutral",
+      "note": "Part of a shower or bath"
+    },
+    {
+      "hanzi": "洗脚",
+      "pinyin": "xǐ jiǎo",
+      "english": "to wash one's feet",
+      "register": "neutral",
+      "note": "Cleaning the feet"
+    },
+    {
+      "hanzi": "刮胡子",
+      "pinyin": "guā hú zi",
+      "english": "to shave; to shave off a beard",
+      "register": "neutral",
+      "note": "Removing facial hair"
+    },
+    {
+      "hanzi": "剪指甲",
+      "pinyin": "jiǎn zhǐ jia",
+      "english": "to trim one's nails",
+      "register": "neutral",
+      "note": "Nail care"
+    },
+    {
+      "hanzi": "卸妆",
+      "pinyin": "xiè zhuāng",
+      "english": "to remove makeup",
+      "register": "neutral",
+      "note": "Cleaning off cosmetics"
+    },
+    {
+      "hanzi": "美甲",
+      "pinyin": "měi jiǎ",
+      "english": "manicure; nail art",
+      "register": "informal",
+      "note": "Decorating the nails"
+    },
+    {
+      "hanzi": "染发",
+      "pinyin": "rǎn fà",
+      "english": "to dye one's hair",
+      "register": "neutral",
+      "note": "Changing hair color"
+    },
+    {
+      "hanzi": "烫发",
+      "pinyin": "tàng fà",
+      "english": "to perm one's hair",
+      "register": "neutral",
+      "note": "Curling hair chemically"
+    },
+    {
+      "hanzi": "剪发",
+      "pinyin": "jiǎn fà",
+      "english": "to have one's hair cut",
+      "register": "neutral",
+      "note": "A haircut"
+    },
+    {
+      "hanzi": "网约车",
+      "pinyin": "wǎng yuē chē",
+      "english": "ride-hailing car; an app-booked ride",
+      "register": "neutral",
+      "note": "Booked through a mobile app"
+    },
+    {
+      "hanzi": "顺风车",
+      "pinyin": "shùn fēng chē",
+      "english": "carpool ride; a shared ride along the way",
+      "register": "informal",
+      "note": "Driver shares a route with passengers"
+    },
+    {
+      "hanzi": "拼车",
+      "pinyin": "pīn chē",
+      "english": "to carpool; to share a ride",
+      "register": "informal",
+      "note": "Splitting a journey and cost"
+    },
+    {
+      "hanzi": "拼单",
+      "pinyin": "pīn dān",
+      "english": "group order; to share an order to save money",
+      "register": "slang",
+      "note": "Common in online shopping"
+    },
+    {
+      "hanzi": "代驾",
+      "pinyin": "dài jià",
+      "english": "designated driver service",
+      "register": "neutral",
+      "note": "A driver hired to drive one's car home"
+    },
+    {
+      "hanzi": "自驾",
+      "pinyin": "zì jià",
+      "english": "self-drive; to drive oneself",
+      "register": "neutral",
+      "note": "Driving rather than taking transit"
+    },
+    {
+      "hanzi": "自驾游",
+      "pinyin": "zì jià yóu",
+      "english": "self-drive tour; a road trip",
+      "register": "informal",
+      "note": "Traveling by one's own car"
+    },
+    {
+      "hanzi": "公交",
+      "pinyin": "gōng jiāo",
+      "english": "bus; public transportation",
+      "register": "informal",
+      "note": "Short for public bus"
+    },
+    {
+      "hanzi": "轻轨",
+      "pinyin": "qīng guǐ",
+      "english": "light rail",
+      "register": "neutral",
+      "note": "Urban rail transit"
+    },
+    {
+      "hanzi": "普快",
+      "pinyin": "pǔ kuài",
+      "english": "ordinary fast train",
+      "register": "neutral",
+      "note": "Slower, cheaper train service"
+    },
+    {
+      "hanzi": "站票",
+      "pinyin": "zhàn piào",
+      "english": "standing ticket; a ticket without a seat",
+      "register": "neutral",
+      "note": "No assigned seat on a train"
+    },
+    {
+      "hanzi": "硬座",
+      "pinyin": "yìng zuò",
+      "english": "hard seat; basic train seat",
+      "register": "neutral",
+      "note": "Cheapest seated class"
+    },
+    {
+      "hanzi": "软卧",
+      "pinyin": "ruǎn wò",
+      "english": "soft sleeper; comfortable sleeping class",
+      "register": "neutral",
+      "note": "A more comfortable berth"
+    },
+    {
+      "hanzi": "转车",
+      "pinyin": "zhuǎn chē",
+      "english": "to transfer vehicles; to change buses or trains",
+      "register": "neutral",
+      "note": "Switching transport mid-journey"
+    },
+    {
+      "hanzi": "车牌",
+      "pinyin": "chē pái",
+      "english": "license plate; number plate",
+      "register": "neutral",
+      "note": "Plate on a vehicle"
+    },
+    {
+      "hanzi": "扣分",
+      "pinyin": "kòu fēn",
+      "english": "to deduct points; to lose points on a license",
+      "register": "neutral",
+      "note": "Penalty for traffic violations"
+    },
+    {
+      "hanzi": "塞车",
+      "pinyin": "sāi chē",
+      "english": "traffic jam; congestion",
+      "register": "informal",
+      "note": "Southern way to say traffic jam"
+    },
+    {
+      "hanzi": "绕路",
+      "pinyin": "rào lù",
+      "english": "to detour; to take a longer route",
+      "register": "neutral",
+      "note": "Going around an obstacle"
+    },
+    {
+      "hanzi": "抄近路",
+      "pinyin": "chāo jìn lù",
+      "english": "to take a shortcut",
+      "register": "informal",
+      "note": "Choosing the shorter way"
+    },
+    {
+      "hanzi": "赶路",
+      "pinyin": "gǎn lù",
+      "english": "to hurry on one's way; to press on with travel",
+      "register": "neutral",
+      "note": "Traveling with urgency"
+    },
+    {
+      "hanzi": "问路",
+      "pinyin": "wèn lù",
+      "english": "to ask the way; to ask for directions",
+      "register": "neutral",
+      "note": "Requesting guidance to a place"
+    },
+    {
+      "hanzi": "指路",
+      "pinyin": "zhǐ lù",
+      "english": "to give directions; to point the way",
+      "register": "neutral",
+      "note": "Telling someone how to get there"
+    },
+    {
+      "hanzi": "认路",
+      "pinyin": "rèn lù",
+      "english": "to know the way; to recognize a route",
+      "register": "informal",
+      "note": "Being good at navigation"
+    },
+    {
+      "hanzi": "路痴",
+      "pinyin": "lù chī",
+      "english": "directionally challenged person; a poor navigator",
+      "register": "slang",
+      "note": "Self-mocking about getting lost"
+    },
+    {
+      "hanzi": "路盲",
+      "pinyin": "lù máng",
+      "english": "someone who gets lost easily; route-blind",
+      "register": "slang",
+      "note": "Playful label for bad navigation"
+    },
+    {
+      "hanzi": "房客",
+      "pinyin": "fáng kè",
+      "english": "tenant; a person who rents a room",
+      "register": "neutral",
+      "note": "Someone leasing a place"
+    },
+    {
+      "hanzi": "室友",
+      "pinyin": "shì yǒu",
+      "english": "roommate; a person sharing a room",
+      "register": "neutral",
+      "note": "Common in dorms and shared flats"
+    },
+    {
+      "hanzi": "同屋",
+      "pinyin": "tóng wū",
+      "english": "roommate; someone sharing the same room",
+      "register": "informal",
+      "note": "Older way to say roommate"
+    },
+    {
+      "hanzi": "钟点工",
+      "pinyin": "zhōng diǎn gōng",
+      "english": "hourly worker; part-time helper",
+      "register": "neutral",
+      "note": "Paid by the hour for cleaning or chores"
+    },
+    {
+      "hanzi": "保洁",
+      "pinyin": "bǎo jié",
+      "english": "cleaning; a cleaning worker",
+      "register": "informal",
+      "note": "Often refers to cleaning staff"
+    },
+    {
+      "hanzi": "乔迁",
+      "pinyin": "qiáo qiān",
+      "english": "to move to a new home; a housewarming",
+      "register": "neutral",
+      "note": "Auspicious word for moving house"
+    },
+    {
+      "hanzi": "暖房",
+      "pinyin": "nuǎn fáng",
+      "english": "housewarming; to warm a new home",
+      "register": "informal",
+      "note": "Celebrating a new residence"
+    },
+    {
+      "hanzi": "退房",
+      "pinyin": "tuì fáng",
+      "english": "to check out of a hotel; to return a room",
+      "register": "neutral",
+      "note": "Ending a hotel stay"
+    },
+    {
+      "hanzi": "门禁",
+      "pinyin": "mén jìn",
+      "english": "access control; door card system",
+      "register": "neutral",
+      "note": "Security system at a building entrance"
+    },
+    {
+      "hanzi": "门铃",
+      "pinyin": "mén líng",
+      "english": "doorbell",
+      "register": "neutral",
+      "note": "Rung to announce a visitor"
+    },
+    {
+      "hanzi": "门卫",
+      "pinyin": "mén wèi",
+      "english": "gatekeeper; guard at an entrance",
+      "register": "neutral",
+      "note": "Person watching a gate or lobby"
+    },
+    {
+      "hanzi": "点单",
+      "pinyin": "diǎn dān",
+      "english": "to place an order; to order food",
+      "register": "informal",
+      "note": "Used in restaurants and shops"
+    },
+    {
+      "hanzi": "接单",
+      "pinyin": "jiē dān",
+      "english": "to take an order; to accept a request",
+      "register": "informal",
+      "note": "Seller accepting a buyer's order"
+    },
+    {
+      "hanzi": "退单",
+      "pinyin": "tuì dān",
+      "english": "to cancel an order",
+      "register": "neutral",
+      "note": "Calling off a purchase"
+    },
+    {
+      "hanzi": "拼桌",
+      "pinyin": "pīn zhuō",
+      "english": "to share a table with strangers",
+      "register": "informal",
+      "note": "Sitting with others at a busy eatery"
+    },
+    {
+      "hanzi": "排号",
+      "pinyin": "pái hào",
+      "english": "to take a queue number",
+      "register": "informal",
+      "note": "Waiting for a turn at a restaurant"
+    },
+    {
+      "hanzi": "叫号",
+      "pinyin": "jiào hào",
+      "english": "to call out a queue number",
+      "register": "informal",
+      "note": "Staff announcing the next customer"
+    },
+    {
+      "hanzi": "找零",
+      "pinyin": "zhǎo líng",
+      "english": "to give change; to make change",
+      "register": "neutral",
+      "note": "Returning extra money paid"
+    },
+    {
+      "hanzi": "退款",
+      "pinyin": "tuì kuǎn",
+      "english": "to refund; to return money paid",
+      "register": "neutral",
+      "note": "Getting money back"
+    },
+    {
+      "hanzi": "退货",
+      "pinyin": "tuì huò",
+      "english": "to return goods; to send an item back",
+      "register": "neutral",
+      "note": "Returning a purchase"
+    },
+    {
+      "hanzi": "换货",
+      "pinyin": "huàn huò",
+      "english": "to exchange goods; to swap an item",
+      "register": "neutral",
+      "note": "Getting a replacement"
+    },
+    {
+      "hanzi": "包邮",
+      "pinyin": "bāo yóu",
+      "english": "free shipping; postage included",
+      "register": "informal",
+      "note": "Common in online shopping"
+    },
+    {
+      "hanzi": "包退",
+      "pinyin": "bāo tuì",
+      "english": "guaranteed return; money-back promise",
+      "register": "informal",
+      "note": "Seller's promise to accept returns"
+    },
+    {
+      "hanzi": "团购",
+      "pinyin": "tuán gòu",
+      "english": "group buying; bulk purchase discount",
+      "register": "informal",
+      "note": "Buying together for a lower price"
+    },
+    {
+      "hanzi": "网银",
+      "pinyin": "wǎng yín",
+      "english": "online banking",
+      "register": "neutral",
+      "note": "Banking done over the internet"
+    },
+    {
+      "hanzi": "验证码",
+      "pinyin": "yàn zhèng mǎ",
+      "english": "verification code; captcha",
+      "register": "neutral",
+      "note": "Code confirming identity or login"
+    },
+    {
+      "hanzi": "捎带",
+      "pinyin": "shāo dài",
+      "english": "to take along; to bring something for someone",
+      "register": "informal",
+      "note": "Carrying an item for another person"
+    },
+    {
+      "hanzi": "代购",
+      "pinyin": "dài gòu",
+      "english": "to buy on someone's behalf; a personal shopper",
+      "register": "informal",
+      "note": "Purchasing items for others"
+    },
+    {
+      "hanzi": "代办",
+      "pinyin": "dài bàn",
+      "english": "to handle a task for someone",
+      "register": "neutral",
+      "note": "Doing paperwork or errands for another"
+    },
+    {
+      "hanzi": "代收",
+      "pinyin": "dài shōu",
+      "english": "to collect on someone's behalf",
+      "register": "neutral",
+      "note": "Accepting delivery for another person"
+    },
+    {
+      "hanzi": "代付",
+      "pinyin": "dài fù",
+      "english": "to pay on someone's behalf",
+      "register": "informal",
+      "note": "Paying someone else's bill"
+    },
+    {
+      "hanzi": "带话",
+      "pinyin": "dài huà",
+      "english": "to pass on a message; to carry word",
+      "register": "informal",
+      "note": "Relaying something verbally"
+    },
+    {
+      "hanzi": "传话",
+      "pinyin": "chuán huà",
+      "english": "to pass on words; to relay a message",
+      "register": "informal",
+      "note": "Telling someone what another said"
+    },
+    {
+      "hanzi": "捎话",
+      "pinyin": "shāo huà",
+      "english": "to take a message along",
+      "register": "informal",
+      "note": "Sending a verbal message through someone"
+    },
+    {
+      "hanzi": "回话",
+      "pinyin": "huí huà",
+      "english": "to reply; to give an answer",
+      "register": "informal",
+      "note": "Responding to a question or request"
+    },
+    {
+      "hanzi": "回电",
+      "pinyin": "huí diàn",
+      "english": "to call back; to return a call",
+      "register": "neutral",
+      "note": "Phoning someone who called earlier"
+    },
+    {
+      "hanzi": "接电话",
+      "pinyin": "jiē diàn huà",
+      "english": "to answer the phone",
+      "register": "neutral",
+      "note": "Picking up an incoming call"
+    },
+    {
+      "hanzi": "挂电话",
+      "pinyin": "guà diàn huà",
+      "english": "to hang up; to end a call",
+      "register": "informal",
+      "note": "Ending a phone conversation"
+    },
+    {
+      "hanzi": "煲电话粥",
+      "pinyin": "bāo diàn huà zhōu",
+      "english": "to chat for ages on the phone",
+      "register": "slang",
+      "note": "Literally to cook phone porridge"
+    },
+    {
+      "hanzi": "熬鹰",
+      "pinyin": "áo yīng",
+      "english": "to wear someone down by keeping them awake; to stay up all night",
+      "register": "slang",
+      "note": "Originally about taming a hawk by keeping it awake"
+    },
+    {
+      "hanzi": "修仙",
+      "pinyin": "xiū xiān",
+      "english": "to stay up late; to cultivate immortality in online talk",
+      "register": "slang",
+      "note": "Joking about late-night screen time as cultivation"
+    },
+    {
+      "hanzi": "夜猫子",
+      "pinyin": "yè māo zi",
+      "english": "night owl; a person who stays up late",
+      "register": "informal",
+      "note": "Also can refer to someone who is active at night"
+    },
+    {
+      "hanzi": "摸黑",
+      "pinyin": "mō hēi",
+      "english": "to do something in the dark; to feel one's way in darkness",
+      "register": "neutral",
+      "note": "Moving around without turning on a light"
+    },
+    {
+      "hanzi": "开夜车",
+      "pinyin": "kāi yè chē",
+      "english": "to work late into the night; to burn the midnight oil",
+      "register": "informal",
+      "note": "Literally to drive a night car"
+    },
+    {
+      "hanzi": "熬通宵",
+      "pinyin": "áo tōng xiāo",
+      "english": "to stay up all night; to pull an all-nighter",
+      "register": "informal",
+      "note": "Staying awake through the whole night"
+    },
+    {
+      "hanzi": "瞎忙",
+      "pinyin": "xiā máng",
+      "english": "to bustle about aimlessly; to be busy for no result",
+      "register": "informal",
+      "note": "Criticizes aimless busyness"
+    },
+    {
+      "hanzi": "白忙活",
+      "pinyin": "bái máng huó",
+      "english": "to work in vain; to toil for nothing",
+      "register": "informal",
+      "note": "Says effort brought no reward"
+    },
+    {
+      "hanzi": "磨蹭",
+      "pinyin": "mó ceng",
+      "english": "to dawdle; to linger over a task",
+      "register": "informal",
+      "note": "Criticizes slowness or delay"
+    },
+    {
+      "hanzi": "磨叽",
+      "pinyin": "mò ji",
+      "english": "to dawdle; to go on and on slowly",
+      "register": "slang",
+      "note": "Northern word for slow, indecisive action"
+    },
+    {
+      "hanzi": "拖沓",
+      "pinyin": "tuō tà",
+      "english": "dilatory; slow and inefficient",
+      "register": "neutral",
+      "note": "Describes work that drags on"
+    },
+    {
+      "hanzi": "麻利",
+      "pinyin": "má li",
+      "english": "quick and skillful; deft",
+      "register": "informal",
+      "note": "Praise for someone who works fast and well"
+    },
+    {
+      "hanzi": "利落",
+      "pinyin": "lì luo",
+      "english": "neat; agile; brisk",
+      "register": "informal",
+      "note": "Describes clean movements or tidy appearance"
+    },
+    {
+      "hanzi": "麻溜",
+      "pinyin": "má liu",
+      "english": "quickly; promptly; without delay",
+      "register": "slang",
+      "note": "Northern way to urge someone to hurry"
+    },
+    {
+      "hanzi": "紧着",
+      "pinyin": "jǐn zhe",
+      "english": "to hurry up; to be in a rush",
+      "register": "informal",
+      "note": "Northern way to say to do something quickly"
+    },
+    {
+      "hanzi": "赶趟",
+      "pinyin": "gǎn tàng",
+      "english": "to be in time; to make it in time",
+      "register": "informal",
+      "note": "Northern way to say one can still catch up"
+    },
+    {
+      "hanzi": "赶不及",
+      "pinyin": "gǎn bù jí",
+      "english": "too late to make it; unable to arrive in time",
+      "register": "informal",
+      "note": "Says one will miss the deadline"
+    },
+    {
+      "hanzi": "赶得上",
+      "pinyin": "gǎn de shàng",
+      "english": "to be able to catch up; to make it in time",
+      "register": "informal",
+      "note": "Says there is still a chance"
+    },
+    {
+      "hanzi": "赶不上",
+      "pinyin": "gǎn bù shàng",
+      "english": "to be unable to catch up; to miss out",
+      "register": "informal",
+      "note": "Says one is too late"
+    },
+    {
+      "hanzi": "趁热",
+      "pinyin": "chèn rè",
+      "english": "while it is hot; to seize the moment",
+      "register": "informal",
+      "note": "From doing something before it cools"
+    },
+    {
+      "hanzi": "趁手",
+      "pinyin": "chèn shǒu",
+      "english": "handy; easy to use; fitting well in the hand",
+      "register": "informal",
+      "note": "Praise for a convenient tool"
+    },
+    {
+      "hanzi": "就手",
+      "pinyin": "jiù shǒu",
+      "english": "handy; convenient to reach",
+      "register": "informal",
+      "note": "Northern way to say within easy reach"
+    },
+    {
+      "hanzi": "到手",
+      "pinyin": "dào shǒu",
+      "english": "to get hold of; to obtain successfully",
+      "register": "informal",
+      "note": "Says something is now in one's possession"
+    },
+    {
+      "hanzi": "转手",
+      "pinyin": "zhuǎn shǒu",
+      "english": "to resell; to pass something on",
+      "register": "informal",
+      "note": "Selling an item one just bought"
+    },
+    {
+      "hanzi": "脱手",
+      "pinyin": "tuō shǒu",
+      "english": "to sell off; to let go of an item",
+      "register": "informal",
+      "note": "Getting rid of something through sale"
+    },
+    {
+      "hanzi": "上分",
+      "pinyin": "shàng fēn",
+      "english": "to gain points in a game; to climb ranks",
+      "register": "slang",
+      "note": "Gaming term for raising a score"
+    },
+    {
+      "hanzi": "掉分",
+      "pinyin": "diào fēn",
+      "english": "to lose points; to drop in rank",
+      "register": "slang",
+      "note": "Gaming term for a falling score"
+    },
+    {
+      "hanzi": "上号",
+      "pinyin": "shàng hào",
+      "english": "to log in to a game account; to go online",
+      "register": "slang",
+      "note": "Saying one is getting online to play"
+    },
+    {
+      "hanzi": "开黑",
+      "pinyin": "kāi hēi",
+      "english": "to team up in a game with voice chat",
+      "register": "slang",
+      "note": "From forming a dark, coordinated group"
+    },
+    {
+      "hanzi": "送人头",
+      "pinyin": "sòng rén tóu",
+      "english": "to feed the enemy; to play so badly one keeps dying",
+      "register": "slang",
+      "note": "Gaming insult for a weak player"
+    },
+    {
+      "hanzi": "带飞",
+      "pinyin": "dài fēi",
+      "english": "to carry the team to victory; to lead others to win",
+      "register": "slang",
+      "note": "Praise for a skilled teammate"
+    },
+    {
+      "hanzi": "掉线",
+      "pinyin": "diào xiàn",
+      "english": "to disconnect; to go offline unexpectedly",
+      "register": "informal",
+      "note": "Losing a network connection"
+    },
+    {
+      "hanzi": "卡顿",
+      "pinyin": "kǎ dùn",
+      "english": "lag; stuttering; to freeze briefly",
+      "register": "informal",
+      "note": "Used about video or app performance"
+    },
+    {
+      "hanzi": "网卡",
+      "pinyin": "wǎng kǎ",
+      "english": "network lag; slow internet",
+      "register": "slang",
+      "note": "Literally network card, now about lag"
+    },
+    {
+      "hanzi": "闪退",
+      "pinyin": "shǎn tuì",
+      "english": "to crash on launch; an app closing suddenly",
+      "register": "informal",
+      "note": "When a program exits right after opening"
+    },
+    {
+      "hanzi": "死机",
+      "pinyin": "sǐ jī",
+      "english": "to freeze or crash; a dead computer",
+      "register": "informal",
+      "note": "When a device stops responding"
+    },
+    {
+      "hanzi": "蓝屏",
+      "pinyin": "lán píng",
+      "english": "blue screen of death",
+      "register": "informal",
+      "note": "A computer error screen"
+    },
+    {
+      "hanzi": "刷机",
+      "pinyin": "shuā jī",
+      "english": "to flash a phone's firmware; to reinstall the system",
+      "register": "slang",
+      "note": "Installing a new operating system on a phone"
+    },
+    {
+      "hanzi": "越狱",
+      "pinyin": "yuè yù",
+      "english": "to jailbreak a device; to escape prison",
+      "register": "informal",
+      "note": "Removing software restrictions on a phone"
+    },
+    {
+      "hanzi": "内存条",
+      "pinyin": "nèi cún tiáo",
+      "english": "RAM stick; a memory module",
+      "register": "neutral",
+      "note": "The removable memory in a computer"
+    },
+    {
+      "hanzi": "网速",
+      "pinyin": "wǎng sù",
+      "english": "internet speed",
+      "register": "neutral",
+      "note": "How fast a connection runs"
+    },
+    {
+      "hanzi": "断网",
+      "pinyin": "duàn wǎng",
+      "english": "to lose internet; to cut the network",
+      "register": "informal",
+      "note": "When the connection drops"
+    },
+    {
+      "hanzi": "来劲",
+      "pinyin": "lái jìn",
+      "english": "to get excited; to become energetic or interested",
+      "register": "informal",
+      "note": "Says something is engaging or inspiring"
+    },
+    {
+      "hanzi": "带劲",
+      "pinyin": "dài jìn",
+      "english": "exciting; invigorating; full of energy",
+      "register": "informal",
+      "note": "Praise for music, work or a performance"
+    },
+    {
+      "hanzi": "费事",
+      "pinyin": "fèi shì",
+      "english": "troublesome; time-consuming; to be a hassle",
+      "register": "informal",
+      "note": "Says a task takes too much effort"
+    },
+    {
+      "hanzi": "难缠",
+      "pinyin": "nán chán",
+      "english": "hard to deal with; a troublesome person",
+      "register": "informal",
+      "note": "Criticizes someone hard to handle"
+    },
+    {
+      "hanzi": "难搞",
+      "pinyin": "nán gǎo",
+      "english": "hard to handle; difficult to manage",
+      "register": "informal",
+      "note": "Says a task or person is tough"
+    },
+    {
+      "hanzi": "好搞",
+      "pinyin": "hǎo gǎo",
+      "english": "easy to handle; simple to do",
+      "register": "informal",
+      "note": "Opposite of hard to manage"
+    },
+    {
+      "hanzi": "难说话",
+      "pinyin": "nán shuō huà",
+      "english": "hard to reason with; unreasonable",
+      "register": "informal",
+      "note": "Criticizes someone who will not listen"
+    },
+    {
+      "hanzi": "好说话",
+      "pinyin": "hǎo shuō huà",
+      "english": "easygoing; reasonable; open to requests",
+      "register": "informal",
+      "note": "Praise for someone accommodating"
+    },
+    {
+      "hanzi": "好脾气",
+      "pinyin": "hǎo pí qì",
+      "english": "good temper; easygoing nature",
+      "register": "neutral",
+      "note": "Someone who rarely gets angry"
+    },
+    {
+      "hanzi": "坏脾气",
+      "pinyin": "huài pí qì",
+      "english": "bad temper; irritable nature",
+      "register": "neutral",
+      "note": "Someone who gets angry easily"
+    },
+    {
+      "hanzi": "暴脾气",
+      "pinyin": "bào pí qì",
+      "english": "hot temper; quick to flare up",
+      "register": "informal",
+      "note": "Stronger version of bad temper"
+    },
+    {
+      "hanzi": "急性子",
+      "pinyin": "jí xìng zi",
+      "english": "impatient person; someone in a hurry",
+      "register": "informal",
+      "note": "Describes someone who wants things done fast"
+    },
+    {
+      "hanzi": "慢性子",
+      "pinyin": "màn xìng zi",
+      "english": "slow, unhurried person",
+      "register": "informal",
+      "note": "Describes a calm, slow-moving person"
+    },
+    {
+      "hanzi": "闷葫芦",
+      "pinyin": "mèn hú lu",
+      "english": "silent person; a closed gourd who says little",
+      "register": "informal",
+      "note": "Someone who keeps to themselves"
+    }
+  ]
+}

@@ -1,0 +1,1755 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "hanzi": "操",
+      "pinyin": "cāo",
+      "english": "to fuck; damn it (crude exclamation)",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "肏",
+      "pinyin": "cào",
+      "english": "to fuck; to have sex with (vulgar written form)",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "屌",
+      "pinyin": "diǎo",
+      "english": "penis; damn (crude exclamation)",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "屄",
+      "pinyin": "bī",
+      "english": "vagina; cunt (highly crude)",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "逼",
+      "pinyin": "bī",
+      "english": "cunt; female genitals (vulgar)",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "鸡巴",
+      "pinyin": "jība",
+      "english": "penis (colloquial crude term)",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "几把",
+      "pinyin": "jība",
+      "english": "penis (vulgar alternative spelling)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "牛逼",
+      "pinyin": "niúbī",
+      "english": "awesome; impressive (crude origin)",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "装逼",
+      "pinyin": "zhuāngbī",
+      "english": "to show off; to act tough (vulgar)",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "傻逼",
+      "pinyin": "shǎbī",
+      "english": "stupid fool; stupid person (very offensive)",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "逗逼",
+      "pinyin": "dòubī",
+      "english": "jerk; clown (crude)",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "煞笔",
+      "pinyin": "shābǐ",
+      "english": "idiot; fool (vulgar euphemism)",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "傻屌",
+      "pinyin": "shǎdiǎo",
+      "english": "stupid idiot; dumb fool (crude)",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "屌丝",
+      "pinyin": "diǎosī",
+      "english": "loser; down-and-out young man",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "妈的",
+      "pinyin": "māde",
+      "english": "damn; fucking hell",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "他妈的",
+      "pinyin": "tāmāde",
+      "english": "fucking hell; damn it",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "你妈",
+      "pinyin": "nǐmā",
+      "english": "your mother (used as an insult)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "去你妈的",
+      "pinyin": "qùnǐmāde",
+      "english": "go fuck yourself; get lost",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "尼玛",
+      "pinyin": "nímǎ",
+      "english": "damn; an angry euphemistic oath",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "草泥马",
+      "pinyin": "cǎonímǎ",
+      "english": "a masked curse; internet euphemism",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "卧槽",
+      "pinyin": "wòcáo",
+      "english": "oh fuck; damn (exclamation)",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "我操",
+      "pinyin": "wǒcāo",
+      "english": "oh fuck; damn it",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "我靠",
+      "pinyin": "wǒkào",
+      "english": "damn; wow (mild oath)",
+      "register": "slang",
+      "note": "Casual and slightly crude; use with care and only with people you know well."
+    },
+    {
+      "hanzi": "靠",
+      "pinyin": "kào",
+      "english": "damn; come on (mild oath)",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "我擦",
+      "pinyin": "wǒcā",
+      "english": "damn; a softened oath",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "我去",
+      "pinyin": "wǒqù",
+      "english": "damn; no way (softened oath)",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "妈卖批",
+      "pinyin": "māmaipī",
+      "english": "damn (a crude Sichuan oath)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "妈了个逼",
+      "pinyin": "mālegèbī",
+      "english": "damn it; for fuck's sake",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "干",
+      "pinyin": "gàn",
+      "english": "to fuck; to do (crude in context)",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "english": "to fuck (crude)",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "日你妈",
+      "pinyin": "rìnǐmā",
+      "english": "fuck your mother",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "肏你妈",
+      "pinyin": "càonǐmā",
+      "english": "fuck your mother",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "操你妈",
+      "pinyin": "cāonǐmā",
+      "english": "fuck your mother",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "操你祖宗",
+      "pinyin": "cāonǐzǔzong",
+      "english": "fuck your ancestors",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "日她娘",
+      "pinyin": "rìtāniáng",
+      "english": "fuck her mother",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "鸡奸",
+      "pinyin": "jījiān",
+      "english": "to sodomize; anal sex",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "手淫",
+      "pinyin": "shǒuyín",
+      "english": "masturbation",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "淫秽",
+      "pinyin": "yínhuì",
+      "english": "obscene; pornographic; lewd",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "淫荡",
+      "pinyin": "yíndàng",
+      "english": "lascivious; promiscuous",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "骚",
+      "pinyin": "sāo",
+      "english": "slutty; horny; lewd",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "浪荡",
+      "pinyin": "làngdàng",
+      "english": "dissolute; loose in morals",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "荡妇",
+      "pinyin": "dàngfù",
+      "english": "slut; promiscuous woman",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "卖淫",
+      "pinyin": "màiyín",
+      "english": "to sell sex; prostitution",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "嫖娼",
+      "pinyin": "piáochāng",
+      "english": "to patronize prostitutes",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "嫖客",
+      "pinyin": "piáokè",
+      "english": "whoremonger; a prostitute's customer",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "妓院",
+      "pinyin": "jìyuàn",
+      "english": "brothel; whorehouse",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "阳痿",
+      "pinyin": "yángwěi",
+      "english": "erectile dysfunction; impotence",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "早泄",
+      "pinyin": "zǎoxiè",
+      "english": "premature ejaculation",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "傻子",
+      "pinyin": "shǎzi",
+      "english": "idiot; fool; simpleton",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "傻瓜",
+      "pinyin": "shǎguā",
+      "english": "fool; silly person",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "笨蛋",
+      "pinyin": "bèndàn",
+      "english": "idiot; dumb person",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "白痴",
+      "pinyin": "báichī",
+      "english": "moron; idiot",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "呆子",
+      "pinyin": "dāizi",
+      "english": "fool; dull person",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "蠢货",
+      "pinyin": "chǔnhuò",
+      "english": "fool; stupid person",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "蠢材",
+      "pinyin": "chǔncái",
+      "english": "idiot; blockhead",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "弱智",
+      "pinyin": "ruòzhì",
+      "english": "intellectually disabled; moron (insult)",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "脑残",
+      "pinyin": "nǎocán",
+      "english": "brain-damaged; idiotic",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "智障",
+      "pinyin": "zhìzhàng",
+      "english": "intellectually impaired; retard (insult)",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "弱逼",
+      "pinyin": "ruòbī",
+      "english": "weak loser; pathetic fool",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "二货",
+      "pinyin": "èrhuò",
+      "english": "silly person; goof",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "二逼",
+      "pinyin": "èrbī",
+      "english": "idiot; fool (crude)",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "二百五",
+      "pinyin": "èrbǎiwǔ",
+      "english": "dumbass; half-wit",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "半吊子",
+      "pinyin": "bàndiàozi",
+      "english": "half-wit; dabbler",
+      "register": "slang",
+      "note": "Casual and slightly crude; use with care and only with people you know well."
+    },
+    {
+      "hanzi": "铁憨憨",
+      "pinyin": "tiěhānhan",
+      "english": "silly fool; goofball",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "憨憨",
+      "pinyin": "hānhan",
+      "english": "silly person; simpleton",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "沙雕",
+      "pinyin": "shādiāo",
+      "english": "silly; ridiculous (euphemism)",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "逗比",
+      "pinyin": "dòubǐ",
+      "english": "clown; silly person (crude)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "蠢",
+      "pinyin": "chǔn",
+      "english": "stupid; foolish",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "笨",
+      "pinyin": "bèn",
+      "english": "dumb; stupid",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "傻",
+      "pinyin": "shǎ",
+      "english": "stupid; silly",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "痴",
+      "pinyin": "chī",
+      "english": "foolish; infatuated",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "呆",
+      "pinyin": "dāi",
+      "english": "dull; dumb",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "憨",
+      "pinyin": "hān",
+      "english": "silly; naive",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "傻帽",
+      "pinyin": "shǎmào",
+      "english": "idiot; fool",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "傻了吧唧",
+      "pinyin": "shǎlebājī",
+      "english": "silly-looking; goofy",
+      "register": "slang",
+      "note": "Casual and slightly crude; use with care and only with people you know well."
+    },
+    {
+      "hanzi": "傻乎乎",
+      "pinyin": "shǎhūhū",
+      "english": "silly; dopey",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "傻不拉几",
+      "pinyin": "shǎbulājī",
+      "english": "silly; idiotic",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "呆头鹅",
+      "pinyin": "dāitóu'é",
+      "english": "dull fool; simpleton",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "呆若木鸡",
+      "pinyin": "dāiruòmùjī",
+      "english": "dumbstruck; dumb as a stick",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "蠢头蠢脑",
+      "pinyin": "chǔntóuchǔnnǎo",
+      "english": "stupid-looking; dull",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "傻头傻脑",
+      "pinyin": "shǎtóushǎonǎo",
+      "english": "silly-looking; foolish",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "没脑子",
+      "pinyin": "méinǎozi",
+      "english": "brainless; thoughtless",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "缺心眼",
+      "pinyin": "quēxīnyǎn",
+      "english": "missing a screw; simpleton",
+      "register": "slang",
+      "note": "Casual and slightly crude; use with care and only with people you know well."
+    },
+    {
+      "hanzi": "少根筋",
+      "pinyin": "shǎogēnjīn",
+      "english": "missing a screw; eccentric",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "十三点",
+      "pinyin": "shísāndiǎn",
+      "english": "silly; scatterbrained (Shanghainese)",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "草包",
+      "pinyin": "cǎobāo",
+      "english": "good-for-nothing; idiot",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "饭桶",
+      "pinyin": "fàntǒng",
+      "english": "rice bucket; good-for-nothing",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "废物",
+      "pinyin": "fèiwù",
+      "english": "useless person; trash",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "废柴",
+      "pinyin": "fèichái",
+      "english": "useless person; loser",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "窝囊废",
+      "pinyin": "wōnangfèi",
+      "english": "worthless coward",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "脓包",
+      "pinyin": "nóngbāo",
+      "english": "worthless good-for-nothing",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "孬种",
+      "pinyin": "nāozhǒng",
+      "english": "coward; worthless person",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "软蛋",
+      "pinyin": "ruǎndàn",
+      "english": "weakling; coward",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "怂包",
+      "pinyin": "sǒngbāo",
+      "english": "coward; weakling",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "嘴贱",
+      "pinyin": "zuǐjiàn",
+      "english": "foul-mouthed; sharp-tongued",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "手贱",
+      "pinyin": "shǒujiàn",
+      "english": "meddlesome; handsy",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "眼瞎",
+      "pinyin": "yǎnxiā",
+      "english": "blind; oblivious (insult)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "欠骂",
+      "pinyin": "qiànmà",
+      "english": "deserving a scolding",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "欠扁",
+      "pinyin": "qiànbiǎn",
+      "english": "deserving a beating",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "欠揍",
+      "pinyin": "qiànzòu",
+      "english": "deserving a beating",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "孙子",
+      "pinyin": "sūnzi",
+      "english": "grandson; bastard (insult)",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "龟儿子",
+      "pinyin": "guī'érzi",
+      "english": "son of a turtle; bastard",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "王八蛋",
+      "pinyin": "wángbādàn",
+      "english": "bastard; turtle egg",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "王八",
+      "pinyin": "wángba",
+      "english": "turtle; cuckold",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "王八羔子",
+      "pinyin": "wángbagāozi",
+      "english": "bastard; son of a turtle",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "兔崽子",
+      "pinyin": "tùzǎizi",
+      "english": "brat; little beast",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "崽子",
+      "pinyin": "zǎizi",
+      "english": "brat; cub (insult)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "小兔崽子",
+      "pinyin": "xiǎotùzǎizi",
+      "english": "little brat",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "杂种",
+      "pinyin": "zázhǒng",
+      "english": "bastard; mixed breed",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "野种",
+      "pinyin": "yězhǒng",
+      "english": "bastard; illegitimate child",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "孽种",
+      "pinyin": "nièzhǒng",
+      "english": "bastard; cursed offspring",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "私生子",
+      "pinyin": "sīshēngzǐ",
+      "english": "illegitimate child; love child",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "你大爷",
+      "pinyin": "nǐdàyé",
+      "english": "your uncle (euphemistic oath)",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "去你大爷的",
+      "pinyin": "qùnǐdàyéde",
+      "english": "go to hell; go fuck yourself",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "大爷的",
+      "pinyin": "dàyéde",
+      "english": "damn; an annoyed oath",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "你奶奶",
+      "pinyin": "nǐnǎinai",
+      "english": "your grandmother (insult)",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "你祖奶奶",
+      "pinyin": "nǐzǔnǎinai",
+      "english": "your ancestral grandmother (insult)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "你娘",
+      "pinyin": "nǐniáng",
+      "english": "your mother (insult)",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "老妈子",
+      "pinyin": "lǎomāzi",
+      "english": "old maid; old woman (derogatory)",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "死妈",
+      "pinyin": "sǐmā",
+      "english": "dead mother (insult)",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "狗娘养的",
+      "pinyin": "gǒuniángyǎngde",
+      "english": "son of a bitch",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "狗杂种",
+      "pinyin": "gǒuzázhǒng",
+      "english": "dog bastard; son of a bitch",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "婊子",
+      "pinyin": "biǎozi",
+      "english": "whore; bitch",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "妓女",
+      "pinyin": "jìnnǚ",
+      "english": "prostitute; whore",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "娼妇",
+      "pinyin": "chāngfù",
+      "english": "whore; promiscuous woman",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "烂货",
+      "pinyin": "lànhuò",
+      "english": "slut; worthless woman",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "骚货",
+      "pinyin": "sāohuò",
+      "english": "slut; horny woman",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "臭婊子",
+      "pinyin": "chòubiǎozi",
+      "english": "stinking whore",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "贱人",
+      "pinyin": "jiànrén",
+      "english": "bitch; despicable person",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "贱货",
+      "pinyin": "jiànhuò",
+      "english": "bitch; worthless slut",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "贱骨头",
+      "pinyin": "jiàngútou",
+      "english": "wretched person; worthless wretch",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "三八",
+      "pinyin": "sānbā",
+      "english": "busybody; silly woman",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "长舌妇",
+      "pinyin": "chángshéfù",
+      "english": "gossip; long-tongued woman",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "泼妇",
+      "pinyin": "pōfù",
+      "english": "shrew; abusive woman",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "悍妇",
+      "pinyin": "hànfù",
+      "english": "shrew; domineering woman",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "妒妇",
+      "pinyin": "dùfù",
+      "english": "jealous woman; shrew",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "肥婆",
+      "pinyin": "féipó",
+      "english": "fat woman (derogatory)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "绿茶婊",
+      "pinyin": "lǜchábiǎo",
+      "english": "green-tea bitch; manipulative woman",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "心机婊",
+      "pinyin": "xīnjībiǎo",
+      "english": "scheming bitch; manipulative woman",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "公主病",
+      "pinyin": "gōngzhǔbìng",
+      "english": "princess syndrome; diva behavior",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "玻璃心",
+      "pinyin": "bōlixīn",
+      "english": "glass heart; oversensitive person",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "去死",
+      "pinyin": "qùsǐ",
+      "english": "go die; drop dead",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "该死",
+      "pinyin": "gāisǐ",
+      "english": "damned; deserving death",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "死鬼",
+      "pinyin": "sǐguǐ",
+      "english": "dead ghost; devil (teasing or curse)",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "死货",
+      "pinyin": "sǐhuò",
+      "english": "dead thing; worthless wretch",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "死东西",
+      "pinyin": "sǐdōngxi",
+      "english": "dead thing; damn thing",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "死丫头",
+      "pinyin": "sǐyātou",
+      "english": "damn girl; brat",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "死孩子",
+      "pinyin": "sǐháizi",
+      "english": "damn kid; brat",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "死狗",
+      "pinyin": "sǐgǒu",
+      "english": "dead dog; worthless wretch",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "找死",
+      "pinyin": "zhǎosǐ",
+      "english": "asking to die; courting death",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "送死",
+      "pinyin": "sòngsǐ",
+      "english": "to court death; throw one's life away",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "作死",
+      "pinyin": "zuòsǐ",
+      "english": "to court death; ask for trouble",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "找抽",
+      "pinyin": "zhǎochōu",
+      "english": "asking for a beating",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "挨千刀",
+      "pinyin": "áiqiāndāo",
+      "english": "deserving a thousand cuts",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "千刀万剐",
+      "pinyin": "qiāndāowànguǎ",
+      "english": "be hacked to pieces (curse)",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "不得好死",
+      "pinyin": "bùdéhǎosǐ",
+      "english": "may you die a bad death",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "断子绝孙",
+      "pinyin": "duànzǐjuésūn",
+      "english": "may your lineage end",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "罪该万死",
+      "pinyin": "zuìgāiwànsǐ",
+      "english": "deserving death for one's crimes",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "死有余辜",
+      "pinyin": "sǐyǒuyúgū",
+      "english": "death cannot repay the wrongdoing",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "english": "dog; lowlife (insult)",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "狗东西",
+      "pinyin": "gǒudōngxi",
+      "english": "dog thing; despicable person",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "走狗",
+      "pinyin": "zǒugǒu",
+      "english": "lapdog; lackey",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "狗腿子",
+      "pinyin": "gǒutuǐzi",
+      "english": "lackey; henchman",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "狗仗人势",
+      "pinyin": "gǒuzhàngrénshì",
+      "english": "a dog relying on its master's power",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "猪",
+      "pinyin": "zhū",
+      "english": "pig; greedy fool (insult)",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "蠢猪",
+      "pinyin": "chǔnzhū",
+      "english": "stupid pig",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "死猪",
+      "pinyin": "sǐzhū",
+      "english": "dead pig; lazy fool",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "笨猪",
+      "pinyin": "bènzhū",
+      "english": "dumb pig",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "肥猪",
+      "pinyin": "féizhū",
+      "english": "fat pig (insult)",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "蠢驴",
+      "pinyin": "chǔnlǘ",
+      "english": "stupid donkey",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "笨驴",
+      "pinyin": "bènlǘ",
+      "english": "dumb donkey",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "倔驴",
+      "pinyin": "juèlǘ",
+      "english": "stubborn donkey; obstinate person",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "狗屁不通",
+      "pinyin": "gǒupìbùtōng",
+      "english": "talking nonsense; garbage",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "放狗屁",
+      "pinyin": "fànggǒupì",
+      "english": "to talk bullshit",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "屁",
+      "pinyin": "pì",
+      "english": "fart; nonsense",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "狗屁",
+      "pinyin": "gǒupì",
+      "english": "bullshit; nonsense",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "屁话",
+      "pinyin": "pìhuà",
+      "english": "bullshit; nonsense talk",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "放屁",
+      "pinyin": "fàngpì",
+      "english": "to fart; to talk nonsense",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "屁事",
+      "pinyin": "pìshì",
+      "english": "trivial matter; bullshit",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "臭屁",
+      "pinyin": "chòupì",
+      "english": "conceited; stinking fart",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "屁股",
+      "pinyin": "pìgu",
+      "english": "buttocks; ass",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "拍马屁",
+      "pinyin": "pāimǎpì",
+      "english": "to suck up; to flatter",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "马屁精",
+      "pinyin": "mǎpìjīng",
+      "english": "suck-up; flatterer",
+      "register": "slang",
+      "note": "Casual and slightly crude; use with care and only with people you know well."
+    },
+    {
+      "hanzi": "混蛋",
+      "pinyin": "húndàn",
+      "english": "bastard; scoundrel",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "混账",
+      "pinyin": "húnzhàng",
+      "english": "bastard; unreasonable person",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "浑蛋",
+      "pinyin": "húndàn",
+      "english": "bastard; reprobate",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "坏蛋",
+      "pinyin": "huàidàn",
+      "english": "bad guy; villain",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "恶棍",
+      "pinyin": "ègùn",
+      "english": "scoundrel; villain",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "流氓",
+      "pinyin": "liúmáng",
+      "english": "hoodlum; hooligan",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "恶霸",
+      "pinyin": "èbà",
+      "english": "bully; local despot",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "无赖",
+      "pinyin": "wúlài",
+      "english": "scoundrel; shameless person",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "泼皮",
+      "pinyin": "pōpí",
+      "english": "rascal; hoodlum",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "地痞",
+      "pinyin": "dìpǐ",
+      "english": "hoodlum; street thug",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "痞子",
+      "pinyin": "pǐzi",
+      "english": "hoodlum; scoundrel",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "小瘪三",
+      "pinyin": "xiǎobiěsān",
+      "english": "punk; petty hoodlum",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "瘪三",
+      "pinyin": "biěsān",
+      "english": "punk; destitute hoodlum",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "阿飞",
+      "pinyin": "āfēi",
+      "english": "hoodlum; juvenile delinquent",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "小混混",
+      "pinyin": "xiǎohùnhun",
+      "english": "punk; young hoodlum",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "混混",
+      "pinyin": "hùnhun",
+      "english": "hoodlum; gangster",
+      "register": "slang",
+      "note": "Casual and slightly crude; use with care and only with people you know well."
+    },
+    {
+      "hanzi": "古惑仔",
+      "pinyin": "gǔhuòzǎi",
+      "english": "gangster; triad member",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "奴才",
+      "pinyin": "núcai",
+      "english": "slave; servile person",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "走卒",
+      "pinyin": "zǒuzú",
+      "english": "pawn; hired thug",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "鹰犬",
+      "pinyin": "yīngquǎn",
+      "english": "lackey; hired tool",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "爪牙",
+      "pinyin": "zhǎoyá",
+      "english": "henchman; accomplice",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "丑八怪",
+      "pinyin": "chǒubāguài",
+      "english": "ugly freak; hideous person",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "丑鬼",
+      "pinyin": "chǒuguǐ",
+      "english": "ugly devil; ugly person",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "死胖子",
+      "pinyin": "sǐpàngzi",
+      "english": "damn fatty",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "胖子",
+      "pinyin": "pàngzi",
+      "english": "fatty; fat person",
+      "register": "slang",
+      "note": "Informal with a mild vulgar tinge; best avoided around strangers or elders."
+    },
+    {
+      "hanzi": "矮子",
+      "pinyin": "ǎizi",
+      "english": "shorty; short person",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "矬子",
+      "pinyin": "cuózi",
+      "english": "shorty; squat person",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "贼眉鼠眼",
+      "pinyin": "zéiméishǔyǎn",
+      "english": "thievish-looking; shifty-eyed",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "獐头鼠目",
+      "pinyin": "zhāngtóushǔmù",
+      "english": "ugly and shifty-looking",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "贼头贼脑",
+      "pinyin": "zéitóuzéinǎo",
+      "english": "thievish; furtive",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "鬼鬼祟祟",
+      "pinyin": "guǐguǐsuìsuì",
+      "english": "sneaky; furtive",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "番鬼",
+      "pinyin": "fānguǐ",
+      "english": "foreign devil (derogatory)",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "鬼子",
+      "pinyin": "guǐzi",
+      "english": "devil; foreign invader (derogatory)",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "小日本",
+      "pinyin": "xiǎorìběn",
+      "english": "Jap; Japanese person (derogatory)",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "洋鬼子",
+      "pinyin": "yángguǐzi",
+      "english": "foreign devil (derogatory)",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "乡巴佬",
+      "pinyin": "xiāngbālǎo",
+      "english": "country bumpkin; hick",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "土鳖",
+      "pinyin": "tǔbiē",
+      "english": "country bumpkin; uncouth person",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "土包子",
+      "pinyin": "tǔbāozi",
+      "english": "bumpkin; unsophisticated person",
+      "register": "slang",
+      "note": "Mildly taboo and informal; acceptable among close friends but avoid in formal or polite company."
+    },
+    {
+      "hanzi": "老土",
+      "pinyin": "lǎotǔ",
+      "english": "uncool; old-fashioned person",
+      "register": "slang",
+      "note": "Borderline slang with a rough edge; vulgar-leaning and best avoided in formal settings."
+    },
+    {
+      "hanzi": "势利鬼",
+      "pinyin": "shìlìguǐ",
+      "english": "snob; opportunistic person",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "吝啬鬼",
+      "pinyin": "lìnseguǐ",
+      "english": "miser; stingy person",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "胆小鬼",
+      "pinyin": "dǎnxiǎoguǐ",
+      "english": "coward; timid person",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "酒鬼",
+      "pinyin": "jiǔguǐ",
+      "english": "drunkard; alcoholic",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "赌鬼",
+      "pinyin": "dǔguǐ",
+      "english": "gambler; gambling addict",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "烟鬼",
+      "pinyin": "yānguǐ",
+      "english": "smoker; tobacco fiend",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "色鬼",
+      "pinyin": "sèguǐ",
+      "english": "lecher; lustful man",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "色狼",
+      "pinyin": "sèláng",
+      "english": "lecher; sexual predator",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "色魔",
+      "pinyin": "sèmó",
+      "english": "sex fiend; lustful monster",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "变态",
+      "pinyin": "biàntài",
+      "english": "pervert; abnormal person",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "神经病",
+      "pinyin": "shénjīngbìng",
+      "english": "crazy person; lunatic (insult)",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "疯子",
+      "pinyin": "fēngzi",
+      "english": "madman; lunatic",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "龌龊",
+      "pinyin": "wòchuò",
+      "english": "filthy; despicable",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "下流",
+      "pinyin": "xiàliú",
+      "english": "obscene; low-class",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "卑鄙",
+      "pinyin": "bēibǐ",
+      "english": "despicable; mean",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "无耻",
+      "pinyin": "wúchǐ",
+      "english": "shameless; unscrupulous",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "不要脸",
+      "pinyin": "bùyàoliǎn",
+      "english": "shameless; having no shame",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "臭不要脸",
+      "pinyin": "chòubùyàoliǎn",
+      "english": "utterly shameless",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    },
+    {
+      "hanzi": "厚脸皮",
+      "pinyin": "hòuliǎnpí",
+      "english": "shameless; thick-skinned",
+      "register": "vulgar",
+      "note": "Offensive and vulgar in most settings; learn it only to recognize it and avoid using it yourself."
+    },
+    {
+      "hanzi": "卑劣",
+      "pinyin": "bēiliè",
+      "english": "despicable; contemptible",
+      "register": "vulgar",
+      "note": "Considered crude and insulting; understand it for comprehension but do not use it in speech."
+    },
+    {
+      "hanzi": "恶心",
+      "pinyin": "ěxīn",
+      "english": "disgusting; nauseating",
+      "register": "vulgar",
+      "note": "Vulgar and potentially hurtful; best left to passive recognition rather than active use."
+    },
+    {
+      "hanzi": "人面兽心",
+      "pinyin": "rénmiànshòuxīn",
+      "english": "human face, beast's heart",
+      "register": "vulgar",
+      "note": "Rude and offensive to most listeners; use with extreme care or avoid entirely."
+    },
+    {
+      "hanzi": "衣冠禽兽",
+      "pinyin": "yīguànqínshòu",
+      "english": "beast in clothing; scoundrel",
+      "register": "vulgar",
+      "note": "Taboo language that can cause offense; recognize it but keep it out of your own speech."
+    },
+    {
+      "hanzi": "蛇蝎心肠",
+      "pinyin": "shéxiēxīncháng",
+      "english": "viper's heart; cruel person",
+      "register": "vulgar",
+      "note": "An insulting expression with real social risk; avoid it in polite or mixed company."
+    },
+    {
+      "hanzi": "心狠手辣",
+      "pinyin": "xīnhěnshǒulà",
+      "english": "cruel and ruthless",
+      "register": "vulgar",
+      "note": "Coarse and disrespectful; treat this as a term to recognize, not to repeat."
+    },
+    {
+      "hanzi": "丧心病狂",
+      "pinyin": "sàngxīnbìngkuáng",
+      "english": "deranged; depraved",
+      "register": "vulgar",
+      "note": "Strongly derogatory and likely to offend; handle with care and prefer avoiding it."
+    },
+    {
+      "hanzi": "穷凶极恶",
+      "pinyin": "qióngxiōngjí'è",
+      "english": "extremely vicious and wicked",
+      "register": "vulgar",
+      "note": "Profane and context-sensitive; only very advanced speakers should ever consider using it."
+    },
+    {
+      "hanzi": "呸",
+      "pinyin": "pēi",
+      "english": "an expression of disgust or contempt; pah",
+      "register": "vulgar",
+      "note": "Crude wording that carries social stigma; understand it and avoid saying it."
+    }
+  ]
+}

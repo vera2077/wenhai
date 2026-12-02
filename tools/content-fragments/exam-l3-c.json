@@ -1,0 +1,726 @@
+{
+  "level": 3,
+  "unitId": "hsk3-u1",
+  "lessons": [
+    {
+      "id": "exam-l3-l11",
+      "title": "Streets, seasons and celebrations",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words about streets, seasons and getting together. Jiao means foot, and the sound jie can mean a street or a festival, so listen for the context.",
+          "say": "This lesson gathers words about streets, seasons and getting together. Jyow means foot, and the sound jyeh can mean a street or a festival, so listen for the context.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l11-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我的脚有点儿疼。",
+          "pinyin": "wǒ de jiǎo yǒudiǎnr téng",
+          "translation": "My foot hurts a little.",
+          "audio": "exam-l3-l11-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jieqi means a holiday or vacation, while jieri is a festival day. Jiehun means to get married, and jiemei means sisters.",
+          "say": "Jyeh-chee means a holiday or vacation, while jyeh-ree is a festival day. Jyeh-hwun means to get married, and jyeh-may means sisters.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l11-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "假期里我们去了街上。",
+          "pinyin": "jiàqī lǐ wǒmen qù le jiē shàng",
+          "translation": "During the holiday we went out onto the street.",
+          "audio": "exam-l3-l11-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Jiejue means to solve a problem, and jieshu means to end or finish. Jihu means almost; place it just before the word it changes.",
+          "say": "Jyeh-jyweh means to solve a problem, and jyeh-shoo means to end or finish. Gee-hoo means almost; place it just before the word it changes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l11-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "姐姐和姐妹们在看电视节目。",
+          "pinyin": "jiějie hé jiěmèi men zài kàn diànshì jiémù",
+          "translation": "The sisters are watching a television program.",
+          "audio": "exam-l3-l11-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Jihui means a chance or opportunity, and jijie means a season. Jin is a unit of weight, roughly half a kilo.",
+          "say": "Gee-hway means a chance or opportunity, and gee-jyeh means a season. Jin is a unit of weight, roughly half a kilo.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l11-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "问题解决了，晚会也结束了。",
+          "pinyin": "wèntí jiějué le, wǎnhuì yě jiéshù le",
+          "translation": "The problem was solved and the party ended too.",
+          "audio": "exam-l3-l11-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jingguo can mean to pass by or to go through an experience. Jingli is a manager, the person who runs an office.",
+          "say": "Jing-gwoh can mean to pass by or to go through an experience. Jing-lee is a manager, the person who runs an office.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l11-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "几乎没有人错过这个机会。",
+          "pinyin": "jīhū méiyǒu rén cuòguò zhège jīhuì",
+          "translation": "Almost no one missed this opportunity.",
+          "audio": "exam-l3-l11-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Jiu can mean old or used, and the very same sound can also mean a long time. The sentence around it tells you which meaning is meant.",
+          "say": "Jyoh can mean old or used, and the very same sound can also mean a long time. The sentence around it tells you which meaning is meant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l11-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "经理经过这里，旧书店还在。",
+          "pinyin": "jīnglǐ jīngguò zhèlǐ, jiù shūdiàn hái zài",
+          "translation": "The manager passed by here, and the old bookshop is still there.",
+          "audio": "exam-l3-l11-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "脚", "pinyin": "jiǎo", "english": "foot", "audio": "exam-l3-l11-v1.mp3" },
+        { "id": "v2", "hanzi": "假期", "pinyin": "jiàqī", "english": "holiday; time off", "audio": "exam-l3-l11-v2.mp3" },
+        { "id": "v3", "hanzi": "节", "pinyin": "jié", "english": "festival; section", "audio": "exam-l3-l11-v3.mp3" },
+        { "id": "v4", "hanzi": "借", "pinyin": "jiè", "english": "to borrow", "audio": "exam-l3-l11-v4.mp3" },
+        { "id": "v5", "hanzi": "接", "pinyin": "jiē", "english": "to pick up; to receive", "audio": "exam-l3-l11-v5.mp3" },
+        { "id": "v6", "hanzi": "街", "pinyin": "jiē", "english": "street", "audio": "exam-l3-l11-v6.mp3" },
+        { "id": "v7", "hanzi": "结婚", "pinyin": "jiéhūn", "english": "to get married", "audio": "exam-l3-l11-v7.mp3" },
+        { "id": "v8", "hanzi": "解决", "pinyin": "jiějué", "english": "to solve; to settle", "audio": "exam-l3-l11-v8.mp3" },
+        { "id": "v9", "hanzi": "姐妹", "pinyin": "jiěmèi", "english": "sisters", "audio": "exam-l3-l11-v9.mp3" },
+        { "id": "v10", "hanzi": "节目", "pinyin": "jiémù", "english": "program; show", "audio": "exam-l3-l11-v10.mp3" },
+        { "id": "v11", "hanzi": "节日", "pinyin": "jiérì", "english": "festival day", "audio": "exam-l3-l11-v11.mp3" },
+        { "id": "v12", "hanzi": "结束", "pinyin": "jiéshù", "english": "to end; to finish", "audio": "exam-l3-l11-v12.mp3" },
+        { "id": "v13", "hanzi": "几乎", "pinyin": "jīhū", "english": "almost; nearly", "audio": "exam-l3-l11-v13.mp3" },
+        { "id": "v14", "hanzi": "机会", "pinyin": "jīhuì", "english": "chance; opportunity", "audio": "exam-l3-l11-v14.mp3" },
+        { "id": "v15", "hanzi": "季节", "pinyin": "jìjié", "english": "season", "audio": "exam-l3-l11-v15.mp3" },
+        { "id": "v16", "hanzi": "斤", "pinyin": "jīn", "english": "a unit of weight, about half a kilo", "audio": "exam-l3-l11-v16.mp3" },
+        { "id": "v17", "hanzi": "经过", "pinyin": "jīngguò", "english": "to pass by; to go through", "audio": "exam-l3-l11-v17.mp3" },
+        { "id": "v18", "hanzi": "经理", "pinyin": "jīnglǐ", "english": "manager", "audio": "exam-l3-l11-v18.mp3" },
+        { "id": "v19", "hanzi": "旧", "pinyin": "jiù", "english": "old; used", "audio": "exam-l3-l11-v19.mp3" },
+        { "id": "v20", "hanzi": "久", "pinyin": "jiǔ", "english": "a long time", "audio": "exam-l3-l11-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "脚有点儿疼。", "pinyin": "jiǎo yǒudiǎnr téng", "english": "My foot hurts a little.", "audio": "exam-l3-l11-s1.mp3" },
+        { "id": "s2", "hanzi": "假期快到了。", "pinyin": "jiàqī kuài dào le", "english": "The holiday will be here soon.", "audio": "exam-l3-l11-s2.mp3" },
+        { "id": "s3", "hanzi": "春节是一个节日。", "pinyin": "Chūnjié shì yí ge jiérì", "english": "Spring Festival is a holiday.", "audio": "exam-l3-l11-s3.mp3" },
+        { "id": "s4", "hanzi": "我可以借你的书吗？", "pinyin": "Wǒ kěyǐ jiè nǐ de shū ma?", "english": "May I borrow your book?", "audio": "exam-l3-l11-s4.mp3" },
+        { "id": "s5", "hanzi": "我去机场接朋友。", "pinyin": "Wǒ qù jīchǎng jiē péngyou", "english": "I am going to the airport to pick up a friend.", "audio": "exam-l3-l11-s5.mp3" },
+        { "id": "s6", "hanzi": "这条街很长。", "pinyin": "Zhè tiáo jiē hěn cháng", "english": "This street is very long.", "audio": "exam-l3-l11-s6.mp3" },
+        { "id": "s7", "hanzi": "他们去年结婚了。", "pinyin": "Tāmen qùnián jiéhūn le", "english": "They got married last year.", "audio": "exam-l3-l11-s7.mp3" },
+        { "id": "s8", "hanzi": "这个问题解决了。", "pinyin": "Zhège wèntí jiějué le", "english": "This problem has been solved.", "audio": "exam-l3-l11-s8.mp3" },
+        { "id": "s9", "hanzi": "晚会就要结束了。", "pinyin": "Wǎnhuì jiù yào jiéshù le", "english": "The party is about to end.", "audio": "exam-l3-l11-s9.mp3" },
+        { "id": "s10", "hanzi": "我几乎没有时间。", "pinyin": "Wǒ jīhū méiyǒu shíjiān", "english": "I almost have no time.", "audio": "exam-l3-l11-s10.mp3" },
+        { "id": "s11", "hanzi": "这是一个好机会。", "pinyin": "Zhè shì yí ge hǎo jīhuì", "english": "This is a good opportunity.", "audio": "exam-l3-l11-s11.mp3" },
+        { "id": "s12", "hanzi": "现在是收获的季节。", "pinyin": "Xiànzài shì shōuhuò de jìjié", "english": "Now is the harvest season.", "audio": "exam-l3-l11-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l3-l12",
+      "title": "Small everyday moments",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Here are words for everyday moments. Jiu means wine or alcohol, and ju is a counter used with sentences.",
+          "say": "Here are words for everyday moments. Jyoh means wine or alcohol, and joo is a counter used with sentences.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l12-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我喝了一点儿酒。",
+          "pinyin": "wǒ hē le yìdiǎnr jiǔ",
+          "translation": "I drank a little wine.",
+          "audio": "exam-l3-l12-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jueding means to decide, and juzi means a sentence. Ka means a card, like one you keep in a wallet.",
+          "say": "Jyweh-ding means to decide, and joo-zih means a sentence. Kah means a card, like one you keep in a wallet.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l12-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这个句子有十个字。",
+          "pinyin": "zhège jùzi yǒu shí ge zì",
+          "translation": "This sentence has ten characters.",
+          "audio": "exam-l3-l12-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Kaihua means to bloom, kaihui means to hold a meeting, and kaiji means to switch a machine on. All three begin with kai, to open.",
+          "say": "Kye-hwah means to bloom, kye-hway means to hold a meeting, and kye-gee means to switch a machine on. All three begin with kye, to open.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l12-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我决定买一张卡。",
+          "pinyin": "wǒ juédìng mǎi yì zhāng kǎ",
+          "translation": "I decided to buy a card.",
+          "audio": "exam-l3-l12-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Kaixin means happy, and kanlai means it looks like or apparently. Ke is a quarter of an hour when you tell time.",
+          "say": "Kye-shin means happy, and kahn-lye means it looks like or apparently. Keh is a quarter of an hour when you tell time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l12-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "春天开花，我们很开心。",
+          "pinyin": "chūntiān kāihuā, wǒmen hěn kāixīn",
+          "translation": "Flowers bloom in spring, and we are very happy.",
+          "audio": "exam-l3-l12-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Ke can also mean but, and another ke means thirsty. Keai means cute. These words share a sound but not a meaning.",
+          "say": "Keh can also mean but, and another keh means thirsty. Keh-eye means cute. These words share a sound but not a meaning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l12-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "客人来了，可是孩子哭了。",
+          "pinyin": "kèrén lái le, kěshì háizi kū le",
+          "translation": "The guest arrived, but the child cried.",
+          "audio": "exam-l3-l12-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Keben is a textbook, keren is a guest, and kewen is the text of a lesson. Kongtiao is an air conditioner, and ku means to cry.",
+          "say": "Keh-ben is a textbook, keh-ren is a guest, and keh-wen is the text of a lesson. Kong-tyow is an air conditioner, and koo means to cry.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l12-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "课本上的课文很难。",
+          "pinyin": "kèběn shàng de kèwén hěn nán",
+          "translation": "The lesson text in the textbook is hard.",
+          "audio": "exam-l3-l12-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "酒", "pinyin": "jiǔ", "english": "wine; alcohol", "audio": "exam-l3-l12-v1.mp3" },
+        { "id": "v2", "hanzi": "句", "pinyin": "jù", "english": "sentence (a counting word)", "audio": "exam-l3-l12-v2.mp3" },
+        { "id": "v3", "hanzi": "决定", "pinyin": "juédìng", "english": "to decide; a decision", "audio": "exam-l3-l12-v3.mp3" },
+        { "id": "v4", "hanzi": "句子", "pinyin": "jùzi", "english": "sentence", "audio": "exam-l3-l12-v4.mp3" },
+        { "id": "v5", "hanzi": "卡", "pinyin": "kǎ", "english": "card", "audio": "exam-l3-l12-v5.mp3" },
+        { "id": "v6", "hanzi": "开花", "pinyin": "kāihuā", "english": "to bloom; to come into flower", "audio": "exam-l3-l12-v6.mp3" },
+        { "id": "v7", "hanzi": "开会", "pinyin": "kāihuì", "english": "to have a meeting", "audio": "exam-l3-l12-v7.mp3" },
+        { "id": "v8", "hanzi": "开机", "pinyin": "kāijī", "english": "to turn on a machine", "audio": "exam-l3-l12-v8.mp3" },
+        { "id": "v9", "hanzi": "开心", "pinyin": "kāixīn", "english": "happy; delighted", "audio": "exam-l3-l12-v9.mp3" },
+        { "id": "v10", "hanzi": "看来", "pinyin": "kànlái", "english": "it looks like; apparently", "audio": "exam-l3-l12-v10.mp3" },
+        { "id": "v11", "hanzi": "刻", "pinyin": "kè", "english": "a quarter of an hour", "audio": "exam-l3-l12-v11.mp3" },
+        { "id": "v12", "hanzi": "可", "pinyin": "kě", "english": "but; can", "audio": "exam-l3-l12-v12.mp3" },
+        { "id": "v13", "hanzi": "渴", "pinyin": "kě", "english": "thirsty", "audio": "exam-l3-l12-v13.mp3" },
+        { "id": "v14", "hanzi": "可爱", "pinyin": "kě'ài", "english": "cute; lovable", "audio": "exam-l3-l12-v14.mp3" },
+        { "id": "v15", "hanzi": "课本", "pinyin": "kèběn", "english": "textbook", "audio": "exam-l3-l12-v15.mp3" },
+        { "id": "v16", "hanzi": "客人", "pinyin": "kèrén", "english": "guest", "audio": "exam-l3-l12-v16.mp3" },
+        { "id": "v17", "hanzi": "可是", "pinyin": "kěshì", "english": "but; however", "audio": "exam-l3-l12-v17.mp3" },
+        { "id": "v18", "hanzi": "课文", "pinyin": "kèwén", "english": "lesson text", "audio": "exam-l3-l12-v18.mp3" },
+        { "id": "v19", "hanzi": "空调", "pinyin": "kōngtiáo", "english": "air conditioner", "audio": "exam-l3-l12-v19.mp3" },
+        { "id": "v20", "hanzi": "哭", "pinyin": "kū", "english": "to cry", "audio": "exam-l3-l12-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "他喝了一点儿酒。", "pinyin": "Tā hē le yìdiǎnr jiǔ", "english": "He drank a little wine.", "audio": "exam-l3-l12-s1.mp3" },
+        { "id": "s2", "hanzi": "这个句子很难。", "pinyin": "Zhège jùzi hěn nán", "english": "This sentence is hard.", "audio": "exam-l3-l12-s2.mp3" },
+        { "id": "s3", "hanzi": "我决定明天去。", "pinyin": "Wǒ juédìng míngtiān qù", "english": "I have decided to go tomorrow.", "audio": "exam-l3-l12-s3.mp3" },
+        { "id": "s4", "hanzi": "我有三张卡。", "pinyin": "Wǒ yǒu sān zhāng kǎ", "english": "I have three cards.", "audio": "exam-l3-l12-s4.mp3" },
+        { "id": "s5", "hanzi": "春天花开了。", "pinyin": "Chūntiān huā kāi le", "english": "The flowers have bloomed in spring.", "audio": "exam-l3-l12-s5.mp3" },
+        { "id": "s6", "hanzi": "下午三点开会。", "pinyin": "Xiàwǔ sān diǎn kāihuì", "english": "There is a meeting at three in the afternoon.", "audio": "exam-l3-l12-s6.mp3" },
+        { "id": "s7", "hanzi": "请开机。", "pinyin": "Qǐng kāijī", "english": "Please turn the machine on.", "audio": "exam-l3-l12-s7.mp3" },
+        { "id": "s8", "hanzi": "孩子们很开心。", "pinyin": "Háizi men hěn kāixīn", "english": "The children are very happy.", "audio": "exam-l3-l12-s8.mp3" },
+        { "id": "s9", "hanzi": "看来要下雨了。", "pinyin": "Kànlái yào xià yǔ le", "english": "It looks like it is going to rain.", "audio": "exam-l3-l12-s9.mp3" },
+        { "id": "s10", "hanzi": "差一刻到八点。", "pinyin": "Chà yí kè dào bā diǎn", "english": "It is a quarter to eight.", "audio": "exam-l3-l12-s10.mp3" },
+        { "id": "s11", "hanzi": "我很渴。", "pinyin": "Wǒ hěn kě", "english": "I am very thirsty.", "audio": "exam-l3-l12-s11.mp3" },
+        { "id": "s12", "hanzi": "这只小狗很可爱。", "pinyin": "Zhè zhī xiǎo gǒu hěn kě'ài", "english": "This little dog is very cute.", "audio": "exam-l3-l12-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l3-l13",
+      "title": "People, places and small talk",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about people and small talk. Kuaizi means chopsticks, and kuangquanshui means mineral water.",
+          "say": "This lesson is about people and small talk. Kwye-zih means chopsticks, and kwang-chwen-shway means mineral water.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l13-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我用筷子吃面，喝矿泉水。",
+          "pinyin": "wǒ yòng kuàizi chī miàn, hē kuàngquánshuǐ",
+          "translation": "I eat noodles with chopsticks and drink mineral water.",
+          "audio": "exam-l3-l13-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Laizi means to come from, and lan means blue. Lao means old, and laoren is an elderly person.",
+          "say": "Ly-zih means to come from, and lahn means blue. Low means old, and low-ren is an elderly person.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l13-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他来自南方，喜欢蓝色。",
+          "pinyin": "tā láizì nánfāng, xǐhuan lán sè",
+          "translation": "He comes from the south and likes the color blue.",
+          "audio": "exam-l3-l13-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Lian can mean to practice, and lianxi means practice or an exercise. The very same sound also means face, so listen to the sentence.",
+          "say": "Lyen can mean to practice, and lyen-see means practice or an exercise. The very same sound also means face, so listen to the sentence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l13-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "老人每天练字、练习写字。",
+          "pinyin": "lǎorén měitiān liàn zì, liànxí xiě zì",
+          "translation": "The elderly person practices handwriting every day.",
+          "audio": "exam-l3-l13-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Liang is a counting word for vehicles, and liangkuai means pleasantly cool. Liao means to chat, and liaotianr is to have a chat.",
+          "say": "Lyang is a counting word for vehicles, and lyang-kwye means pleasantly cool. Lyow means to chat, and lyow-tyenr is to have a chat.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l13-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "路边停着一辆车，很凉快。",
+          "pinyin": "lùbiān tíng zhe yí liàng chē, hěn liángkuai",
+          "translation": "A car is parked by the roadside; it is quite cool.",
+          "audio": "exam-l3-l13-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Liaojie means to understand or learn about, and likai means to leave. Linju is a neighbor, and lishi is history.",
+          "say": "Lyow-jyeh means to understand or learn about, and lee-kye means to leave. Lin-joo is a neighbor, and lee-shih is history.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l13-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我们聊天儿，了解邻居的历史。",
+          "pinyin": "wǒmen liáotiānr, liǎojiě línjū de lìshǐ",
+          "translation": "We chat and learn about our neighbor's history.",
+          "audio": "exam-l3-l13-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Liuxue means to study abroad, and liuxuesheng is an international student. Liwu means a gift.",
+          "say": "Lyoo-syweh means to study abroad, and lyoo-syweh-sheng is an international student. Lee-woo means a gift.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l13-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "留学生离开家，带着礼物。",
+          "pinyin": "liúxuéshēng líkāi jiā, dài zhe lǐwù",
+          "translation": "The international student left home carrying a gift.",
+          "audio": "exam-l3-l13-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "筷子", "pinyin": "kuàizi", "english": "chopsticks", "audio": "exam-l3-l13-v1.mp3" },
+        { "id": "v2", "hanzi": "矿泉水", "pinyin": "kuàngquánshuǐ", "english": "mineral water", "audio": "exam-l3-l13-v2.mp3" },
+        { "id": "v3", "hanzi": "来自", "pinyin": "láizì", "english": "to come from", "audio": "exam-l3-l13-v3.mp3" },
+        { "id": "v4", "hanzi": "蓝", "pinyin": "lán", "english": "blue", "audio": "exam-l3-l13-v4.mp3" },
+        { "id": "v5", "hanzi": "老", "pinyin": "lǎo", "english": "old; experienced", "audio": "exam-l3-l13-v5.mp3" },
+        { "id": "v6", "hanzi": "老人", "pinyin": "lǎorén", "english": "elderly person", "audio": "exam-l3-l13-v6.mp3" },
+        { "id": "v7", "hanzi": "练", "pinyin": "liàn", "english": "to practice", "audio": "exam-l3-l13-v7.mp3" },
+        { "id": "v8", "hanzi": "脸", "pinyin": "liǎn", "english": "face", "audio": "exam-l3-l13-v8.mp3" },
+        { "id": "v9", "hanzi": "辆", "pinyin": "liàng", "english": "a counting word for vehicles", "audio": "exam-l3-l13-v9.mp3" },
+        { "id": "v10", "hanzi": "凉快", "pinyin": "liángkuai", "english": "pleasantly cool", "audio": "exam-l3-l13-v10.mp3" },
+        { "id": "v11", "hanzi": "练习", "pinyin": "liànxí", "english": "to practice; an exercise", "audio": "exam-l3-l13-v11.mp3" },
+        { "id": "v12", "hanzi": "聊", "pinyin": "liáo", "english": "to chat", "audio": "exam-l3-l13-v12.mp3" },
+        { "id": "v13", "hanzi": "了解", "pinyin": "liǎojiě", "english": "to understand; to learn about", "audio": "exam-l3-l13-v13.mp3" },
+        { "id": "v14", "hanzi": "聊天儿", "pinyin": "liáotiānr", "english": "to have a chat", "audio": "exam-l3-l13-v14.mp3" },
+        { "id": "v15", "hanzi": "离开", "pinyin": "líkāi", "english": "to leave", "audio": "exam-l3-l13-v15.mp3" },
+        { "id": "v16", "hanzi": "邻居", "pinyin": "línjū", "english": "neighbor", "audio": "exam-l3-l13-v16.mp3" },
+        { "id": "v17", "hanzi": "历史", "pinyin": "lìshǐ", "english": "history", "audio": "exam-l3-l13-v17.mp3" },
+        { "id": "v18", "hanzi": "留学", "pinyin": "liúxué", "english": "to study abroad", "audio": "exam-l3-l13-v18.mp3" },
+        { "id": "v19", "hanzi": "留学生", "pinyin": "liúxuéshēng", "english": "international student", "audio": "exam-l3-l13-v19.mp3" },
+        { "id": "v20", "hanzi": "礼物", "pinyin": "lǐwù", "english": "gift; present", "audio": "exam-l3-l13-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我用筷子吃饭。", "pinyin": "Wǒ yòng kuàizi chī fàn", "english": "I eat meals with chopsticks.", "audio": "exam-l3-l13-s1.mp3" },
+        { "id": "s2", "hanzi": "请给我一瓶矿泉水。", "pinyin": "Qǐng gěi wǒ yì píng kuàngquánshuǐ", "english": "Please give me a bottle of mineral water.", "audio": "exam-l3-l13-s2.mp3" },
+        { "id": "s3", "hanzi": "他来自南方。", "pinyin": "Tā láizì nánfāng", "english": "He comes from the south.", "audio": "exam-l3-l13-s3.mp3" },
+        { "id": "s4", "hanzi": "天空很蓝。", "pinyin": "Tiānkōng hěn lán", "english": "The sky is very blue.", "audio": "exam-l3-l13-s4.mp3" },
+        { "id": "s5", "hanzi": "那位老人很健康。", "pinyin": "Nà wèi lǎorén hěn jiànkāng", "english": "That elderly person is very healthy.", "audio": "exam-l3-l13-s5.mp3" },
+        { "id": "s6", "hanzi": "我每天练字。", "pinyin": "Wǒ měitiān liàn zì", "english": "I practice handwriting every day.", "audio": "exam-l3-l13-s6.mp3" },
+        { "id": "s7", "hanzi": "他的脸红了。", "pinyin": "Tā de liǎn hóng le", "english": "His face turned red.", "audio": "exam-l3-l13-s7.mp3" },
+        { "id": "s8", "hanzi": "路边有一辆车。", "pinyin": "Lùbiān yǒu yí liàng chē", "english": "There is a car by the roadside.", "audio": "exam-l3-l13-s8.mp3" },
+        { "id": "s9", "hanzi": "今天很凉快。", "pinyin": "Jīntiān hěn liángkuai", "english": "It is pleasantly cool today.", "audio": "exam-l3-l13-s9.mp3" },
+        { "id": "s10", "hanzi": "我们聊了很久。", "pinyin": "Wǒmen liáo le hěn jiǔ", "english": "We chatted for a long time.", "audio": "exam-l3-l13-s10.mp3" },
+        { "id": "s11", "hanzi": "我想了解历史。", "pinyin": "Wǒ xiǎng liǎojiě lìshǐ", "english": "I want to learn about history.", "audio": "exam-l3-l13-s11.mp3" },
+        { "id": "s12", "hanzi": "这是给你的礼物。", "pinyin": "Zhè shì gěi nǐ de lǐwù", "english": "This is a gift for you.", "audio": "exam-l3-l13-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l3-l14",
+      "title": "Directions and descriptions",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Now we look at directions and descriptions. Louti means stairs, lubian is the roadside, and lukou is an intersection.",
+          "say": "Now we look at directions and descriptions. Loh-tee means stairs, loo-byen is the roadside, and loo-koh is an intersection.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l14-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "楼梯在路边，路口很近。",
+          "pinyin": "lóutī zài lùbiān, lùkǒu hěn jìn",
+          "translation": "The stairs are by the roadside; the intersection is nearby.",
+          "audio": "exam-l3-l14-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Ma means horse, and malu means road. Manyi means satisfied, and mao can mean hair or a little bit.",
+          "say": "Mah means horse, and mah-loo means road. Mahn-yee means satisfied, and mow can mean hair or a little bit.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l14-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "马路上的马跑得很快。",
+          "pinyin": "mǎlù shàng de mǎ pǎo de hěn kuài",
+          "translation": "The horse on the road runs very fast.",
+          "audio": "exam-l3-l14-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Mashang means right away, and mi is a meter. Mianqian means in front of someone.",
+          "say": "Mah-shahng means right away, and mee is a meter. Myen-chen means in front of someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l14-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他对结果很满意，马上就笑了。",
+          "pinyin": "tā duì jiéguǒ hěn mǎnyì, mǎshàng jiù xiào le",
+          "translation": "He was satisfied with the result and smiled right away.",
+          "audio": "exam-l3-l14-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Mingbai means to understand, and mingdan is a name list. Mingren is a famous person.",
+          "say": "Ming-bye means to understand, and ming-dahn is a name list. Ming-ren is a famous person.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l14-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他站在我面前，离我有一米。",
+          "pinyin": "tā zhàn zài wǒ miànqián, lí wǒ yǒu yì mǐ",
+          "translation": "He stands in front of me, one meter away.",
+          "audio": "exam-l3-l14-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Nan means south, and nanfang is the southern region. Nan also means difficult, as in a hard task.",
+          "say": "Nahn means south, and nahn-fahng is the southern region. Nahn also means difficult, as in a hard task.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l14-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我明白了名单上的人名。",
+          "pinyin": "wǒ míngbai le míngdān shàng de rénmíng",
+          "translation": "I understand the names on the list.",
+          "audio": "exam-l3-l14-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Nanguo means sad, and nankan means ugly. Nanren is a man, and nansheng is a male student.",
+          "say": "Nahn-gwoh means sad, and nahn-kahn means ugly. Nahn-ren is a man, and nahn-sheng is a male student.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l14-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "南方人难过时不一定哭。",
+          "pinyin": "nánfāng rén nánguò shí bù yídìng kū",
+          "translation": "People from the south do not always cry when they are sad.",
+          "audio": "exam-l3-l14-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "楼梯", "pinyin": "lóutī", "english": "stairs", "audio": "exam-l3-l14-v1.mp3" },
+        { "id": "v2", "hanzi": "路边", "pinyin": "lùbiān", "english": "roadside", "audio": "exam-l3-l14-v2.mp3" },
+        { "id": "v3", "hanzi": "路口", "pinyin": "lùkǒu", "english": "intersection; crossroads", "audio": "exam-l3-l14-v3.mp3" },
+        { "id": "v4", "hanzi": "马", "pinyin": "mǎ", "english": "horse", "audio": "exam-l3-l14-v4.mp3" },
+        { "id": "v5", "hanzi": "马路", "pinyin": "mǎlù", "english": "road; street", "audio": "exam-l3-l14-v5.mp3" },
+        { "id": "v6", "hanzi": "满意", "pinyin": "mǎnyì", "english": "satisfied; pleased", "audio": "exam-l3-l14-v6.mp3" },
+        { "id": "v7", "hanzi": "毛", "pinyin": "máo", "english": "hair; fur; a little", "audio": "exam-l3-l14-v7.mp3" },
+        { "id": "v8", "hanzi": "马上", "pinyin": "mǎshàng", "english": "immediately; right away", "audio": "exam-l3-l14-v8.mp3" },
+        { "id": "v9", "hanzi": "米", "pinyin": "mǐ", "english": "meter", "audio": "exam-l3-l14-v9.mp3" },
+        { "id": "v10", "hanzi": "面前", "pinyin": "miànqián", "english": "in front of; before one", "audio": "exam-l3-l14-v10.mp3" },
+        { "id": "v11", "hanzi": "明白", "pinyin": "míngbai", "english": "to understand; clear", "audio": "exam-l3-l14-v11.mp3" },
+        { "id": "v12", "hanzi": "名单", "pinyin": "míngdān", "english": "name list; roster", "audio": "exam-l3-l14-v12.mp3" },
+        { "id": "v13", "hanzi": "名人", "pinyin": "míngrén", "english": "celebrity; famous person", "audio": "exam-l3-l14-v13.mp3" },
+        { "id": "v14", "hanzi": "南", "pinyin": "nán", "english": "south", "audio": "exam-l3-l14-v14.mp3" },
+        { "id": "v15", "hanzi": "难", "pinyin": "nán", "english": "difficult; hard", "audio": "exam-l3-l14-v15.mp3" },
+        { "id": "v16", "hanzi": "南方", "pinyin": "nánfāng", "english": "the south; southern region", "audio": "exam-l3-l14-v16.mp3" },
+        { "id": "v17", "hanzi": "难过", "pinyin": "nánguò", "english": "sad; upset", "audio": "exam-l3-l14-v17.mp3" },
+        { "id": "v18", "hanzi": "难看", "pinyin": "nánkàn", "english": "ugly; unsightly", "audio": "exam-l3-l14-v18.mp3" },
+        { "id": "v19", "hanzi": "男人", "pinyin": "nánrén", "english": "man", "audio": "exam-l3-l14-v19.mp3" },
+        { "id": "v20", "hanzi": "男生", "pinyin": "nánshēng", "english": "male student; boy", "audio": "exam-l3-l14-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我走上楼梯。", "pinyin": "Wǒ zǒu shàng lóutī", "english": "I walk up the stairs.", "audio": "exam-l3-l14-s1.mp3" },
+        { "id": "s2", "hanzi": "他站在路边。", "pinyin": "Tā zhàn zài lùbiān", "english": "He is standing by the roadside.", "audio": "exam-l3-l14-s2.mp3" },
+        { "id": "s3", "hanzi": "路口有一家店。", "pinyin": "Lùkǒu yǒu yì jiā diàn", "english": "There is a shop at the intersection.", "audio": "exam-l3-l14-s3.mp3" },
+        { "id": "s4", "hanzi": "马在吃草。", "pinyin": "Mǎ zài chī cǎo", "english": "The horse is eating grass.", "audio": "exam-l3-l14-s4.mp3" },
+        { "id": "s5", "hanzi": "这条马路很宽。", "pinyin": "Zhè tiáo mǎlù hěn kuān", "english": "This road is very wide.", "audio": "exam-l3-l14-s5.mp3" },
+        { "id": "s6", "hanzi": "我很满意。", "pinyin": "Wǒ hěn mǎnyì", "english": "I am very satisfied.", "audio": "exam-l3-l14-s6.mp3" },
+        { "id": "s7", "hanzi": "他马上就来。", "pinyin": "Tā mǎshàng jiù lái", "english": "He will come right away.", "audio": "exam-l3-l14-s7.mp3" },
+        { "id": "s8", "hanzi": "这条路有一千米。", "pinyin": "Zhè tiáo lù yǒu yì qiān mǐ", "english": "This road is one thousand meters long.", "audio": "exam-l3-l14-s8.mp3" },
+        { "id": "s9", "hanzi": "他站在我面前。", "pinyin": "Tā zhàn zài wǒ miànqián", "english": "He is standing in front of me.", "audio": "exam-l3-l14-s9.mp3" },
+        { "id": "s10", "hanzi": "我明白了。", "pinyin": "Wǒ míngbai le", "english": "I understand now.", "audio": "exam-l3-l14-s10.mp3" },
+        { "id": "s11", "hanzi": "名单上有他的名字。", "pinyin": "Míngdān shàng yǒu tā de míngzi", "english": "His name is on the list.", "audio": "exam-l3-l14-s11.mp3" },
+        { "id": "s12", "hanzi": "南方人说话不一样。", "pinyin": "Nánfāng rén shuōhuà bù yíyàng", "english": "People from the south speak differently.", "audio": "exam-l3-l14-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l3-l15",
+      "title": "People, habits and descriptions",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This last group mixes people, habits and gear. Nanti means a hard problem, and nanting means unpleasant to hear.",
+          "say": "This last group mixes people, habits and gear. Nahn-tee means a hard problem, and nahn-ting means unpleasant to hear.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l15-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "难题很难，声音也很难听。",
+          "pinyin": "nántí hěn nán, shēngyīn yě hěn nántīng",
+          "translation": "The problem is hard and the sound is unpleasant.",
+          "audio": "exam-l3-l15-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Nianji is a grade in school, and nianqing means young. Niu means cow or ox.",
+          "say": "Nyan-gee is a grade in school, and nyan-ching means young. Nyoo means cow or ox.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l15-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "年轻的女生上三年级。",
+          "pinyin": "niánqīng de nǚshēng shàng sān niánjí",
+          "translation": "The young female student is in third grade.",
+          "audio": "exam-l3-l15-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Nuli means to work hard, and nüren means a woman. Nüsheng means a female student.",
+          "say": "Noo-lee means to work hard, and new-ren means a woman. New-sheng means a female student.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l15-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "女人努力爬山路。",
+          "pinyin": "nǚrén nǔlì pá shān lù",
+          "translation": "The woman works hard climbing the mountain road.",
+          "audio": "exam-l3-l15-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Pa means to climb, and it also means to fear. Paizhao means to take a photo, and pang means fat or plump.",
+          "say": "Pah means to climb, and it also means to fear. Pye-jow means to take a photo, and pahng means fat or plump.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l15-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我怕胖，所以平时不喝啤酒。",
+          "pinyin": "wǒ pà pàng, suǒyǐ píngshí bù hē píjiǔ",
+          "translation": "I worry about being fat, so I usually do not drink beer.",
+          "audio": "exam-l3-l15-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Panzi means a plate, and pijiu means beer. Pingshi means usually, and pingzi means a bottle.",
+          "say": "Pahn-zih means a plate, and pee-jyoh means beer. Ping-shih means usually, and ping-zih means a bottle.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l15-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "瓶子里是啤酒，盘子里是铅笔。",
+          "pinyin": "píngzi lǐ shì píjiǔ, pánzi lǐ shì qiānbǐ",
+          "translation": "In the bottle is beer; on the plate is a pencil.",
+          "audio": "exam-l3-l15-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Qi means to ride, and it also means to get up. Qianbi is a pencil, and qiannian means the year before last.",
+          "say": "Chee means to ride, and it also means to get up. Chen-bee is a pencil, and chen-nyen means the year before last.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l15-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他去年骑自行车，前年骑马。",
+          "pinyin": "tā qùnián qí zìxíngchē, qiánnián qí mǎ",
+          "translation": "Last year he rode a bicycle; the year before last he rode a horse.",
+          "audio": "exam-l3-l15-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "难题", "pinyin": "nántí", "english": "difficult problem", "audio": "exam-l3-l15-v1.mp3" },
+        { "id": "v2", "hanzi": "难听", "pinyin": "nántīng", "english": "unpleasant to hear", "audio": "exam-l3-l15-v2.mp3" },
+        { "id": "v3", "hanzi": "年级", "pinyin": "niánjí", "english": "grade; year in school", "audio": "exam-l3-l15-v3.mp3" },
+        { "id": "v4", "hanzi": "年轻", "pinyin": "niánqīng", "english": "young", "audio": "exam-l3-l15-v4.mp3" },
+        { "id": "v5", "hanzi": "牛", "pinyin": "niú", "english": "cow; ox", "audio": "exam-l3-l15-v5.mp3" },
+        { "id": "v6", "hanzi": "努力", "pinyin": "nǔlì", "english": "to work hard; effort", "audio": "exam-l3-l15-v6.mp3" },
+        { "id": "v7", "hanzi": "女人", "pinyin": "nǚrén", "english": "woman", "audio": "exam-l3-l15-v7.mp3" },
+        { "id": "v8", "hanzi": "女生", "pinyin": "nǚshēng", "english": "female student; girl", "audio": "exam-l3-l15-v8.mp3" },
+        { "id": "v9", "hanzi": "爬", "pinyin": "pá", "english": "to climb", "audio": "exam-l3-l15-v9.mp3" },
+        { "id": "v10", "hanzi": "怕", "pinyin": "pà", "english": "to fear; to be afraid", "audio": "exam-l3-l15-v10.mp3" },
+        { "id": "v11", "hanzi": "拍照", "pinyin": "pāizhào", "english": "to take a photo", "audio": "exam-l3-l15-v11.mp3" },
+        { "id": "v12", "hanzi": "胖", "pinyin": "pàng", "english": "fat; plump", "audio": "exam-l3-l15-v12.mp3" },
+        { "id": "v13", "hanzi": "盘子", "pinyin": "pánzi", "english": "plate; dish", "audio": "exam-l3-l15-v13.mp3" },
+        { "id": "v14", "hanzi": "啤酒", "pinyin": "píjiǔ", "english": "beer", "audio": "exam-l3-l15-v14.mp3" },
+        { "id": "v15", "hanzi": "平时", "pinyin": "píngshí", "english": "normally; usually", "audio": "exam-l3-l15-v15.mp3" },
+        { "id": "v16", "hanzi": "瓶子", "pinyin": "píngzi", "english": "bottle", "audio": "exam-l3-l15-v16.mp3" },
+        { "id": "v17", "hanzi": "骑", "pinyin": "qí", "english": "to ride", "audio": "exam-l3-l15-v17.mp3" },
+        { "id": "v18", "hanzi": "起", "pinyin": "qǐ", "english": "to get up; to rise", "audio": "exam-l3-l15-v18.mp3" },
+        { "id": "v19", "hanzi": "铅笔", "pinyin": "qiānbǐ", "english": "pencil", "audio": "exam-l3-l15-v19.mp3" },
+        { "id": "v20", "hanzi": "前年", "pinyin": "qiánnián", "english": "the year before last", "audio": "exam-l3-l15-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "这道题很难。", "pinyin": "Zhè dào tí hěn nán", "english": "This problem is very hard.", "audio": "exam-l3-l15-s1.mp3" },
+        { "id": "s2", "hanzi": "这个声音很难听。", "pinyin": "Zhège shēngyīn hěn nántīng", "english": "This sound is unpleasant to hear.", "audio": "exam-l3-l15-s2.mp3" },
+        { "id": "s3", "hanzi": "他上三年级。", "pinyin": "Tā shàng sān niánjí", "english": "He is in third grade.", "audio": "exam-l3-l15-s3.mp3" },
+        { "id": "s4", "hanzi": "她很年轻。", "pinyin": "Tā hěn niánqīng", "english": "She is very young.", "audio": "exam-l3-l15-s4.mp3" },
+        { "id": "s5", "hanzi": "田里有一头牛。", "pinyin": "Tián lǐ yǒu yì tóu niú", "english": "There is a cow in the field.", "audio": "exam-l3-l15-s5.mp3" },
+        { "id": "s6", "hanzi": "我在努力学习。", "pinyin": "Wǒ zài nǔlì xuéxí", "english": "I am working hard at my studies.", "audio": "exam-l3-l15-s6.mp3" },
+        { "id": "s7", "hanzi": "那位女人是我的老师。", "pinyin": "Nà wèi nǚrén shì wǒ de lǎoshī", "english": "That woman is my teacher.", "audio": "exam-l3-l15-s7.mp3" },
+        { "id": "s8", "hanzi": "我们班有十个女生。", "pinyin": "Wǒmen bān yǒu shí ge nǚshēng", "english": "There are ten female students in our class.", "audio": "exam-l3-l15-s8.mp3" },
+        { "id": "s9", "hanzi": "我会爬这座山。", "pinyin": "Wǒ huì pá zhè zuò shān", "english": "I can climb this mountain.", "audio": "exam-l3-l15-s9.mp3" },
+        { "id": "s10", "hanzi": "我怕狗。", "pinyin": "Wǒ pà gǒu", "english": "I am afraid of dogs.", "audio": "exam-l3-l15-s10.mp3" },
+        { "id": "s11", "hanzi": "我们一起去拍照。", "pinyin": "Wǒmen yìqǐ qù pāizhào", "english": "Let us go take photos together.", "audio": "exam-l3-l15-s11.mp3" },
+        { "id": "s12", "hanzi": "桌上有一个盘子。", "pinyin": "Zhuō shàng yǒu yí ge pánzi", "english": "There is a plate on the table.", "audio": "exam-l3-l15-s12.mp3" }
+      ]
+    }
+  ]
+}

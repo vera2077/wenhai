@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l21",
+      "title": "Big Ideas, Clear Gains",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word 大体 (dàtǐ) means roughly or in the main. In reports it softens a claim, so it suits formal news writing and careful argument.",
+          "say": "The word 大体 (dah tee) means roughly or in the main. In reports it softens a claim, so it suits formal news writing and careful argument.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l21-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "大体上说，这个方案可行。",
+          "pinyin": "Dàtǐ shàng shuō, zhège fāng'àn kěxíng.",
+          "translation": "Generally speaking, this plan is workable.",
+          "audio": "exam-l7-l21-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "大意 has two readings you must keep apart. Read as (dàyi) it means careless; read as (dàyì) it means the gist. Context alone decides which one is meant.",
+          "say": "大意 has two readings you must keep apart. Read as (dah ee) it means careless; read as (dah ee) it means the gist. Context alone decides which one is meant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l21-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他太大意，把文件丢了。",
+          "pinyin": "Tā tài dàyi, bǎ wénjiàn diū le.",
+          "translation": "He was too careless and lost the document.",
+          "audio": "exam-l7-l21-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "得心应手 (déxīn-yìngshǒu) praises smooth, confident skill, while 得不偿失 (débùchángshī) warns that the gain does not cover the loss. Both are fixed exam phrases.",
+          "say": "得心应手 (duh shin ying shoh) praises smooth, confident skill, while 得不偿失 (duh boo chahng shih) warns that the gain does not cover the loss. Both are fixed exam phrases.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l21-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他做这类工作得心应手。",
+          "pinyin": "Tā zuò zhè lèi gōngzuò déxīn-yìngshǒu.",
+          "translation": "He does this kind of work with effortless skill.",
+          "audio": "exam-l7-l21-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "得天独厚 (détiāndúhòu) is reserved for inborn or natural advantages, often of a place or a person's talent. Pair it with climate, resources or background rather than effort.",
+          "say": "得天独厚 (duh tyen doo ho) is reserved for inborn or natural advantages, often of a place or a person's talent. Pair it with climate, resources or background rather than effort.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l21-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这里气候好，发展旅游得天独厚。",
+          "pinyin": "Zhèlǐ qìhòu hǎo, fāzhǎn lǚyóu détiāndúhòu.",
+          "translation": "The climate here is good, giving tourism a rare natural advantage.",
+          "audio": "exam-l7-l21-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "奠定 (diàndìng) builds on the idea of a foundation and normally takes an abstract object such as a base, a system or a relationship. The image is architectural, not literal.",
+          "say": "奠定 (dyen ding) builds on the idea of a foundation and normally takes an abstract object such as a base, a system or a relationship. The image is architectural, not literal.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l21-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这次合作奠定了信任的基础。",
+          "pinyin": "Zhè cì hézuò diàndìng le xìnrèn de jīchǔ.",
+          "translation": "This cooperation laid the foundation of trust.",
+          "audio": "exam-l7-l21-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "典范 (diǎnfàn) is a formal, complimentary noun for a model worth copying. It describes people, institutions or works of high quality, never something merely ordinary.",
+          "say": "典范 (dyen fahn) is a formal, complimentary noun for a model worth copying. It describes people, institutions or works of high quality, never something merely ordinary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l21-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "她的服务态度堪称典范。",
+          "pinyin": "Tā de fúwù tàidù kānchēng diǎnfàn.",
+          "translation": "Her attitude to service can be called exemplary.",
+          "audio": "exam-l7-l21-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "大气",
+          "pinyin": "dàqì",
+          "english": "imposing; magnanimous",
+          "audio": "exam-l7-l21-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "大数据",
+          "pinyin": "dàshùjù",
+          "english": "big data",
+          "audio": "exam-l7-l21-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "大肆",
+          "pinyin": "dàsì",
+          "english": "wantonly; without restraint",
+          "audio": "exam-l7-l21-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "大体",
+          "pinyin": "dàtǐ",
+          "english": "roughly; in the main",
+          "audio": "exam-l7-l21-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "大同小异",
+          "pinyin": "dàtóng-xiǎoyì",
+          "english": "largely the same with minor differences",
+          "audio": "exam-l7-l21-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "大为",
+          "pinyin": "dàwéi",
+          "english": "greatly; considerably",
+          "audio": "exam-l7-l21-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "打消",
+          "pinyin": "dǎxiāo",
+          "english": "to dispel; to give up an idea",
+          "audio": "exam-l7-l21-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "大雁",
+          "pinyin": "dàyàn",
+          "english": "wild goose",
+          "audio": "exam-l7-l21-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "大意",
+          "pinyin": "dàyi",
+          "english": "careless; negligent",
+          "audio": "exam-l7-l21-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "大意",
+          "pinyin": "dàyì",
+          "english": "general idea; gist",
+          "audio": "exam-l7-l21-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "大有可为",
+          "pinyin": "dàyǒu-kěwéi",
+          "english": "to have great potential",
+          "audio": "exam-l7-l21-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "大宗",
+          "pinyin": "dàzōng",
+          "english": "in large quantities; bulk",
+          "audio": "exam-l7-l21-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "得不偿失",
+          "pinyin": "débùchángshī",
+          "english": "the gain does not repay the loss",
+          "audio": "exam-l7-l21-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "德才兼备",
+          "pinyin": "décái-jiānbèi",
+          "english": "both virtuous and talented",
+          "audio": "exam-l7-l21-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "得当",
+          "pinyin": "dédàng",
+          "english": "appropriate; proper",
+          "audio": "exam-l7-l21-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "得力",
+          "pinyin": "délì",
+          "english": "capable; effective",
+          "audio": "exam-l7-l21-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "瞪",
+          "pinyin": "dèng",
+          "english": "to stare; to glare",
+          "audio": "exam-l7-l21-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "蹬",
+          "pinyin": "dēng",
+          "english": "to pedal; to step on; to kick",
+          "audio": "exam-l7-l21-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "登场",
+          "pinyin": "dēngchǎng",
+          "english": "to appear on stage; to enter the scene",
+          "audio": "exam-l7-l21-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "登顶",
+          "pinyin": "dēngdǐng",
+          "english": "to reach the summit",
+          "audio": "exam-l7-l21-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "登陆",
+          "pinyin": "dēnglù",
+          "english": "to land; to log in",
+          "audio": "exam-l7-l21-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "灯泡",
+          "pinyin": "dēngpào",
+          "english": "light bulb",
+          "audio": "exam-l7-l21-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "凳子",
+          "pinyin": "dèngzi",
+          "english": "stool",
+          "audio": "exam-l7-l21-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "得失",
+          "pinyin": "déshī",
+          "english": "gains and losses; pros and cons",
+          "audio": "exam-l7-l21-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "得手",
+          "pinyin": "déshǒu",
+          "english": "to succeed; to get the better of",
+          "audio": "exam-l7-l21-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "得体",
+          "pinyin": "détǐ",
+          "english": "appropriate; becoming",
+          "audio": "exam-l7-l21-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "得天独厚",
+          "pinyin": "détiāndúhòu",
+          "english": "blessed with exceptional advantages",
+          "audio": "exam-l7-l21-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "得心应手",
+          "pinyin": "déxīn-yìngshǒu",
+          "english": "to do something with ease and fluency",
+          "audio": "exam-l7-l21-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "得益",
+          "pinyin": "déyì",
+          "english": "to benefit; to gain",
+          "audio": "exam-l7-l21-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "得意扬扬",
+          "pinyin": "déyì-yángyáng",
+          "english": "smug; self-satisfied",
+          "audio": "exam-l7-l21-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "得罪",
+          "pinyin": "dézuì",
+          "english": "to offend; to displease",
+          "audio": "exam-l7-l21-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "抵",
+          "pinyin": "dǐ",
+          "english": "to resist; to offset; to reach",
+          "audio": "exam-l7-l21-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "堤",
+          "pinyin": "dī",
+          "english": "embankment; dike",
+          "audio": "exam-l7-l21-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "垫",
+          "pinyin": "diàn",
+          "english": "to pad; to cushion; to advance money",
+          "audio": "exam-l7-l21-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "颠簸",
+          "pinyin": "diānbǒ",
+          "english": "to bump; to jolt",
+          "audio": "exam-l7-l21-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "颠倒",
+          "pinyin": "diāndǎo",
+          "english": "to turn upside down; to invert",
+          "audio": "exam-l7-l21-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "颠倒黑白",
+          "pinyin": "diāndǎo-hēibái",
+          "english": "to confuse right and wrong",
+          "audio": "exam-l7-l21-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "垫底",
+          "pinyin": "diàndǐ",
+          "english": "to sit at the bottom; to prop up",
+          "audio": "exam-l7-l21-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "奠定",
+          "pinyin": "diàndìng",
+          "english": "to lay a foundation; to establish",
+          "audio": "exam-l7-l21-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "典范",
+          "pinyin": "diǎnfàn",
+          "english": "a model; a paragon",
+          "audio": "exam-l7-l21-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他的提议大体可行，我们先试试看。",
+          "pinyin": "Tā de tíyì dàtǐ kěxíng, wǒmen xiān shìshi kàn.",
+          "english": "His proposal is workable in the main, so let's try it first.",
+          "audio": "exam-l7-l21-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "听说你要去旅行，我打消了同去的念头。",
+          "pinyin": "Tīngshuō nǐ yào qù lǚxíng, wǒ dǎxiāo le tóng qù de niàntou.",
+          "english": "Hearing you were traveling, I gave up the idea of going along.",
+          "audio": "exam-l7-l21-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这两款手机大同小异，价钱却差很多。",
+          "pinyin": "Zhè liǎng kuǎn shǒujī dàtóng-xiǎoyì, jiàqián què chà hěn duō.",
+          "english": "These two phones are much alike, yet their prices differ widely.",
+          "audio": "exam-l7-l21-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "新办法实行后，市场反应大为不同。",
+          "pinyin": "Xīn bànfǎ shíxíng hòu, shìchǎng fǎnyìng dàwéi bùtóng.",
+          "english": "After the new method took effect, the market reacted quite differently.",
+          "audio": "exam-l7-l21-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他做事大意，常把钥匙忘在家里。",
+          "pinyin": "Tā zuò shì dàyi, cháng bǎ yàoshi wàng zài jiā lǐ.",
+          "english": "He is careless and often leaves his keys at home.",
+          "audio": "exam-l7-l21-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "请先把这段文章的大意说出来。",
+          "pinyin": "Qǐng xiān bǎ zhè duàn wénzhāng de dàyì shuō chūlái.",
+          "english": "Please state the gist of this passage first.",
+          "audio": "exam-l7-l21-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这个年轻人德才兼备，很适合这个职位。",
+          "pinyin": "Zhège niánqīng rén décái-jiānbèi, hěn shìhé zhège zhíwèi.",
+          "english": "This young person is both virtuous and talented, well suited to the post.",
+          "audio": "exam-l7-l21-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他的穿着得体，给客人留下了好印象。",
+          "pinyin": "Tā de chuānzhuó détǐ, gěi kèrén liúxià le hǎo yìnxiàng.",
+          "english": "His dress was appropriate and made a good impression on the guests.",
+          "audio": "exam-l7-l21-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "作决定之前，你得先权衡得失。",
+          "pinyin": "Zuò juédìng zhīqián, nǐ děi xiān quánhéng déshī.",
+          "english": "Before deciding, you should weigh the gains against the losses.",
+          "audio": "exam-l7-l21-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这次投资得不偿失，我们还是撤出吧。",
+          "pinyin": "Zhè cì tóuzī débùchángshī, wǒmen háishì chèchū ba.",
+          "english": "This investment cost more than it earned; let's pull out.",
+          "audio": "exam-l7-l21-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这里气候温和，发展农业得天独厚。",
+          "pinyin": "Zhèlǐ qìhòu wēnhé, fāzhǎn nóngyè détiāndúhòu.",
+          "english": "The mild climate here gives agriculture a rare natural edge.",
+          "audio": "exam-l7-l21-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "反复修改之后，报告终于奠定了项目的基础。",
+          "pinyin": "Fǎnfù xiūgǎi zhīhòu, bàogào zhōngyú diàndìng le xiàngmù de jīchǔ.",
+          "english": "After repeated revisions, the report finally laid the project's foundation.",
+          "audio": "exam-l7-l21-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l22",
+      "title": "Signals, Layers and Turns",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "调 (diào) is a busy verb: transfer staff, tune an instrument or set a tone. Its wide range makes it a favourite in passages about work and the media.",
+          "say": "调 (dyow) is a busy verb: transfer staff, tune an instrument or set a tone. Its wide range makes it a favourite in passages about work and the media.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l22-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "公司把他调到上海了。",
+          "pinyin": "Gōngsī bǎ tā diào dào Shànghǎi le.",
+          "translation": "The company transferred him to Shanghai.",
+          "audio": "exam-l7-l22-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The electric family is productive here: 电网 (diànwǎng) is the power grid, 电线 (diànxiàn) a wire, 电信 (diànxìn) telecommunications, and 电讯 (diànxùn) a wire message.",
+          "say": "The electric family is productive here: 电网 (dyen wahng) is the power grid, 电线 (dyen shyen) a wire, 电信 (dyen shin) telecommunications, and 电讯 (dyen shwen) a wire message.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l22-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "电线老化可能引起火灾。",
+          "pinyin": "Diànxiàn lǎohuà kěnéng yǐnqǐ huǒzāi.",
+          "translation": "Ageing wires may cause a fire.",
+          "audio": "exam-l7-l22-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "雕刻 (diāokè) and 雕塑 (diāosù) split between the craft and the art form. A 雕像 (diāoxiàng) is the finished statue, while 刁难 (diāonàn) means making life hard for someone.",
+          "say": "雕刻 (dyow kuh) and 雕塑 (dyow soo) split between the craft and the art form. A 雕像 (dyow shyahng) is the finished statue, while 刁难 (dyow nahn) means making life hard for someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l22-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这座雕像雕刻得很细。",
+          "pinyin": "Zhè zuò diāoxiàng diāokè de hěn xì.",
+          "translation": "This statue is carved very finely.",
+          "audio": "exam-l7-l22-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "掉队 (diàoduì) means lagging behind a group, while 掉头 (diàotóu) means turning around. The shared 掉 (diào) suggests something dropping or falling away.",
+          "say": "掉队 (dyow dway) means lagging behind a group, while 掉头 (dyow toh) means turning around. The shared 掉 (dyow) suggests something dropping or falling away.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l22-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "山路太滑，我们决定掉头回去。",
+          "pinyin": "Shān lù tài huá, wǒmen juédìng diàotóu huíqù.",
+          "translation": "The mountain road was too slippery, so we turned back.",
+          "audio": "exam-l7-l22-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "低调 (dīdiào) describes an understated style, the opposite of showiness. It is complimentary when said of someone who avoids public attention, and common in profiles.",
+          "say": "低调 (dee dyow) describes an understated style, the opposite of showiness. It is complimentary when said of someone who avoids public attention, and common in profiles.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l22-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他成名后仍然保持低调。",
+          "pinyin": "Tā chéngmíng hòu réngrán bǎochí dīdiào.",
+          "translation": "He stayed low-key after becoming famous.",
+          "audio": "exam-l7-l22-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "底层 (dǐcéng) names the bottom layer of a society or structure, and 地毯 (dìtǎn) is simply a rug. 抵挡 (dǐdǎng) is to ward something off; all three begin with a di sound.",
+          "say": "底层 (dee tsung) names the bottom layer of a society or structure, and 地毯 (dee tan) is simply a rug. 抵挡 (dee dahng) is to ward something off; all three begin with a di sound.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l22-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他想了解底层的生活。",
+          "pinyin": "Tā xiǎng liǎojiě dǐcéng de shēnghuó.",
+          "translation": "He wants to understand life at the grass roots.",
+          "audio": "exam-l7-l22-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "淀粉",
+          "pinyin": "diànfěn",
+          "english": "starch",
+          "audio": "exam-l7-l22-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "巅峰",
+          "pinyin": "diānfēng",
+          "english": "peak; summit",
+          "audio": "exam-l7-l22-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "颠覆",
+          "pinyin": "diānfù",
+          "english": "to overturn; to subvert",
+          "audio": "exam-l7-l22-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "点火",
+          "pinyin": "diǎnhuǒ",
+          "english": "to ignite; to strike a light",
+          "audio": "exam-l7-l22-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "惦记",
+          "pinyin": "diànjì",
+          "english": "to keep thinking about; to fret over",
+          "audio": "exam-l7-l22-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "点评",
+          "pinyin": "diǎnpíng",
+          "english": "to comment on; to critique",
+          "audio": "exam-l7-l22-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "电台",
+          "pinyin": "diàntái",
+          "english": "radio station",
+          "audio": "exam-l7-l22-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "殿堂",
+          "pinyin": "diàntáng",
+          "english": "hall; palace hall",
+          "audio": "exam-l7-l22-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "电网",
+          "pinyin": "diànwǎng",
+          "english": "power grid",
+          "audio": "exam-l7-l22-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "电线",
+          "pinyin": "diànxiàn",
+          "english": "electric wire",
+          "audio": "exam-l7-l22-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "电信",
+          "pinyin": "diànxìn",
+          "english": "telecommunications",
+          "audio": "exam-l7-l22-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "电讯",
+          "pinyin": "diànxùn",
+          "english": "telegram; wire message",
+          "audio": "exam-l7-l22-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "点缀",
+          "pinyin": "diǎnzhuì",
+          "english": "to embellish; to decorate",
+          "audio": "exam-l7-l22-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "垫子",
+          "pinyin": "diànzi",
+          "english": "mat; cushion; pad",
+          "audio": "exam-l7-l22-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "点子",
+          "pinyin": "diǎnzi",
+          "english": "idea; knack; spot",
+          "audio": "exam-l7-l22-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "调",
+          "pinyin": "diào",
+          "english": "to transfer; to tune; tone",
+          "audio": "exam-l7-l22-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "叼",
+          "pinyin": "diāo",
+          "english": "to hold between the teeth",
+          "audio": "exam-l7-l22-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "雕",
+          "pinyin": "diāo",
+          "english": "to carve; eagle",
+          "audio": "exam-l7-l22-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "调度",
+          "pinyin": "diàodù",
+          "english": "to dispatch; to put on a schedule",
+          "audio": "exam-l7-l22-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "掉队",
+          "pinyin": "diàoduì",
+          "english": "to fall behind the group",
+          "audio": "exam-l7-l22-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "雕刻",
+          "pinyin": "diāokè",
+          "english": "to carve; to engrave",
+          "audio": "exam-l7-l22-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "刁难",
+          "pinyin": "diāonàn",
+          "english": "to make things difficult for someone",
+          "audio": "exam-l7-l22-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "雕塑",
+          "pinyin": "diāosù",
+          "english": "sculpture",
+          "audio": "exam-l7-l22-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "掉头",
+          "pinyin": "diàotóu",
+          "english": "to turn around; to make a U-turn",
+          "audio": "exam-l7-l22-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "雕像",
+          "pinyin": "diāoxiàng",
+          "english": "statue",
+          "audio": "exam-l7-l22-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "吊销",
+          "pinyin": "diàoxiāo",
+          "english": "to revoke; to cancel a licence",
+          "audio": "exam-l7-l22-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "凋谢",
+          "pinyin": "diāoxiè",
+          "english": "to wither; to fade",
+          "audio": "exam-l7-l22-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "堤坝",
+          "pinyin": "dībà",
+          "english": "dyke; dam",
+          "audio": "exam-l7-l22-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "地板",
+          "pinyin": "dìbǎn",
+          "english": "floor; floorboard",
+          "audio": "exam-l7-l22-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "地步",
+          "pinyin": "dìbù",
+          "english": "condition; state; extent",
+          "audio": "exam-l7-l22-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "底层",
+          "pinyin": "dǐcéng",
+          "english": "bottom layer; grassroots",
+          "audio": "exam-l7-l22-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "抵触",
+          "pinyin": "dǐchù",
+          "english": "to conflict; to clash",
+          "audio": "exam-l7-l22-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "地带",
+          "pinyin": "dìdài",
+          "english": "zone; belt; area",
+          "audio": "exam-l7-l22-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "抵挡",
+          "pinyin": "dǐdǎng",
+          "english": "to resist; to ward off",
+          "audio": "exam-l7-l22-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "地道",
+          "pinyin": "dìdào",
+          "english": "authentic; genuine; tunnel",
+          "audio": "exam-l7-l22-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "低调",
+          "pinyin": "dīdiào",
+          "english": "low-key; understated",
+          "audio": "exam-l7-l22-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "地段",
+          "pinyin": "dìduàn",
+          "english": "section of land; district",
+          "audio": "exam-l7-l22-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "叠",
+          "pinyin": "dié",
+          "english": "to fold; to stack; to repeat",
+          "audio": "exam-l7-l22-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "碟",
+          "pinyin": "dié",
+          "english": "plate; saucer",
+          "audio": "exam-l7-l22-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "爹",
+          "pinyin": "diē",
+          "english": "father; dad",
+          "audio": "exam-l7-l22-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "公司把他调到了另一个部门。",
+          "pinyin": "Gōngsī bǎ tā diào dào le lìng yí ge bùmén.",
+          "english": "The company transferred him to another department.",
+          "audio": "exam-l7-l22-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "电网老化是这场停电的主要原因。",
+          "pinyin": "Diànwǎng lǎohuà shì zhè chǎng tíngdiàn de zhǔyào yuányīn.",
+          "english": "An ageing power grid was the main cause of the blackout.",
+          "audio": "exam-l7-l22-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "老电工亲手修好了那根电线。",
+          "pinyin": "Lǎo diàngōng qīnshǒu xiūhǎo le nà gēn diànxiàn.",
+          "english": "The veteran electrician repaired that wire himself.",
+          "audio": "exam-l7-l22-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这座雕像雕刻得十分精细。",
+          "pinyin": "Zhè zuò diāoxiàng diāokè de shífēn jīngxì.",
+          "english": "This statue is carved with great finesse.",
+          "audio": "exam-l7-l22-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "山路太滑，司机决定掉头回去。",
+          "pinyin": "Shān lù tài huá, sījī juédìng diàotóu huíqù.",
+          "english": "The road was too slippery, so the driver turned back.",
+          "audio": "exam-l7-l22-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他成名以后仍然保持低调。",
+          "pinyin": "Tā chéngmíng yǐhòu réngrán bǎochí dīdiào.",
+          "english": "He stayed low-key even after becoming famous.",
+          "audio": "exam-l7-l22-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我想了解底层市民的真实生活。",
+          "pinyin": "Wǒ xiǎng liǎojiě dǐcéng shìmín de zhēnshí shēnghuó.",
+          "english": "I want to understand the real lives of ordinary people at the grass roots.",
+          "audio": "exam-l7-l22-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这种布料摸起来很像真丝，其实只是淀粉浆过的。",
+          "pinyin": "Zhè zhǒng bùliào mō qílái hěn xiàng zhēnsī, qíshí zhǐ shì diànfěn jiàng guò de.",
+          "english": "The fabric feels like silk but is only starched.",
+          "audio": "exam-l7-l22-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "老师点评了我的作文，指出几处小错。",
+          "pinyin": "Lǎoshī diǎnpíng le wǒ de zuòwén, zhǐchū le jǐ chù xiǎo cuò.",
+          "english": "The teacher reviewed my essay and pointed out a few small errors.",
+          "audio": "exam-l7-l22-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "爷爷坐在电台里讲了一辈子的故事。",
+          "pinyin": "Yéye zuò zài diàntái lǐ jiǎng le yí bèizi de gùshi.",
+          "english": "Grandpa told stories at the radio station all his life.",
+          "audio": "exam-l7-l22-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "别用难题刁难新来的同事。",
+          "pinyin": "Bié yòng nántí diāonàn xīn lái de tóngshì.",
+          "english": "Don't make things hard for the new colleague with tricky questions.",
+          "audio": "exam-l7-l22-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "把垫子铺在地上，孩子就可以坐下。",
+          "pinyin": "Bǎ diànzi pū zài dìshàng, háizi jiù kěyǐ zuòxià.",
+          "english": "Spread the mat on the floor and the child can sit down.",
+          "audio": "exam-l7-l22-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l23",
+      "title": "Settling In, Setting Limits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "订 (dìng) words cluster around fixing a plan: 订购 (dìnggòu) to order goods, 订阅 (dìngyuè) to subscribe, 定金 (dìngjīn) a deposit, and 订立 (dìnglì) to conclude an agreement.",
+          "say": "订 (ding) words cluster around fixing a plan: 订购 (ding go) to order goods, 订阅 (ding yweh) to subscribe, 定金 (ding jin) a deposit, and 订立 (ding lee) to conclude an agreement.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l23-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我订阅了这份杂志。",
+          "pinyin": "Wǒ dìngyuè le zhè fèn zázhì.",
+          "translation": "I subscribed to this magazine.",
+          "audio": "exam-l7-l23-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "顶 (dǐng) means the top, so 顶级 (dǐngjí) and 顶尖 (dǐngjiān) both praise the very best, while 顶多 (dǐngduō) caps a number at no more than.",
+          "say": "顶 (ding) means the top, so 顶级 (ding jee) and 顶尖 (ding jen) both praise the very best, while 顶多 (ding dwoh) caps a number at no more than.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l23-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他顶多请假三天。",
+          "pinyin": "Tā dǐngduō qǐng jià sān tiān.",
+          "translation": "He can take at most three days off.",
+          "audio": "exam-l7-l23-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "盯 (dīng) is to fix your eyes on something; 叮嘱 (dīngzhǔ) is to urge someone again and again. Both carry a sense of sustained attention.",
+          "say": "盯 (ding) is to fix your eyes on something; 叮嘱 (ding joo) is to urge someone again and again. Both carry a sense of sustained attention.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l23-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "妈妈叮嘱我路上小心。",
+          "pinyin": "Māma dīngzhǔ wǒ lùshàng xiǎoxīn.",
+          "translation": "Mum urged me to be careful on the road.",
+          "audio": "exam-l7-l23-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "丢 (diū) words describe loss. 丢脸 (diūliǎn) and 丢人 (diūrén) concern shame, 丢弃 (diūqì) is to throw away, and 丢三落四 (diūsān-làsì) teases a forgetful person.",
+          "say": "丢 (dyo) words describe loss. 丢脸 (dyo lyen) and 丢人 (dyo ren) concern shame, 丢弃 (dyo chee) is to throw away, and 丢三落四 (dyo san lah sih) teases a forgetful person.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l23-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他总是丢三落四，忘带钥匙。",
+          "pinyin": "Tā zǒngshì diūsān-làsì, wàng dài yàoshi.",
+          "translation": "He is always forgetful and leaves his keys behind.",
+          "audio": "exam-l7-l23-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "底线 (dǐxiàn) is a bottom line, literal or moral, and 抵消 (dǐxiāo) is to offset one thing against another. Both appear often in news about rules and budgets.",
+          "say": "底线 (dee shyen) is a bottom line, literal or moral, and 抵消 (dee shyow) is to offset one thing against another. Both appear often in news about rules and budgets.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l23-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我们不能越过这条底线。",
+          "pinyin": "Wǒmen bùnéng yuèguò zhè tiáo dǐxiàn.",
+          "translation": "We cannot cross this bottom line.",
+          "audio": "exam-l7-l23-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "地势 (dìshì) is the lay of the land, and 抵押 (dǐyā) is to pledge an asset. 第一手 (dìyīshǒu) material comes straight from the source, not from a summary.",
+          "say": "地势 (dee shih) is the lay of the land, and 抵押 (dee yah) is to pledge an asset. 第一手 (dee ee shoh) material comes straight from the source, not from a summary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l23-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这份报告用的是第一手资料。",
+          "pinyin": "Zhè fèn bàogào yòng de shì dìyīshǒu zīliào.",
+          "translation": "This report uses first-hand material.",
+          "audio": "exam-l7-l23-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "跌幅",
+          "pinyin": "diēfú",
+          "english": "rate of decline; drop",
+          "audio": "exam-l7-l23-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "迭起",
+          "pinyin": "diéqǐ",
+          "english": "to rise one after another",
+          "audio": "exam-l7-l23-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "提防",
+          "pinyin": "dīfang",
+          "english": "to be on guard against",
+          "audio": "exam-l7-l23-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "嘀咕",
+          "pinyin": "dígu",
+          "english": "to mutter; to mumble",
+          "audio": "exam-l7-l23-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "低谷",
+          "pinyin": "dīgǔ",
+          "english": "low point; trough",
+          "audio": "exam-l7-l23-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "低估",
+          "pinyin": "dīgū",
+          "english": "to underestimate",
+          "audio": "exam-l7-l23-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "帝国",
+          "pinyin": "dìguó",
+          "english": "empire",
+          "audio": "exam-l7-l23-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "递交",
+          "pinyin": "dìjiāo",
+          "english": "to submit; to hand in",
+          "audio": "exam-l7-l23-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "低落",
+          "pinyin": "dīluò",
+          "english": "depressed; despondent; low",
+          "audio": "exam-l7-l23-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "低迷",
+          "pinyin": "dīmí",
+          "english": "sluggish; subdued",
+          "audio": "exam-l7-l23-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "钉",
+          "pinyin": "dìng",
+          "english": "to nail; to fasten",
+          "audio": "exam-l7-l23-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "丁",
+          "pinyin": "dīng",
+          "english": "fourth; tiny bit",
+          "audio": "exam-l7-l23-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "盯",
+          "pinyin": "dīng",
+          "english": "to fix one's eyes on; to watch",
+          "audio": "exam-l7-l23-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "顶多",
+          "pinyin": "dǐngduō",
+          "english": "at most; no more than",
+          "audio": "exam-l7-l23-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "订购",
+          "pinyin": "dìnggòu",
+          "english": "to place an order for",
+          "audio": "exam-l7-l23-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "顶级",
+          "pinyin": "dǐngjí",
+          "english": "top-level; first-class",
+          "audio": "exam-l7-l23-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "顶尖",
+          "pinyin": "dǐngjiān",
+          "english": "the very top; the finest",
+          "audio": "exam-l7-l23-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "定金",
+          "pinyin": "dìngjīn",
+          "english": "deposit; down payment",
+          "audio": "exam-l7-l23-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "定居",
+          "pinyin": "dìngjū",
+          "english": "to settle down",
+          "audio": "exam-l7-l23-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "订立",
+          "pinyin": "dìnglì",
+          "english": "to conclude; to make an agreement",
+          "audio": "exam-l7-l23-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "定律",
+          "pinyin": "dìnglǜ",
+          "english": "scientific law",
+          "audio": "exam-l7-l23-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "定论",
+          "pinyin": "dìnglùn",
+          "english": "conclusion; final verdict",
+          "audio": "exam-l7-l23-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "定向",
+          "pinyin": "dìngxiàng",
+          "english": "directional; targeted",
+          "audio": "exam-l7-l23-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "定心丸",
+          "pinyin": "dìngxīnwán",
+          "english": "something that puts the mind at ease",
+          "audio": "exam-l7-l23-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "订阅",
+          "pinyin": "dìngyuè",
+          "english": "to subscribe to a publication",
+          "audio": "exam-l7-l23-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "叮嘱",
+          "pinyin": "dīngzhǔ",
+          "english": "to urge repeatedly; to exhort",
+          "audio": "exam-l7-l23-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "钉子",
+          "pinyin": "dīngzi",
+          "english": "nail",
+          "audio": "exam-l7-l23-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "定做",
+          "pinyin": "dìngzuò",
+          "english": "made to order; custom-built",
+          "audio": "exam-l7-l23-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "敌视",
+          "pinyin": "díshì",
+          "english": "to view with hostility",
+          "audio": "exam-l7-l23-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "地势",
+          "pinyin": "dìshì",
+          "english": "terrain; lay of the land",
+          "audio": "exam-l7-l23-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "地毯",
+          "pinyin": "dìtǎn",
+          "english": "carpet; rug",
+          "audio": "exam-l7-l23-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "丢脸",
+          "pinyin": "diūliǎn",
+          "english": "to lose face; to be humiliated",
+          "audio": "exam-l7-l23-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "丢弃",
+          "pinyin": "diūqì",
+          "english": "to discard; to cast aside",
+          "audio": "exam-l7-l23-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "丢人",
+          "pinyin": "diūrén",
+          "english": "to be disgraced; to lose face",
+          "audio": "exam-l7-l23-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "丢三落四",
+          "pinyin": "diūsān-làsì",
+          "english": "forgetful; always misplacing things",
+          "audio": "exam-l7-l23-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "低下",
+          "pinyin": "dīxià",
+          "english": "low; inferior; to lower",
+          "audio": "exam-l7-l23-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "底线",
+          "pinyin": "dǐxiàn",
+          "english": "bottom line; minimum acceptable",
+          "audio": "exam-l7-l23-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "抵消",
+          "pinyin": "dǐxiāo",
+          "english": "to offset; to balance out",
+          "audio": "exam-l7-l23-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "地下水",
+          "pinyin": "dìxiàshuǐ",
+          "english": "groundwater",
+          "audio": "exam-l7-l23-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "抵押",
+          "pinyin": "dǐyā",
+          "english": "to mortgage; to pledge",
+          "audio": "exam-l7-l23-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我订阅了这份月刊，已经收到三期。",
+          "pinyin": "Wǒ dìngyuè le zhè fèn yuèkān, yǐjīng shōudào sān qī.",
+          "english": "I subscribed to this monthly and have received three issues.",
+          "audio": "exam-l7-l23-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这款相机是顶级配置，价格也最高。",
+          "pinyin": "Zhè kuǎn xiàngjī shì dǐngjí pèizhì, jiàgé yě zuì gāo.",
+          "english": "This camera has top-level specifications and the highest price.",
+          "audio": "exam-l7-l23-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他顶多请假三天，不会待更久。",
+          "pinyin": "Tā dǐngduō qǐng jià sān tiān, bù huì dāi gèng jiǔ.",
+          "english": "He can take at most three days off and won't stay longer.",
+          "audio": "exam-l7-l23-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "妈妈叮嘱我出门前检查门窗。",
+          "pinyin": "Māma dīngzhǔ wǒ chūmén qián jiǎnchá ménchuāng.",
+          "english": "Mum urged me to check doors and windows before going out.",
+          "audio": "exam-l7-l23-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "那个钉子太短，钉不牢木板。",
+          "pinyin": "Nà ge dīngzi tài duǎn, dìng bù láo mùbǎn.",
+          "english": "That nail is too short to hold the board firmly.",
+          "audio": "exam-l7-l23-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他总是丢三落四，连钥匙都忘带。",
+          "pinyin": "Tā zǒngshì diūsān-làsì, lián yàoshi dōu wàng dài.",
+          "english": "He is always misplacing things and even forgot his keys.",
+          "audio": "exam-l7-l23-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我们不能越过这条底线。",
+          "pinyin": "Wǒmen bùnéng yuèguò zhè tiáo dǐxiàn.",
+          "english": "We cannot cross this bottom line.",
+          "audio": "exam-l7-l23-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这笔收入抵消了一大半开销。",
+          "pinyin": "Zhè bǐ shōurù dǐxiāo le yí dàbàn kāixiāo.",
+          "english": "This income offset most of the expenses.",
+          "audio": "exam-l7-l23-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这里的地势平坦，适合修建机场。",
+          "pinyin": "Zhèlǐ de dìshì píngtǎn, shìhé xiūjiàn jīchǎng.",
+          "english": "The terrain here is flat, suitable for building an airport.",
+          "audio": "exam-l7-l23-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他把房子抵押给银行，贷了一笔款。",
+          "pinyin": "Tā bǎ fángzi dǐyā gěi yínháng, dài le yì bǐ kuǎn.",
+          "english": "He mortgaged his house to the bank for a loan.",
+          "audio": "exam-l7-l23-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这份报告用的是第一手资料。",
+          "pinyin": "Zhè fèn bàogào yòng de shì dìyīshǒu zīliào.",
+          "english": "This report draws on first-hand material.",
+          "audio": "exam-l7-l23-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "算法公布后，科学界很快有了定论。",
+          "pinyin": "Suànfǎ gōngbù hòu, kēxuéjiè hěn kuài yǒu le dìnglùn.",
+          "english": "After the algorithm was published, scholars soon reached a conclusion.",
+          "audio": "exam-l7-l23-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l24",
+      "title": "Movement and Momentum",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "动 (dòng) compounds are everywhere: 动身 (dòngshēn) to set out, 动工 (dònggōng) to start work, 动用 (dòngyòng) to draw on resources, and 动员 (dòngyuán) to mobilize people.",
+          "say": "动 (dong) compounds are everywhere: 动身 (dong shen) to set out, 动工 (dong gong) to start work, 动用 (dong yong) to draw on resources, and 动员 (dong ywen) to mobilize people.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l24-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "代表团明天动身去南方。",
+          "pinyin": "Dàibiǎotuán míngtiān dòngshēn qù nánfāng.",
+          "translation": "The delegation sets out for the south tomorrow.",
+          "audio": "exam-l7-l24-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "董事 (dǒngshì) is a board member, 董事会 (dǒngshìhuì) the board itself, and 董事长 (dǒngshìzhǎng) its chair. Oddly, 懂事 (dǒngshì) sounds the same but means sensible.",
+          "say": "董事 (dong shih) is a board member, 董事会 (dong shih hway) the board itself, and 董事长 (dong shih jahng) its chair. Oddly, 懂事 (dong shih) sounds the same but means sensible.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l24-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "董事长主持了今天的董事会。",
+          "pinyin": "Dǒngshìzhǎng zhǔchí le jīntiān de dǒngshìhuì.",
+          "translation": "The chairman presided over today's board meeting.",
+          "audio": "exam-l7-l24-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "动荡 (dòngdàng) is unrest, 动摇 (dòngyáo) is to waver, and 动弹 (dòngtan) means to stir, most often in the negative form meaning unable to move.",
+          "say": "动荡 (dong dahng) is unrest, 动摇 (dong yow) is to waver, and 动弹 (dong tan) means to stir, most often in the negative form meaning unable to move.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l24-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "消息传来，大家都动摇了。",
+          "pinyin": "Xiāoxi chuánlái, dàjiā dōu dòngyáo le.",
+          "translation": "When the news came, everyone wavered.",
+          "audio": "exam-l7-l24-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "东 (dōng) words paint motion: 东奔西走 (dōngbēn-xīzǒu) to rush about, 东张西望 (dōngzhāng-xīwàng) to look all around, and 东道主 (dōngdàozhǔ) the host of an event.",
+          "say": "东 (dong) words paint motion: 东奔西走 (dong ben shee dzo) to rush about, 东张西望 (dong jahng shee wahng) to look all around, and 东道主 (dong dow joo) the host of an event.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l24-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他在会上东张西望，没认真听。",
+          "pinyin": "Tā zài huìshàng dōngzhāng-xīwàng, méi rènzhēn tīng.",
+          "translation": "He looked around at the meeting and did not listen carefully.",
+          "audio": "exam-l7-l24-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "陡 (dǒu) and 陡峭 (dǒuqiào) both describe steepness, while 逗留 (dòuliú) means to linger somewhere for a while. The first pair is descriptive, the last is a verb.",
+          "say": "陡 (do) and 陡峭 (do chyow) both describe steepness, while 逗留 (do lyo) means to linger somewhere for a while. The first pair is descriptive, the last is a verb.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l24-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "山路陡峭，游客走得慢。",
+          "pinyin": "Shān lù dǒuqiào, yóukè zǒu de màn.",
+          "translation": "The mountain path is steep, so the walkers go slowly.",
+          "audio": "exam-l7-l24-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "斗志 (dòuzhì) is fighting spirit, 抖 (dǒu) is to tremble, and 兜 (dōu) is to carry in a pocket. 兜售 (dōushòu) means to peddle goods from place to place.",
+          "say": "斗志 (do jih) is fighting spirit, 抖 (do) is to tremble, and 兜 (do) is to carry in a pocket. 兜售 (do sho) means to peddle goods from place to place.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l24-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "虽然失败了，他们的斗志还在。",
+          "pinyin": "Suīrán shībài le, tāmen de dòuzhì hái zài.",
+          "translation": "Although they failed, their fighting spirit remained.",
+          "audio": "exam-l7-l24-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "第一手",
+          "pinyin": "dìyīshǒu",
+          "english": "firsthand; straight from the source",
+          "audio": "exam-l7-l24-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "地狱",
+          "pinyin": "dìyù",
+          "english": "hell",
+          "audio": "exam-l7-l24-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "抵御",
+          "pinyin": "dǐyù",
+          "english": "to resist; to keep at bay",
+          "audio": "exam-l7-l24-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "底蕴",
+          "pinyin": "dǐyùn",
+          "english": "depth; inner richness; heritage",
+          "audio": "exam-l7-l24-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "递增",
+          "pinyin": "dìzēng",
+          "english": "to increase steadily",
+          "audio": "exam-l7-l24-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "抵制",
+          "pinyin": "dǐzhì",
+          "english": "to resist; to boycott",
+          "audio": "exam-l7-l24-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "笛子",
+          "pinyin": "dízi",
+          "english": "bamboo flute",
+          "audio": "exam-l7-l24-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "弟子",
+          "pinyin": "dìzǐ",
+          "english": "disciple; pupil",
+          "audio": "exam-l7-l24-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "底子",
+          "pinyin": "dǐzi",
+          "english": "foundation; underlying base",
+          "audio": "exam-l7-l24-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "东奔西走",
+          "pinyin": "dōngbēn-xīzǒu",
+          "english": "to rush about from place to place",
+          "audio": "exam-l7-l24-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "动不动",
+          "pinyin": "dòngbudòng",
+          "english": "easily; at the slightest provocation",
+          "audio": "exam-l7-l24-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "动荡",
+          "pinyin": "dòngdàng",
+          "english": "turmoil; unrest",
+          "audio": "exam-l7-l24-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "东道主",
+          "pinyin": "dōngdàozhǔ",
+          "english": "the host of an event",
+          "audio": "exam-l7-l24-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "动感",
+          "pinyin": "dònggǎn",
+          "english": "dynamic; full of movement",
+          "audio": "exam-l7-l24-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "动工",
+          "pinyin": "dònggōng",
+          "english": "to start construction",
+          "audio": "exam-l7-l24-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "冻结",
+          "pinyin": "dòngjié",
+          "english": "to freeze; to freeze assets",
+          "audio": "exam-l7-l24-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "动静",
+          "pinyin": "dòngjing",
+          "english": "movement; activity; sound",
+          "audio": "exam-l7-l24-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "栋梁",
+          "pinyin": "dòngliáng",
+          "english": "pillar; mainstay",
+          "audio": "exam-l7-l24-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "动脉",
+          "pinyin": "dòngmài",
+          "english": "artery",
+          "audio": "exam-l7-l24-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "动身",
+          "pinyin": "dòngshēn",
+          "english": "to set out on a journey",
+          "audio": "exam-l7-l24-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "董事",
+          "pinyin": "dǒngshì",
+          "english": "director; board member",
+          "audio": "exam-l7-l24-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "懂事",
+          "pinyin": "dǒngshì",
+          "english": "sensible; considerate",
+          "audio": "exam-l7-l24-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "董事会",
+          "pinyin": "dǒngshìhuì",
+          "english": "board of directors",
+          "audio": "exam-l7-l24-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "董事长",
+          "pinyin": "dǒngshìzhǎng",
+          "english": "chairman of the board",
+          "audio": "exam-l7-l24-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "动弹",
+          "pinyin": "dòngtan",
+          "english": "to stir; to move slightly",
+          "audio": "exam-l7-l24-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "动向",
+          "pinyin": "dòngxiàng",
+          "english": "trend; direction of movement",
+          "audio": "exam-l7-l24-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "洞穴",
+          "pinyin": "dòngxué",
+          "english": "cave; cavern",
+          "audio": "exam-l7-l24-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "动摇",
+          "pinyin": "dòngyáo",
+          "english": "to shake; to waver",
+          "audio": "exam-l7-l24-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "动用",
+          "pinyin": "dòngyòng",
+          "english": "to draw on; to put to use",
+          "audio": "exam-l7-l24-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "动员",
+          "pinyin": "dòngyuán",
+          "english": "to mobilize; to rally",
+          "audio": "exam-l7-l24-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "东张西望",
+          "pinyin": "dōngzhāng-xīwàng",
+          "english": "looking this way and that",
+          "audio": "exam-l7-l24-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "斗",
+          "pinyin": "dòu",
+          "english": "to fight; to contend",
+          "audio": "exam-l7-l24-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "抖",
+          "pinyin": "dǒu",
+          "english": "to tremble; to shake",
+          "audio": "exam-l7-l24-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "陡",
+          "pinyin": "dǒu",
+          "english": "steep; sudden",
+          "audio": "exam-l7-l24-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "兜",
+          "pinyin": "dōu",
+          "english": "to carry in a pocket; pocket",
+          "audio": "exam-l7-l24-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "逗留",
+          "pinyin": "dòuliú",
+          "english": "to linger; to stay a while",
+          "audio": "exam-l7-l24-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "陡峭",
+          "pinyin": "dǒuqiào",
+          "english": "steep; precipitous",
+          "audio": "exam-l7-l24-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "兜售",
+          "pinyin": "dōushòu",
+          "english": "to peddle; to hawk",
+          "audio": "exam-l7-l24-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "斗志",
+          "pinyin": "dòuzhì",
+          "english": "fighting spirit; morale",
+          "audio": "exam-l7-l24-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "豆子",
+          "pinyin": "dòuzi",
+          "english": "bean; pea",
+          "audio": "exam-l7-l24-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "代表团明天一早动身去南方。",
+          "pinyin": "Dàibiǎotuán míngtiān yì zǎo dòngshēn qù nánfāng.",
+          "english": "The delegation sets out for the south early tomorrow.",
+          "audio": "exam-l7-l24-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "新厂房下个月正式动工。",
+          "pinyin": "Xīn chǎngfáng xià ge yuè zhèngshì dònggōng.",
+          "english": "Construction of the new plant starts formally next month.",
+          "audio": "exam-l7-l24-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "公司动用了储备金来渡过难关。",
+          "pinyin": "Gōngsī dòngyòng le chǔbèijīn lái dùguò nánguān.",
+          "english": "The company drew on its reserves to get through the difficulty.",
+          "audio": "exam-l7-l24-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "校长动员全体师生参加义卖。",
+          "pinyin": "Xiàozhǎng dòngyuán quántǐ shīshēng cānjiā yìmài.",
+          "english": "The principal rallied all teachers and students for the charity sale.",
+          "audio": "exam-l7-l24-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "董事长主持了今天的董事会。",
+          "pinyin": "Dǒngshìzhǎng zhǔchí le jīntiān de dǒngshìhuì.",
+          "english": "The chairman presided over today's board meeting.",
+          "audio": "exam-l7-l24-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "虽然消息不好，队伍的斗志没有垮。",
+          "pinyin": "Suīrán xiāoxi bù hǎo, duìwu de dòuzhì méi yǒu kuǎ.",
+          "english": "Despite the bad news, the team's fighting spirit did not break.",
+          "audio": "exam-l7-l24-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "山路陡峭，游客走得很慢。",
+          "pinyin": "Shān lù dǒuqiào, yóukè zǒu de hěn màn.",
+          "english": "The mountain path is steep, so the walkers go slowly.",
+          "audio": "exam-l7-l24-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他开会时东张西望，没有认真听。",
+          "pinyin": "Tā kāihuì shí dōngzhāng-xīwàng, méi yǒu rènzhēn tīng.",
+          "english": "He looked around during the meeting and didn't listen closely.",
+          "audio": "exam-l7-l24-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他忙起来东奔西走，很少在家。",
+          "pinyin": "Tā máng qǐlái dōngbēn-xīzǒu, hěn shǎo zài jiā.",
+          "english": "When busy he rushes from place to place and is rarely home.",
+          "audio": "exam-l7-l24-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "听到谣言，人心有些动荡。",
+          "pinyin": "Tīngdào yáoyán, rénxīn yǒuxiē dòngdàng.",
+          "english": "Hearing the rumor, people became somewhat unsettled.",
+          "audio": "exam-l7-l24-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "冰河解冻时，河面的动静很大。",
+          "pinyin": "Bīnghé jiědòng shí, hémiàn de dòngjing hěn dà.",
+          "english": "When the frozen river thawed, the surface made a great noise.",
+          "audio": "exam-l7-l24-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他在小摊前逗留了一会儿就走了。",
+          "pinyin": "Tā zài xiǎo tān qián dòuliú le yíhuìr jiù zǒu le.",
+          "english": "He lingered at the small stall for a while and then left.",
+          "audio": "exam-l7-l24-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l25",
+      "title": "Judgment, Exchange and Contrast",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "断 (duàn) means to break, so 断裂 (duànliè) is a fracture, 断绝 (duànjué) is to sever ties, and 断定 (duàndìng) is to conclude firmly. The image is of something cut in two.",
+          "say": "断 (dwahn) means to break, so 断裂 (dwahn lyeh) is a fracture, 断绝 (dwahn jweh) is to sever ties, and 断定 (dwahn ding) is to conclude firmly. The image is of something cut in two.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l25-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "大桥断裂，交通中断了。",
+          "pinyin": "Dàqiáo duànliè, jiāotōng zhōngduàn le.",
+          "translation": "The bridge fractured and traffic was cut off.",
+          "audio": "exam-l7-l25-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "断章取义 (duànzhāng-qǔyì) warns against quoting out of context, and 对症下药 (duìzhèng-xiàyào) means choosing the right remedy. Both are four-character set phrases.",
+          "say": "断章取义 (dwahn jahng chew ee) warns against quoting out of context, and 对症下药 (dway jung shyah yow) means choosing the right remedy. Both are four-character set phrases.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l25-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "评论他不能断章取义。",
+          "pinyin": "Pínglùn tā bùnéng duànzhāng-qǔyì.",
+          "translation": "You cannot judge him by quoting out of context.",
+          "audio": "exam-l7-l25-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "对 (duì) words are about facing or pairing: 对岸 (duì'àn) the opposite bank, 对白 (duìbái) dialogue, 对照 (duìzhào) to compare, and 对峙 (duìzhì) to confront one another.",
+          "say": "对 (dway) words are about facing or pairing: 对岸 (dway ahn) the opposite bank, 对白 (dway bye) dialogue, 对照 (dway jow) to compare, and 对峙 (dway jih) to confront one another.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l25-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "两队隔河对峙。",
+          "pinyin": "Liǎng duì gé hé duìzhì.",
+          "translation": "The two sides faced off across the river.",
+          "audio": "exam-l7-l25-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "兑换 (duìhuàn) is to exchange currency, 兑现 (duìxiàn) is to cash a cheque or honour a promise, and 对策 (duìcè) is a policy response. Register ranges from banking to everyday talk.",
+          "say": "兑换 (dway hwahn) is to exchange currency, 兑现 (dway shyen) is to cash a cheque or honour a promise, and 对策 (dway tseh) is a policy response. Register ranges from banking to everyday talk.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l25-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他兑现了当时的承诺。",
+          "pinyin": "Tā duìxiàn le dāngshí de chéngnuò.",
+          "translation": "He honoured the promise he made at the time.",
+          "audio": "exam-l7-l25-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "堆积 (duījī) is to pile up, 堆砌 (duīqì) is to heap up, often said of clumsy writing, and 多边 (duōbiān) means multilateral in diplomacy and trade.",
+          "say": "堆积 (dway jee) is to pile up, 堆砌 (dway chee) is to heap up, often said of clumsy writing, and 多边 (dwoh byen) means multilateral in diplomacy and trade.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l25-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "桌上堆积了很多文件。",
+          "pinyin": "Zhuōshàng duījī le hěn duō wénjiàn.",
+          "translation": "Many documents had piled up on the desk.",
+          "audio": "exam-l7-l25-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "多半 (duōbàn) means most likely, 多年来 (duō nián lái) means over the years, and 独家 (dújiā) means exclusive. The tones and rhythm differ, so listen closely in speech.",
+          "say": "多半 (dwoh ban) means most likely, 多年来 (dwoh nyen ly) means over the years, and 独家 (doo jyah) means exclusive. The tones and rhythm differ, so listen closely in speech.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l25-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他多半已经回家了。",
+          "pinyin": "Tā duōbàn yǐjīng huíjiā le.",
+          "translation": "He has most likely already gone home.",
+          "audio": "exam-l7-l25-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "独",
+          "pinyin": "dú",
+          "english": "alone; single; solely",
+          "audio": "exam-l7-l25-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "赌",
+          "pinyin": "dǔ",
+          "english": "to gamble; to bet",
+          "audio": "exam-l7-l25-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "断定",
+          "pinyin": "duàndìng",
+          "english": "to conclude; to state firmly",
+          "audio": "exam-l7-l25-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "断断续续",
+          "pinyin": "duànduànxùxù",
+          "english": "off and on; intermittently",
+          "audio": "exam-l7-l25-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "断绝",
+          "pinyin": "duànjué",
+          "english": "to cut off; to sever",
+          "audio": "exam-l7-l25-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "断裂",
+          "pinyin": "duànliè",
+          "english": "to break; to fracture",
+          "audio": "exam-l7-l25-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "段落",
+          "pinyin": "duànluò",
+          "english": "paragraph; section",
+          "audio": "exam-l7-l25-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "断然",
+          "pinyin": "duànrán",
+          "english": "resolutely; flatly",
+          "audio": "exam-l7-l25-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "短暂",
+          "pinyin": "duǎnzàn",
+          "english": "brief; short-lived",
+          "audio": "exam-l7-l25-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "断章取义",
+          "pinyin": "duànzhāng-qǔyì",
+          "english": "to quote out of context",
+          "audio": "exam-l7-l25-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "端正",
+          "pinyin": "duānzhèng",
+          "english": "upright; decent; to straighten",
+          "audio": "exam-l7-l25-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "赌博",
+          "pinyin": "dǔbó",
+          "english": "gambling",
+          "audio": "exam-l7-l25-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "督促",
+          "pinyin": "dūcù",
+          "english": "to urge; to press someone to act",
+          "audio": "exam-l7-l25-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "都会",
+          "pinyin": "dūhuì",
+          "english": "metropolis; major city",
+          "audio": "exam-l7-l25-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "兑",
+          "pinyin": "duì",
+          "english": "to exchange; to cash",
+          "audio": "exam-l7-l25-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "对岸",
+          "pinyin": "duì'àn",
+          "english": "the opposite bank; far shore",
+          "audio": "exam-l7-l25-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "对白",
+          "pinyin": "duìbái",
+          "english": "dialogue; lines in a play",
+          "audio": "exam-l7-l25-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "对策",
+          "pinyin": "duìcè",
+          "english": "countermeasure; policy response",
+          "audio": "exam-l7-l25-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "对得起",
+          "pinyin": "duìdeqǐ",
+          "english": "to be worthy of; to live up to",
+          "audio": "exam-l7-l25-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "对付",
+          "pinyin": "duìfu",
+          "english": "to cope with; to handle",
+          "audio": "exam-l7-l25-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "兑换",
+          "pinyin": "duìhuàn",
+          "english": "to exchange currency; to convert",
+          "audio": "exam-l7-l25-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "堆积",
+          "pinyin": "duījī",
+          "english": "to pile up; to accumulate",
+          "audio": "exam-l7-l25-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "对联",
+          "pinyin": "duìlián",
+          "english": "couplet",
+          "audio": "exam-l7-l25-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "对流",
+          "pinyin": "duìliú",
+          "english": "convection; opposing current",
+          "audio": "exam-l7-l25-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "对牛弹琴",
+          "pinyin": "duìniú-tánqín",
+          "english": "to waste words on an unappreciative audience",
+          "audio": "exam-l7-l25-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "堆砌",
+          "pinyin": "duīqì",
+          "english": "to heap up; to pile words together",
+          "audio": "exam-l7-l25-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "兑现",
+          "pinyin": "duìxiàn",
+          "english": "to cash in; to honour a promise",
+          "audio": "exam-l7-l25-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "队形",
+          "pinyin": "duìxíng",
+          "english": "formation; arrangement of a team",
+          "audio": "exam-l7-l25-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "对弈",
+          "pinyin": "duìyì",
+          "english": "to play a game of chess together",
+          "audio": "exam-l7-l25-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "对照",
+          "pinyin": "duìzhào",
+          "english": "to compare; to set side by side",
+          "audio": "exam-l7-l25-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "对症下药",
+          "pinyin": "duìzhèng-xiàyào",
+          "english": "to treat the right remedy for the problem",
+          "audio": "exam-l7-l25-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "对峙",
+          "pinyin": "duìzhì",
+          "english": "to face off; to stand in confrontation",
+          "audio": "exam-l7-l25-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "独家",
+          "pinyin": "dújiā",
+          "english": "exclusive; sole",
+          "audio": "exam-l7-l25-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "杜绝",
+          "pinyin": "dùjué",
+          "english": "to put an end to; to eradicate",
+          "audio": "exam-l7-l25-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "炖",
+          "pinyin": "dùn",
+          "english": "to stew; to braise slowly",
+          "audio": "exam-l7-l25-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "敦促",
+          "pinyin": "dūncù",
+          "english": "to press; to urge strongly",
+          "audio": "exam-l7-l25-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "敦厚",
+          "pinyin": "dūnhòu",
+          "english": "honest and kindly; unpretentious",
+          "audio": "exam-l7-l25-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "多年来",
+          "pinyin": "duō nián lái",
+          "english": "over the years; for many years",
+          "audio": "exam-l7-l25-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "多半",
+          "pinyin": "duōbàn",
+          "english": "most likely; more than half",
+          "audio": "exam-l7-l25-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "多边",
+          "pinyin": "duōbiān",
+          "english": "multilateral; many-sided",
+          "audio": "exam-l7-l25-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "大桥断裂以后，交通一度中断。",
+          "pinyin": "Dàqiáo duànliè yǐhòu, jiāotōng yídù zhōngduàn.",
+          "english": "After the bridge fractured, traffic was briefly cut off.",
+          "audio": "exam-l7-l25-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "两国决定断绝外交关系。",
+          "pinyin": "Liǎng guó juédìng duànjué wàijiāo guānxì.",
+          "english": "The two countries decided to sever diplomatic relations.",
+          "audio": "exam-l7-l25-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "评论一个作家不能断章取义。",
+          "pinyin": "Pínglùn yí ge zuòjiā bùnéng duànzhāng-qǔyì.",
+          "english": "You cannot judge a writer by quoting out of context.",
+          "audio": "exam-l7-l25-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这首诗虽然短暂流行，却很快被人忘记。",
+          "pinyin": "Zhè shǒu shī suīrán duǎnzàn liúxíng, què hěn kuài bèi rén wàngjì.",
+          "english": "The poem was briefly popular but was soon forgotten.",
+          "audio": "exam-l7-l25-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "两人隔河对峙，谁也不肯让步。",
+          "pinyin": "Liǎng rén gé hé duìzhì, shuí yě bù kěn ràngbù.",
+          "english": "The two faced off across the river, neither giving way.",
+          "audio": "exam-l7-l25-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他兑换了外币，又兑现了承诺。",
+          "pinyin": "Tā duìhuàn le wàibì, yòu duìxiàn le chéngnuò.",
+          "english": "He exchanged foreign currency and also honoured his promise.",
+          "audio": "exam-l7-l25-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "桌上堆积了很多没读的信。",
+          "pinyin": "Zhuōshàng duījī le hěn duō méi dú de xìn.",
+          "english": "Many unread letters had piled up on the desk.",
+          "audio": "exam-l7-l25-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他把话说得对得起良心。",
+          "pinyin": "Tā bǎ huà shuō de duìdeqǐ liángxīn.",
+          "english": "He spoke in a way he could answer to his conscience.",
+          "audio": "exam-l7-l25-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这支球队队形整齐，配合默契。",
+          "pinyin": "Zhè zhī qiúduì duìxíng zhěngqí, pèihé mòqì.",
+          "english": "The team held a neat formation and played with good understanding.",
+          "audio": "exam-l7-l25-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "多年来他一直住在海边的小城。",
+          "pinyin": "Duō nián lái tā yìzhí zhù zài hǎibiān de xiǎo chéng.",
+          "english": "For many years he has lived in a small seaside town.",
+          "audio": "exam-l7-l25-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这款软件是独家授权，别处买不到。",
+          "pinyin": "Zhè kuǎn ruǎnjiàn shì dújiā shòuquán, biéchù mǎi bù dào.",
+          "english": "This software is exclusively licensed and can't be bought elsewhere.",
+          "audio": "exam-l7-l25-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "新的办法杜绝了浪费现象。",
+          "pinyin": "Xīn de bànfǎ dùjué le làngfèi xiànxiàng.",
+          "english": "The new method put an end to waste.",
+          "audio": "exam-l7-l25-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

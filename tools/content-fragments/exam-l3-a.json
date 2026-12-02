@@ -1,0 +1,1686 @@
+{
+  "level": 3,
+  "unitId": "hsk3-u1",
+  "lessons": [
+    {
+      "id": "exam-l3-l01",
+      "title": "People, Places and Small Changes",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Two useful words start this lesson: 矮 (ǎi) means short in height, and 爱人 (àiren) means a spouse. One describes how a person looks; the other names a close family role.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l01-b1.mp3",
+          "say": "Two useful words start this lesson: 矮 (eye) means short in height, and 爱人 (eyeren) means a spouse. One describes how a person looks; the other names a close family role."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我妹妹很矮，她的爱人很高。",
+          "pinyin": "wǒ mèi mèi hěn ǎi tā de ài rén hěn gāo",
+          "translation": "My younger sister is short; her husband is tall.",
+          "audio": "exam-l3-l01-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "When you want a room to be calm, use 安静 (ānjìng). For a place free from danger, say 安全 (ānquán). Both often follow 很 (hěn), as in 很安静 (hěn ānjìng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l01-b3.mp3",
+          "say": "When you want a room to be calm, use 安静 (ahnjing). For a place free from danger, say 安全 (ahnqwan). Both often follow 很 (hen), as in 很安静 (hen ahnjing)."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "教室里很安静，大家都觉得安全。",
+          "pinyin": "jiào shì lǐ hěn ān jìng dà jiā dōu jué de ān quán",
+          "translation": "The classroom is quiet and everyone feels safe.",
+          "audio": "exam-l3-l01-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The little word 把 (bǎ) introduces the thing you move or handle. Pair it with 搬 (bān), to carry something, and you can say 把箱子搬走 (bǎ xiāngzi bān zǒu).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l01-b5.mp3",
+          "say": "The little word 把 (bah) introduces the thing you move or handle. Pair it with 搬 (bahn), to carry something, and you can say 把箱子搬走 (bah shyahngzee bahn dzoh)."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "阿姨，请帮助我把箱子搬到办公室。",
+          "pinyin": "ā yí qǐng bāng zhù wǒ bǎ xiāng zi bān dào bàn gōng shì",
+          "translation": "Auntie, please help me carry the box to the office.",
+          "audio": "exam-l3-l01-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Need a plan? 办法 (bànfǎ) is a solution, and 办 (bàn) is the verb for handling a task. 办公室 (bàngōngshì) is simply the room where office work happens.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l01-b7.mp3",
+          "say": "Need a plan? 办法 (bahnfah) is a solution, and 办 (bahn) is the verb for handling a task. 办公室 (bahngongshih) is simply the room where office work happens."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个问题怎么办？我们想个办法。",
+          "pinyin": "zhè ge wèn tí zěn me bàn wǒ men xiǎng gè bàn fǎ",
+          "translation": "How do we handle this problem? Let's think of a way.",
+          "audio": "exam-l3-l01-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Use 帮助 (bāngzhù) when someone lends a hand. 班级 (bānjí) is your class group, and 搬家 (bānjiā) means changing homes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l01-b9.mp3",
+          "say": "Use 帮助 (bahngzhoo) when someone lends a hand. 班级 (bahnjih) is your class group, and 搬家 (bahnjya) means changing homes."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我们班级今天搬家，忙了半天。",
+          "pinyin": "wǒ men bān jí jīn tiān bān jiā máng le bàn tiān",
+          "translation": "Our class is moving home today and has been busy half the day.",
+          "audio": "exam-l3-l01-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "After a big meal you feel 饱 (bǎo), or full. 报纸 (bàozhǐ) is a newspaper, 被 (bèi) marks the receiver of an action, and 北 (běi) points to north.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l01-b11.mp3",
+          "say": "After a big meal you feel 饱 (bow), or full. 报纸 (bowzhee) is a newspaper, 被 (bay) marks the receiver of an action, and 北 (bay) points to north."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "往北走是公园，北方的天气变了。",
+          "pinyin": "wǎng běi zǒu shì gōng yuán běi fāng de tiān qì biàn le",
+          "translation": "Walk north to the park; the weather up north has changed.",
+          "audio": "exam-l3-l01-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "矮",
+          "pinyin": "ǎi",
+          "english": "short in height; not tall",
+          "audio": "exam-l3-l01-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "爱人",
+          "pinyin": "àiren",
+          "english": "one's husband or wife; a spouse",
+          "audio": "exam-l3-l01-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "安静",
+          "pinyin": "ānjìng",
+          "english": "quiet; calm and still",
+          "audio": "exam-l3-l01-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "安全",
+          "pinyin": "ānquán",
+          "english": "free from danger; safe",
+          "audio": "exam-l3-l01-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "阿姨",
+          "pinyin": "āyí",
+          "english": "aunt; a polite address for a young woman",
+          "audio": "exam-l3-l01-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "把",
+          "pinyin": "bǎ",
+          "english": "a preposition placed before the thing being handled",
+          "audio": "exam-l3-l01-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "办",
+          "pinyin": "bàn",
+          "english": "to do a task; to handle a matter",
+          "audio": "exam-l3-l01-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "搬",
+          "pinyin": "bān",
+          "english": "to carry or move something to another place",
+          "audio": "exam-l3-l01-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "办法",
+          "pinyin": "bànfǎ",
+          "english": "a way of doing things; a solution",
+          "audio": "exam-l3-l01-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "办公室",
+          "pinyin": "bàngōngshì",
+          "english": "a room where people work at desks",
+          "audio": "exam-l3-l01-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "english": "to help; to give a hand",
+          "audio": "exam-l3-l01-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "班级",
+          "pinyin": "bānjí",
+          "english": "a class group within a school",
+          "audio": "exam-l3-l01-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "搬家",
+          "pinyin": "bānjiā",
+          "english": "to move from one home to another",
+          "audio": "exam-l3-l01-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "半天",
+          "pinyin": "bàntiān",
+          "english": "half a day; figuratively a long while",
+          "audio": "exam-l3-l01-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "饱",
+          "pinyin": "bǎo",
+          "english": "full after eating; no longer hungry",
+          "audio": "exam-l3-l01-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "报纸",
+          "pinyin": "bàozhǐ",
+          "english": "a printed daily sheet of news",
+          "audio": "exam-l3-l01-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "被",
+          "pinyin": "bèi",
+          "english": "a marker showing the subject receives the action",
+          "audio": "exam-l3-l01-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "北",
+          "pinyin": "běi",
+          "english": "north; the direction at the top of a map",
+          "audio": "exam-l3-l01-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "北方",
+          "pinyin": "běifāng",
+          "english": "the northern part of a country",
+          "audio": "exam-l3-l01-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "变",
+          "pinyin": "biàn",
+          "english": "to change; to become different",
+          "audio": "exam-l3-l01-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我的爱人很矮，可是跑得很快。",
+          "pinyin": "wǒ de ài rén hěn ǎi kě shì pǎo dé hěn kuài",
+          "english": "My spouse is short, but runs very fast.",
+          "audio": "exam-l3-l01-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "教室里很安静，大家都在看书。",
+          "pinyin": "jiào shì lǐ hěn ān jìng dà jiā dōu zài kàn shū",
+          "english": "The classroom is quiet and everyone is reading.",
+          "audio": "exam-l3-l01-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这个地方很安全，晚上也可以出去。",
+          "pinyin": "zhè ge dì fāng hěn ān quán wǎn shàng yě kě yǐ chū qù",
+          "english": "This area is safe, so you can also go out at night.",
+          "audio": "exam-l3-l01-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "阿姨，请您帮助我把箱子搬到办公室。",
+          "pinyin": "ā yí qǐng nín bāng zhù wǒ bǎ xiāng zi bān dào bàn gōng shì",
+          "english": "Auntie, please help me carry the box to the office.",
+          "audio": "exam-l3-l01-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这个问题怎么办？我们再想一个办法。",
+          "pinyin": "zhè ge wèn tí zěn me bàn wǒ men zài xiǎng yí gè bàn fǎ",
+          "english": "How do we handle this problem? Let's think of another way.",
+          "audio": "exam-l3-l01-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我们班级下周搬家，忙了半天。",
+          "pinyin": "wǒ men bān jí xià zhōu bān jiā máng le bàn tiān",
+          "english": "Our class moves home next week and has been busy for ages.",
+          "audio": "exam-l3-l01-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我吃饱了，正在看报纸。",
+          "pinyin": "wǒ chī bǎo le zhèng zài kàn bào zhǐ",
+          "english": "I am full and I am reading the newspaper.",
+          "audio": "exam-l3-l01-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "那本书被他拿走了。",
+          "pinyin": "nà běn shū bèi tā ná zǒu le",
+          "english": "That book was taken away by him.",
+          "audio": "exam-l3-l01-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "往北走就是公园，北方的冬天很冷。",
+          "pinyin": "wǎng běi zǒu jiù shì gōng yuán běi fāng de dōng tiān hěn lěng",
+          "english": "Walk north and you reach the park; winters up north are cold.",
+          "audio": "exam-l3-l01-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "天气变了，风很大。",
+          "pinyin": "tiān qì biàn le fēng hěn dà",
+          "english": "The weather has changed and the wind is strong.",
+          "audio": "exam-l3-l01-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "办公室里很安静，他在看报纸。",
+          "pinyin": "bàn gōng shì lǐ hěn ān jìng tā zài kàn bào zhǐ",
+          "english": "The office is quiet and he is reading the newspaper.",
+          "audio": "exam-l3-l01-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "搬家以后，我们打算把房间变得很安全。",
+          "pinyin": "bān jiā yǐ hòu wǒ men dǎ suàn bǎ fáng jiān biàn dé hěn ān quán",
+          "english": "After moving home, we plan to make the room very safe.",
+          "audio": "exam-l3-l01-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l02",
+      "title": "Comparing, Tasting and Traveling",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Doing something all the way through is 遍 (biàn), as in 看一遍 (kàn yí biàn). When one thing turns into another, use 变成 (biànchéng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l02-b1.mp3",
+          "say": "Doing something all the way through is 遍 (byen), as in 看一遍 (kahn ee byen). When one thing turns into another, use 变成 (byenchung)."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这本书很好看，我看了两遍。",
+          "pinyin": "zhè běn shū hěn hǎo kàn wǒ kàn le liǎng biàn",
+          "translation": "This book is great; I read it twice.",
+          "audio": "exam-l3-l02-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A shift in conditions is 变化 (biànhuà). To put on a show, use 表演 (biǎoyǎn). Both describe things that do not stay the same.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l02-b3.mp3",
+          "say": "A shift in conditions is 变化 (byenhwa). To put on a show, use 表演 (byowyahn). Both describe things that do not stay the same."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "水变成了冰，天气的变化真大。",
+          "pinyin": "shuǐ biàn chéng le bīng tiān qì de biàn huà zhēn dà",
+          "translation": "Water turned into ice; the change in weather is striking.",
+          "audio": "exam-l3-l02-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For an extra option say 别的 (biéde); for everyone else say 别人 (biérén). Write what you learn in 笔记 (bǐjì), or keep it in a 笔记本 (bǐjìběn).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l02-b5.mp3",
+          "say": "For an extra option say 别的 (byehduh); for everyone else say 别人 (byehren). Write what you learn in 笔记 (beejih), or keep it in a 笔记本 (beejihben)."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他在表演，别人都在拍手。",
+          "pinyin": "tā zài biǎo yǎn bié rén dōu zài pāi shǒu",
+          "translation": "He is performing and everyone else is clapping.",
+          "audio": "exam-l3-l02-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "To weigh two things side by side use 比较 (bǐjiào). The phrase 比如 (bǐrú) introduces an example, and 比赛 (bǐsài) is a contest.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l02-b7.mp3",
+          "say": "To weigh two things side by side use 比较 (beejyow). The phrase 比如 (beeroo) introduces an example, and 比赛 (beeseye) is a contest."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我用笔记记住比赛的时间。",
+          "pinyin": "wǒ yòng bǐ jì jì zhù bǐ sài de shí jiān",
+          "translation": "I noted the match time down in my notes.",
+          "audio": "exam-l3-l02-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Ice is 冰 (bīng), a cold sweet is 冰激凌 (bīngjīlíng), and the appliance that keeps them cold is 冰箱 (bīngxiāng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l02-b9.mp3",
+          "say": "Ice is 冰 (bing), a cold sweet is 冰激凌 (bingjihling), and the appliance that keeps them cold is 冰箱 (bingxyahng)."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "宾馆的冰箱里有冰激凌。",
+          "pinyin": "bīn guǎn de bīng xiāng lǐ yǒu bīng jī líng",
+          "translation": "There is ice cream in the hotel refrigerator.",
+          "audio": "exam-l3-l02-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "A sick person is a 病人 (bìngrén), a place to sleep away from home is a 宾馆 (bīnguǎn), and 必须 (bìxū) says that something is required.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l02-b11.mp3",
+          "say": "A sick person is a 病人 (bingren), a place to sleep away from home is a 宾馆 (bingwan), and 必须 (beexoo) says that something is required."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "病人必须休息，比如今天不要出门。",
+          "pinyin": "bìng rén bì xū xiū xī bǐ rú jīn tiān bú yào chū mén",
+          "translation": "The patient must rest, for example by not going out today.",
+          "audio": "exam-l3-l02-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "遍",
+          "pinyin": "biàn",
+          "english": "a count word for one complete time through an action",
+          "audio": "exam-l3-l02-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "变成",
+          "pinyin": "biànchéng",
+          "english": "to turn into; to become",
+          "audio": "exam-l3-l02-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "变化",
+          "pinyin": "biànhuà",
+          "english": "a change; to undergo change",
+          "audio": "exam-l3-l02-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "表演",
+          "pinyin": "biǎoyǎn",
+          "english": "to perform on stage or for others",
+          "audio": "exam-l3-l02-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "别的",
+          "pinyin": "biéde",
+          "english": "other; a different one",
+          "audio": "exam-l3-l02-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "别人",
+          "pinyin": "biérén",
+          "english": "other people; someone else",
+          "audio": "exam-l3-l02-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "笔记",
+          "pinyin": "bǐjì",
+          "english": "notes written down while studying",
+          "audio": "exam-l3-l02-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "比较",
+          "pinyin": "bǐjiào",
+          "english": "to compare; fairly",
+          "audio": "exam-l3-l02-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "笔记本",
+          "pinyin": "bǐjìběn",
+          "english": "a notebook for writing notes",
+          "audio": "exam-l3-l02-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "冰",
+          "pinyin": "bīng",
+          "english": "ice; frozen water",
+          "audio": "exam-l3-l02-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "冰激凌",
+          "pinyin": "bīngjīlíng",
+          "english": "ice cream",
+          "audio": "exam-l3-l02-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "病人",
+          "pinyin": "bìngrén",
+          "english": "a sick person who is being cared for",
+          "audio": "exam-l3-l02-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "宾馆",
+          "pinyin": "bīnguǎn",
+          "english": "a hotel that provides lodging",
+          "audio": "exam-l3-l02-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "冰箱",
+          "pinyin": "bīngxiāng",
+          "english": "a refrigerator for keeping food cold",
+          "audio": "exam-l3-l02-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "比如",
+          "pinyin": "bǐrú",
+          "english": "for example; such as",
+          "audio": "exam-l3-l02-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "比赛",
+          "pinyin": "bǐsài",
+          "english": "a contest or match",
+          "audio": "exam-l3-l02-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "必须",
+          "pinyin": "bìxū",
+          "english": "to have to; to be required",
+          "audio": "exam-l3-l02-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "不同",
+          "pinyin": "bù tóng",
+          "english": "not the same; different",
+          "audio": "exam-l3-l02-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "不但",
+          "pinyin": "búdàn",
+          "english": "not only",
+          "audio": "exam-l3-l02-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "不见",
+          "pinyin": "bújiàn",
+          "english": "to be missing; not to be seen",
+          "audio": "exam-l3-l02-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这本书我看了三遍，还是想看。",
+          "pinyin": "zhè běn shū wǒ kàn le sān biàn hái shì xiǎng kàn",
+          "english": "I have read this book three times and still want to read it.",
+          "audio": "exam-l3-l02-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "小水变成冰，冰又变成水。",
+          "pinyin": "xiǎo shuǐ biàn chéng bīng bīng yòu biàn chéng shuǐ",
+          "english": "Water turns into ice, and ice turns back into water.",
+          "audio": "exam-l3-l02-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "天气的变化很大，比如今天下雪。",
+          "pinyin": "tiān qì de biàn huà hěn dà bǐ rú jīn tiān xià xuě",
+          "english": "The weather changes a lot; for example, it is snowing today.",
+          "audio": "exam-l3-l02-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "她在舞台上表演，别人都在看。",
+          "pinyin": "tā zài wǔ tái shàng biǎo yǎn bié rén dōu zài kàn",
+          "english": "She is performing on stage and everyone else is watching.",
+          "audio": "exam-l3-l02-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我拿了别的笔记，没拿那本笔记本。",
+          "pinyin": "wǒ ná le bié de bǐ jì méi ná nà běn bǐ jì běn",
+          "english": "I took other notes instead of that notebook.",
+          "audio": "exam-l3-l02-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "比较一下，这两家宾馆不同。",
+          "pinyin": "bǐ jiào yī xià zhè liǎng jiā bīn guǎn bù tóng",
+          "english": "Compare them and you will see these two hotels are different.",
+          "audio": "exam-l3-l02-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我想吃冰激凌，可是冰箱里没有。",
+          "pinyin": "wǒ xiǎng chī bīng jī líng kě shì bīng xiāng lǐ méi yǒu",
+          "english": "I want ice cream but there is none in the refrigerator.",
+          "audio": "exam-l3-l02-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "病人必须按时吃药。",
+          "pinyin": "bìng rén bì xū àn shí chī yào",
+          "english": "The patient must take medicine on time.",
+          "audio": "exam-l3-l02-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他不但会唱歌，而且会表演。",
+          "pinyin": "tā bù dàn huì chàng gē ér qiě huì biǎo yǎn",
+          "english": "He not only sings but also performs.",
+          "audio": "exam-l3-l02-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我的钥匙不见了，你在哪儿见过？",
+          "pinyin": "wǒ de yào shi bú jiàn le nǐ zài nǎ ér jiàn guò",
+          "english": "My key is missing; where did you see it?",
+          "audio": "exam-l3-l02-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "比赛以前，大家都在看笔记。",
+          "pinyin": "bǐ sài yǐ qián dà jiā dōu zài kàn bǐ jì",
+          "english": "Before the match everyone was looking at their notes.",
+          "audio": "exam-l3-l02-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "比如水果和冰激凌，我都喜欢。",
+          "pinyin": "bǐ rú shuǐ guǒ hé bīng jī líng wǒ dōu xǐ huān",
+          "english": "For example fruit and ice cream, I like them all.",
+          "audio": "exam-l3-l02-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l03",
+      "title": "Plans, Places and Everyday Words",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Time words matter here: 不久 (bùjiǔ) means not long after, while 才 (cái) says something happens only then. Together they shape when an action takes place.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l03-b1.mp3",
+          "say": "Time words matter here: 不久 (boojyo) means not long after, while 才 (tseye) says something happens only then. Together they shape when an action takes place."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "不久他才到，我们等了半天。",
+          "pinyin": "bù jiǔ tā cái dào wǒ men děng le bàn tiān",
+          "translation": "He arrived only after a while; we waited ages.",
+          "audio": "exam-l3-l03-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "If a plan will not work say 不行 (bùxíng). If something is unnecessary use 不用 (búyòng). Both help you turn an idea down politely.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l03-b3.mp3",
+          "say": "If a plan will not work say 不行 (booxing). If something is unnecessary use 不用 (booyong). Both help you turn an idea down politely."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这样做不行，那件事不用办。",
+          "pinyin": "zhè yàng zuò bù xíng nà jiàn shì bù yòng bàn",
+          "translation": "That will not do, and the other matter needs no handling.",
+          "audio": "exam-l3-l03-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "In a restaurant ask for the 菜单 (càidān). To join an event use 参加 (cānjiā). Both words open the door to new experiences.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l03-b5.mp3",
+          "say": "In a restaurant ask for the 菜单 (tseyedahn). To join an event use 参加 (tsahnjya). Both words open the door to new experiences."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "请把菜单拿来，我想参加聚会。",
+          "pinyin": "qǐng bǎ cài dān ná lái wǒ xiǎng cān jiā jù huì",
+          "translation": "Bring the menu, please; I want to join the gathering.",
+          "audio": "exam-l3-l03-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Green ground is 草地 (cǎodì), and the plant itself is 草 (cǎo). A building has many 层 (céng), or floors.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l03-b7.mp3",
+          "say": "Green ground is 草地 (tsowdee), and the plant itself is 草 (tsow). A building has many 层 (tsung), or floors."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "草地上的草长得很高。",
+          "pinyin": "cǎo dì shàng de cǎo zhǎng dé hěn gāo",
+          "translation": "The grass on the lawn grows tall.",
+          "audio": "exam-l3-l03-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "When you do not know a fact, 查 (chá) means to look it up. Two things that are nearly alike are 差不多 (chàbuduō).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l03-b9.mp3",
+          "say": "When you do not know a fact, 查 (chah) means to look it up. Two things that are nearly alike are 差不多 (chahboodwoh)."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我住在五层，请你查一下地址。",
+          "pinyin": "wǒ zhù zài wǔ céng qǐng nǐ chá yī xià dì zhǐ",
+          "translation": "I live on the fifth floor; please look up the address.",
+          "audio": "exam-l3-l03-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "To sample food, 尝 (cháng) is the verb. 常常 (chángcháng) means very often, and 成绩 (chéngjì) are the results you earn.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l03-b11.mp3",
+          "say": "To sample food, 尝 (chahng) is the verb. 常常 (chahngchahng) means very often, and 成绩 (chungjih) are the results you earn."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他的成绩不错，常常穿衬衫去城市。",
+          "pinyin": "tā de chéng jì bù cuò cháng cháng chuān chèn shān qù chéng shì",
+          "translation": "His grades are good and he often wears a shirt to the city.",
+          "audio": "exam-l3-l03-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "不久",
+          "pinyin": "bùjiǔ",
+          "english": "not long after; soon",
+          "audio": "exam-l3-l03-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "不行",
+          "pinyin": "bùxíng",
+          "english": "not acceptable; not workable",
+          "audio": "exam-l3-l03-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "不用",
+          "pinyin": "búyòng",
+          "english": "no need to; not necessary",
+          "audio": "exam-l3-l03-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "才",
+          "pinyin": "cái",
+          "english": "only then; just now; only",
+          "audio": "exam-l3-l03-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "菜单",
+          "pinyin": "càidān",
+          "english": "a list of dishes in a restaurant",
+          "audio": "exam-l3-l03-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "参加",
+          "pinyin": "cānjiā",
+          "english": "to take part in; to join",
+          "audio": "exam-l3-l03-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "草",
+          "pinyin": "cǎo",
+          "english": "grass",
+          "audio": "exam-l3-l03-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "草地",
+          "pinyin": "cǎodì",
+          "english": "a grassy area; a lawn",
+          "audio": "exam-l3-l03-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "层",
+          "pinyin": "céng",
+          "english": "a floor of a building; a layer",
+          "audio": "exam-l3-l03-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "查",
+          "pinyin": "chá",
+          "english": "to look up; to check",
+          "audio": "exam-l3-l03-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "差",
+          "pinyin": "chà",
+          "english": "to differ; not good enough",
+          "audio": "exam-l3-l03-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "差不多",
+          "pinyin": "chàbuduō",
+          "english": "nearly the same; almost",
+          "audio": "exam-l3-l03-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "尝",
+          "pinyin": "cháng",
+          "english": "to taste a small amount of something",
+          "audio": "exam-l3-l03-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "常",
+          "pinyin": "cháng",
+          "english": "often; frequently",
+          "audio": "exam-l3-l03-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "常见",
+          "pinyin": "cháng jiàn",
+          "english": "commonly seen",
+          "audio": "exam-l3-l03-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "常用",
+          "pinyin": "cháng yòng",
+          "english": "in common use",
+          "audio": "exam-l3-l03-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "常常",
+          "pinyin": "chángcháng",
+          "english": "very often",
+          "audio": "exam-l3-l03-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "成绩",
+          "pinyin": "chéngjì",
+          "english": "results; grades",
+          "audio": "exam-l3-l03-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "城市",
+          "pinyin": "chéngshì",
+          "english": "a city; an urban area",
+          "audio": "exam-l3-l03-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "衬衫",
+          "pinyin": "chènshān",
+          "english": "a shirt",
+          "audio": "exam-l3-l03-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "不久他才来，大家都等着。",
+          "pinyin": "bù jiǔ tā cái lái dà jiā dōu děng zhe",
+          "english": "He only came after a while and everyone was waiting.",
+          "audio": "exam-l3-l03-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这样做不行，不用再试了。",
+          "pinyin": "zhè yàng zuò bù xíng bù yòng zài shì le",
+          "english": "Doing it this way will not work, so there is no need to try again.",
+          "audio": "exam-l3-l03-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "服务员，请把菜单给我看看。",
+          "pinyin": "fú wù yuán qǐng bǎ cài dān gěi wǒ kàn kàn",
+          "english": "Waiter, please show me the menu.",
+          "audio": "exam-l3-l03-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "你想参加比赛吗？",
+          "pinyin": "nǐ xiǎng cān jiā bǐ sài ma",
+          "english": "Do you want to take part in the match?",
+          "audio": "exam-l3-l03-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "草地上有草，也有花。",
+          "pinyin": "cǎo dì shàng yǒu cǎo yě yǒu huā",
+          "english": "There is grass on the lawn and flowers too.",
+          "audio": "exam-l3-l03-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我住在三层，你去查一下。",
+          "pinyin": "wǒ zhù zài sān céng nǐ qù chá yī xià",
+          "english": "I live on the third floor; go and check it.",
+          "audio": "exam-l3-l03-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这两件衬衫差不多，质量有点差。",
+          "pinyin": "zhè liǎng jiàn chèn shān chà bu duō zhì liàng yǒu diǎn chà",
+          "english": "These two shirts are almost the same and the quality is a little poor.",
+          "audio": "exam-l3-l03-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "你尝一口这个菜，味道很好。",
+          "pinyin": "nǐ cháng yī kǒu zhè ge cài wèi dào hěn hǎo",
+          "english": "Taste a bite of this dish; it is delicious.",
+          "audio": "exam-l3-l03-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他常常去城市里的大商店。",
+          "pinyin": "tā cháng cháng qù chéng shì lǐ de dà shāng diàn",
+          "english": "He often goes to the big shops in the city.",
+          "audio": "exam-l3-l03-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这是常用词，课本里常见，我常复习。",
+          "pinyin": "zhè shì cháng yòng cí kè běn lǐ cháng jiàn wǒ cháng fù xí",
+          "english": "This is a common word seen often in textbooks, and I review it frequently.",
+          "audio": "exam-l3-l03-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他的成绩很好，所以大家喜欢他。",
+          "pinyin": "tā de chéng jì hěn hǎo suǒ yǐ dà jiā xǐ huān tā",
+          "english": "His grades are good, so everyone likes him.",
+          "audio": "exam-l3-l03-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "在城市里，衬衫很常见，也比较便宜。",
+          "pinyin": "zài chéng shì lǐ chèn shān hěn cháng jiàn yě bǐ jiào pián yi",
+          "english": "In the city, shirts are common and fairly cheap.",
+          "audio": "exam-l3-l03-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l04",
+      "title": "Getting Around and Growing Up",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "If you arrive after the right time you are 迟到 (chídào). To begin a trip is 出发 (chūfā). One is about being late; the other is about starting.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l04-b1.mp3",
+          "say": "If you arrive after the right time you are 迟到 (chihdow). To begin a trip is 出发 (choofah). One is about being late; the other is about starting."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "今天上学迟到了，所以我们早点出发。",
+          "pinyin": "jīn tiān shàng xué chí dào le suǒ yǐ wǒ men zǎo diǎn chū fā",
+          "translation": "We were late for school today, so we will set out early.",
+          "audio": "exam-l3-l04-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A vessel on water is a 船 (chuán). Use 除了 (chúle) to say besides or except. The season of new growth is 春天 (chūntiān).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l04-b3.mp3",
+          "say": "A vessel on water is a 船 (chwan). Use 除了 (chooluh) to say besides or except. The season of new growth is 春天 (choontyen)."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "除了春天，我还喜欢坐船。",
+          "pinyin": "chú le chūn tiān wǒ hái xǐ huān zuò chuán",
+          "translation": "Besides spring, I also like taking a boat.",
+          "audio": "exam-l3-l04-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Where a person begins life is where they are 出生 (chūshēng). Leaving hospital is 出院 (chūyuàn), and school before high school is 初中 (chūzhōng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l04-b5.mp3",
+          "say": "Where a person begins life is where they are 出生 (chooshung). Leaving hospital is 出院 (chooywan), and school before high school is 初中 (choozhong)."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他在北京出生，病好以后出院。",
+          "pinyin": "tā zài běi jīng chū shēng bìng hǎo yǐ hòu chū yuàn",
+          "translation": "He was born in Beijing and left hospital after recovering.",
+          "audio": "exam-l3-l04-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "A book that explains words is a 词典 (cídiǎn). A quick learner is 聪明 (cōngmíng). For an uncertain guess say 大概 (dàgài).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l04-b7.mp3",
+          "say": "A book that explains words is a 词典 (tseedyen). A quick learner is 聪明 (tsongming). For an uncertain guess say 大概 (dahgeye)."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "初中生用词典查生词。",
+          "pinyin": "chū zhōng shēng yòng cí diǎn chá shēng cí",
+          "translation": "Middle school students look up new words in a dictionary.",
+          "audio": "exam-l3-l04-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "To bring something along use 带 (dài). A sweet treat is 蛋糕 (dàngāo), and a firm yes is 当然 (dāngrán).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l04-b9.mp3",
+          "say": "To bring something along use 带 (deye). A sweet treat is 蛋糕 (dahngow), and a firm yes is 当然 (dahngrahn)."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "她很聪明，带着蛋糕参加聚会。",
+          "pinyin": "tā hěn cōng míng dài zhe dàn gāo cān jiā jù huì",
+          "translation": "She is clever and brought a cake to the party.",
+          "audio": "exam-l3-l04-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "When you care about someone you 担心 (dānxīn). 到处 (dàochù) means everywhere, and a grown-up is a 大人 (dàren).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l04-b11.mp3",
+          "say": "When you care about someone you 担心 (dahnxeen). 到处 (dowchoo) means everywhere, and a grown-up is a 大人 (dahren)."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别担心，大人到处找，打算打扫房间。",
+          "pinyin": "bié dān xīn dà rén dào chù zhǎo dǎ suàn dǎ sǎo fáng jiān",
+          "translation": "Do not worry; the adults are searching everywhere and plan to clean the room.",
+          "audio": "exam-l3-l04-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "迟到",
+          "pinyin": "chídào",
+          "english": "to arrive later than the set time",
+          "audio": "exam-l3-l04-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "船",
+          "pinyin": "chuán",
+          "english": "a boat or ship that travels on water",
+          "audio": "exam-l3-l04-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "出发",
+          "pinyin": "chūfā",
+          "english": "to set out on a journey",
+          "audio": "exam-l3-l04-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "除了",
+          "pinyin": "chúle",
+          "english": "besides; except for",
+          "audio": "exam-l3-l04-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "春天",
+          "pinyin": "chūntiān",
+          "english": "the spring season",
+          "audio": "exam-l3-l04-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "出生",
+          "pinyin": "chūshēng",
+          "english": "to be born",
+          "audio": "exam-l3-l04-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "出院",
+          "pinyin": "chūyuàn",
+          "english": "to leave hospital after treatment",
+          "audio": "exam-l3-l04-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "初中",
+          "pinyin": "chūzhōng",
+          "english": "junior middle school",
+          "audio": "exam-l3-l04-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "词典",
+          "pinyin": "cídiǎn",
+          "english": "a dictionary of words",
+          "audio": "exam-l3-l04-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "聪明",
+          "pinyin": "cōngmíng",
+          "english": "quick to learn; clever",
+          "audio": "exam-l3-l04-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "大概",
+          "pinyin": "dàgài",
+          "english": "roughly; probably",
+          "audio": "exam-l3-l04-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "带",
+          "pinyin": "dài",
+          "english": "to carry or bring along",
+          "audio": "exam-l3-l04-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "蛋糕",
+          "pinyin": "dàngāo",
+          "english": "a sweet cake",
+          "audio": "exam-l3-l04-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "当然",
+          "pinyin": "dāngrán",
+          "english": "of course; naturally",
+          "audio": "exam-l3-l04-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "担心",
+          "pinyin": "dānxīn",
+          "english": "to feel worried about someone",
+          "audio": "exam-l3-l04-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "到处",
+          "pinyin": "dàochù",
+          "english": "everywhere; in all places",
+          "audio": "exam-l3-l04-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "大人",
+          "pinyin": "dàren",
+          "english": "an adult; a grown-up",
+          "audio": "exam-l3-l04-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "打扫",
+          "pinyin": "dǎsǎo",
+          "english": "to sweep or clean a place",
+          "audio": "exam-l3-l04-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "打算",
+          "pinyin": "dǎsuàn",
+          "english": "to intend or plan to do",
+          "audio": "exam-l3-l04-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "大小",
+          "pinyin": "dàxiǎo",
+          "english": "size; how big or small something is",
+          "audio": "exam-l3-l04-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "上学不要迟到，我们八点出发。",
+          "pinyin": "shàng xué bú yào chí dào wǒ men bā diǎn chū fā",
+          "english": "Do not be late for school; we set out at eight.",
+          "audio": "exam-l3-l04-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我们坐船去，除了他还有别人。",
+          "pinyin": "wǒ men zuò chuán qù chú le tā hái yǒu bié rén",
+          "english": "We are going by boat and there are others besides him.",
+          "audio": "exam-l3-l04-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "春天来了，他出生在小城市。",
+          "pinyin": "chūn tiān lái le tā chū shēng zài xiǎo chéng shì",
+          "english": "Spring has come and he was born in a small city.",
+          "audio": "exam-l3-l04-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "医生说他可以出院了。",
+          "pinyin": "yī shēng shuō tā kě yǐ chū yuàn le",
+          "english": "The doctor says he can leave hospital now.",
+          "audio": "exam-l3-l04-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我在初中查词典，认识很多字。",
+          "pinyin": "wǒ zài chū zhōng chá cí diǎn rèn shí hěn duō zì",
+          "english": "In middle school I looked up words in a dictionary and learned many characters.",
+          "audio": "exam-l3-l04-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "她很聪明，当然会做这道题。",
+          "pinyin": "tā hěn cōng míng dāng rán huì zuò zhè dào tí",
+          "english": "She is clever, so of course she can solve this problem.",
+          "audio": "exam-l3-l04-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "大概要下雨，我带一把伞。",
+          "pinyin": "dà gài yào xià yǔ wǒ dài yī bǎ sǎn",
+          "english": "It will probably rain, so I am bringing an umbrella.",
+          "audio": "exam-l3-l04-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我买了一个蛋糕，大家都很高兴。",
+          "pinyin": "wǒ mǎi le yí gè dàn gāo dà jiā dōu hěn gāo xìng",
+          "english": "I bought a cake and everyone was delighted.",
+          "audio": "exam-l3-l04-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "别担心，大人会打扫房间。",
+          "pinyin": "bié dān xīn dà rén huì dǎ sǎo fáng jiān",
+          "english": "Do not worry; the adult will clean the room.",
+          "audio": "exam-l3-l04-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "到处都是人，我打算回家。",
+          "pinyin": "dào chù dōu shì rén wǒ dǎ suàn huí jiā",
+          "english": "There are people everywhere, so I plan to go home.",
+          "audio": "exam-l3-l04-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这个盒子的大小正好。",
+          "pinyin": "zhè ge hé zi de dà xiǎo zhèng hǎo",
+          "english": "The size of this box is just right.",
+          "audio": "exam-l3-l04-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "出发以前，请打扫房间并带上词典。",
+          "pinyin": "chū fā yǐ qián qǐng dǎ sǎo fáng jiān bìng dài shàng cí diǎn",
+          "english": "Before setting out, please clean the room and bring a dictionary.",
+          "audio": "exam-l3-l04-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l05",
+      "title": "Eastward, Lights and Little Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "A favourite animal is the 大熊猫 (dàxióngmāo), and a warm coat is 大衣 (dàyī). Both words begin with 大 (dà), meaning big.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l05-b1.mp3",
+          "say": "A favourite animal is the 大熊猫 (dahxyongmow), and a warm coat is 大衣 (dahyee). Both words begin with 大 (dah), meaning big."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "大熊猫穿着大衣，真好玩。",
+          "pinyin": "dà xióng māo chuān zhe dà yī zhēn hǎo wán",
+          "translation": "The giant panda in a coat is really funny.",
+          "audio": "exam-l3-l05-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "When you obtain something you 得 (dé) it; when you receive it you 得到 (dédào). In a game you 得分 (défēn), or score points.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l05-b3.mp3",
+          "say": "When you obtain something you 得 (duh) it; when you receive it you 得到 (duhdow). In a game you 得分 (duhfen), or score points."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我得到了奖品，还在比赛中得分。",
+          "pinyin": "wǒ dé dào le jiǎng pǐn hái děi bǐ sài zhōng dé fēn",
+          "translation": "I received a prize and scored points in the match.",
+          "audio": "exam-l3-l05-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The word 的话 (dehuà) closes a condition: if you come, then.... At other times you simply 得 (děi) do something, meaning it is required.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l05-b5.mp3",
+          "say": "The word 的话 (duhhwa) closes a condition: if you come, then.... At other times you simply 得 (day) do something, meaning it is required."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "如果你来的话，就得早点出发。",
+          "pinyin": "rú guǒ nǐ lái de huà jiù děi zǎo diǎn chū fā",
+          "translation": "If you come, you will have to set out early.",
+          "audio": "exam-l3-l05-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Light comes from a 灯 (dēng), powered by 电 (diàn). A lift between floors is an 电梯 (diàntī), and a book on a screen is an 电子书 (diànzǐshū).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l05-b7.mp3",
+          "say": "Light comes from a 灯 (dung), powered by 电 (dyen). A lift between floors is an 电梯 (dyentee), and a book on a screen is an 电子书 (dyenzeeshoo)."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "电梯里有灯，电灯很亮。",
+          "pinyin": "diàn tī lǐ yǒu dēng diàn dēng hěn liàng",
+          "translation": "There is a light in the elevator; the electric lamp is bright.",
+          "audio": "exam-l3-l05-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "A specific spot is a 地点 (dìdiǎn); any area is a 地方 (dìfang). A drawing of streets is a 地图 (dìtú), and the ground under you is 地 (dì).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l05-b9.mp3",
+          "say": "A specific spot is a 地点 (deedyen); any area is a 地方 (deefahng). A drawing of streets is a 地图 (deetoo), and the ground under you is 地 (dee)."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "在这个地方见面，地点就在地图上的东边。",
+          "pinyin": "zài zhè ge dì fāng jiàn miàn dì diǎn jiù zài dì tú shàng de dōng biān",
+          "translation": "Let us meet in this area; the spot is east on the map.",
+          "audio": "exam-l3-l05-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "If you misplace something you 丢 (diū) it. 东 (dōng) is east, 东北 (dōngběi) is northeast, and when you understand something you 懂得 (dǒngde) it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l05-b11.mp3",
+          "say": "If you misplace something you 丢 (dyo) it. 东 (dong) is east, 东北 (dongbay) is northeast, and when you understand something you 懂得 (dongduh) it."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我丢了电子书，不懂得东北的方言。",
+          "pinyin": "wǒ diū le diàn zi shū bù dǒng de dōng běi de fāng yán",
+          "translation": "I lost my e-book and do not understand the northeastern dialect.",
+          "audio": "exam-l3-l05-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "大熊猫",
+          "pinyin": "dàxióngmāo",
+          "english": "a black-and-white bear native to China",
+          "audio": "exam-l3-l05-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "大衣",
+          "pinyin": "dàyī",
+          "english": "a long coat worn over other clothes",
+          "audio": "exam-l3-l05-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "得",
+          "pinyin": "dé",
+          "english": "to get or obtain something",
+          "audio": "exam-l3-l05-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "得到",
+          "pinyin": "dédào",
+          "english": "to receive; to gain",
+          "audio": "exam-l3-l05-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "得分",
+          "pinyin": "défēn",
+          "english": "to score points in a game",
+          "audio": "exam-l3-l05-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "的话",
+          "pinyin": "dehuà",
+          "english": "a word used at the end of a conditional clause",
+          "audio": "exam-l3-l05-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "得",
+          "pinyin": "děi",
+          "english": "to have to; to be required",
+          "audio": "exam-l3-l05-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "灯",
+          "pinyin": "dēng",
+          "english": "a lamp or a light",
+          "audio": "exam-l3-l05-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "地",
+          "pinyin": "dì",
+          "english": "the ground; earth",
+          "audio": "exam-l3-l05-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "电",
+          "pinyin": "diàn",
+          "english": "electricity; electric power",
+          "audio": "exam-l3-l05-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "电梯",
+          "pinyin": "diàntī",
+          "english": "a lift that carries people between floors",
+          "audio": "exam-l3-l05-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "电子书",
+          "pinyin": "diànzǐshū",
+          "english": "a book read on a screen",
+          "audio": "exam-l3-l05-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "地点",
+          "pinyin": "dìdiǎn",
+          "english": "a specific spot or site",
+          "audio": "exam-l3-l05-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "地方",
+          "pinyin": "dìfang",
+          "english": "a place or area",
+          "audio": "exam-l3-l05-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "地图",
+          "pinyin": "dìtú",
+          "english": "a drawing of an area showing locations",
+          "audio": "exam-l3-l05-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "丢",
+          "pinyin": "diū",
+          "english": "to lose something",
+          "audio": "exam-l3-l05-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "东",
+          "pinyin": "dōng",
+          "english": "east; the direction of sunrise",
+          "audio": "exam-l3-l05-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "东北",
+          "pinyin": "dōngběi",
+          "english": "the northeast direction or region",
+          "audio": "exam-l3-l05-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "懂得",
+          "pinyin": "dǒngde",
+          "english": "to understand the meaning of something",
+          "audio": "exam-l3-l05-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "东方",
+          "pinyin": "dōngfāng",
+          "english": "the east; the Orient",
+          "audio": "exam-l3-l05-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "大熊猫穿着大衣，样子很可爱。",
+          "pinyin": "dà xióng māo chuān zhe dà yī yàng zi hěn kě ài",
+          "english": "The giant panda in a coat looks very cute.",
+          "audio": "exam-l3-l05-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我得了一本书，得到了朋友的帮助。",
+          "pinyin": "wǒ dé le yī běn shū dé dào le péng yǒu de bāng zhù",
+          "english": "I got a book and received help from a friend.",
+          "audio": "exam-l3-l05-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他在比赛中得分最高。",
+          "pinyin": "tā zài bǐ sài zhōng dé fēn zuì gāo",
+          "english": "He scored the most points in the match.",
+          "audio": "exam-l3-l05-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "如果你来的话，我就等你。",
+          "pinyin": "rú guǒ nǐ děi de huà wǒ jiù děng nǐ",
+          "english": "If you come, I will wait for you.",
+          "audio": "exam-l3-l05-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "天黑了，得开灯。",
+          "pinyin": "tiān hēi le děi kāi dēng",
+          "english": "It is dark; we have to turn on the light.",
+          "audio": "exam-l3-l05-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "地上有灯，电从电线来。",
+          "pinyin": "dì shàng yǒu dēng diàn cóng diàn xiàn lái",
+          "english": "There is a lamp on the ground and power comes through the wire.",
+          "audio": "exam-l3-l05-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "电梯里可以看电子书。",
+          "pinyin": "diàn tī lǐ kě yǐ kàn diàn zi shū",
+          "english": "You can read an e-book in the elevator.",
+          "audio": "exam-l3-l05-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这个地方是见面的地点。",
+          "pinyin": "zhè ge dì fāng shì jiàn miàn de dì diǎn",
+          "english": "This place is the meeting spot.",
+          "audio": "exam-l3-l05-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请看地图，往东走就到东北。",
+          "pinyin": "qǐng kàn dì tú wǎng dōng zǒu jiù dào dōng běi",
+          "english": "Look at the map; walk east and you reach the northeast.",
+          "audio": "exam-l3-l05-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我把钥匙丢了。",
+          "pinyin": "wǒ bǎ yào shi diū le",
+          "english": "I lost my key.",
+          "audio": "exam-l3-l05-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我不懂得东方文化。",
+          "pinyin": "wǒ bù dǒng de dōng fāng wén huà",
+          "english": "I do not understand Eastern culture.",
+          "audio": "exam-l3-l05-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "如果你来的话，我们就在东方见面。",
+          "pinyin": "rú guǒ nǐ lái de huà wǒ men jiù zài dōng fāng jiàn miàn",
+          "english": "If you come, we will meet in the east.",
+          "audio": "exam-l3-l05-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

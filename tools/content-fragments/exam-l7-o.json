@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l71",
+      "title": "Every Angle Covered",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The idiom miànmiàn-jùdào praises thoroughness: a plan that touches every part of a problem. It is complimentary, so reserve it for work that truly covers the details; for a neutral 'comprehensive', say quánmiàn instead.",
+          "say": "The idiom myenmyen jyoo daw praises thoroughness: a plan that touches every part of a problem. It is complimentary, so reserve it for work that truly covers the details; for a neutral 'comprehensive', say chwen myen instead.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l71-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这份方案面面俱到，连后勤都安排好了。",
+          "pinyin": "Zhè fèn fāng'àn miànmiàn-jùdào, lián hòuqín dōu ānpái hǎo le.",
+          "translation": "This proposal covers every angle; even the logistics are arranged.",
+          "audio": "exam-l7-l71-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Miǎntiǎn describes a shy, bashful manner, often in social settings. It is gentler than hàixiū and usually complimentary; you might hear 'yǒu diǎn miǎntiǎn' as a tactful way of saying someone is reserved.",
+          "say": "Myen tyen describes a shy, bashful manner, often in social settings. It is gentler than hai shyooh and usually complimentary; you might hear 'yo dyen myen tyen' as a tactful way of saying someone is reserved.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l71-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他有点腼腆，可上台发言一点不慌。",
+          "pinyin": "Tā yǒudiǎn miǎntiǎn, kě shàngtái fāyán yìdiǎn bù huāng.",
+          "translation": "He is a bit bashful, but he is not at all nervous speaking on stage.",
+          "audio": "exam-l7-l71-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The pair 藐视 (miǎoshì) and 蔑视 (mièshì) both mean to look down on someone. Miǎoshì treats something as too small to matter; mièshì is harsher, carrying open contempt. In formal writing they often appear with words for authority or rules.",
+          "say": "The pair myow shr and myeh shr both mean to look down on someone. Myow shr treats something as too small to matter; myeh shr is harsher, carrying open contempt. In formal writing they often appear with words for authority or rules.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l71-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "别藐视小问题，也别蔑视新手。",
+          "pinyin": "Bié miǎoshì xiǎo wèntí, yě bié mièshì xīnshǒu.",
+          "translation": "Do not dismiss small problems, and do not scorn newcomers.",
+          "audio": "exam-l7-l71-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "苗条 (miáotiao) is a compliment about a slim, graceful figure, used mostly of people rather than objects. Its second syllable is neutral: miáotiao, with a light 'tiao'. For a slender object, choose 细长.",
+          "say": "Myow tyow is a compliment about a slim, graceful figure, used mostly of people rather than objects. Its second syllable is neutral: myow tyow, with a light tyow. For a slender object, choose see chahng.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l71-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "她身材苗条，走路很轻快。",
+          "pinyin": "Tā shēncái miáotiao, zǒulù hěn qīngkuài.",
+          "translation": "She has a slender figure and walks briskly.",
+          "audio": "exam-l7-l71-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "名誉 (míngyù) is the good name a person earns; 名义 (míngyì) is the label under which an action is done. Don't swap them: one is about honor, the other about a stated capacity.",
+          "say": "Ming yoo is the good name a person earns; ming ee is the label under which an action is done. Don't swap them: one is about honor, the other about a stated capacity.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l71-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他以公司的名义签了字，也保住了自己的名誉。",
+          "pinyin": "Tā yǐ gōngsī de míngyì qiān le zì, yě bǎozhù le zìjǐ de míngyù.",
+          "translation": "He signed in the company's name and also protected his own good name.",
+          "audio": "exam-l7-l71-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "敏捷 (mǐnjié) describes quick, nimble movement or thought and is usually positive. It collocates with 动作, 身手 and 思维. A formal near-synonym is 灵敏, which leans more toward sensitivity than speed.",
+          "say": "Min jyeh describes quick, nimble movement or thought and is usually positive. It collocates with dong dwoh, shen shooh and szu way. A formal near-synonym is ling min, which leans more toward sensitivity than speed.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l71-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他动作敏捷，思维也快，大家信得过。",
+          "pinyin": "Tā dòngzuò mǐnjié, sīwéi yě kuài, dàjiā xìnguò de.",
+          "translation": "His movements are nimble and his thinking fast, so everyone trusts him.",
+          "audio": "exam-l7-l71-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "面面俱到",
+          "pinyin": "miànmiàn-jùdào",
+          "english": "covering every angle thoroughly",
+          "audio": "exam-l7-l71-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "面目全非",
+          "pinyin": "miànmù-quánfēi",
+          "english": "changed beyond recognition",
+          "audio": "exam-l7-l71-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "腼腆",
+          "pinyin": "miǎntiǎn",
+          "english": "bashful in company",
+          "audio": "exam-l7-l71-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "免职",
+          "pinyin": "miǎnzhí",
+          "english": "remove someone from their post",
+          "audio": "exam-l7-l71-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "苗",
+          "pinyin": "miáo",
+          "english": "a young plant; seedling",
+          "audio": "exam-l7-l71-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "庙",
+          "pinyin": "miào",
+          "english": "a temple or shrine",
+          "audio": "exam-l7-l71-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "庙会",
+          "pinyin": "miàohuì",
+          "english": "temple fair with stalls and performances",
+          "audio": "exam-l7-l71-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "藐视",
+          "pinyin": "miǎoshì",
+          "english": "to look down on; treat as trivial",
+          "audio": "exam-l7-l71-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "苗条",
+          "pinyin": "miáotiao",
+          "english": "slender and graceful",
+          "audio": "exam-l7-l71-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "苗头",
+          "pinyin": "miáotou",
+          "english": "an early sign of a trend",
+          "audio": "exam-l7-l71-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "渺小",
+          "pinyin": "miǎoxiǎo",
+          "english": "tiny and insignificant",
+          "audio": "exam-l7-l71-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "瞄准",
+          "pinyin": "miáozhǔn",
+          "english": "to take aim at",
+          "audio": "exam-l7-l71-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "密布",
+          "pinyin": "mìbù",
+          "english": "densely spread over an area",
+          "audio": "exam-l7-l71-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "谜底",
+          "pinyin": "mídǐ",
+          "english": "the answer to a riddle",
+          "audio": "exam-l7-l71-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "灭绝",
+          "pinyin": "mièjué",
+          "english": "to wipe out completely",
+          "audio": "exam-l7-l71-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "蔑视",
+          "pinyin": "mièshì",
+          "english": "to scorn openly",
+          "audio": "exam-l7-l71-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "灭亡",
+          "pinyin": "mièwáng",
+          "english": "to fall; cease to exist",
+          "audio": "exam-l7-l71-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "秘方",
+          "pinyin": "mìfāng",
+          "english": "a secret recipe",
+          "audio": "exam-l7-l71-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "密封",
+          "pinyin": "mìfēng",
+          "english": "sealed airtight",
+          "audio": "exam-l7-l71-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "迷惑",
+          "pinyin": "míhuò",
+          "english": "to confuse; be puzzled",
+          "audio": "exam-l7-l71-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "秘诀",
+          "pinyin": "mìjué",
+          "english": "the key trick to success",
+          "audio": "exam-l7-l71-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "迷恋",
+          "pinyin": "míliàn",
+          "english": "to be infatuated with",
+          "audio": "exam-l7-l71-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "弥漫",
+          "pinyin": "mímàn",
+          "english": "to fill the air; pervade",
+          "audio": "exam-l7-l71-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "民办",
+          "pinyin": "mínbàn",
+          "english": "privately run",
+          "audio": "exam-l7-l71-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "鸣",
+          "pinyin": "míng",
+          "english": "to cry out or sound",
+          "audio": "exam-l7-l71-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "命",
+          "pinyin": "mìng",
+          "english": "life; fate; an order",
+          "audio": "exam-l7-l71-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "名次",
+          "pinyin": "míngcì",
+          "english": "a position in a ranking",
+          "audio": "exam-l7-l71-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "名副其实",
+          "pinyin": "míngfùqíshí",
+          "english": "living up to its name",
+          "audio": "exam-l7-l71-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "名贵",
+          "pinyin": "míngguì",
+          "english": "rare and valuable",
+          "audio": "exam-l7-l71-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "铭记",
+          "pinyin": "míngjì",
+          "english": "to engrave in memory",
+          "audio": "exam-l7-l71-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "明朗",
+          "pinyin": "mínglǎng",
+          "english": "clear and bright; straightforward",
+          "audio": "exam-l7-l71-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "名利",
+          "pinyin": "mínglì",
+          "english": "fame and profit",
+          "audio": "exam-l7-l71-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "明媚",
+          "pinyin": "míngmèi",
+          "english": "bright and lovely",
+          "audio": "exam-l7-l71-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "名声",
+          "pinyin": "míngshēng",
+          "english": "a public reputation",
+          "audio": "exam-l7-l71-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "名言",
+          "pinyin": "míngyán",
+          "english": "a famous saying",
+          "audio": "exam-l7-l71-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "名义",
+          "pinyin": "míngyì",
+          "english": "in the name of; nominal",
+          "audio": "exam-l7-l71-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "名誉",
+          "pinyin": "míngyù",
+          "english": "honor; a good name",
+          "audio": "exam-l7-l71-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "明智",
+          "pinyin": "míngzhì",
+          "english": "judicious; wise",
+          "audio": "exam-l7-l71-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "名著",
+          "pinyin": "míngzhù",
+          "english": "a classic work of literature",
+          "audio": "exam-l7-l71-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "敏捷",
+          "pinyin": "mǐnjié",
+          "english": "quick and nimble",
+          "audio": "exam-l7-l71-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这份计划面面俱到，我们的名次才没有下滑。",
+          "pinyin": "Zhè fèn jìhuà miànmiàn-jùdào, wǒmen de míngcì cái méiyǒu xiàhuá.",
+          "english": "This plan covered every angle, so our ranking did not slip.",
+          "audio": "exam-l7-l71-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "重修后的古庙面目全非，连老居民都认不出。",
+          "pinyin": "Chóngxiū hòu de gǔ miào miànmù-quánfēi, lián lǎo jūmín dōu rèn bu chū.",
+          "english": "After restoration the old temple was beyond recognition, even to long-time residents.",
+          "audio": "exam-l7-l71-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他虽腼腆，动作却敏捷，赛场上很出色。",
+          "pinyin": "Tā suī miǎntiǎn, dòngzuò què mǐnjié, sàichǎng shang hěn chūsè.",
+          "english": "Though bashful, his movements are nimble and he shines on the field.",
+          "audio": "exam-l7-l71-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "那位主管被免职后，仍努力保住自己的名誉。",
+          "pinyin": "Nà wèi zhǔguǎn bèi miǎnzhí hòu, réng nǔlì bǎozhù zìjǐ de míngyù.",
+          "english": "After the director was removed from his post, he still worked to protect his good name.",
+          "audio": "exam-l7-l71-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "春光明媚，田里的苗绿油油，路过的姑娘身姿苗条。",
+          "pinyin": "Chūnguāng míngmèi, tián lǐ de miáo lǜyóuyóu, lùguò de gūniang shēnzī miáotiao.",
+          "english": "The spring sun is bright, the seedlings are a lovely green, and a slender girl goes by.",
+          "audio": "exam-l7-l71-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "庙会刚开锣，锣声一鸣，人群就涌了进来。",
+          "pinyin": "Miàohuì gāng kāiluó, luóshēng yì míng, rénqún jiù yǒng le jìnlái.",
+          "english": "The temple fair had just opened; when the gong rang out, the crowd poured in.",
+          "audio": "exam-l7-l71-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "别藐视或蔑视任何人，再渺小的人也有长处。",
+          "pinyin": "Bié miǎoshì huò mièshì rènhé rén, zài miǎoxiǎo de rén yě yǒu chángchù.",
+          "english": "Do not look down on or scorn anyone; even the humblest person has strengths.",
+          "audio": "exam-l7-l71-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "火刚露苗头，浓烟就弥漫开来，大家赶紧扑灭，才没让村庄毁于一旦。",
+          "pinyin": "Huǒ gāng lù miáotou, nóngyān jiù mímàn kāilái, dàjiā gǎnjǐn pūmiè, cái méi ràng cūnzhuāng huǐ yú yí dàn.",
+          "english": "The moment the fire showed its first signs, thick smoke spread, and everyone rushed to put it out before the village was lost.",
+          "audio": "exam-l7-l71-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他瞄准天空密布的星，想找出那道谜底般的光。",
+          "pinyin": "Tā miáozhǔn tiānkōng mìbù de xīng, xiǎng zhǎochū nà dào mídǐ bān de guāng.",
+          "english": "He aimed at the thickly scattered stars, trying to find the light that was like a riddle's answer.",
+          "audio": "exam-l7-l71-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "老作坊把秘方密封保存，秘诀只在师徒间口传。",
+          "pinyin": "Lǎo zuōfang bǎ mìfāng mìfēng bǎocún, mìjué zhǐ zài shītú jiān kǒuchuán.",
+          "english": "The old workshop keeps its secret recipe sealed, and the knack passes only from master to apprentice.",
+          "audio": "exam-l7-l71-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他迷恋名利，被眼前的热闹迷惑，其实放弃才是明智的。",
+          "pinyin": "Tā míliàn mínglì, bèi yǎnqián de rè'nao míhuò, qíshí fàngqì cái shì míngzhì de.",
+          "english": "He was infatuated with fame and gain, dazzled by the commotion; letting go would have been wiser.",
+          "audio": "exam-l7-l71-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "名著里的那句名言让我铭记在心，也让我明白名声要靠行动。",
+          "pinyin": "Míngzhù lǐ de nà jù míngyán ràng wǒ míngjì zài xīn, yě ràng wǒ míngbai míngshēng yào kào xíngdòng.",
+          "english": "A famous line in that classic stayed with me and taught me that a reputation rests on action.",
+          "audio": "exam-l7-l71-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l72",
+      "title": "Ink, Magic and Silent Understanding",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "民居 (mínjū) refers to ordinary people's houses as a category, often in writing about villages or old towns. It is more neutral than 住宅 and more specific than 房子; pair it with 传统 or 保护.",
+          "say": "Min jyoo refers to ordinary people's houses as a category, often in writing about villages or old towns. It is more neutral than jyoo jai and more specific than fahng tzuh; pair it with chwan tong or bao hoo.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l72-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这一带民居保存得好，游客喜欢来看。",
+          "pinyin": "Zhè yí dài mínjū bǎocún de hǎo, yóukè xǐhuan lái kàn.",
+          "translation": "The local dwellings are well preserved, and visitors like to come see them.",
+          "audio": "exam-l7-l72-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "民事 (mínshì) means civil rather than criminal: 民事案件, 民事责任. The contrast is 刑事. In casual speech people describe matters between ordinary people, but in documents keep the formal term.",
+          "say": "Min shr means civil rather than criminal: min shr an jyen, min shr zer en. The contrast is sheng shr. In casual speech people describe matters between ordinary people, but in documents keep the formal term.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l72-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这是民事纠纷，不是刑事案件。",
+          "pinyin": "Zhè shì mínshì jiūfēn, bú shì xíngshì ànjiàn.",
+          "translation": "This is a civil dispute, not a criminal case.",
+          "audio": "exam-l7-l72-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "莫非 (mòfēi) signals a guess tinged with surprise, usually before a whole clause: 'Could it be that...?' It is a written or slightly literary connector. For everyday speech use 难道 or 是不是.",
+          "say": "Mo fay signals a guess tinged with surprise, usually before a whole clause: 'Could it be that...?' It is a written or slightly literary connector. For everyday speech use nan daw or shr bu shr.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l72-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "莫非他把钥匙落在店里了？",
+          "pinyin": "Mòfēi tā bǎ yàoshi là zài diàn lǐ le?",
+          "translation": "Could it be that he left the keys in the shop?",
+          "audio": "exam-l7-l72-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The 磨 family is worth sorting out: 磨 (mó) is to grind, 磨合 (móhé) is to break in a team, and 磨炼 (móliàn) is to temper someone through difficulty. Note that 磨刀 uses the same mó even though the blade gets sharp, not small.",
+          "say": "The mo family is worth sorting out: mo is to grind, mo huh is to break in a team, and mo lyen is to temper someone through difficulty. Note that mo daw uses the same mo even though the blade gets sharp, not small.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l72-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "新团队需要磨合，也需要磨炼耐心。",
+          "pinyin": "Xīn tuánduì xūyào móhé, yě xūyào móliàn nàixīn.",
+          "translation": "A new team needs to gel, and it also needs to temper its patience.",
+          "audio": "exam-l7-l72-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "默默无闻 (mòmò-wúwén) describes someone who works without public recognition; it is sympathetic, not dismissive. 名不见经传 is similar but more literary. Pair it with 多年 or 一生 for a human subject.",
+          "say": "Mo mo wu wen describes someone who works without public recognition; it is sympathetic, not dismissive. Ming bu jyen jing chwan is similar but more literary. Pair it with dwo myen or ee sheng for a human subject.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l72-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他默默无闻地修了三十年书。",
+          "pinyin": "Tā mòmò-wúwén de xiū le sānshí nián shū.",
+          "translation": "He quietly restored books for thirty years.",
+          "audio": "exam-l7-l72-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "默契 (mòqì) is an unspoken understanding between people who know each other well; it is always positive. The usual verb is 有 or 形成. Don't confuse it with 沉默, which is simply silence.",
+          "say": "Mo chee is an unspoken understanding between people who know each other well; it is always positive. The usual verb is yo or sheng cheng. Don't confuse it with chen mo, which is simply silence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l72-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "搭档久了，自然有默契，不多说也明白。",
+          "pinyin": "Dādàng jiǔ le, zìrán yǒu mòqì, bù duō shuō yě míngbai.",
+          "translation": "After working together a long time, a silent understanding grows; few words are needed.",
+          "audio": "exam-l7-l72-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "民居",
+          "pinyin": "mínjū",
+          "english": "ordinary people's dwellings",
+          "audio": "exam-l7-l72-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "敏锐",
+          "pinyin": "mǐnruì",
+          "english": "keenly perceptive",
+          "audio": "exam-l7-l72-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "民生",
+          "pinyin": "mínshēng",
+          "english": "people's livelihoods",
+          "audio": "exam-l7-l72-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "民事",
+          "pinyin": "mínshì",
+          "english": "civil, non-criminal affairs",
+          "audio": "exam-l7-l72-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "民意",
+          "pinyin": "mínyì",
+          "english": "public opinion",
+          "audio": "exam-l7-l72-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "民营",
+          "pinyin": "mínyíng",
+          "english": "privately operated",
+          "audio": "exam-l7-l72-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "民用",
+          "pinyin": "mínyòng",
+          "english": "for civilian use",
+          "audio": "exam-l7-l72-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "迷失",
+          "pinyin": "míshī",
+          "english": "to lose one's way",
+          "audio": "exam-l7-l72-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "谜团",
+          "pinyin": "mítuán",
+          "english": "a web of mystery",
+          "audio": "exam-l7-l72-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "迷信",
+          "pinyin": "míxìn",
+          "english": "superstition",
+          "audio": "exam-l7-l72-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "谜语",
+          "pinyin": "míyǔ",
+          "english": "a riddle",
+          "audio": "exam-l7-l72-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "蜜月",
+          "pinyin": "mìyuè",
+          "english": "honeymoon",
+          "audio": "exam-l7-l72-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "膜",
+          "pinyin": "mó",
+          "english": "a thin membrane or film",
+          "audio": "exam-l7-l72-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "磨",
+          "pinyin": "mó",
+          "english": "to grind; to polish",
+          "audio": "exam-l7-l72-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "墨",
+          "pinyin": "mò",
+          "english": "ink",
+          "audio": "exam-l7-l72-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "抹",
+          "pinyin": "mǒ",
+          "english": "to smear or wipe on",
+          "audio": "exam-l7-l72-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "摩擦",
+          "pinyin": "mócā",
+          "english": "friction; rubbing",
+          "audio": "exam-l7-l72-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "莫大",
+          "pinyin": "mòdà",
+          "english": "the greatest; immense",
+          "audio": "exam-l7-l72-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "魔法",
+          "pinyin": "mófǎ",
+          "english": "magic",
+          "audio": "exam-l7-l72-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "模范",
+          "pinyin": "mófàn",
+          "english": "an exemplary model",
+          "audio": "exam-l7-l72-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "莫非",
+          "pinyin": "mòfēi",
+          "english": "could it be that...?",
+          "audio": "exam-l7-l72-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "蘑菇",
+          "pinyin": "mógu",
+          "english": "mushroom",
+          "audio": "exam-l7-l72-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "魔鬼",
+          "pinyin": "móguǐ",
+          "english": "devil",
+          "audio": "exam-l7-l72-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "磨合",
+          "pinyin": "móhé",
+          "english": "to break in; smooth out differences",
+          "audio": "exam-l7-l72-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "魔力",
+          "pinyin": "mólì",
+          "english": "magical power; fascination",
+          "audio": "exam-l7-l72-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "茉莉",
+          "pinyin": "mòlì",
+          "english": "jasmine",
+          "audio": "exam-l7-l72-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "磨炼",
+          "pinyin": "móliàn",
+          "english": "to temper through hardship",
+          "audio": "exam-l7-l72-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "没落",
+          "pinyin": "mòluò",
+          "english": "to decline; fall into decay",
+          "audio": "exam-l7-l72-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "莫名其妙",
+          "pinyin": "mòmíngqímiào",
+          "english": "utterly baffling",
+          "audio": "exam-l7-l72-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "默默无闻",
+          "pinyin": "mòmò-wúwén",
+          "english": "unknown to the world",
+          "audio": "exam-l7-l72-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "磨难",
+          "pinyin": "mónàn",
+          "english": "hardship and suffering",
+          "audio": "exam-l7-l72-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "默契",
+          "pinyin": "mòqì",
+          "english": "silent understanding",
+          "audio": "exam-l7-l72-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "漠然",
+          "pinyin": "mòrán",
+          "english": "indifferent; uncaring",
+          "audio": "exam-l7-l72-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "末日",
+          "pinyin": "mòrì",
+          "english": "doomsday; the last day",
+          "audio": "exam-l7-l72-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "抹杀",
+          "pinyin": "mǒshā",
+          "english": "to erase; deny outright",
+          "audio": "exam-l7-l72-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "没收",
+          "pinyin": "mòshōu",
+          "english": "to confiscate",
+          "audio": "exam-l7-l72-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "魔术",
+          "pinyin": "móshù",
+          "english": "a magic show; sleight of hand",
+          "audio": "exam-l7-l72-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "墨水",
+          "pinyin": "mòshuǐ",
+          "english": "ink in a pen",
+          "audio": "exam-l7-l72-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "磨损",
+          "pinyin": "mósǔn",
+          "english": "wear and tear",
+          "audio": "exam-l7-l72-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "摸索",
+          "pinyin": "mōsuǒ",
+          "english": "to feel one's way; grope",
+          "audio": "exam-l7-l72-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这一带民居改成了民宿，民生也跟着改善。",
+          "pinyin": "Zhè yí dài mínjū gǎichéng le mínsù, mínshēng yě gēnzhe gǎishàn.",
+          "english": "The local dwellings became guesthouses, and people's livelihoods improved too.",
+          "audio": "exam-l7-l72-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "记者目光敏锐，很快解开了谜团。",
+          "pinyin": "Jìzhě mùguāng mǐnruì, hěn kuài jiù jiěkāi le mítuán.",
+          "english": "The reporter's eye was sharp and soon untangled the mystery.",
+          "audio": "exam-l7-l72-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "民事案件的处理纳入了民意调查的范围。",
+          "pinyin": "Mínshì ànjiàn de chǔlǐ nàrù le mínyì diàochá de fànwéi.",
+          "english": "The handling of civil cases was brought into the scope of public-opinion surveys.",
+          "audio": "exam-l7-l72-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这家民营厂转产民用口罩，帮了莫大的忙。",
+          "pinyin": "Zhè jiā mínyíng chǎng zhuǎnchǎn mínyòng kǒuzhào, bāng le mò dà de máng.",
+          "english": "This private factory switched to making civilian masks and helped enormously.",
+          "audio": "exam-l7-l72-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他在山里迷失方向，又听信迷信的说法，行为莫名其妙。",
+          "pinyin": "Tā zài shān lǐ míshī fāngxiàng, yòu tīngxìn míxìn de shuōfǎ, xíngwéi mòmíngqímiào.",
+          "english": "He lost his way in the mountains, then believed superstitious talk, and behaved utterly bafflingly.",
+          "audio": "exam-l7-l72-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我出个谜语，他一下就猜中，我们之间有默契。",
+          "pinyin": "Wǒ chū ge míyǔ, tā yíxià jiù cāizhòng, wǒmen zhī jiān yǒu mòqì.",
+          "english": "I gave a riddle and he guessed it at once; we have a silent understanding.",
+          "audio": "exam-l7-l72-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "蜜月里他们去采蘑菇，露营地旁边开满茉莉。",
+          "pinyin": "Mìyuè lǐ tāmen qù cǎi mógu, lùyíngdì pángbiān kāimǎn mòlì.",
+          "english": "On their honeymoon they went mushroom picking; the campsite was ringed with jasmine.",
+          "audio": "exam-l7-l72-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "机器长期摩擦，零件磨损了，得重新磨一遍。",
+          "pinyin": "Jīqì chángqī mócā, língjiàn mósǔn le, děi chóngxīn mó yí biàn.",
+          "english": "Long-term friction wore the parts down, so they had to be ground again.",
+          "audio": "exam-l7-l72-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他蘸了墨水，用毛笔在纸上抹了一笔浓墨。",
+          "pinyin": "Tā zhàn le mòshuǐ, yòng máobǐ zài zhǐ shang mǒ le yì bǐ nóng mò.",
+          "english": "He dipped ink and brushed a thick stroke onto the paper.",
+          "audio": "exam-l7-l72-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "那场魔术表演像魔法一样有魔力，连小孩扮的魔鬼都可爱。",
+          "pinyin": "Nà chǎng móshù biǎoyǎn xiàng mófǎ yíyàng yǒu mólì, lián xiǎohái bàn de móguǐ dōu kě'ài.",
+          "english": "That magic show had the spellbinding power of real magic; even the child dressed as a devil was cute.",
+          "audio": "exam-l7-l72-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "模范团队在磨合中磨炼技术，把磨难当成财富。",
+          "pinyin": "Mófàn tuánduì zài móhé zhōng móliàn jìshù, bǎ mónàn dāng chéng cáifù.",
+          "english": "The model team honed its skills while adjusting together, treating hardship as an asset.",
+          "audio": "exam-l7-l72-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "莫非有人想抹杀他的功劳，连工具都没收了，他只好在黑暗中摸索。",
+          "pinyin": "Mòfēi yǒu rén xiǎng mǒshā tā de gōngláo, lián gōngjù dōu mòshōu le, tā zhǐhǎo zài hēi'àn zhōng mōsuǒ.",
+          "english": "Could someone be trying to erase his contribution? Even his tools were confiscated, so he had to feel his way in the dark.",
+          "audio": "exam-l7-l72-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l73",
+      "title": "Graves, Gardens and First Light",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "谋生 (móushēng) is to make a living, usually with 靠 or 以 preceding the means. It is neutral and slightly formal; in conversation people often say 挣钱. Compare 谋职, which is seeking a job rather than surviving.",
+          "say": "Mo sheng is to make a living, usually with kaw or ee preceding the means. It is neutral and slightly formal; in conversation people often say jeng chyan. Compare mo jr, which is seeking a job rather than surviving.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l73-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他靠修表谋生，手艺是跟父亲学的。",
+          "pinyin": "Tā kào xiū biǎo móushēng, shǒuyì shì gēn fùqīn xué de.",
+          "translation": "He earns a living repairing watches, a skill he learned from his father.",
+          "audio": "exam-l7-l73-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "目不转睛 (mùbùzhuǎnjīng) means the eyes do not move: staring intently. It is almost always used with 看 or 盯着 and carries a positive or curious tone. For an unpleasant stare use 死死盯着 instead.",
+          "say": "Moo bu jwan jing means the eyes do not move: staring intently. It is almost always used with kan or ding juh and carries a positive or curious tone. For an unpleasant stare use szu szu ding juh instead.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l73-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "孩子目不转睛地看木偶戏，连糖都不吃了。",
+          "pinyin": "Háizi mùbùzhuǎnjīng de kàn mù'ǒu xì, lián táng dōu bù chī le.",
+          "translation": "The child watched the puppet show intently and even stopped eating candy.",
+          "audio": "exam-l7-l73-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "募捐 (mùjuān) is to raise donations; 捐款 is the money given, and 捐赠 is the act of giving. A campaign is often 发起募捐. Keep the roles straight: one side asks, the other gives.",
+          "say": "Moo jywan is to raise donations; jywan kwan is the money given, and jywan zeng is the act of giving. A campaign is often faa chee moo jywan. Keep the roles straight: one side asks, the other gives.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l73-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "木匠发起募捐，给村里修了座桥。",
+          "pinyin": "Mùjiàng fāqǐ mùjuān, gěi cūn lǐ xiū le zuò qiáo.",
+          "translation": "The carpenter launched a donation drive and built a bridge for the village.",
+          "audio": "exam-l7-l73-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "难怪 (nánguài) means 'no wonder' and usually introduces the explanation after a reaction, though it can also come first. It is spoken and friendly. In formal writing use 不足为奇 for a more detached tone.",
+          "say": "Nan gwai means 'no wonder' and usually introduces the explanation after a reaction, though it can also come first. It is spoken and friendly. In formal writing use bu zuh way chee for a more detached tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l73-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "难怪他那么开心，原来难题解决了。",
+          "pinyin": "Nánguài tā nàme kāixīn, yuánlái nántí jiějué le.",
+          "translation": "No wonder he is so happy: the hard problem got solved.",
+          "audio": "exam-l7-l73-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "难堪 (nánkān) and 难为情 (nánwéiqíng) both describe embarrassment, but nánkān is sharper, closer to being put on the spot, while nánwéiqíng is softer and often about shyness. Both are common in speech.",
+          "say": "Nan kan and nan way ching both describe embarrassment, but nan kan is sharper, closer to being put on the spot, while nan way ching is softer and often about shyness. Both are common in speech.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l73-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "被当众点名，他有些难堪，也有点难为情。",
+          "pinyin": "Bèi dāngzhòng diǎnmíng, tā yǒuxiē nánkān, yě yǒudiǎn nánwéiqíng.",
+          "translation": "Called out in public, he felt awkward and a little shy.",
+          "audio": "exam-l7-l73-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "耐用 (nàiyòng) means durable and is a practical compliment for tools, clothes and appliances. Pair it with 经用 or good quality in speech. Its opposite, 不耐用, is a common reason for returning an item.",
+          "say": "Nai yong means durable and is a practical compliment for tools, clothes and appliances. Pair it with jing yong or good quality in speech. Its opposite, bu nai yong, is a common reason for returning an item.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l73-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这台机器耐用，用了十年还好好的。",
+          "pinyin": "Zhè tái jīqì nàiyòng, yòng le shí nián hái hǎohāode.",
+          "translation": "This machine is durable; after ten years it still works well.",
+          "audio": "exam-l7-l73-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "谋害",
+          "pinyin": "móuhài",
+          "english": "to plot to kill",
+          "audio": "exam-l7-l73-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "谋划",
+          "pinyin": "móuhuà",
+          "english": "to plan and scheme",
+          "audio": "exam-l7-l73-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "谋求",
+          "pinyin": "móuqiú",
+          "english": "to seek; strive for",
+          "audio": "exam-l7-l73-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "谋取",
+          "pinyin": "móuqǔ",
+          "english": "to obtain by scheming",
+          "audio": "exam-l7-l73-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "谋生",
+          "pinyin": "móushēng",
+          "english": "to earn a living",
+          "audio": "exam-l7-l73-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "墓",
+          "pinyin": "mù",
+          "english": "a grave; tomb",
+          "audio": "exam-l7-l73-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "幕",
+          "pinyin": "mù",
+          "english": "a curtain; a screen",
+          "audio": "exam-l7-l73-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "亩",
+          "pinyin": "mǔ",
+          "english": "mu, a unit of area",
+          "audio": "exam-l7-l73-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "墓碑",
+          "pinyin": "mùbēi",
+          "english": "a tombstone",
+          "audio": "exam-l7-l73-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "目不转睛",
+          "pinyin": "mùbùzhuǎnjīng",
+          "english": "eyes fixed; staring intently",
+          "audio": "exam-l7-l73-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "牧场",
+          "pinyin": "mùchǎng",
+          "english": "pasture; ranch",
+          "audio": "exam-l7-l73-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "牡丹",
+          "pinyin": "mǔdan",
+          "english": "peony",
+          "audio": "exam-l7-l73-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "目瞪口呆",
+          "pinyin": "mùdèng-kǒudāi",
+          "english": "wide-eyed and dumbfounded",
+          "audio": "exam-l7-l73-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "墓地",
+          "pinyin": "mùdì",
+          "english": "a graveyard",
+          "audio": "exam-l7-l73-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "目睹",
+          "pinyin": "mùdǔ",
+          "english": "to witness with one's own eyes",
+          "audio": "exam-l7-l73-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "幕后",
+          "pinyin": "mùhòu",
+          "english": "behind the scenes",
+          "audio": "exam-l7-l73-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "木匠",
+          "pinyin": "mùjiàng",
+          "english": "a carpenter",
+          "audio": "exam-l7-l73-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "募捐",
+          "pinyin": "mùjuān",
+          "english": "to solicit donations",
+          "audio": "exam-l7-l73-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "牧民",
+          "pinyin": "mùmín",
+          "english": "a herdsman",
+          "audio": "exam-l7-l73-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "木偶",
+          "pinyin": "mù'ǒu",
+          "english": "a wooden puppet",
+          "audio": "exam-l7-l73-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "沐浴",
+          "pinyin": "mùyù",
+          "english": "to bathe; be bathed in",
+          "audio": "exam-l7-l73-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "拇指",
+          "pinyin": "mǔzhǐ",
+          "english": "thumb",
+          "audio": "exam-l7-l73-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "目中无人",
+          "pinyin": "mùzhōng-wúrén",
+          "english": "arrogant; regarding no one",
+          "audio": "exam-l7-l73-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "呐喊",
+          "pinyin": "nàhǎn",
+          "english": "to shout a battle cry",
+          "audio": "exam-l7-l73-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "耐",
+          "pinyin": "nài",
+          "english": "to withstand; endure",
+          "audio": "exam-l7-l73-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "乃",
+          "pinyin": "nǎi",
+          "english": "then; only then",
+          "audio": "exam-l7-l73-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "奶酪",
+          "pinyin": "nǎilào",
+          "english": "cheese",
+          "audio": "exam-l7-l73-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "耐人寻味",
+          "pinyin": "nàirénxúnwèi",
+          "english": "thought-provoking",
+          "audio": "exam-l7-l73-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "耐用",
+          "pinyin": "nàiyòng",
+          "english": "durable; long-lasting",
+          "audio": "exam-l7-l73-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "乃至",
+          "pinyin": "nǎizhì",
+          "english": "even; down to",
+          "audio": "exam-l7-l73-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "纳闷儿",
+          "pinyin": "nàmènr",
+          "english": "to be puzzled",
+          "audio": "exam-l7-l73-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "难处",
+          "pinyin": "nánchù",
+          "english": "a difficulty; hardship",
+          "audio": "exam-l7-l73-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "难得一见",
+          "pinyin": "nándé yí jiàn",
+          "english": "a rare sight",
+          "audio": "exam-l7-l73-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "男方",
+          "pinyin": "nánfāng",
+          "english": "the groom's side",
+          "audio": "exam-l7-l73-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "南瓜",
+          "pinyin": "nánguā",
+          "english": "pumpkin",
+          "audio": "exam-l7-l73-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "难怪",
+          "pinyin": "nánguài",
+          "english": "no wonder",
+          "audio": "exam-l7-l73-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "难关",
+          "pinyin": "nánguān",
+          "english": "a tough hurdle",
+          "audio": "exam-l7-l73-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "难堪",
+          "pinyin": "nánkān",
+          "english": "embarrassing; awkward",
+          "audio": "exam-l7-l73-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "难能可贵",
+          "pinyin": "nánnéng-kěguì",
+          "english": "rare and praiseworthy",
+          "audio": "exam-l7-l73-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "难为情",
+          "pinyin": "nánwéiqíng",
+          "english": "embarrassed; ill at ease",
+          "audio": "exam-l7-l73-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他早年靠打鱼谋生，如今在城里开了铺子。",
+          "pinyin": "Tā zǎonián kào dǎyú móushēng, rújīn zài chéng lǐ kāi le pùzi.",
+          "english": "He earned his living by fishing in his early years and now runs a shop in the city.",
+          "audio": "exam-l7-l73-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "大家谋划了很久，谋求合作，而不是谋取私利。",
+          "pinyin": "Dàjiā móuhuà le hěn jiǔ, móuqiú hézuò, ér bú shì móuqǔ sīlì.",
+          "english": "They planned for a long time, seeking cooperation rather than private gain.",
+          "audio": "exam-l7-l73-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我目睹工人把墓碑立在墓地的新墓前。",
+          "pinyin": "Wǒ mùdǔ gōngrén bǎ mùbēi lì zài mùdì de xīn mù qián.",
+          "english": "I watched workers set a tombstone before a new grave in the cemetery.",
+          "audio": "exam-l7-l73-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "孩子目不转睛地看幕布上的木偶戏。",
+          "pinyin": "Háizi mùbùzhuǎnjīng de kàn mùbù shang de mù'ǒu xì.",
+          "english": "The child watched the puppet show on the curtain without blinking.",
+          "audio": "exam-l7-l73-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "牧场里的牧民承包了几百亩草场。",
+          "pinyin": "Mùchǎng lǐ de mùmín chéngbāo le jǐ bǎi mǔ cǎochǎng.",
+          "english": "The herders on the ranch contract several hundred mu of grassland.",
+          "audio": "exam-l7-l73-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "难得一见的牡丹开得耐人寻味，引来不少人拍照。",
+          "pinyin": "Nándé yí jiàn de mǔdan kāi de nàirénxúnwèi, yǐnlái bù shǎo rén pāizhào.",
+          "english": "The rarely seen peony bloomed in a thought-provoking way and drew many camera clicks.",
+          "audio": "exam-l7-l73-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他目中无人的话让全场目瞪口呆，连我也不停挠头。",
+          "pinyin": "Tā mùzhōng-wúrén de huà ràng quánchǎng mùdèng-kǒudāi, lián wǒ yě bùtíng náo tóu.",
+          "english": "His arrogant remark left everyone dumbfounded; even I kept scratching my head.",
+          "audio": "exam-l7-l73-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "木匠发起募捐，为村里修了座木桥。",
+          "pinyin": "Mùjiàng fāqǐ mùjuān, wèi cūn lǐ xiū le zuò mùqiáo.",
+          "english": "The carpenter started a donation drive to build a wooden bridge for the village.",
+          "audio": "exam-l7-l73-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "沐浴后他竖起拇指，夸奶酪的味道好。",
+          "pinyin": "Mùyù hòu tā shù qǐ mǔzhǐ, kuā nǎilào de wèidào hǎo.",
+          "english": "After bathing he gave a thumbs-up, praising the cheese's flavor.",
+          "audio": "exam-l7-l73-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "人群一边呐喊一边闹事，让值班的人很恼火。",
+          "pinyin": "Rénqún yìbiān nàhǎn yìbiān nàoshì, ràng zhíbān de rén hěn nǎohuǒ.",
+          "english": "The crowd shouted and caused a disturbance, which irritated the staff on duty.",
+          "audio": "exam-l7-l73-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这件耐用的工具帮我们度过难关，乃至解决了不少难处。",
+          "pinyin": "Zhè jiàn nàiyòng de gōngjù bāng wǒmen dùguò nánguān, nǎizhì jiějué le bù shǎo nánchù.",
+          "english": "This durable tool helped us through a tough stretch and even solved many difficulties.",
+          "audio": "exam-l7-l73-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "难怪他纳闷儿——被当众夸奖让他难堪又难为情，可这份诚实难能可贵。",
+          "pinyin": "Nánguài tā nàmènr — bèi dāngzhòng kuājiǎng ràng tā nánkān yòu nánwéiqíng, kě zhè fèn chéngshí nánnéng-kěguì.",
+          "english": "No wonder he was puzzled: being praised in public embarrassed him, but that honesty is rare and praiseworthy.",
+          "audio": "exam-l7-l73-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l74",
+      "title": "Inside Story, Uphill Road",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "南辕北辙 (nányuán-běizhé) literally means driving south while heading north. Use it when someone's actions work against their stated goal. It is slightly literary and carries quiet criticism, so it suits essays more than casual chat.",
+          "say": "Nan ywan bay juh literally means driving south while heading north. Use it when someone's actions work against their stated goal. It is slightly literary and carries quiet criticism, so it suits essays more than casual chat.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l74-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "想省钱却买最贵的，这不是南辕北辙吗？",
+          "pinyin": "Xiǎng shěng qián què mǎi zuì guì de, zhè bú shì nányuán-běizhé ma?",
+          "translation": "Wanting to save money but buying the most expensive: is that not going in opposite directions?",
+          "audio": "exam-l7-l74-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "纳入 (nàrù) means to bring something into a system or scope; the usual pattern is 把 A 纳入 B. It is official and neutral, common in notices and reports. In everyday talk, 算进去 is the lighter version.",
+          "say": "Na roo means to bring something into a system or scope; the usual pattern is ba A na roo B. It is official and neutral, common in notices and reports. In everyday talk, swan jin chyoo is the lighter version.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l74-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "新规把小摊纳入了管理范围。",
+          "pinyin": "Xīn guī bǎ xiǎo tān nàrù le guǎnlǐ fànwéi.",
+          "translation": "The new rule brought small stalls into the management scope.",
+          "audio": "exam-l7-l74-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "拿手 (náshǒu) means something someone does especially well, as in 拿手好菜. It is warm and complimentary and usually pairs with a possessive: 他的拿手戏. Avoid it for formal achievements; use 擅长 instead.",
+          "say": "Na shooh means something someone does especially well, as in na shooh haau tsai. It is warm and complimentary and usually pairs with a possessive: ta de na shooh see. Avoid it for formal achievements; use shang chahng instead.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l74-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "红烧鱼是他的拿手好菜。",
+          "pinyin": "Hóngshāo yú shì tā de náshǒu hǎocài.",
+          "translation": "Braised fish is his signature dish.",
+          "audio": "exam-l7-l74-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "内幕 (nèimù) is the inside story of an event, often with 揭露 or 爆料. It implies information hidden from the public, so it is not a neutral synonym for 细节. In writing, 幕后 can name the people behind the scenes.",
+          "say": "Nay moo is the inside story of an event, often with jyeh loo or baw liaau. It implies information hidden from the public, so it is not a neutral synonym for see jyeh. In writing, moo hoh can name the people behind the scenes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l74-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "记者挖出了内幕，幕后的人也露了面。",
+          "pinyin": "Jìzhě wā chū le nèimù, mùhòu de rén yě lòu le miàn.",
+          "translation": "The reporter uncovered the inside story, and the people behind it also came into view.",
+          "audio": "exam-l7-l74-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "内向 (nèixiàng) describes a reserved, inward-looking personality. It is descriptive, not a flaw, and is often contrasted with 外向. Pair it with 性格; avoid treating it as identical to 害羞, which is about shyness in the moment.",
+          "say": "Nay syang describes a reserved, inward-looking personality. It is descriptive, not a flaw, and is often contrasted with wai syang. Pair it with sheng geh; avoid treating it as identical to hai shyooh, which is about shyness in the moment.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l74-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他性格内向，但在讨论会上很能说。",
+          "pinyin": "Tā xìnggé nèixiàng, dàn zài tǎolùn huì shang hěn néng shuō.",
+          "translation": "He is introverted, but he talks a lot at discussion meetings.",
+          "audio": "exam-l7-l74-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "年报 (niánbào) is a yearly report issued by a company or institution; 年均 is an average per year, and 年薪 is annual pay. The three share 年 but fill different jobs: document, statistic, and salary.",
+          "say": "Nyen baw is a yearly report issued by a company or institution; nyen jyun is an average per year, and nyen shin is annual pay. The three share nyen but fill different jobs: document, statistic, and salary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l74-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "年报里写着年均工资和年薪的变化。",
+          "pinyin": "Niánbào lǐ xiězhe niánjūn gōngzī hé niánxīn de biànhuà.",
+          "translation": "The annual report records changes in average wages and annual salaries.",
+          "audio": "exam-l7-l74-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "难以置信",
+          "pinyin": "nányǐ-zhìxìn",
+          "english": "hard to believe",
+          "audio": "exam-l7-l74-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "南辕北辙",
+          "pinyin": "nányuán-běizhé",
+          "english": "heading south while driving north; at cross purposes",
+          "audio": "exam-l7-l74-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "挠",
+          "pinyin": "náo",
+          "english": "to scratch; to hinder",
+          "audio": "exam-l7-l74-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "脑海",
+          "pinyin": "nǎohǎi",
+          "english": "the mind; memory",
+          "audio": "exam-l7-l74-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "恼火",
+          "pinyin": "nǎohuǒ",
+          "english": "irritated; annoyed",
+          "audio": "exam-l7-l74-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "闹事",
+          "pinyin": "nàoshì",
+          "english": "to make trouble",
+          "audio": "exam-l7-l74-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "恼羞成怒",
+          "pinyin": "nǎoxiū-chéngnù",
+          "english": "angry from embarrassment",
+          "audio": "exam-l7-l74-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "纳入",
+          "pinyin": "nàrù",
+          "english": "to bring into; incorporate",
+          "audio": "exam-l7-l74-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "拿手",
+          "pinyin": "náshǒu",
+          "english": "one's strong suit",
+          "audio": "exam-l7-l74-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "纳税",
+          "pinyin": "nàshuì",
+          "english": "to pay taxes",
+          "audio": "exam-l7-l74-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "纳税人",
+          "pinyin": "nàshuìrén",
+          "english": "a taxpayer",
+          "audio": "exam-l7-l74-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "内存",
+          "pinyin": "nèicún",
+          "english": "a computer's memory",
+          "audio": "exam-l7-l74-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "内地",
+          "pinyin": "nèidì",
+          "english": "the inland; interior",
+          "audio": "exam-l7-l74-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "内行",
+          "pinyin": "nèiháng",
+          "english": "an expert; in the know",
+          "audio": "exam-l7-l74-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "内幕",
+          "pinyin": "nèimù",
+          "english": "an inside story",
+          "audio": "exam-l7-l74-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "内向",
+          "pinyin": "nèixiàng",
+          "english": "introverted",
+          "audio": "exam-l7-l74-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "内需",
+          "pinyin": "nèixū",
+          "english": "domestic demand",
+          "audio": "exam-l7-l74-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "内在",
+          "pinyin": "nèizài",
+          "english": "internal; inherent",
+          "audio": "exam-l7-l74-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "内脏",
+          "pinyin": "nèizàng",
+          "english": "internal organs",
+          "audio": "exam-l7-l74-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "嫩",
+          "pinyin": "nèn",
+          "english": "tender; young",
+          "audio": "exam-l7-l74-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "能耗",
+          "pinyin": "nénghào",
+          "english": "energy consumption",
+          "audio": "exam-l7-l74-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "能耐",
+          "pinyin": "néngnai",
+          "english": "ability; skill",
+          "audio": "exam-l7-l74-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "能人",
+          "pinyin": "néngrén",
+          "english": "a capable person",
+          "audio": "exam-l7-l74-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "逆",
+          "pinyin": "nì",
+          "english": "to go against; adverse",
+          "audio": "exam-l7-l74-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "拟",
+          "pinyin": "nǐ",
+          "english": "to draft; intend",
+          "audio": "exam-l7-l74-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "黏",
+          "pinyin": "nián",
+          "english": "sticky",
+          "audio": "exam-l7-l74-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "撵",
+          "pinyin": "niǎn",
+          "english": "to chase away; catch up",
+          "audio": "exam-l7-l74-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "年报",
+          "pinyin": "niánbào",
+          "english": "an annual report",
+          "audio": "exam-l7-l74-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "娘",
+          "pinyin": "niáng",
+          "english": "mother; young woman",
+          "audio": "exam-l7-l74-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "酿造",
+          "pinyin": "niàngzào",
+          "english": "to brew; make wine",
+          "audio": "exam-l7-l74-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "年画",
+          "pinyin": "niánhuà",
+          "english": "a New Year picture",
+          "audio": "exam-l7-l74-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "年均",
+          "pinyin": "niánjūn",
+          "english": "an annual average",
+          "audio": "exam-l7-l74-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "年轮",
+          "pinyin": "niánlún",
+          "english": "a tree ring",
+          "audio": "exam-l7-l74-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "年迈",
+          "pinyin": "niánmài",
+          "english": "aged; elderly",
+          "audio": "exam-l7-l74-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "念念不忘",
+          "pinyin": "niànniàn-búwàng",
+          "english": "never forget; dwell on",
+          "audio": "exam-l7-l74-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "念头",
+          "pinyin": "niàntou",
+          "english": "a thought; an idea",
+          "audio": "exam-l7-l74-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "年限",
+          "pinyin": "niánxiàn",
+          "english": "a time limit in years",
+          "audio": "exam-l7-l74-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "年薪",
+          "pinyin": "niánxīn",
+          "english": "annual salary",
+          "audio": "exam-l7-l74-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "尿",
+          "pinyin": "niào",
+          "english": "urine; to urinate",
+          "audio": "exam-l7-l74-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "鸟巢",
+          "pinyin": "niǎocháo",
+          "english": "a bird's nest",
+          "audio": "exam-l7-l74-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他说的和做的南辕北辙，进步之快更让人难以置信。",
+          "pinyin": "Tā shuō de hé zuò de nányuán-běizhé, jìnbù zhī kuài gèng ràng rén nányǐ-zhìxìn.",
+          "english": "What he says and does are at cross purposes, yet his progress is hard to believe.",
+          "audio": "exam-l7-l74-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "那句话一直在脑海里打转，越想越恼火，他却挠不着头绪。",
+          "pinyin": "Nà jù huà yìzhí zài nǎohǎi lǐ dǎzhuàn, yuè xiǎng yuè nǎohuǒ, tā què náo bu zháo tóuxù.",
+          "english": "That line kept circling in his mind; the more he thought the angrier he got, yet he could not find a clue.",
+          "audio": "exam-l7-l74-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "有人闹事，被劝开后竟恼羞成怒。",
+          "pinyin": "Yǒu rén nàoshì, bèi quànkāi hòu jìng nǎoxiū-chéngnù.",
+          "english": "Someone started trouble and, once talked away, flew into a rage out of embarrassment.",
+          "audio": "exam-l7-l74-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "新规把小商户纳入纳税系统，纳税人有了清楚的记录。",
+          "pinyin": "Xīn guī bǎ xiǎo shānghù nàrù nàshuì xìtǒng, nàshuìrén yǒu le qīngchu de jìlù.",
+          "english": "The new rule brought small vendors into the tax system, and taxpayers now have clear records.",
+          "audio": "exam-l7-l74-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "做菜是他的拿手好戏，请来的师傅也是内行，大家都说他是能人。",
+          "pinyin": "Zuò cài shì tā de náshǒu hǎoxì, qǐng lái de shīfu yě shì nèiháng, dàjiā dōu shuō tā shì néngrén.",
+          "english": "Cooking is his specialty; the invited chef is also an expert, and everyone calls him a capable fellow.",
+          "audio": "exam-l7-l74-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他性格内向，却熟悉电脑内存，也了解这行的内幕。",
+          "pinyin": "Tā xìnggé nèixiàng, què shúxī diànnǎo nèicún, yě liǎojiě zhè háng de nèimù.",
+          "english": "He is introverted, but knows computer memory well and understands the industry's inside story.",
+          "audio": "exam-l7-l74-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "内地扩大内需的同时，也把能耗降了下来。",
+          "pinyin": "Nèidì kuòdà nèixū de tóngshí, yě bǎ nénghào jiàng le xiàlái.",
+          "english": "While expanding domestic demand, the inland region also cut energy consumption.",
+          "audio": "exam-l7-l74-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "医生说他内脏无碍，只是皮肤还嫩，要少晒。",
+          "pinyin": "Yīshēng shuō tā nèizàng wú'ài, zhǐshì pífū hái nèn, yào shǎo shài.",
+          "english": "The doctor said his internal organs were fine, only his skin was still tender and needed less sun.",
+          "audio": "exam-l7-l74-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他逆着风向骑车，拟好的计划一点点清楚起来。",
+          "pinyin": "Tā nì zhe fēngxiàng qí chē, nǐ hǎo de jìhuà yìdiǎndiǎn qīngchu qǐlái.",
+          "english": "He cycled against the wind, and the plan he had drafted gradually took shape.",
+          "audio": "exam-l7-l74-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "年迈的娘揉着黏面团，手上功夫一点不减。",
+          "pinyin": "Niánmài de niáng róuzhe nián miàntuán, shǒushang gōngfu yìdiǎn bù jiǎn.",
+          "english": "My aged mother kneaded the sticky dough; her skill had not faded a bit.",
+          "audio": "exam-l7-l74-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "年报里写着年均工资和年薪的变化。",
+          "pinyin": "Niánbào lǐ xiězhe niánjūn gōngzī hé niánxīn de biànhuà.",
+          "english": "The annual report records changes in average wages and annual salaries.",
+          "audio": "exam-l7-l74-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "看着树上的年轮和鸟巢，他念念不忘儿时的念头，忍不住笑了。",
+          "pinyin": "Kànzhe shù shang de niánlún hé niǎocháo, tā niànniàn-búwàng érshí de niàntou, rěn bu zhù xiào le.",
+          "english": "Looking at the tree rings and the bird's nest, he dwelt on a childhood thought and could not help smiling.",
+          "audio": "exam-l7-l74-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l75",
+      "title": "Kneading Clay, Keeping Promises",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "宁可 (nìngkě) and 宁愿 (nìngyuàn) both mean 'would rather'. Nìngkě often sets up a comparison with 也不, while nìngyuàn sounds a little softer and more personal. Both take a verb phrase, not a noun.",
+          "say": "Ning kuh and ning ywan both mean 'would rather'. Ning kuh often sets up a comparison with yeh bu, while ning ywan sounds a little softer and more personal. Both take a verb phrase, not a noun.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l75-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "宁可多走两步，也不愿挤那趟车。",
+          "pinyin": "Nìngkě duō zǒu liǎng bù, yě bù yuàn jǐ nà tàng chē.",
+          "translation": "I would rather walk a bit farther than squeeze onto that bus.",
+          "audio": "exam-l7-l75-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The 凝 group clusters around thickness and stillness: 凝固 (nínggù) is to solidify, 凝结 (níngjié) is to condense, 凝聚 (níngjù) is to gather together, and 凝视 (níngshì) is to gaze steadily. The shared sound hints at becoming dense or focused.",
+          "say": "The ning group clusters around thickness and stillness: ning goo is to solidify, ning jyeh is to condense, ning jyoo is to gather together, and ning shr is to gaze steadily. The shared sound hints at becoming dense or focused.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l75-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "水汽凝结成露，夜色凝固，大家凝视着远处。",
+          "pinyin": "Shuǐqì níngjié chéng lù, yèsè nínggù, dàjiā níngshì zhe yuǎnchù.",
+          "translation": "Vapor condensed into dew, the night seemed to freeze, and everyone gazed into the distance.",
+          "audio": "exam-l7-l75-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "拧 has two readings here: níng means to wring or twist something wet, while nǐng means to turn or screw a part. Context decides: 拧毛巾 is níng, 拧螺丝 is nǐng. Mention the reading explicitly when teaching the pair.",
+          "say": "Ning has two readings here: ning means to wring or twist something wet, while neeng means to turn or screw a part. Context decides: ning mao jin uses the first, neeng luo szu uses the second. Mention the reading explicitly when teaching the pair.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l75-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他拧干毛巾，又拧紧了螺丝。",
+          "pinyin": "Tā níng gān máojīn, yòu nǐng jǐn le luósī.",
+          "translation": "He wrung out the towel, then tightened the screw.",
+          "audio": "exam-l7-l75-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "弄虚作假 (nòngxū-zuòjiǎ) means to falsify things or put on a fake show. It is a strong criticism used of reports, data and appearances. A shorter spoken version is 造假, while 作弊 is specifically cheating on a test.",
+          "say": "Nong syoo dwo jya means to falsify things or put on a fake show. It is a strong criticism used of reports, data and appearances. A shorter spoken version is zaw jya, while dwo bi is specifically cheating on a test.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l75-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "数据不能弄虚作假，造假只会害了大家。",
+          "pinyin": "Shùjù bù néng nòngxū-zuòjiǎ, zàojiǎ zhǐ huì hài le dàjiā.",
+          "translation": "Figures cannot be faked; falsifying them only hurts everyone.",
+          "audio": "exam-l7-l75-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "虐待 (nüèdài) means to treat a person or animal cruelly and is a serious, accusatory word. It collocates with 儿童, 动物 and 员工. For everyday mild irritation, 欺负 is the lighter term.",
+          "say": "Nweh dai means to treat a person or animal cruelly and is a serious, accusatory word. It collocates with er tong, dong woo and ywan gong. For everyday mild irritation, chee foo is the lighter term.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l75-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "虐待动物的人，应该受到谴责。",
+          "pinyin": "Nüèdài dòngwù de rén, yīnggāi shòudào qiǎnzé.",
+          "translation": "People who mistreat animals should be condemned.",
+          "audio": "exam-l7-l75-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "女方 (nǚfāng) and 男方 (nánfāng) name the bride's and groom's sides in wedding arrangements. They are neutral labels used by both families. 女婿 is the daughter's husband, so it belongs to the relationship, not the sides.",
+          "say": "Nyu fang and nan fang name the bride's and groom's sides in wedding arrangements. They are neutral labels used by both families. Nyu syoo is the daughter's husband, so it belongs to the relationship, not the sides.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l75-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "女方提出先见女婿，男方也同意了。",
+          "pinyin": "Nǚfāng tíchū xiān jiàn nǚxu, nánfāng yě tóngyì le.",
+          "translation": "The bride's side suggested meeting the son-in-law first, and the groom's side agreed.",
+          "audio": "exam-l7-l75-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "拟定",
+          "pinyin": "nǐdìng",
+          "english": "to draw up; draft",
+          "audio": "exam-l7-l75-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "捏",
+          "pinyin": "niē",
+          "english": "to pinch; shape with fingers",
+          "audio": "exam-l7-l75-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "逆境",
+          "pinyin": "nìjìng",
+          "english": "adversity",
+          "audio": "exam-l7-l75-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "匿名",
+          "pinyin": "nìmíng",
+          "english": "anonymous",
+          "audio": "exam-l7-l75-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "拧",
+          "pinyin": "níng",
+          "english": "to twist; wring (ning2)",
+          "audio": "exam-l7-l75-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "拧",
+          "pinyin": "nǐng",
+          "english": "to twist; screw (ning3)",
+          "audio": "exam-l7-l75-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "凝固",
+          "pinyin": "nínggù",
+          "english": "to solidify; congeal",
+          "audio": "exam-l7-l75-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "凝结",
+          "pinyin": "níngjié",
+          "english": "to condense; coagulate",
+          "audio": "exam-l7-l75-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "宁静",
+          "pinyin": "níngjìng",
+          "english": "peaceful and quiet",
+          "audio": "exam-l7-l75-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "凝聚",
+          "pinyin": "níngjù",
+          "english": "to coalesce; pool together",
+          "audio": "exam-l7-l75-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "宁可",
+          "pinyin": "nìngkě",
+          "english": "would rather",
+          "audio": "exam-l7-l75-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "凝视",
+          "pinyin": "níngshì",
+          "english": "to gaze steadily",
+          "audio": "exam-l7-l75-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "宁愿",
+          "pinyin": "nìngyuàn",
+          "english": "would prefer to",
+          "audio": "exam-l7-l75-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "泥泞",
+          "pinyin": "nínìng",
+          "english": "muddy and slippery",
+          "audio": "exam-l7-l75-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "溺水",
+          "pinyin": "nìshuǐ",
+          "english": "to drown",
+          "audio": "exam-l7-l75-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "泥潭",
+          "pinyin": "nítán",
+          "english": "a mud pit; quagmire",
+          "audio": "exam-l7-l75-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "泥土",
+          "pinyin": "nítǔ",
+          "english": "soil; clay",
+          "audio": "exam-l7-l75-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "纽带",
+          "pinyin": "niǔdài",
+          "english": "a link; bond",
+          "audio": "exam-l7-l75-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "纽扣",
+          "pinyin": "niǔkòu",
+          "english": "a button",
+          "audio": "exam-l7-l75-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "扭曲",
+          "pinyin": "niǔqū",
+          "english": "to distort; twist out of shape",
+          "audio": "exam-l7-l75-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "扭头",
+          "pinyin": "niǔtóu",
+          "english": "to turn one's head",
+          "audio": "exam-l7-l75-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "扭转",
+          "pinyin": "niǔzhuǎn",
+          "english": "to reverse; turn around",
+          "audio": "exam-l7-l75-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "逆行",
+          "pinyin": "nìxíng",
+          "english": "to go against traffic",
+          "audio": "exam-l7-l75-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "农场",
+          "pinyin": "nóngchǎng",
+          "english": "a farm",
+          "audio": "exam-l7-l75-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "农历",
+          "pinyin": "nónglì",
+          "english": "the lunar calendar",
+          "audio": "exam-l7-l75-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "农民工",
+          "pinyin": "nóngmíngōng",
+          "english": "a migrant worker",
+          "audio": "exam-l7-l75-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "浓缩",
+          "pinyin": "nóngsuō",
+          "english": "to concentrate; condense",
+          "audio": "exam-l7-l75-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "弄虚作假",
+          "pinyin": "nòngxū-zuòjiǎ",
+          "english": "to fudge; falsify",
+          "audio": "exam-l7-l75-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "浓郁",
+          "pinyin": "nóngyù",
+          "english": "rich and strong, of an aroma",
+          "audio": "exam-l7-l75-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "浓重",
+          "pinyin": "nóngzhòng",
+          "english": "heavy; thick; strong",
+          "audio": "exam-l7-l75-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "暖烘烘",
+          "pinyin": "nuǎnhōnghōng",
+          "english": "pleasantly warm",
+          "audio": "exam-l7-l75-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "虐待",
+          "pinyin": "nüèdài",
+          "english": "to mistreat; abuse",
+          "audio": "exam-l7-l75-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "女方",
+          "pinyin": "nǚfāng",
+          "english": "the bride's side",
+          "audio": "exam-l7-l75-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "奴隶",
+          "pinyin": "núlì",
+          "english": "a slave",
+          "audio": "exam-l7-l75-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "挪",
+          "pinyin": "nuó",
+          "english": "to move; shift",
+          "audio": "exam-l7-l75-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "诺言",
+          "pinyin": "nuòyán",
+          "english": "a promise",
+          "audio": "exam-l7-l75-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "女婿",
+          "pinyin": "nǚxu",
+          "english": "a son-in-law",
+          "audio": "exam-l7-l75-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "殴打",
+          "pinyin": "ōudǎ",
+          "english": "to beat up",
+          "audio": "exam-l7-l75-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "呕吐",
+          "pinyin": "ǒutù",
+          "english": "to vomit",
+          "audio": "exam-l7-l75-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "趴",
+          "pinyin": "pā",
+          "english": "to lie flat on one's stomach",
+          "audio": "exam-l7-l75-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他在逆境中拟定计划，还收到一封匿名信鼓励。",
+          "pinyin": "Tā zài nìjìng zhōng nǐdìng jìhuà, hái shōudào yì fēng nìmíng xìn gǔlì.",
+          "english": "He drafted a plan in adversity and even received an anonymous letter of encouragement.",
+          "audio": "exam-l7-l75-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "孩子用泥土捏了个小人，不小心踩进泥潭。",
+          "pinyin": "Háizi yòng nítǔ niē le ge xiǎorén, bù xiǎoxīn cǎi jìn nítán.",
+          "english": "The child pinched a little figure out of clay and accidentally stepped into a mud pit.",
+          "audio": "exam-l7-l75-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "夜里宁静，露水凝结，水面像凝固的镜子。",
+          "pinyin": "Yè lǐ níngjìng, lùshuǐ níngjié, shuǐmiàn xiàng nínggù de jìngzi.",
+          "english": "The night was quiet, dew condensed, and the water looked like a frozen mirror.",
+          "audio": "exam-l7-l75-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "农场把大家凝聚在一起，劳动成了纽带。",
+          "pinyin": "Nóngchǎng bǎ dàjiā níngjù zài yìqǐ, láodòng chéng le niǔdài.",
+          "english": "The farm brought everyone together, and work became the bond.",
+          "audio": "exam-l7-l75-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "她宁可走远路，也宁愿停下来凝视那片晚霞。",
+          "pinyin": "Tā nìngkě zǒu yuǎn lù, yě nìngyuàn tíng xiàlái níngshì nà piàn wǎnxiá.",
+          "english": "She would rather take the long way and would prefer to stop and gaze at the sunset glow.",
+          "audio": "exam-l7-l75-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "雨后道路泥泞，有人逆行下水救人，差点溺水。",
+          "pinyin": "Yǔ hòu dàolù nínìng, yǒu rén nìxíng xià shuǐ jiù rén, chàdiǎn nìshuǐ.",
+          "english": "After rain the road was muddy; someone went against the flow into the water to save a person and nearly drowned.",
+          "audio": "exam-l7-l75-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "纽扣掉了，他扭头一看，发现镜里的影子被扭曲，心情也跟着扭转。",
+          "pinyin": "Niǔkòu diào le, tā niǔtóu yí kàn, fāxiàn jìng lǐ de yǐngzi bèi niǔqū, xīnqíng yě gēnzhe niǔzhuǎn.",
+          "english": "The button fell off; he turned his head and saw the reflection distorted, and his mood shifted too.",
+          "audio": "exam-l7-l75-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "农历新年前，农民工回到家，屋里暖烘烘的。",
+          "pinyin": "Nónglì xīnnián qián, nóngmíngōng huí dào jiā, wū lǐ nuǎnhōnghōng de.",
+          "english": "Before the lunar New Year, the migrant worker returned home to a cozy-warm house.",
+          "audio": "exam-l7-l75-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这碗汤浓缩了香味，气味浓郁，颜色也浓重。",
+          "pinyin": "Zhè wǎn tāng nóngsuō le xiāngwèi, qìwèi nóngyù, yánsè yě nóngzhòng.",
+          "english": "This bowl of soup concentrates the aroma; the smell is rich and the color deep.",
+          "audio": "exam-l7-l75-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "弄虚作假的报告虐待了事实，把工人写成奴隶。",
+          "pinyin": "Nòngxū-zuòjiǎ de bàogào nüèdài le shìshí, bǎ gōngrén xiě chéng núlì.",
+          "english": "The falsified report abused the facts, portraying workers as slaves.",
+          "audio": "exam-l7-l75-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "女方担心女婿忘记诺言，悄悄挪走了桌上的茶杯。",
+          "pinyin": "Nǚfāng dānxīn nǚxu wàngjì nuòyán, qiāoqiāo nuózǒu le zhuō shang de chá bēi.",
+          "english": "The bride's side worried the son-in-law had forgotten his promise and quietly moved the teacup off the table.",
+          "audio": "exam-l7-l75-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "那人被殴打后呕吐不止，趴在地上缓了很久。",
+          "pinyin": "Nà rén bèi ōudǎ hòu ǒutù bù zhǐ, pā zài dì shang huǎn le hěn jiǔ.",
+          "english": "After being beaten, he vomited repeatedly and lay face-down on the ground for a long while.",
+          "audio": "exam-l7-l75-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

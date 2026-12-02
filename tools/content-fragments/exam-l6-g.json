@@ -1,0 +1,2036 @@
+{
+  "level": 6,
+  "unitId": "hsk6-u1",
+  "lessons": [
+    {
+      "id": "exam-l6-l31",
+      "title": "Cotton, Faces, and a Folk Song",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Two words share 面 (miàn), the face: 面部 (miàn bù) is the face as a region, while 面子 (miàn zi) means prestige or social standing. 面粉 (miàn fěn) is flour, so the same character also points to a surface or ground grain.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l31-b1.mp3",
+          "say": "Two words share 面 (myen), the face: 面部 (myen boo) is the face as a region, while 面子 (myen dz) means prestige or social standing. 面粉 (myen fen) is flour, so the same character also points to a surface or ground grain."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "面部皮肤很干，面粉洒了一脸，我拿棉布擦了擦。",
+          "pinyin": "miàn bù pí fū hěn gān miàn fěn sǎ le yì liǎn wǒ ná mián bù cā le cā",
+          "translation": "The skin on my face was dry and flour was sprinkled all over it, so I wiped it with a cotton cloth.",
+          "audio": "exam-l6-l31-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Built on 免 (miǎn): 免税 (miǎn shuì) is duty-free, 免疫 (miǎn yì) is immunity, and 勉强 (miǎn qiǎng) is reluctance, doing something only with effort. Each keeps the idea of being freed from something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l31-b3.mp3",
+          "say": "Built on 免 (myen): 免税 (myen shway) is duty-free, 免疫 (myen ee) is immunity, and 勉强 (myen chyang) is reluctance, doing something only with effort. Each keeps the idea of being freed from something."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "机场免税，药能免疫，我勉强相信。",
+          "pinyin": "jī chǎng miǎn shuì yào néng miǎn yì wǒ miǎn qiǎng xiāng xìn",
+          "translation": "The airport is duty-free, the medicine claims to boost immunity, and I am reluctant to believe it.",
+          "audio": "exam-l6-l31-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For writing and art: 描绘 (miáo huì) is to depict a scene, and 描写 (miáo xiě) is to describe it in words. 妙 (miào) means wonderfully clever, a common word of praise.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l31-b5.mp3",
+          "say": "For writing and art: 描绘 (myow hway) is to depict a scene, and 描写 (myow syeh) is to describe it in words. 妙 (myow) means wonderfully clever, a common word of praise."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他把夜景描绘得很妙，描写里还写到明亮的月光。",
+          "pinyin": "tā bǎ yè jǐng miáo huì de hěn miào miáo xiě lǐ hái xiě dào míng liàng de yuè guāng",
+          "translation": "He depicted the night scene beautifully, and in the description he also wrote of the bright moonlight.",
+          "audio": "exam-l6-l31-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "弥补 (mí bǔ) means to make up for a gap, and 密度 (mì dù) is density. 密集 (mì jí) describes things packed closely together, while 蜜蜂 (mì fēng) is the honey bee.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l31-b7.mp3",
+          "say": "弥补 (mee boo) means to make up for a gap, and 密度 (mee doo) is density. 密集 (mee jee) describes things packed closely together, while 蜜蜂 (mee fung) is the honey bee."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "蜜蜂飞过密集的树林，密度太大，空气很闷。",
+          "pinyin": "mì fēng fēi guò mì jí de shù lín mì dù tài dà kōng qì hěn mēn",
+          "translation": "Bees flew through the dense forest; the density was so high that the air felt stuffy.",
+          "audio": "exam-l6-l31-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The 名 (míng) family: 名额 (míng'é) is a quota of places, 名气 (míng qi) is fame, 命名 (mìng míng) means to give a name, and 明明 (míng míng) means obviously.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l31-b9.mp3",
+          "say": "The 名 (ming) family: 名额 (ming eh) is a quota of places, 名气 (ming chee) is fame, 命名 (ming ming) means to give a name, and 明明 (ming ming) means obviously."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这个比赛以他的名字命名，名额有限，他名气很大。",
+          "pinyin": "zhè gè bǐ sài yǐ tā de míng zì mìng míng míng'é yǒu xiàn tā míng qì hěn dà",
+          "translation": "This contest was named after him; places are limited and he is very famous.",
+          "audio": "exam-l6-l31-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Rooted in 民 (mín): 民间 (mín jiān) is among ordinary people, 民俗 (mín sú) is folk custom, 民宿 (mín sù) is a homestay, 民众 (mín zhòng) is the public, 民主 (mín zhǔ) is democracy, and 迷人 (mí rén) is charming.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l31-b11.mp3",
+          "say": "Rooted in 民 (meen): 民间 (meen jyen) is among ordinary people, 民俗 (meen soo) is folk custom, 民宿 (meen soo) is a homestay, 民众 (meen jong) is the public, 民主 (meen joo) is democracy, and 迷人 (mee ren) is charming."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这个民主的小城有迷人的民俗，民间歌手动听，民宿里住着民众。",
+          "pinyin": "zhè gè mín zhǔ de xiǎo chéng yǒu mí rén de mín sú mín jiān gē shǒu dòng tīng mín sù lǐ zhù zhe mín zhòng",
+          "translation": "This democratic town has charming folk customs, folk singers are lovely, and ordinary people stay in the homestay.",
+          "audio": "exam-l6-l31-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "棉",
+          "pinyin": "mián",
+          "english": "cotton; the soft fibre used in cloth",
+          "audio": "exam-l6-l31-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "免",
+          "pinyin": "miǎn",
+          "english": "to exempt; to be free from a duty or requirement",
+          "audio": "exam-l6-l31-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "面部",
+          "pinyin": "miànbù",
+          "english": "the face as an area; facial",
+          "audio": "exam-l6-l31-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "面粉",
+          "pinyin": "miànfěn",
+          "english": "flour ground from grain",
+          "audio": "exam-l6-l31-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "勉强",
+          "pinyin": "miǎnqiǎng",
+          "english": "reluctant; to do something only with effort",
+          "audio": "exam-l6-l31-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "免税",
+          "pinyin": "miǎnshuì",
+          "english": "duty-free; exempt from tax",
+          "audio": "exam-l6-l31-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "免疫",
+          "pinyin": "miǎnyì",
+          "english": "immunity; the body's defence against disease",
+          "audio": "exam-l6-l31-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "面子",
+          "pinyin": "miànzi",
+          "english": "social standing; prestige; 'face'",
+          "audio": "exam-l6-l31-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "妙",
+          "pinyin": "miào",
+          "english": "wonderful; marvellously clever",
+          "audio": "exam-l6-l31-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "描绘",
+          "pinyin": "miáohuì",
+          "english": "to picture a scene in words; to depict",
+          "audio": "exam-l6-l31-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "描写",
+          "pinyin": "miáoxiě",
+          "english": "to describe a person or scene in writing",
+          "audio": "exam-l6-l31-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "弥补",
+          "pinyin": "míbǔ",
+          "english": "to make up for a loss or shortcoming",
+          "audio": "exam-l6-l31-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "密度",
+          "pinyin": "mìdù",
+          "english": "density; how tightly packed something is",
+          "audio": "exam-l6-l31-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "灭",
+          "pinyin": "miè",
+          "english": "to put out a light or fire; to wipe out",
+          "audio": "exam-l6-l31-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "蜜蜂",
+          "pinyin": "mìfēng",
+          "english": "a bee; the insect that makes honey",
+          "audio": "exam-l6-l31-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "密集",
+          "pinyin": "mìjí",
+          "english": "dense; closely packed together",
+          "audio": "exam-l6-l31-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "名额",
+          "pinyin": "míng'é",
+          "english": "an allotted place or quota",
+          "audio": "exam-l6-l31-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "民歌",
+          "pinyin": "míngē",
+          "english": "a folk song passed down by mouth",
+          "audio": "exam-l6-l31-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "明亮",
+          "pinyin": "míngliàng",
+          "english": "bright; well lit",
+          "audio": "exam-l6-l31-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "命令",
+          "pinyin": "mìnglìng",
+          "english": "an order; to command someone to act",
+          "audio": "exam-l6-l31-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "明明",
+          "pinyin": "míngmíng",
+          "english": "clearly; obviously, despite appearances",
+          "audio": "exam-l6-l31-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "命名",
+          "pinyin": "mìngmíng",
+          "english": "to give a name to; to christen",
+          "audio": "exam-l6-l31-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "名气",
+          "pinyin": "míngqi",
+          "english": "fame; public recognition",
+          "audio": "exam-l6-l31-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "名胜",
+          "pinyin": "míngshèng",
+          "english": "a famous scenic or historic place",
+          "audio": "exam-l6-l31-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "民间",
+          "pinyin": "mínjiān",
+          "english": "among ordinary people; folk; non-government",
+          "audio": "exam-l6-l31-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "民俗",
+          "pinyin": "mínsú",
+          "english": "folk custom; a traditional way of life",
+          "audio": "exam-l6-l31-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "民宿",
+          "pinyin": "mínsù",
+          "english": "a small guesthouse or homestay",
+          "audio": "exam-l6-l31-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "民众",
+          "pinyin": "mínzhòng",
+          "english": "the general public; ordinary citizens",
+          "audio": "exam-l6-l31-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "民主",
+          "pinyin": "mínzhǔ",
+          "english": "democracy; democratic",
+          "audio": "exam-l6-l31-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "迷人",
+          "pinyin": "mírén",
+          "english": "charming; enchanting",
+          "audio": "exam-l6-l31-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "棉布贴在面部很舒服。",
+          "pinyin": "mián bù tiē zài miàn bù hěn shū fu",
+          "english": "Cotton cloth feels soft against the face.",
+          "audio": "exam-l6-l31-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "面粉旁边飞着一只蜜蜂。",
+          "pinyin": "miàn fěn páng biān fēi zhe yì zhī mì fēng",
+          "english": "A bee is flying beside the flour.",
+          "audio": "exam-l6-l31-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他勉强答应了，为的是保住面子。",
+          "pinyin": "tā miǎn qiǎng dā ying le wèi de shì bǎo zhù miàn zi",
+          "english": "He agreed reluctantly, just to save face.",
+          "audio": "exam-l6-l31-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "在机场买东西可以免税。",
+          "pinyin": "zài jī chǎng mǎi dōng xi kě yǐ miǎn shuì",
+          "english": "You can buy things duty-free at the airport.",
+          "audio": "exam-l6-l31-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "疫苗让身体免疫，把病毒灭掉。",
+          "pinyin": "yì miáo ràng shēn tǐ miǎn yì bǎ bìng dú miè diào",
+          "english": "The vaccine makes the body immune and wipes out the virus.",
+          "audio": "exam-l6-l31-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这段描写很妙，把月光写活了。",
+          "pinyin": "zhè duàn miáo xiě hěn miào bǎ yuè guāng xiě huó le",
+          "english": "This description is wonderful; it brings the moonlight to life.",
+          "audio": "exam-l6-l31-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "画家描绘了当地的名胜。",
+          "pinyin": "huà jiā miáo huì le dāng dì de míng shèng",
+          "english": "The painter depicted the famous local sights.",
+          "audio": "exam-l6-l31-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "增加密度可以弥补强度的不足。",
+          "pinyin": "zēng jiā mì dù kě yǐ mí bǔ qiáng dù de bù zú",
+          "english": "Increasing the density can make up for a lack of strength.",
+          "audio": "exam-l6-l31-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "人群密集的地方有人在唱民歌。",
+          "pinyin": "rén qún mì jí de dì fāng yǒu rén zài chàng míng gē",
+          "english": "In the crowded area someone was singing a folk song.",
+          "audio": "exam-l6-l31-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "民宿只剩下几个名额。",
+          "pinyin": "mín sù zhǐ shèng xià jǐ gè míng'é",
+          "english": "The guesthouse has only a few places left.",
+          "audio": "exam-l6-l31-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "房间很明亮，他明明看见了命令却不说。",
+          "pinyin": "fáng jiān hěn míng liàng tā míng míng kàn jiàn le mìng lìng què bù shuō",
+          "english": "The room was bright; he clearly saw the order but said nothing.",
+          "audio": "exam-l6-l31-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这座迷人的小城以民俗命名，名气很大，民间把民主的故事讲给民众听。",
+          "pinyin": "zhè zuò mí rén de xiǎo chéng yǐ mín sú mìng míng míng qì hěn dà mín jiān bǎ mín zhǔ de gù shi jiǎng gěi mín zhòng tīng",
+          "english": "This charming little town was named after a folk custom and is quite famous; among the people, tales of democracy are told to the public.",
+          "audio": "exam-l6-l31-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l32",
+      "title": "Models, Mother Tongue, and Two Continents",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The 模 root: 模仿 (mó fǎng) is to imitate a person, 模拟 (mó nǐ) is to simulate a situation, 模特儿 (mó tèr) is a fashion model, and 模型 (mó xíng) is a scale model.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l32-b1.mp3",
+          "say": "The 模 root: 模仿 (moh fahng) is to imitate a person, 模拟 (moh nee) is to simulate a situation, 模特儿 (moh ter) is a fashion model, and 模型 (moh sing) is a scale model."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "模特儿走路的姿势被新手模仿，我们也用电脑模拟了一遍。",
+          "pinyin": "mó tèr zǒu lù de zī shì bèi xīn shǒu mó fǎng wǒ men yě yòng diàn nǎo mó nǐ le yí biàn",
+          "translation": "The model's walk was imitated by the beginner, and we also simulated it on a computer.",
+          "audio": "exam-l6-l32-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "母 (mǔ) is mother: 母语 (mǔ yǔ) is the mother tongue and 奶粉 (nǎi fěn) is milk powder. 木材 (mù cái) is timber and 目录 (mù lù) is a catalogue or table of contents.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l32-b3.mp3",
+          "say": "母 (moo) is mother: 母语 (moo ew) is the mother tongue and 奶粉 (neye fen) is milk powder. 木材 (moo tseye) is timber and 目录 (moo loo) is a catalogue or table of contents."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "母亲用奶粉冲奶，目录里列着木材和母语教材。",
+          "pinyin": "mǔ qīn yòng nǎi fěn chōng nǎi mù lù lǐ liè zhe mù cái hé mǔ yǔ jiào cái",
+          "translation": "The mother mixes milk powder, and the catalogue lists timber and mother-tongue textbooks.",
+          "audio": "exam-l6-l32-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For looks and thought: 模样 (mú yàng) is appearance, 脑袋 (nǎo dai) is the head in casual speech, 脑子 (nǎo zi) is the mind, and 念书 (niàn shū) means to study or read aloud.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l32-b5.mp3",
+          "say": "For looks and thought: 模样 (moo yang) is appearance, 脑袋 (now deye) is the head in casual speech, 脑子 (now dz) is the mind, and 念书 (nyen shoo) means to study or read aloud."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他模样没变，脑袋也还是那个，可脑子清醒，念书更认真。",
+          "pinyin": "tā mú yàng méi biàn nǎo dài yě hái shì nà gè kě nǎo zi qīng xǐng niàn shū gèng rèn zhēn",
+          "translation": "His looks are unchanged and his head is the same, but his mind is clearer and he studies more earnestly.",
+          "audio": "exam-l6-l32-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Two continents: 南极洲 (Nán jí zhōu) is Antarctica and 南美洲 (Nán měi zhōu) is South America. 难免 (nán miǎn) means hard to avoid, and 扭 (niǔ) is to twist.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l32-b7.mp3",
+          "say": "Two continents: 南极洲 (nahn jee joh) is Antarctica and 南美洲 (nahn may joh) is South America. 难免 (nahn myen) means hard to avoid, and 扭 (nyo) is to twist."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "去南美洲前扭了脚，路上难免不方便，更别说南极洲了。",
+          "pinyin": "qù Nán měi zhōu qián niǔ le jiǎo lù shàng nán miǎn bù fāng biàn gèng bié shuō Nán jí zhōu le",
+          "translation": "Before going to South America I twisted my foot; travel is inevitably inconvenient, let alone Antarctica.",
+          "audio": "exam-l6-l32-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "With 内 (nèi), the inside: 内科 (nèi kē) is internal medicine, 内外 (nèi wài) is inside and outside, 内衣 (nèi yī) is underwear, and 内涵 (nèi hán) is depth of meaning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l32-b9.mp3",
+          "say": "With 内 (nay), the inside: 内科 (nay keh) is internal medicine, 内外 (nay weye) is inside and outside, 内衣 (nay ee) is underwear, and 内涵 (nay hahn) is depth of meaning."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "内科医生看内外，内衣穿在里面，这段话却很有内涵。",
+          "pinyin": "nèi kē yī shēng kàn nèi wài nèi yī chuān zài lǐ miàn zhè duàn huà què hěn yǒu nèi hán",
+          "translation": "The internal-medicine doctor looks inside and out; underwear is worn inside, yet this passage has real depth.",
+          "audio": "exam-l6-l32-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Energy words: 能量 (néng liàng) is stored energy, 能源 (néng yuán) is an energy source such as fuel, 农产品 (nóng chǎn pǐn) is farm produce, and 泥 (ní) is mud. Note 年度 (nián dù) and 年终 (nián zhōng) for the year and its end.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l32-b11.mp3",
+          "say": "Energy words: 能量 (nung lyang) is stored energy, 能源 (nung ywan) is an energy source such as fuel, 农产品 (nong chahn peen) is farm produce, and 泥 (nee) is mud. Note 年度 (nyen doo) and 年终 (nyen jong) for the year and its end."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "泥路上运农产品要靠能源，人体也需要能量。",
+          "pinyin": "ní lù shàng yùn nóng chǎn pǐn yào kào néng yuán rén tǐ yě xū yào néng liàng",
+          "translation": "Transporting farm produce on muddy roads needs energy sources, and the human body also needs energy.",
+          "audio": "exam-l6-l32-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "模仿",
+          "pinyin": "mófǎng",
+          "english": "to copy the way someone does something; to imitate",
+          "audio": "exam-l6-l32-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "默默",
+          "pinyin": "mòmò",
+          "english": "silently; without saying a word",
+          "audio": "exam-l6-l32-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "模拟",
+          "pinyin": "mónǐ",
+          "english": "to simulate; to imitate a situation for practice",
+          "audio": "exam-l6-l32-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "模特儿",
+          "pinyin": "mótèr",
+          "english": "a fashion model",
+          "audio": "exam-l6-l32-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "摩托车",
+          "pinyin": "mótuōchē",
+          "english": "a motorcycle",
+          "audio": "exam-l6-l32-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "模型",
+          "pinyin": "móxíng",
+          "english": "a scale model; a mould or pattern",
+          "audio": "exam-l6-l32-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "母",
+          "pinyin": "mǔ",
+          "english": "mother; female, of an animal",
+          "audio": "exam-l6-l32-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "木材",
+          "pinyin": "mùcái",
+          "english": "timber; wood as a material",
+          "audio": "exam-l6-l32-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "目录",
+          "pinyin": "mùlù",
+          "english": "a catalogue; a table of contents; a directory",
+          "audio": "exam-l6-l32-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "模样",
+          "pinyin": "múyàng",
+          "english": "the way someone or something looks; appearance",
+          "audio": "exam-l6-l32-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "母语",
+          "pinyin": "mǔyǔ",
+          "english": "one's mother tongue; native language",
+          "audio": "exam-l6-l32-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "奶粉",
+          "pinyin": "nǎifěn",
+          "english": "milk powder",
+          "audio": "exam-l6-l32-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "难点",
+          "pinyin": "nándiǎn",
+          "english": "a difficult point; the hard part",
+          "audio": "exam-l6-l32-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "南极洲",
+          "pinyin": "Nánjízhōu",
+          "english": "Antarctica",
+          "audio": "exam-l6-l32-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "南美洲",
+          "pinyin": "Nánměizhōu",
+          "english": "South America",
+          "audio": "exam-l6-l32-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "难免",
+          "pinyin": "nánmiǎn",
+          "english": "hard to avoid; likely to happen",
+          "audio": "exam-l6-l32-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "脑袋",
+          "pinyin": "nǎodai",
+          "english": "the head, in informal speech",
+          "audio": "exam-l6-l32-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "脑子",
+          "pinyin": "nǎozi",
+          "english": "the brain; the mind",
+          "audio": "exam-l6-l32-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "内涵",
+          "pinyin": "nèihán",
+          "english": "inner meaning; depth of content",
+          "audio": "exam-l6-l32-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "内科",
+          "pinyin": "nèikē",
+          "english": "internal medicine, a medical department",
+          "audio": "exam-l6-l32-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "内外",
+          "pinyin": "nèiwài",
+          "english": "inside and outside; internal and external",
+          "audio": "exam-l6-l32-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "内衣",
+          "pinyin": "nèiyī",
+          "english": "underwear",
+          "audio": "exam-l6-l32-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "能量",
+          "pinyin": "néngliàng",
+          "english": "energy; power stored in something",
+          "audio": "exam-l6-l32-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "能源",
+          "pinyin": "néngyuán",
+          "english": "a source of energy; fuel or power",
+          "audio": "exam-l6-l32-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "泥",
+          "pinyin": "ní",
+          "english": "mud; soft wet earth",
+          "audio": "exam-l6-l32-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "年度",
+          "pinyin": "niándù",
+          "english": "annual; the yearly period",
+          "audio": "exam-l6-l32-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "念书",
+          "pinyin": "niànshū",
+          "english": "to study; to recite a text aloud",
+          "audio": "exam-l6-l32-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "年终",
+          "pinyin": "niánzhōng",
+          "english": "the end of the year",
+          "audio": "exam-l6-l32-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "扭",
+          "pinyin": "niǔ",
+          "english": "to twist; to turn sharply",
+          "audio": "exam-l6-l32-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "农产品",
+          "pinyin": "nóngchǎnpǐn",
+          "english": "farm produce; agricultural goods",
+          "audio": "exam-l6-l32-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "新手模仿模特儿走路。",
+          "pinyin": "xīn shǒu mó fǎng mó tèr zǒu lù",
+          "english": "The beginner imitates the way the model walks.",
+          "audio": "exam-l6-l32-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他默默想了很久，终于找到难点。",
+          "pinyin": "tā mò mò xiǎng le hěn jiǔ zhōng yú zhǎo dào nán diǎn",
+          "english": "He thought silently for a long time and finally found the hard part.",
+          "audio": "exam-l6-l32-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我们用电脑模拟这个模型的运动。",
+          "pinyin": "wǒ men yòng diàn nǎo mó nǐ zhè gè mó xíng de yùn dòng",
+          "english": "We used a computer to simulate the movement of this model.",
+          "audio": "exam-l6-l32-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "摩托车开过泥路，溅了一身泥。",
+          "pinyin": "mó tuō chē kāi guò ní lù jiàn le yì shēn ní",
+          "english": "The motorcycle drove over the muddy road and splashed mud all over.",
+          "audio": "exam-l6-l32-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "母亲给婴儿冲奶粉。",
+          "pinyin": "mǔ qīn gěi yīng ér chōng nǎi fěn",
+          "english": "The mother mixes milk powder for the baby.",
+          "audio": "exam-l6-l32-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "木材的清单写在目录里。",
+          "pinyin": "mù cái de qīng dān xiě zài mù lù lǐ",
+          "english": "The list of timber is written in the catalogue.",
+          "audio": "exam-l6-l32-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他的模样没变，脑袋也还是那个，可脑子清醒多了。",
+          "pinyin": "tā de mú yàng méi biàn nǎo dài yě hái shì nà gè kě nǎo zi qīng xǐng duō le",
+          "english": "His looks are unchanged and his head is the same, but his mind is much clearer.",
+          "audio": "exam-l6-l32-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他用母语念书，声音很好听。",
+          "pinyin": "tā yòng mǔ yǔ niàn shū shēng yīn hěn hǎo tīng",
+          "english": "He reads aloud in his mother tongue, and his voice sounds lovely.",
+          "audio": "exam-l6-l32-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "南极洲在南美洲的南边。",
+          "pinyin": "Nán jí zhōu zài Nán měi zhōu de nán biān",
+          "english": "Antarctica lies to the south of South America.",
+          "audio": "exam-l6-l32-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "路太滑，难免会扭到脚。",
+          "pinyin": "lù tài huá nán miǎn huì niǔ dào jiǎo",
+          "english": "The road is slippery, so you may easily twist your foot.",
+          "audio": "exam-l6-l32-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这本内科书很有内涵，值得念。",
+          "pinyin": "zhè běn nèi kē shū hěn yǒu nèi hán zhí de niàn",
+          "english": "This book on internal medicine has real depth and is worth reading.",
+          "audio": "exam-l6-l32-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "年终结算年度账目：农产品、内衣，以及工厂内外的能量和能源。",
+          "pinyin": "nián zhōng jié suàn nián dù zhàng mù nóng chǎn pǐn nèi yī yǐ jí gōng chǎng nèi wài de néng liàng hé néng yuán",
+          "english": "At year's end the annual accounts are settled: farm produce, underwear, and the energy and power inside and outside the factory.",
+          "audio": "exam-l6-l32-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l33",
+      "title": "Warm Fields, Rehearsals, and a Drift",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Farm words: 农田 (nóng tián) is farmland, 浓厚 (nóng hòu) means rich or strong, and 培育 (péi yù) is to cultivate plants.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l33-b1.mp3",
+          "say": "Farm words: 农田 (nong tyen) is farmland, 浓厚 (nong hoh) means rich or strong, and 培育 (pay ew) is to cultivate plants."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "农田里兴趣浓厚，农民培育的新品种长得很好。",
+          "pinyin": "nóng tián lǐ xìng qù nóng hòu nóng mín péi yù de xīn pǐn zhǒng zhǎng de hěn hǎo",
+          "translation": "Interest in the farmland is strong, and the new varieties the farmers cultivated grow well.",
+          "audio": "exam-l6-l33-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Warmth: 暖 (nuǎn) is warm, 暖气 (nuǎn qì) is heating, and 泡 (pào) is to steep, as when you soak tea leaves.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l33-b3.mp3",
+          "say": "Warmth: 暖 (nwan) is warm, 暖气 (nwan chee) is heating, and 泡 (pow) is to steep, as when you soak tea leaves."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "屋里有暖气很暖，我泡了一壶茶慢慢喝。",
+          "pinyin": "wū lǐ yǒu nuǎn qì hěn nuǎn wǒ pào le yì hú chá màn màn hē",
+          "translation": "The room has heating and is warm; I brewed a pot of tea and sipped it slowly.",
+          "audio": "exam-l6-l33-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The 排 (pái) group: 排除 (pái chú) is to rule out, 排放 (pái fàng) is to emit, 排练 (pái liàn) is to rehearse, and 排名 (pái míng) is a ranking.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l33-b5.mp3",
+          "say": "The 排 (peye) group: 排除 (peye choo) is to rule out, 排放 (peye fahng) is to emit, 排练 (peye lyen) is to rehearse, and 排名 (peye ming) is a ranking."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "排练后排名升了，工厂排放达标，危险也被排除。",
+          "pinyin": "pái liàn hòu pái míng shēng le gōng chǎng pái fàng dá biāo wēi xiǎn yě bèi pái chú",
+          "translation": "After rehearsal the ranking rose; the factory's emissions met standards and danger was ruled out.",
+          "audio": "exam-l6-l33-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "With 配 (pèi): 配备 (pèi bèi) is to equip, 配套 (pèi tào) is a matching set, 赔偿 (péi cháng) is compensation, 陪同 (péi tóng) is to accompany, and 佩服 (pèi fú) is to admire.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l33-b7.mp3",
+          "say": "With 配 (pay): 配备 (pay bay) is to equip, 配套 (pay tow) is a matching set, 赔偿 (pay chahng) is compensation, 陪同 (pay tong) is to accompany, and 佩服 (pay foo) is to admire."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "酒店配备齐全，配套服务好，赔偿也快，我佩服他们。",
+          "pinyin": "jiǔ diàn pèi bèi qí quán pèi tào fú wù hǎo péi cháng yě kuài wǒ pèi fú tā men",
+          "translation": "The hotel is fully equipped, its matching service is good, compensation is quick, and I admire them.",
+          "audio": "exam-l6-l33-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Objects in hand: 盘 (pán) is a plate, 捧 (pěng) is to hold with both hands, 抛 (pāo) is to toss, and 碰撞 (pèng zhuàng) is to collide.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l33-b9.mp3",
+          "say": "Objects in hand: 盘 (pahn) is a plate, 捧 (pung) is to hold with both hands, 抛 (pow) is to toss, and 碰撞 (pung jwang) is to collide."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他捧着盘子，把球抛起来，结果和玻璃碰撞出声。",
+          "pinyin": "tā pěng zhe pán zi bǎ qiú pāo qǐ lái jié guǒ hé bō lí pèng zhuàng chū shēng",
+          "translation": "He held the plate, tossed the ball up, and it collided with the glass, making a sound.",
+          "audio": "exam-l6-l33-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Surfaces and moments: 披 (pī) is to drape over the shoulders, 皮 (pí) is skin or leather, 飘 (piāo) floats in air, 漂 (piāo) drifts on water, 片刻 (piàn kè) is a brief moment, and 片面 (piàn miàn) is one-sided.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l33-b11.mp3",
+          "say": "Surfaces and moments: 披 (pee) is to drape over the shoulders, 皮 (pee) is skin or leather, 飘 (pyow) floats in air, 漂 (pyow) drifts on water, 片刻 (pyen keh) is a brief moment, and 片面 (pyen myen) is one-sided."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他披着皮衣，看叶子飘、小船漂，片刻后说这看法片面。",
+          "pinyin": "tā pī zhe pí yī kàn yè zi piāo xiǎo chuán piāo piàn kè hòu shuō zhè kàn fǎ piàn miàn",
+          "translation": "Draped in a leather coat, he watched leaves float and boats drift, and after a moment called the view one-sided.",
+          "audio": "exam-l6-l33-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "浓厚",
+          "pinyin": "nónghòu",
+          "english": "strong and thick; deep, of interest or atmosphere",
+          "audio": "exam-l6-l33-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "农田",
+          "pinyin": "nóngtián",
+          "english": "farmland; fields used for growing crops",
+          "audio": "exam-l6-l33-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "暖",
+          "pinyin": "nuǎn",
+          "english": "warm; to make warm",
+          "audio": "exam-l6-l33-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "暖气",
+          "pinyin": "nuǎnqì",
+          "english": "heating; a heater or warm air",
+          "audio": "exam-l6-l33-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "偶像",
+          "pinyin": "ǒuxiàng",
+          "english": "an idol; someone admired greatly",
+          "audio": "exam-l6-l33-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "排除",
+          "pinyin": "páichú",
+          "english": "to rule out; to eliminate",
+          "audio": "exam-l6-l33-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "排放",
+          "pinyin": "páifàng",
+          "english": "to emit; to discharge waste",
+          "audio": "exam-l6-l33-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "排练",
+          "pinyin": "páiliàn",
+          "english": "to rehearse",
+          "audio": "exam-l6-l33-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "排名",
+          "pinyin": "páimíng",
+          "english": "a ranking; a position in a list",
+          "audio": "exam-l6-l33-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "盘",
+          "pinyin": "pán",
+          "english": "a plate or tray; a measure word for dishes",
+          "audio": "exam-l6-l33-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "庞大",
+          "pinyin": "pángdà",
+          "english": "huge; enormous in size or scale",
+          "audio": "exam-l6-l33-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "盼望",
+          "pinyin": "pànwàng",
+          "english": "to look forward to; to long for",
+          "audio": "exam-l6-l33-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "泡",
+          "pinyin": "pào",
+          "english": "to soak or steep; a bubble",
+          "audio": "exam-l6-l33-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "抛",
+          "pinyin": "pāo",
+          "english": "to throw; to toss aside",
+          "audio": "exam-l6-l33-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "配备",
+          "pinyin": "pèibèi",
+          "english": "to equip; the equipment provided",
+          "audio": "exam-l6-l33-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "赔偿",
+          "pinyin": "péicháng",
+          "english": "to compensate for a loss",
+          "audio": "exam-l6-l33-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "佩服",
+          "pinyin": "pèifú",
+          "english": "to admire; to be impressed by",
+          "audio": "exam-l6-l33-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "配套",
+          "pinyin": "pèitào",
+          "english": "to form a complete set; matching parts",
+          "audio": "exam-l6-l33-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "陪同",
+          "pinyin": "péitóng",
+          "english": "to accompany someone",
+          "audio": "exam-l6-l33-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "培育",
+          "pinyin": "péiyù",
+          "english": "to cultivate; to nurture",
+          "audio": "exam-l6-l33-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "喷",
+          "pinyin": "pēn",
+          "english": "to spray; to spurt out",
+          "audio": "exam-l6-l33-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "捧",
+          "pinyin": "pěng",
+          "english": "to hold in both hands; to praise highly",
+          "audio": "exam-l6-l33-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "碰撞",
+          "pinyin": "pèngzhuàng",
+          "english": "to collide; a collision",
+          "audio": "exam-l6-l33-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "皮",
+          "pinyin": "pí",
+          "english": "skin; leather; a covering",
+          "audio": "exam-l6-l33-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "披",
+          "pinyin": "pī",
+          "english": "to drape over the shoulders; to wear loosely",
+          "audio": "exam-l6-l33-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "片刻",
+          "pinyin": "piànkè",
+          "english": "a brief moment",
+          "audio": "exam-l6-l33-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "片面",
+          "pinyin": "piànmiàn",
+          "english": "one-sided; partial",
+          "audio": "exam-l6-l33-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "骗子",
+          "pinyin": "piànzi",
+          "english": "a swindler; a cheat",
+          "audio": "exam-l6-l33-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "飘",
+          "pinyin": "piāo",
+          "english": "to float in the air; to drift",
+          "audio": "exam-l6-l33-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "漂",
+          "pinyin": "piāo",
+          "english": "to drift on water; to float",
+          "audio": "exam-l6-l33-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "农田里的春天气息很浓厚。",
+          "pinyin": "nóng tián lǐ de chūn tiān qì xī hěn nóng hòu",
+          "english": "The spring atmosphere in the farmland is rich.",
+          "audio": "exam-l6-l33-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "屋里开了暖气，很快就暖了。",
+          "pinyin": "wū lǐ kāi le nuǎn qì hěn kuài jiù nuǎn le",
+          "english": "The heating was turned on and the room soon became warm.",
+          "audio": "exam-l6-l33-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我很佩服这位偶像，他从不摆架子。",
+          "pinyin": "wǒ hěn pèi fú zhè wèi ǒu xiàng tā cóng bù bǎi jià zi",
+          "english": "I admire this idol; he never puts on airs.",
+          "audio": "exam-l6-l33-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "工厂先排除危险，再处理排放的废气。",
+          "pinyin": "gōng chǎng xiān pái chú wēi xiǎn zài chǔ lǐ pái fàng de fèi qì",
+          "english": "The factory first rules out danger, then handles the emissions.",
+          "audio": "exam-l6-l33-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "排练之后，我们的排名上升了。",
+          "pinyin": "pái liàn zhī hòu wǒ men de pái míng shàng shēng le",
+          "english": "After the rehearsal, our ranking went up.",
+          "audio": "exam-l6-l33-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "盘子里装着一只庞大的螃蟹。",
+          "pinyin": "pán zi lǐ zhuāng zhe yì zhī páng dà de páng xiè",
+          "english": "The plate holds an enormous crab.",
+          "audio": "exam-l6-l33-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我盼望你回来，好一起泡茶。",
+          "pinyin": "wǒ pàn wàng nǐ huí lái hǎo yì qǐ pào chá",
+          "english": "I look forward to your return so we can brew tea together.",
+          "audio": "exam-l6-l33-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "骗子把承诺抛在脑后，拿着钱跑了。",
+          "pinyin": "piàn zi bǎ chéng nuò pāo zài nǎo hòu ná zhe qián pǎo le",
+          "english": "The swindler tossed his promises aside and ran off with the money.",
+          "audio": "exam-l6-l33-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "房间配备齐全，配套的设备也很好。",
+          "pinyin": "fáng jiān pèi bèi qí quán pèi tào de shè bèi yě hěn hǎo",
+          "english": "The room is fully equipped and the matching facilities are good too.",
+          "audio": "exam-l6-l33-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "对方赔偿了损失，捧着花陪同我去了医院。",
+          "pinyin": "duì fāng péi cháng le sǔn shī pěng zhe huā péi tóng wǒ qù le yī yuàn",
+          "english": "The other party compensated for the loss and, holding flowers, accompanied me to the hospital.",
+          "audio": "exam-l6-l33-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "农民培育果树，给皮上喷药防虫。",
+          "pinyin": "nóng mín péi yù guǒ shù gěi pí shàng pēn yào fáng chóng",
+          "english": "The farmers cultivate fruit trees and spray the bark to keep insects away.",
+          "audio": "exam-l6-l33-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他披着外衣停了片刻，说这看法很片面；空中的叶子飘，水面的船漂，两船还碰撞了。",
+          "pinyin": "tā pī zhe wài yī tíng le piàn kè shuō zhè kàn fǎ hěn piàn miàn kōng zhōng de yè zi piāo shuǐ miàn de chuán piāo liǎng chuán hái pèng zhuàng le",
+          "english": "He paused a moment in his coat and said the view was one-sided; leaves floated in the air, boats drifted on the water, and two boats even collided.",
+          "audio": "exam-l6-l33-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l34",
+      "title": "Square Metres, Frequencies, and a Quiet Fire",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Taste and tiredness: 疲劳 (pí láo) is fatigue and 品尝 (pǐn cháng) is to savour a flavour. 频道 (pín dào) is a channel and 频繁 (pín fán) means frequent.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l34-b1.mp3",
+          "say": "Taste and tiredness: 疲劳 (pee low) is fatigue and 品尝 (peen chahng) is to savour a flavour. 频道 (peen dow) is a channel and 频繁 (peen fahn) means frequent."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "疲劳时看频繁切换的频道，不如坐下来品尝杯茶。",
+          "pinyin": "pí láo shí kàn pín fán qiē huàn de pín dào bù rú zuò xià lái pǐn cháng bēi chá",
+          "translation": "When tired, instead of watching a channel that switches frequently, sit down and savour a cup of tea.",
+          "audio": "exam-l6-l34-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "With 平 (píng): 平等 (píng děng) is equality, 平凡 (píng fán) is ordinary, 平方 (píng fāng) is square, 平方米 (píng fāng mǐ) is square metre, 评估 (píng gū) is to assess, and 评论 (píng lùn) is a review.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l34-b3.mp3",
+          "say": "With 平 (ping): 平等 (ping dung) is equality, 平凡 (ping fahn) is ordinary, 平方 (ping fahng) is square, 平方米 (ping fahng mee) is square metre, 评估 (ping goo) is to assess, and 评论 (ping loon) is a review."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "评论员评估了这三十平方米的房间：平凡但平等，价格按平方算。",
+          "pinyin": "píng lùn yuán píng gū le zhè sān shí píng fāng mǐ de fáng jiān píng fán dàn píng děng jià gé àn píng fāng suàn",
+          "translation": "The reviewer assessed this thirty-square-metre room: ordinary but equal, with the price calculated by the square.",
+          "audio": "exam-l6-l34-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Selection and amounts: 评选 (píng xuǎn) is to pick by appraisal, 贫困 (pín kùn) is poverty, 频率 (pín lǜ) is frequency, 坡 (pō) is a slope, and 泼 (pō) is to splash.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l34-b5.mp3",
+          "say": "Selection and amounts: 评选 (ping sywan) is to pick by appraisal, 贫困 (peen koon) is poverty, 频率 (peen lew) is frequency, 坡 (poh) is a slope, and 泼 (poh) is to splash."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "评选贫困学生时看出勤频率，他爬上坡又泼水。",
+          "pinyin": "píng xuǎn pín kùn xué shēng shí kàn chū qín pín lǜ tā pá shàng pō yòu pō shuǐ",
+          "translation": "When selecting poor students we looked at attendance frequency; he climbed the slope and splashed water.",
+          "audio": "exam-l6-l34-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Fire and ruin: 破产 (pò chǎn) is to go bankrupt, 迫切 (pò qiè) is urgent, 扑 (pū) is to pounce, 铺 (pū) is to spread out, and 扑灭 (pū miè) is to put out a fire.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l34-b7.mp3",
+          "say": "Fire and ruin: 破产 (poh chahn) is to go bankrupt, 迫切 (poh chyeh) is urgent, 扑 (poo) is to pounce, 铺 (poo) is to spread out, and 扑灭 (poo myeh) is to put out a fire."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "公司破产后他很迫切，扑倒在地，把铺开的纸上的火扑灭。",
+          "pinyin": "gōng sī pò chǎn hòu tā hěn pò qiè pū dǎo zài dì bǎ pū kāi de zhǐ shàng de huǒ pū miè",
+          "translation": "After the company went bankrupt he was desperate; he fell forward and put out the fire on the spread-out paper.",
+          "audio": "exam-l6-l34-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Manners and force: 朴素 (pǔ sù) is plain, 恰当 (qià dàng) is appropriate, 恰好 (qià hǎo) is exactly, 牵 (qiān) is to lead along, and 枪 (qiāng) is a gun.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l34-b9.mp3",
+          "say": "Manners and force: 朴素 (poo soo) is plain, 恰当 (chya dahng) is appropriate, 恰好 (chya how) is exactly, 牵 (chyen) is to lead along, and 枪 (chyang) is a gun."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他衣着朴素，牵着孩子，恰好遇到持枪的人，回答很恰当。",
+          "pinyin": "tā yī zhuó pǔ sù qiān zhe hái zi qià hǎo yù dào chí qiāng de rén huí dá hěn qià dàng",
+          "translation": "Dressed plainly and leading his child, he happened to meet a gunman and answered appropriately.",
+          "audio": "exam-l6-l34-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Walls and strength: 墙壁 (qiáng bì) is a wall, 强化 (qiáng huà) is to strengthen, 强迫 (qiǎng pò) is to force, 强壮 (qiáng zhuàng) is robust, and 千家万户 (qiānjiā-wànhù) means every household.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l34-b11.mp3",
+          "say": "Walls and strength: 墙壁 (chyang bee) is a wall, 强化 (chyang hwa) is to strengthen, 强迫 (chyang poh) is to force, 强壮 (chyang jwang) is robust, and 千家万户 (chyen jya wahn hoo) means every household."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "强壮的工人靠着墙壁，强化工程，没人强迫他；千家万户都受益。",
+          "pinyin": "qiáng zhuàng de gōng rén kào zhe qiáng bì qiáng huà gōng chéng méi rén qiǎng pò tā qiān jiā wàn hù dōu shòu yì",
+          "translation": "The strong worker leaned on the wall, strengthening the project; no one forced him, and thousands of households benefited.",
+          "audio": "exam-l6-l34-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "疲劳",
+          "pinyin": "píláo",
+          "english": "tiredness; fatigue",
+          "audio": "exam-l6-l34-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "品尝",
+          "pinyin": "pǐncháng",
+          "english": "to taste carefully; to savour",
+          "audio": "exam-l6-l34-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "频道",
+          "pinyin": "píndào",
+          "english": "a television or radio channel",
+          "audio": "exam-l6-l34-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "频繁",
+          "pinyin": "pínfán",
+          "english": "frequent; happening often",
+          "audio": "exam-l6-l34-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "平等",
+          "pinyin": "píngděng",
+          "english": "equal; on an equal footing",
+          "audio": "exam-l6-l34-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "平凡",
+          "pinyin": "píngfán",
+          "english": "ordinary; unremarkable",
+          "audio": "exam-l6-l34-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "平方",
+          "pinyin": "píngfāng",
+          "english": "square, of a number; a square measure",
+          "audio": "exam-l6-l34-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "平方米",
+          "pinyin": "píngfāngmǐ",
+          "english": "square metre, a unit of area",
+          "audio": "exam-l6-l34-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "评估",
+          "pinyin": "pínggū",
+          "english": "to assess; to evaluate",
+          "audio": "exam-l6-l34-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "评论",
+          "pinyin": "pínglùn",
+          "english": "a comment; to criticize or review",
+          "audio": "exam-l6-l34-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "评选",
+          "pinyin": "píngxuǎn",
+          "english": "to choose by appraisal; to vote in a selection",
+          "audio": "exam-l6-l34-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "贫困",
+          "pinyin": "pínkùn",
+          "english": "impoverished; very poor",
+          "audio": "exam-l6-l34-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "频率",
+          "pinyin": "pínlǜ",
+          "english": "frequency; how often something occurs",
+          "audio": "exam-l6-l34-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "坡",
+          "pinyin": "pō",
+          "english": "a slope; a hillside",
+          "audio": "exam-l6-l34-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "泼",
+          "pinyin": "pō",
+          "english": "to splash; to sprinkle liquid",
+          "audio": "exam-l6-l34-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "破产",
+          "pinyin": "pòchǎn",
+          "english": "to go bankrupt",
+          "audio": "exam-l6-l34-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "迫切",
+          "pinyin": "pòqiè",
+          "english": "urgent; eager and pressing",
+          "audio": "exam-l6-l34-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "扑",
+          "pinyin": "pū",
+          "english": "to pounce; to flap; to throw oneself on",
+          "audio": "exam-l6-l34-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "铺",
+          "pinyin": "pū",
+          "english": "to spread out; to pave",
+          "audio": "exam-l6-l34-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "扑灭",
+          "pinyin": "pūmiè",
+          "english": "to extinguish; to put out a fire",
+          "audio": "exam-l6-l34-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "朴素",
+          "pinyin": "pǔsù",
+          "english": "plain and simple; unpretentious",
+          "audio": "exam-l6-l34-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "恰当",
+          "pinyin": "qiàdàng",
+          "english": "appropriate; fitting",
+          "audio": "exam-l6-l34-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "恰好",
+          "pinyin": "qiàhǎo",
+          "english": "exactly; just the right amount",
+          "audio": "exam-l6-l34-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "牵",
+          "pinyin": "qiān",
+          "english": "to lead by the hand; to involve; to pull along",
+          "audio": "exam-l6-l34-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "枪",
+          "pinyin": "qiāng",
+          "english": "a gun; a firearm",
+          "audio": "exam-l6-l34-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "墙壁",
+          "pinyin": "qiángbì",
+          "english": "a wall",
+          "audio": "exam-l6-l34-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "强化",
+          "pinyin": "qiánghuà",
+          "english": "to strengthen; to reinforce",
+          "audio": "exam-l6-l34-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "强迫",
+          "pinyin": "qiǎngpò",
+          "english": "to force; to compel",
+          "audio": "exam-l6-l34-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "强壮",
+          "pinyin": "qiángzhuàng",
+          "english": "strong and healthy; robust",
+          "audio": "exam-l6-l34-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "千家万户",
+          "pinyin": "qiānjiā-wànhù",
+          "english": "thousands of households; every home",
+          "audio": "exam-l6-l34-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "疲劳时坐下来，慢慢品尝一杯茶。",
+          "pinyin": "pí láo shí zuò xià lái màn màn pǐn cháng yì bēi chá",
+          "english": "When tired, sit down and slowly savour a cup of tea.",
+          "audio": "exam-l6-l34-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这个频道频繁播放老电影。",
+          "pinyin": "zhè gè pín dào pín fán bō fàng lǎo diàn yǐng",
+          "english": "This channel frequently broadcasts old films.",
+          "audio": "exam-l6-l34-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "平凡的人也该得到平等的对待。",
+          "pinyin": "píng fán de rén yě gāi dé dào píng děng de duì dài",
+          "english": "Ordinary people deserve equal treatment too.",
+          "audio": "exam-l6-l34-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这间房十八平方米，数字按平方计算。",
+          "pinyin": "zhè jiān fáng shí bā píng fāng mǐ shù zì àn píng fāng jì suàn",
+          "english": "This room is eighteen square metres; the figure is calculated by squaring.",
+          "audio": "exam-l6-l34-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "专家评估后，写下了客观的评论。",
+          "pinyin": "zhuān jiā píng gū hòu xiě xià le kè guān de píng lùn",
+          "english": "After the experts assessed it, they wrote an objective review.",
+          "audio": "exam-l6-l34-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "大家评选出帮助贫困学生的老师。",
+          "pinyin": "dà jiā píng xuǎn chū bāng zhù pín kùn xué shēng de lǎo shī",
+          "english": "Everyone selected the teacher who helped poor students.",
+          "audio": "exam-l6-l34-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "上坡时脚步频率变慢。",
+          "pinyin": "shàng pō shí jiǎo bù pín lǜ biàn màn",
+          "english": "Going uphill, the frequency of your steps slows down.",
+          "audio": "exam-l6-l34-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他一怒之下泼了水，公司后来也破产了。",
+          "pinyin": "tā yí nù zhī xià pō le shuǐ gōng sī hòu lái yě pò chǎn le",
+          "english": "In a flash of anger he splashed the water, and later the company went bankrupt.",
+          "audio": "exam-l6-l34-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "火势迫切，他扑上去把火扑灭。",
+          "pinyin": "huǒ shì pò qiè tā pū shàng qù bǎ huǒ pū miè",
+          "english": "The fire was urgent, so he pounced on it and put it out.",
+          "audio": "exam-l6-l34-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "床上铺着朴素的布，颜色很恰当。",
+          "pinyin": "chuáng shàng pū zhe pǔ sù de bù yán sè hěn qià dàng",
+          "english": "The bed is spread with plain cloth, and the colour is just right.",
+          "audio": "exam-l6-l34-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他恰好牵着狗，走过墙壁边。",
+          "pinyin": "tā qià hǎo qiān zhe gǒu zǒu guò qiáng bì biān",
+          "english": "He happened to be leading his dog past the wall.",
+          "audio": "exam-l6-l34-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "强壮的警卫端着枪强化巡逻，强迫大家离开，这事关系到千家万户。",
+          "pinyin": "qiáng zhuàng de jǐng wèi duān zhe qiāng qiáng huà xún luó qiǎng pò dà jiā lí kāi zhè shì guān xì dào qiān jiā wàn hù",
+          "english": "The strong guard, gun in hand, stepped up the patrol and forced everyone to leave; the matter touched thousands of households.",
+          "audio": "exam-l6-l34-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l35",
+      "title": "A Clear Morning and a Promising Start",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Looking ahead: 前景 (qián jǐng) is prospects, 潜力 (qián lì) is potential, 前期 (qián qī) is the early stage, and 前提 (qián tí) is a prerequisite.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l35-b1.mp3",
+          "say": "Looking ahead: 前景 (chyen jing) is prospects, 潜力 (chyen lee) is potential, 前期 (chyen chee) is the early stage, and 前提 (chyen tee) is a prerequisite."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "前期努力是前提，也让前景更好，潜力更大。",
+          "pinyin": "qián qī nǔ lì shì qián tí yě ràng qián jǐng gèng hǎo qián lì gèng dà",
+          "translation": "Early effort is a prerequisite and also makes the prospects better and the potential greater.",
+          "audio": "exam-l6-l35-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Comparing two things: 谦虚 (qiān xū) is modesty and 前者 (qián zhě) is the former. 瞧 (qiáo) is a casual word for look, and 桥梁 (qiáo liáng) is a bridge that links two sides.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l35-b3.mp3",
+          "say": "Comparing two things: 谦虚 (chyen sew) is modesty and 前者 (chyen jeh) is the former. 瞧 (chyow) is a casual word for look, and 桥梁 (chyow lyang) is a bridge that links two sides."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "你瞧，桥梁设计得很巧妙，前者比后者更好。",
+          "pinyin": "nǐ qiáo qiáo liáng shè jì de hěn qiǎo miào qián zhě bǐ hòu zhě gèng hǎo",
+          "translation": "Look, that bridge is cleverly designed; the former is better than the latter.",
+          "audio": "exam-l6-l35-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Timing words: 恰恰 (qià qià) is exactly, 起初 (qǐ chū) is at first, 起点 (qǐ diǎn) is a starting point, and 启动 (qǐ dòng) is to launch.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l35-b5.mp3",
+          "say": "Timing words: 恰恰 (chya chya) is exactly, 起初 (chee choo) is at first, 起点 (chee dyen) is a starting point, and 启动 (chee dong) is to launch."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "起初他站在起点，恰恰在信号亮时启动了机器。",
+          "pinyin": "qǐ chū tā zhàn zài qǐ diǎn qià qià zài xìn hào liàng shí qǐ dòng le jī qì",
+          "translation": "At first he stood at the starting point and started the machine exactly when the signal lit up.",
+          "audio": "exam-l6-l35-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Useful advice: 切实 (qiè shí) means practical and effective, 启发 (qǐ fā) is inspiration, 气氛 (qì fēn) is the atmosphere, and 其间 (qí jiān) means during that time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l35-b7.mp3",
+          "say": "Useful advice: 切实 (chyeh shr) means practical and effective, 启发 (chee fah) is inspiration, 气氛 (chee fen) is the atmosphere, and 其间 (chee jyen) means during that time."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他的话启发了我，气氛变好，措施也切实。",
+          "pinyin": "tā de huà qǐ fā le wǒ qì fēn biàn hǎo cuò shī yě qiè shí",
+          "translation": "His words inspired me, the mood improved, and the measures became practical.",
+          "audio": "exam-l6-l35-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Cleaning words: 清洁 (qīng jié) is clean, 清理 (qīng lǐ) is to clear up, 清扫 (qīng sǎo) is to sweep, 清洗 (qīng xǐ) is to wash, and 倾听 (qīng tīng) is to listen closely.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l35-b9.mp3",
+          "say": "Cleaning words: 清洁 (ching jyeh) is clean, 清理 (ching lee) is to clear up, 清扫 (ching sow) is to sweep, 清洗 (ching see) is to wash, and 倾听 (ching ting) is to listen closely."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "清晨他清洁房间，清扫地面，清洗杯子，还倾听了故事。",
+          "pinyin": "qīng chén tā qīng jié fáng jiān qīng sǎo dì miàn qīng xǐ bēi zi hái qīng tīng le gù shi",
+          "translation": "In the early morning he cleaned the room, swept the floor, washed the cups, and listened to a story.",
+          "audio": "exam-l6-l35-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Clear and bright: 清 (qīng) is clear, 晴朗 (qíng lǎng) is sunny, 情节 (qíng jié) is a story's plot, 青春 (qīng chūn) is youth, 青春期 (qīng chūn qī) is puberty, and 清淡 (qīng dàn) means light and bland.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l35-b11.mp3",
+          "say": "Clear and bright: 清 (ching) is clear, 晴朗 (ching lahng) is sunny, 情节 (ching jyeh) is a story's plot, 青春 (ching choon) is youth, 青春期 (ching choon chee) is puberty, and 清淡 (ching dahn) means light and bland."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "其间天气晴朗，空气的清让故事的情节更清晰。",
+          "pinyin": "qí jiān tiān qì qíng lǎng kōng qì de qīng ràng gù shi de qíng jié gèng qīng xī",
+          "translation": "During that time the weather was sunny, and the clarity of the air made the story's plot clearer.",
+          "audio": "exam-l6-l35-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "前景",
+          "pinyin": "qiánjǐng",
+          "english": "prospects; the outlook ahead",
+          "audio": "exam-l6-l35-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "潜力",
+          "pinyin": "qiánlì",
+          "english": "potential; undeveloped ability",
+          "audio": "exam-l6-l35-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "前期",
+          "pinyin": "qiánqī",
+          "english": "the early stage; a preliminary phase",
+          "audio": "exam-l6-l35-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "前提",
+          "pinyin": "qiántí",
+          "english": "a premise; a prerequisite",
+          "audio": "exam-l6-l35-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "谦虚",
+          "pinyin": "qiānxū",
+          "english": "modest; humble",
+          "audio": "exam-l6-l35-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "前者",
+          "pinyin": "qiánzhě",
+          "english": "the former, of two things",
+          "audio": "exam-l6-l35-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "瞧",
+          "pinyin": "qiáo",
+          "english": "to look; to see, in casual speech",
+          "audio": "exam-l6-l35-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "桥梁",
+          "pinyin": "qiáoliáng",
+          "english": "a bridge; a link between two sides",
+          "audio": "exam-l6-l35-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "巧妙",
+          "pinyin": "qiǎomiào",
+          "english": "clever; ingenious",
+          "audio": "exam-l6-l35-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "恰恰",
+          "pinyin": "qiàqià",
+          "english": "exactly; precisely",
+          "audio": "exam-l6-l35-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "起初",
+          "pinyin": "qǐchū",
+          "english": "at first; initially",
+          "audio": "exam-l6-l35-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "起点",
+          "pinyin": "qǐdiǎn",
+          "english": "a starting point",
+          "audio": "exam-l6-l35-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "启动",
+          "pinyin": "qǐdòng",
+          "english": "to start up; to launch",
+          "audio": "exam-l6-l35-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "切实",
+          "pinyin": "qièshí",
+          "english": "practical; effective; genuinely",
+          "audio": "exam-l6-l35-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "启发",
+          "pinyin": "qǐfā",
+          "english": "to enlighten; to inspire an idea",
+          "audio": "exam-l6-l35-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "气氛",
+          "pinyin": "qìfēn",
+          "english": "atmosphere; mood",
+          "audio": "exam-l6-l35-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "其间",
+          "pinyin": "qíjiān",
+          "english": "during that time; in the meantime",
+          "audio": "exam-l6-l35-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "清",
+          "pinyin": "qīng",
+          "english": "clear; clean; pure",
+          "audio": "exam-l6-l35-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "清晨",
+          "pinyin": "qīngchén",
+          "english": "early morning",
+          "audio": "exam-l6-l35-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "青春",
+          "pinyin": "qīngchūn",
+          "english": "youth; the prime of life",
+          "audio": "exam-l6-l35-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "青春期",
+          "pinyin": "qīngchūnqī",
+          "english": "puberty; adolescence",
+          "audio": "exam-l6-l35-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "清淡",
+          "pinyin": "qīngdàn",
+          "english": "light and bland, of food; quiet",
+          "audio": "exam-l6-l35-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "情节",
+          "pinyin": "qíngjié",
+          "english": "a plot; the course of events",
+          "audio": "exam-l6-l35-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "清洁",
+          "pinyin": "qīngjié",
+          "english": "clean; sanitation",
+          "audio": "exam-l6-l35-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "晴朗",
+          "pinyin": "qínglǎng",
+          "english": "clear and sunny",
+          "audio": "exam-l6-l35-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "清理",
+          "pinyin": "qīnglǐ",
+          "english": "to clear away; to tidy up",
+          "audio": "exam-l6-l35-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "清扫",
+          "pinyin": "qīngsǎo",
+          "english": "to sweep clean",
+          "audio": "exam-l6-l35-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "倾听",
+          "pinyin": "qīngtīng",
+          "english": "to listen attentively",
+          "audio": "exam-l6-l35-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "清洗",
+          "pinyin": "qīngxǐ",
+          "english": "to wash clean",
+          "audio": "exam-l6-l35-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "清晰",
+          "pinyin": "qīngxī",
+          "english": "clear and distinct",
+          "audio": "exam-l6-l35-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这个行业前景好，年轻人有潜力。",
+          "pinyin": "zhè gè háng yè qián jǐng hǎo nián qīng rén yǒu qián lì",
+          "english": "This industry has good prospects and young people have potential.",
+          "audio": "exam-l6-l35-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "前期准备是成功的前提。",
+          "pinyin": "qián qī zhǔn bèi shì chéng gōng de qián tí",
+          "english": "Preparation in the early stage is a prerequisite for success.",
+          "audio": "exam-l6-l35-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他待人谦虚；前者比后者更让人舒服。",
+          "pinyin": "tā dài rén qiān xū qián zhě bǐ hòu zhě gèng ràng rén shū fu",
+          "english": "He is modest; the former is more pleasant than the latter.",
+          "audio": "exam-l6-l35-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "你瞧，那座桥梁很漂亮。",
+          "pinyin": "nǐ qiáo nà zuò qiáo liáng hěn piào liang",
+          "english": "Look, that bridge is beautiful.",
+          "audio": "exam-l6-l35-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这个办法巧妙，恰恰解决了难题。",
+          "pinyin": "zhè gè bàn fǎ qiǎo miào qià qià jiě jué le nán tí",
+          "english": "This method is clever and precisely solves the hard problem.",
+          "audio": "exam-l6-l35-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "起初他站在起点不敢走。",
+          "pinyin": "qǐ chū tā zhàn zài qǐ diǎn bù gǎn zǒu",
+          "english": "At first he stood at the starting point, not daring to move.",
+          "audio": "exam-l6-l35-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "公司启动项目，采取了切实的步骤。",
+          "pinyin": "gōng sī qǐ dòng xiàng mù cǎi qǔ le qiè shí de bù zhòu",
+          "english": "The company launched the project and took practical steps.",
+          "audio": "exam-l6-l35-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "老师的话启发了我，气氛也轻松了。",
+          "pinyin": "lǎo shī de huà qǐ fā le wǒ qì fēn yě qīng sōng le",
+          "english": "The teacher's words inspired me and the mood relaxed.",
+          "audio": "exam-l6-l35-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "其间他度过青春，最难忘。",
+          "pinyin": "qí jiān tā dù guò qīng chūn zuì nán wàng",
+          "english": "During that time he spent his youth, the most memorable period.",
+          "audio": "exam-l6-l35-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "清晨空气清，天空晴朗。",
+          "pinyin": "qīng chén kōng qì qīng tiān kōng qíng lǎng",
+          "english": "In the early morning the air is clear and the sky is sunny.",
+          "audio": "exam-l6-l35-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "青春期饮食要清淡。",
+          "pinyin": "qīng chūn qī yǐn shí yào qīng dàn",
+          "english": "During puberty the diet should be light.",
+          "audio": "exam-l6-l35-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "书的情节很清晰：他清扫街道，清洗工具，清理垃圾，倾听教导，保持清洁。",
+          "pinyin": "shū de qíng jié hěn qīng xī tā qīng sǎo jiē dào qīng xǐ gōng jù qīng lǐ lā jī qīng tīng jiào dǎo bǎo chí qīng jié",
+          "english": "The book's plot is clear: he sweeps the street, washes the tools, clears the rubbish, listens to instructions, and keeps things clean.",
+          "audio": "exam-l6-l35-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

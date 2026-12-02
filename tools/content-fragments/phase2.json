@@ -1,0 +1,960 @@
+{
+  "hsk1-u1": [
+    {
+      "id": "hsk1-u1-l2",
+      "title": "My family and counting",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will learn to talk about your family and to count from one to ten. Words such as yi, er and san are the numbers one, two and three.",
+          "say": "In this lesson you will learn to talk about your family and to count from one to ten. Words such as ee, ar and sahn are the numbers one, two and three.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l2-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我家有五个人。",
+          "pinyin": "wǒ jiā yǒu wǔ ge rén",
+          "translation": "There are five people in my family.",
+          "audio": "hsk1-u1-l2-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jia means home or family. You means to have, and wu ge ren means five people. Ge is a word used when you count people.",
+          "say": "Jya means home or family. Yo means to have, and woo geh ren means five people. Geh is a word used when you count people.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l2-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这是我的爸爸和妈妈。",
+          "pinyin": "zhè shì wǒ de bàba hé māma",
+          "translation": "This is my father and mother.",
+          "audio": "hsk1-u1-l2-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Baba means father and mama means mother. He means and. The small word de links a person to you, as in my father.",
+          "say": "Bah-bah means father and mah-mah means mother. Heh means and. The small word deh links a person to you, as in my father.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l2-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我有一个哥哥和一个妹妹。",
+          "pinyin": "wǒ yǒu yí ge gēge hé yí ge mèimei",
+          "translation": "I have an older brother and a younger sister.",
+          "audio": "hsk1-u1-l2-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Gege is an older brother and meimei is a younger sister. Use yi ge before each one, because yi means one.",
+          "say": "Geh-geh is an older brother and may-may is a younger sister. Use ee geh before each one, because ee means one.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l2-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "你家里有几个人？",
+          "pinyin": "nǐ jiā lǐ yǒu jǐ ge rén",
+          "translation": "How many people are there in your family?",
+          "audio": "hsk1-u1-l2-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jia li means in the home, and ji ge ren asks how many people. Li means inside. Answer with a number, then ge and ren.",
+          "say": "Jya lee means in the home, and jee geh ren asks how many people. Lee means inside. Answer with a number, then geh and ren.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l2-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我爱我的家人。",
+          "pinyin": "wǒ ài wǒ de jiārén",
+          "translation": "I love my family.",
+          "audio": "hsk1-u1-l2-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "一", "pinyin": "yī", "english": "one", "audio": "hsk1-u1-l2-v1.mp3" },
+        { "id": "v2", "hanzi": "二", "pinyin": "èr", "english": "two", "audio": "hsk1-u1-l2-v2.mp3" },
+        { "id": "v3", "hanzi": "三", "pinyin": "sān", "english": "three", "audio": "hsk1-u1-l2-v3.mp3" },
+        { "id": "v4", "hanzi": "四", "pinyin": "sì", "english": "four", "audio": "hsk1-u1-l2-v4.mp3" },
+        { "id": "v5", "hanzi": "五", "pinyin": "wǔ", "english": "five", "audio": "hsk1-u1-l2-v5.mp3" },
+        { "id": "v6", "hanzi": "六", "pinyin": "liù", "english": "six", "audio": "hsk1-u1-l2-v6.mp3" },
+        { "id": "v7", "hanzi": "七", "pinyin": "qī", "english": "seven", "audio": "hsk1-u1-l2-v7.mp3" },
+        { "id": "v8", "hanzi": "八", "pinyin": "bā", "english": "eight", "audio": "hsk1-u1-l2-v8.mp3" },
+        { "id": "v9", "hanzi": "九", "pinyin": "jiǔ", "english": "nine", "audio": "hsk1-u1-l2-v9.mp3" },
+        { "id": "v10", "hanzi": "十", "pinyin": "shí", "english": "ten", "audio": "hsk1-u1-l2-v10.mp3" },
+        { "id": "v11", "hanzi": "家", "pinyin": "jiā", "english": "home; family", "audio": "hsk1-u1-l2-v11.mp3" },
+        { "id": "v12", "hanzi": "爸爸", "pinyin": "bàba", "english": "father", "audio": "hsk1-u1-l2-v12.mp3" },
+        { "id": "v13", "hanzi": "妈妈", "pinyin": "māma", "english": "mother", "audio": "hsk1-u1-l2-v13.mp3" },
+        { "id": "v14", "hanzi": "哥哥", "pinyin": "gēge", "english": "older brother", "audio": "hsk1-u1-l2-v14.mp3" },
+        { "id": "v15", "hanzi": "妹妹", "pinyin": "mèimei", "english": "younger sister", "audio": "hsk1-u1-l2-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我家有五个人。", "pinyin": "wǒ jiā yǒu wǔ ge rén", "english": "There are five people in my family.", "audio": "hsk1-u1-l2-s1.mp3" },
+        { "id": "s2", "hanzi": "我有一个哥哥。", "pinyin": "wǒ yǒu yí ge gēge", "english": "I have an older brother.", "audio": "hsk1-u1-l2-s2.mp3" },
+        { "id": "s3", "hanzi": "这是我妈妈。", "pinyin": "zhè shì wǒ māma", "english": "This is my mother.", "audio": "hsk1-u1-l2-s3.mp3" },
+        { "id": "s4", "hanzi": "你家里有几个人？", "pinyin": "nǐ jiā lǐ yǒu jǐ ge rén", "english": "How many people are in your family?", "audio": "hsk1-u1-l2-s4.mp3" },
+        { "id": "s5", "hanzi": "我有三个妹妹。", "pinyin": "wǒ yǒu sān ge mèimei", "english": "I have three younger sisters.", "audio": "hsk1-u1-l2-s5.mp3" },
+        { "id": "s6", "hanzi": "我的家很大。", "pinyin": "wǒ de jiā hěn dà", "english": "My family is big.", "audio": "hsk1-u1-l2-s6.mp3" },
+        { "id": "s7", "hanzi": "我们一起吃饭。", "pinyin": "wǒmen yìqǐ chī fàn", "english": "We eat together.", "audio": "hsk1-u1-l2-s7.mp3" },
+        { "id": "s8", "hanzi": "我爱我的家人。", "pinyin": "wǒ ài wǒ de jiārén", "english": "I love my family.", "audio": "hsk1-u1-l2-s8.mp3" }
+      ]
+    },
+    {
+      "id": "hsk1-u1-l3",
+      "title": "Where is it?",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will say where things are. The word zai means at or in, and words like li, shang and xia mean inside, on and under.",
+          "say": "In this lesson you will say where things are. The word dzai means at or in, and words like lee, shang and shya mean inside, on and under.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l3-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我的书在桌子上。",
+          "pinyin": "wǒ de shū zài zhuōzi shang",
+          "translation": "My book is on the table.",
+          "audio": "hsk1-u1-l3-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zai tells where something is. Shu means book and zhuozi means table. Shang means on, so zai zhuozi shang means on the table.",
+          "say": "Dzai tells where something is. Shoo means book and jwoh-dz means table. Shang means on, so dzai jwoh-dz shang means on the table.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l3-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "猫在椅子下面。",
+          "pinyin": "māo zài yǐzi xiàmiàn",
+          "translation": "The cat is under the chair.",
+          "audio": "hsk1-u1-l3-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Mao means cat and yizi means chair. Xiamian means under, the opposite of shangmian, which means on top.",
+          "say": "Mow means cat and ee-dz means chair. Shya-myen means under, the opposite of shang-myen, which means on top.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l3-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "学校在哪里？",
+          "pinyin": "xuéxiào zài nǎlǐ",
+          "translation": "Where is the school?",
+          "audio": "hsk1-u1-l3-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Xuexiao means school. Nali means where. Put zai before nali to ask where a place is.",
+          "say": "Sweh-shyow means school. Na-lee means where. Put dzai before na-lee to ask where a place is.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l3-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "银行在商店旁边。",
+          "pinyin": "yínháng zài shāngdiàn pángbiān",
+          "translation": "The bank is next to the shop.",
+          "audio": "hsk1-u1-l3-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Yinhang means bank and shangdian means shop. Pangbian means beside or next to. Li means inside, as in xuexiao li, at school.",
+          "say": "Yin-hang means bank and shang-dyen means shop. Pang-byen means beside or next to. Lee means inside, as in sweh-shyow lee, at school.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk1-u1-l3-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我的钥匙在包里。",
+          "pinyin": "wǒ de yàoshi zài bāo lǐ",
+          "translation": "My keys are in the bag.",
+          "audio": "hsk1-u1-l3-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "在", "pinyin": "zài", "english": "to be at; in", "audio": "hsk1-u1-l3-v1.mp3" },
+        { "id": "v2", "hanzi": "里", "pinyin": "lǐ", "english": "inside", "audio": "hsk1-u1-l3-v2.mp3" },
+        { "id": "v3", "hanzi": "上", "pinyin": "shàng", "english": "on; above", "audio": "hsk1-u1-l3-v3.mp3" },
+        { "id": "v4", "hanzi": "下", "pinyin": "xià", "english": "under; below", "audio": "hsk1-u1-l3-v4.mp3" },
+        { "id": "v5", "hanzi": "旁边", "pinyin": "pángbiān", "english": "beside", "audio": "hsk1-u1-l3-v5.mp3" },
+        { "id": "v6", "hanzi": "桌子", "pinyin": "zhuōzi", "english": "table", "audio": "hsk1-u1-l3-v6.mp3" },
+        { "id": "v7", "hanzi": "椅子", "pinyin": "yǐzi", "english": "chair", "audio": "hsk1-u1-l3-v7.mp3" },
+        { "id": "v8", "hanzi": "书", "pinyin": "shū", "english": "book", "audio": "hsk1-u1-l3-v8.mp3" },
+        { "id": "v9", "hanzi": "猫", "pinyin": "māo", "english": "cat", "audio": "hsk1-u1-l3-v9.mp3" },
+        { "id": "v10", "hanzi": "学校", "pinyin": "xuéxiào", "english": "school", "audio": "hsk1-u1-l3-v10.mp3" },
+        { "id": "v11", "hanzi": "银行", "pinyin": "yínháng", "english": "bank", "audio": "hsk1-u1-l3-v11.mp3" },
+        { "id": "v12", "hanzi": "商店", "pinyin": "shāngdiàn", "english": "shop; store", "audio": "hsk1-u1-l3-v12.mp3" },
+        { "id": "v13", "hanzi": "哪里", "pinyin": "nǎlǐ", "english": "where", "audio": "hsk1-u1-l3-v13.mp3" },
+        { "id": "v14", "hanzi": "包", "pinyin": "bāo", "english": "bag", "audio": "hsk1-u1-l3-v14.mp3" },
+        { "id": "v15", "hanzi": "钥匙", "pinyin": "yàoshi", "english": "key", "audio": "hsk1-u1-l3-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我的书在桌子上。", "pinyin": "wǒ de shū zài zhuōzi shang", "english": "My book is on the table.", "audio": "hsk1-u1-l3-s1.mp3" },
+        { "id": "s2", "hanzi": "猫在椅子下面。", "pinyin": "māo zài yǐzi xiàmiàn", "english": "The cat is under the chair.", "audio": "hsk1-u1-l3-s2.mp3" },
+        { "id": "s3", "hanzi": "学校在哪里？", "pinyin": "xuéxiào zài nǎlǐ", "english": "Where is the school?", "audio": "hsk1-u1-l3-s3.mp3" },
+        { "id": "s4", "hanzi": "银行在商店旁边。", "pinyin": "yínháng zài shāngdiàn pángbiān", "english": "The bank is next to the shop.", "audio": "hsk1-u1-l3-s4.mp3" },
+        { "id": "s5", "hanzi": "我的钥匙在包里。", "pinyin": "wǒ de yàoshi zài bāo lǐ", "english": "My keys are in the bag.", "audio": "hsk1-u1-l3-s5.mp3" },
+        { "id": "s6", "hanzi": "你在哪里？", "pinyin": "nǐ zài nǎlǐ", "english": "Where are you?", "audio": "hsk1-u1-l3-s6.mp3" },
+        { "id": "s7", "hanzi": "她在学校。", "pinyin": "tā zài xuéxiào", "english": "She is at school.", "audio": "hsk1-u1-l3-s7.mp3" },
+        { "id": "s8", "hanzi": "椅子在桌子旁边。", "pinyin": "yǐzi zài zhuōzi pángbiān", "english": "The chair is beside the table.", "audio": "hsk1-u1-l3-s8.mp3" }
+      ]
+    }
+  ],
+  "hsk2-u1": [
+    {
+      "id": "hsk2-u1-l2",
+      "title": "Shopping for clothes",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will buy clothes. Yifu means clothing, and you will ask duoshao qian, how much money, at the shop.",
+          "say": "In this lesson you will buy clothes. Ee-foo means clothing, and you will ask dwoh-show chyen, how much money, at the shop.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk2-u1-l2-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我想买一件衣服。",
+          "pinyin": "wǒ xiǎng mǎi yí jiàn yīfu",
+          "translation": "I would like to buy a piece of clothing.",
+          "audio": "hsk2-u1-l2-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Xiang means would like and mai means to buy. Jian is a word used for clothing items. Yifu means clothes.",
+          "say": "Shyeng means would like and my means to buy. Jyen is a word used for clothing items. Ee-foo means clothes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk2-u1-l2-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这件衬衫多少钱？",
+          "pinyin": "zhè jiàn chènshān duōshao qián",
+          "translation": "How much is this shirt?",
+          "audio": "hsk2-u1-l2-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Chenshan means shirt. Duoshao qian asks the price. Put zhe jian before the item to mean this one.",
+          "say": "Chen-shan means shirt. Dwoh-show chyen asks the price. Put jeh jyen before the item to mean this one.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk2-u1-l2-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我穿中号。",
+          "pinyin": "wǒ chuān zhōng hào",
+          "translation": "I wear a medium size.",
+          "audio": "hsk2-u1-l2-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Chuan means to wear. Zhong hao means medium size; da hao is large and xiao hao is small. Hao means number or size.",
+          "say": "Chwan means to wear. Jong how means medium size; dah how is large and shyow how is small. How means number or size.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk2-u1-l2-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我可以试一下吗？",
+          "pinyin": "wǒ kěyǐ shì yíxià ma",
+          "translation": "May I try it on?",
+          "audio": "hsk2-u1-l2-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Keyi means can or may. Shi yixia means to try. Ma at the end makes it a polite question. Heise means black and baise means white.",
+          "say": "Keh-yee means can or may. Shr ee-shya means to try. Mah at the end makes it a polite question. Hay-seh means black and bye-seh means white.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk2-u1-l2-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "太贵了，便宜一点吧。",
+          "pinyin": "tài guì le, piányi yìdiǎn ba",
+          "translation": "It is too expensive; please make it a bit cheaper.",
+          "audio": "hsk2-u1-l2-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "买", "pinyin": "mǎi", "english": "to buy", "audio": "hsk2-u1-l2-v1.mp3" },
+        { "id": "v2", "hanzi": "卖", "pinyin": "mài", "english": "to sell", "audio": "hsk2-u1-l2-v2.mp3" },
+        { "id": "v3", "hanzi": "衣服", "pinyin": "yīfu", "english": "clothes", "audio": "hsk2-u1-l2-v3.mp3" },
+        { "id": "v4", "hanzi": "衬衫", "pinyin": "chènshān", "english": "shirt", "audio": "hsk2-u1-l2-v4.mp3" },
+        { "id": "v5", "hanzi": "裤子", "pinyin": "kùzi", "english": "trousers", "audio": "hsk2-u1-l2-v5.mp3" },
+        { "id": "v6", "hanzi": "鞋", "pinyin": "xié", "english": "shoes", "audio": "hsk2-u1-l2-v6.mp3" },
+        { "id": "v7", "hanzi": "穿", "pinyin": "chuān", "english": "to wear", "audio": "hsk2-u1-l2-v7.mp3" },
+        { "id": "v8", "hanzi": "号", "pinyin": "hào", "english": "size; number", "audio": "hsk2-u1-l2-v8.mp3" },
+        { "id": "v9", "hanzi": "试", "pinyin": "shì", "english": "to try", "audio": "hsk2-u1-l2-v9.mp3" },
+        { "id": "v10", "hanzi": "贵", "pinyin": "guì", "english": "expensive", "audio": "hsk2-u1-l2-v10.mp3" },
+        { "id": "v11", "hanzi": "便宜", "pinyin": "piányi", "english": "cheap", "audio": "hsk2-u1-l2-v11.mp3" },
+        { "id": "v12", "hanzi": "颜色", "pinyin": "yánsè", "english": "colour", "audio": "hsk2-u1-l2-v12.mp3" },
+        { "id": "v13", "hanzi": "黑色", "pinyin": "hēisè", "english": "black", "audio": "hsk2-u1-l2-v13.mp3" },
+        { "id": "v14", "hanzi": "白色", "pinyin": "báisè", "english": "white", "audio": "hsk2-u1-l2-v14.mp3" },
+        { "id": "v15", "hanzi": "商场", "pinyin": "shāngchǎng", "english": "shopping mall", "audio": "hsk2-u1-l2-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我想买一件衣服。", "pinyin": "wǒ xiǎng mǎi yí jiàn yīfu", "english": "I would like to buy a piece of clothing.", "audio": "hsk2-u1-l2-s1.mp3" },
+        { "id": "s2", "hanzi": "这件衬衫多少钱？", "pinyin": "zhè jiàn chènshān duōshao qián", "english": "How much is this shirt?", "audio": "hsk2-u1-l2-s2.mp3" },
+        { "id": "s3", "hanzi": "我穿中号。", "pinyin": "wǒ chuān zhōng hào", "english": "I wear a medium size.", "audio": "hsk2-u1-l2-s3.mp3" },
+        { "id": "s4", "hanzi": "我可以试一下吗？", "pinyin": "wǒ kěyǐ shì yíxià ma", "english": "May I try it on?", "audio": "hsk2-u1-l2-s4.mp3" },
+        { "id": "s5", "hanzi": "这双鞋太贵了。", "pinyin": "zhè shuāng xié tài guì le", "english": "These shoes are too expensive.", "audio": "hsk2-u1-l2-s5.mp3" },
+        { "id": "s6", "hanzi": "我要那件白色的衬衫。", "pinyin": "wǒ yào nà jiàn báisè de chènshān", "english": "I want that white shirt.", "audio": "hsk2-u1-l2-s6.mp3" },
+        { "id": "s7", "hanzi": "裤子便宜一点吧。", "pinyin": "kùzi piányi yìdiǎn ba", "english": "Make the trousers a bit cheaper.", "audio": "hsk2-u1-l2-s7.mp3" },
+        { "id": "s8", "hanzi": "商场里有很多衣服。", "pinyin": "shāngchǎng lǐ yǒu hěn duō yīfu", "english": "There are many clothes in the mall.", "audio": "hsk2-u1-l2-s8.mp3" }
+      ]
+    }
+  ],
+  "hsk3-u1": [
+    {
+      "id": "hsk3-u1-l2",
+      "title": "Weather and seasons",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will talk about the weather and the four seasons. Tianqi means weather. You will learn to say hot, cold, rain and wind.",
+          "say": "In this lesson you will talk about the weather and the four seasons. Tyen-chee means weather. You will learn to say hot, cold, rain and wind.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk3-u1-l2-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "今天天气很好。",
+          "pinyin": "jīntiān tiānqì hěn hǎo",
+          "translation": "The weather is very good today.",
+          "audio": "hsk3-u1-l2-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jintian means today and tianqi means weather. Hen means very. To describe weather, put the adjective after tianqi or after the subject.",
+          "say": "Jin-tyen means today and tyen-chee means weather. Hen means very. To describe weather, put the adjective after tyen-chee or after the subject.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk3-u1-l2-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "今天下雨，很冷。",
+          "pinyin": "jīntiān xiàyǔ, hěn lěng",
+          "translation": "It is raining today, and it is cold.",
+          "audio": "hsk3-u1-l2-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Xiayu means to rain; yu means rain. Leng means cold and re means hot. Feng means wind.",
+          "say": "Shya-yoo means to rain; yoo means rain. Leng means cold and reh means hot. Feng means wind.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk3-u1-l2-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "春天暖和，秋天凉快。",
+          "pinyin": "chūntiān nuǎnhuo, qiūtiān liángkuai",
+          "translation": "Spring is warm and autumn is cool.",
+          "audio": "hsk3-u1-l2-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Chuntian is spring and qiutian is autumn. Nuanhuo means warm and liangkuai means cool. Xiatian is summer and dongtian is winter.",
+          "say": "Chwan-tyen is spring and chyo-tyen is autumn. Nwan-hwo means warm and lyang-kwai means cool. Shya-tyen is summer and dong-tyen is winter.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk3-u1-l2-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "明天会下雪吗？",
+          "pinyin": "míngtiān huì xiàxuě ma",
+          "translation": "Will it snow tomorrow?",
+          "audio": "hsk3-u1-l2-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Mingtian means tomorrow and hui means will. Xiaxue means to snow; xue is snow. Put hui before the verb to talk about the future.",
+          "say": "Ming-tyen means tomorrow and hway means will. Shya-sweh means to snow; sweh is snow. Put hway before the verb to talk about the future.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk3-u1-l2-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我最喜欢秋天。",
+          "pinyin": "wǒ zuì xǐhuan qiūtiān",
+          "translation": "I like autumn the most.",
+          "audio": "hsk3-u1-l2-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "天气", "pinyin": "tiānqì", "english": "weather", "audio": "hsk3-u1-l2-v1.mp3" },
+        { "id": "v2", "hanzi": "今天", "pinyin": "jīntiān", "english": "today", "audio": "hsk3-u1-l2-v2.mp3" },
+        { "id": "v3", "hanzi": "明天", "pinyin": "míngtiān", "english": "tomorrow", "audio": "hsk3-u1-l2-v3.mp3" },
+        { "id": "v4", "hanzi": "雨", "pinyin": "yǔ", "english": "rain", "audio": "hsk3-u1-l2-v4.mp3" },
+        { "id": "v5", "hanzi": "雪", "pinyin": "xuě", "english": "snow", "audio": "hsk3-u1-l2-v5.mp3" },
+        { "id": "v6", "hanzi": "风", "pinyin": "fēng", "english": "wind", "audio": "hsk3-u1-l2-v6.mp3" },
+        { "id": "v7", "hanzi": "冷", "pinyin": "lěng", "english": "cold", "audio": "hsk3-u1-l2-v7.mp3" },
+        { "id": "v8", "hanzi": "热", "pinyin": "rè", "english": "hot", "audio": "hsk3-u1-l2-v8.mp3" },
+        { "id": "v9", "hanzi": "暖和", "pinyin": "nuǎnhuo", "english": "warm", "audio": "hsk3-u1-l2-v9.mp3" },
+        { "id": "v10", "hanzi": "凉快", "pinyin": "liángkuai", "english": "cool", "audio": "hsk3-u1-l2-v10.mp3" },
+        { "id": "v11", "hanzi": "春天", "pinyin": "chūntiān", "english": "spring", "audio": "hsk3-u1-l2-v11.mp3" },
+        { "id": "v12", "hanzi": "夏天", "pinyin": "xiàtiān", "english": "summer", "audio": "hsk3-u1-l2-v12.mp3" },
+        { "id": "v13", "hanzi": "秋天", "pinyin": "qiūtiān", "english": "autumn", "audio": "hsk3-u1-l2-v13.mp3" },
+        { "id": "v14", "hanzi": "冬天", "pinyin": "dōngtiān", "english": "winter", "audio": "hsk3-u1-l2-v14.mp3" },
+        { "id": "v15", "hanzi": "会", "pinyin": "huì", "english": "will; can", "audio": "hsk3-u1-l2-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "今天天气很好。", "pinyin": "jīntiān tiānqì hěn hǎo", "english": "The weather is very good today.", "audio": "hsk3-u1-l2-s1.mp3" },
+        { "id": "s2", "hanzi": "今天下雨，很冷。", "pinyin": "jīntiān xiàyǔ, hěn lěng", "english": "It is raining today, and it is cold.", "audio": "hsk3-u1-l2-s2.mp3" },
+        { "id": "s3", "hanzi": "明天会下雪吗？", "pinyin": "míngtiān huì xiàxuě ma", "english": "Will it snow tomorrow?", "audio": "hsk3-u1-l2-s3.mp3" },
+        { "id": "s4", "hanzi": "春天暖和。", "pinyin": "chūntiān nuǎnhuo", "english": "Spring is warm.", "audio": "hsk3-u1-l2-s4.mp3" },
+        { "id": "s5", "hanzi": "夏天很热。", "pinyin": "xiàtiān hěn rè", "english": "Summer is very hot.", "audio": "hsk3-u1-l2-s5.mp3" },
+        { "id": "s6", "hanzi": "秋天凉快，我最喜欢。", "pinyin": "qiūtiān liángkuai, wǒ zuì xǐhuan", "english": "Autumn is cool, and I like it the most.", "audio": "hsk3-u1-l2-s6.mp3" },
+        { "id": "s7", "hanzi": "冬天有风，也有雪。", "pinyin": "dōngtiān yǒu fēng, yě yǒu xuě", "english": "In winter there is wind and also snow.", "audio": "hsk3-u1-l2-s7.mp3" },
+        { "id": "s8", "hanzi": "今天不冷，也不热。", "pinyin": "jīntiān bù lěng, yě bù rè", "english": "Today it is not cold and not hot.", "audio": "hsk3-u1-l2-s8.mp3" }
+      ]
+    }
+  ],
+  "hsk4-u1": [
+    {
+      "id": "hsk4-u1-l2",
+      "title": "At the post office",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will send a letter or a parcel. You buy a stamp, give an address and ask how long delivery takes. Youju means post office.",
+          "say": "In this lesson you will send a letter or a parcel. You buy a stamp, give an address and ask how long delivery takes. Yo-joo means post office.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk4-u1-l2-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我想寄一封信。",
+          "pinyin": "wǒ xiǎng jì yì fēng xìn",
+          "translation": "I would like to send a letter.",
+          "audio": "hsk4-u1-l2-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Ji means to send or to mail. Feng is a word used for letters and xin means letter. Shoujianren means the person receiving it.",
+          "say": "Jee means to send or to mail. Feng is a word used for letters and shen means letter. Sho-jyen-ren means the person receiving it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk4-u1-l2-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "寄这个包裹到北京要多少钱？",
+          "pinyin": "jì zhège bāoguǒ dào Běijīng yào duōshao qián",
+          "translation": "How much does it cost to send this parcel to Beijing?",
+          "audio": "hsk4-u1-l2-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Baoguo means parcel and dao means to. Yao duoshao qian asks how much it costs. Beijing is a city name, so it stays the same in English.",
+          "say": "Bow-gwo means parcel and dow means to. Yow dwoh-show chyen asks how much it costs. Beijing is a city name, so it stays the same in English.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk4-u1-l2-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "请写下你的地址和电话。",
+          "pinyin": "qǐng xiěxià nǐ de dìzhǐ hé diànhuà",
+          "translation": "Please write down your address and phone number.",
+          "audio": "hsk4-u1-l2-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Xie means to write and dizhi means address. Dianhua means phone. Qing makes the request polite. Kuaidi means express delivery.",
+          "say": "Syeh means to write and dee-jhr means address. Dyen-hwah means phone. Ching makes the request polite. Kwai-dee means express delivery.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk4-u1-l2-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "大概三天可以到。",
+          "pinyin": "dàgài sān tiān kěyǐ dào",
+          "translation": "It can arrive in about three days.",
+          "audio": "hsk4-u1-l2-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Dagai means about or roughly and tian means day. Keyi means can and dao means to arrive. Youfei means postage or delivery fee.",
+          "say": "Dah-gai means about or roughly and tyen means day. Keh-yee means can and dow means to arrive. Yo-fay means postage or delivery fee.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk4-u1-l2-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "请在这里签字。",
+          "pinyin": "qǐng zài zhèlǐ qiānzì",
+          "translation": "Please sign here.",
+          "audio": "hsk4-u1-l2-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "邮局", "pinyin": "yóujú", "english": "post office", "audio": "hsk4-u1-l2-v1.mp3" },
+        { "id": "v2", "hanzi": "寄", "pinyin": "jì", "english": "to send; to mail", "audio": "hsk4-u1-l2-v2.mp3" },
+        { "id": "v3", "hanzi": "信", "pinyin": "xìn", "english": "letter", "audio": "hsk4-u1-l2-v3.mp3" },
+        { "id": "v4", "hanzi": "包裹", "pinyin": "bāoguǒ", "english": "parcel; package", "audio": "hsk4-u1-l2-v4.mp3" },
+        { "id": "v5", "hanzi": "邮票", "pinyin": "yóupiào", "english": "stamp", "audio": "hsk4-u1-l2-v5.mp3" },
+        { "id": "v6", "hanzi": "地址", "pinyin": "dìzhǐ", "english": "address", "audio": "hsk4-u1-l2-v6.mp3" },
+        { "id": "v7", "hanzi": "电话", "pinyin": "diànhuà", "english": "telephone", "audio": "hsk4-u1-l2-v7.mp3" },
+        { "id": "v8", "hanzi": "收件人", "pinyin": "shōujiànrén", "english": "recipient", "audio": "hsk4-u1-l2-v8.mp3" },
+        { "id": "v9", "hanzi": "快递", "pinyin": "kuàidì", "english": "express delivery", "audio": "hsk4-u1-l2-v9.mp3" },
+        { "id": "v10", "hanzi": "明信片", "pinyin": "míngxìnpiàn", "english": "postcard", "audio": "hsk4-u1-l2-v10.mp3" },
+        { "id": "v11", "hanzi": "大概", "pinyin": "dàgài", "english": "approximately", "audio": "hsk4-u1-l2-v11.mp3" },
+        { "id": "v12", "hanzi": "天", "pinyin": "tiān", "english": "day", "audio": "hsk4-u1-l2-v12.mp3" },
+        { "id": "v13", "hanzi": "签字", "pinyin": "qiānzì", "english": "to sign", "audio": "hsk4-u1-l2-v13.mp3" },
+        { "id": "v14", "hanzi": "到", "pinyin": "dào", "english": "to arrive", "audio": "hsk4-u1-l2-v14.mp3" },
+        { "id": "v15", "hanzi": "邮费", "pinyin": "yóufèi", "english": "postage", "audio": "hsk4-u1-l2-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我想寄一封信。", "pinyin": "wǒ xiǎng jì yì fēng xìn", "english": "I would like to send a letter.", "audio": "hsk4-u1-l2-s1.mp3" },
+        { "id": "s2", "hanzi": "请写下你的地址。", "pinyin": "qǐng xiěxià nǐ de dìzhǐ", "english": "Please write down your address.", "audio": "hsk4-u1-l2-s2.mp3" },
+        { "id": "s3", "hanzi": "寄这个包裹到北京要多少钱？", "pinyin": "jì zhège bāoguǒ dào Běijīng yào duōshao qián", "english": "How much does it cost to send this parcel to Beijing?", "audio": "hsk4-u1-l2-s3.mp3" },
+        { "id": "s4", "hanzi": "大概三天可以到。", "pinyin": "dàgài sān tiān kěyǐ dào", "english": "It can arrive in about three days.", "audio": "hsk4-u1-l2-s4.mp3" },
+        { "id": "s5", "hanzi": "我要买一张邮票。", "pinyin": "wǒ yào mǎi yì zhāng yóupiào", "english": "I want to buy a stamp.", "audio": "hsk4-u1-l2-s5.mp3" },
+        { "id": "s6", "hanzi": "这是收件人的电话。", "pinyin": "zhè shì shōujiànrén de diànhuà", "english": "This is the recipient's phone number.", "audio": "hsk4-u1-l2-s6.mp3" },
+        { "id": "s7", "hanzi": "明信片比信便宜。", "pinyin": "míngxìnpiàn bǐ xìn piányi", "english": "A postcard is cheaper than a letter.", "audio": "hsk4-u1-l2-s7.mp3" },
+        { "id": "s8", "hanzi": "请在这里签字。", "pinyin": "qǐng zài zhèlǐ qiānzì", "english": "Please sign here.", "audio": "hsk4-u1-l2-s8.mp3" }
+      ]
+    }
+  ],
+  "hsk5-u1": [
+    {
+      "id": "hsk5-u1-l2",
+      "title": "Exercise and better sleep",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will talk about exercise and sleep. Duanlian means to work out, and shuimian means sleep. Small habits can change how you feel.",
+          "say": "In this lesson you will talk about exercise and sleep. Dwan-lyen means to work out, and shway-myen means sleep. Small habits can change how you feel.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk5-u1-l2-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我每天早上去跑步。",
+          "pinyin": "wǒ měitiān zǎoshang qù pǎobù",
+          "translation": "I go running every morning.",
+          "audio": "hsk5-u1-l2-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Paobu means to run; pao means to run. Qu means to go. Zaoshang means morning. Duanlian means to exercise or work out.",
+          "say": "Pow-boo means to run; pow means to run. Choo means to go. Zow-shang means morning. Dwan-lyen means to exercise or work out.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk5-u1-l2-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我有时候去游泳，有时候打球。",
+          "pinyin": "wǒ yǒu shíhou qù yóuyǒng, yǒu shíhou dǎ qiú",
+          "translation": "Sometimes I go swimming, sometimes I play ball.",
+          "audio": "hsk5-u1-l2-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "You shihou means sometimes. Youyong means to swim and da qiu means to play ball. Use it to list activities you do at different times.",
+          "say": "Yo shr-ho means sometimes. Yo-yong means to swim and dah chyo means to play ball. Use it to list activities you do at different times.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk5-u1-l2-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "最近我睡得不好，常常失眠。",
+          "pinyin": "zuìjìn wǒ shuì de bù hǎo, chángcháng shīmián",
+          "translation": "Recently I have not been sleeping well and often have insomnia.",
+          "audio": "hsk5-u1-l2-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Shui de bu hao means to sleep badly. Shiman means insomnia and jingshen means energy. Zaoshui means to sleep early.",
+          "say": "Shway deh boo how means to sleep badly. Shr-myen means insomnia and jing-shen means energy. Zow-shway means to sleep early.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk5-u1-l2-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "医生建议我早点睡，少玩手机。",
+          "pinyin": "yīshēng jiànyì wǒ zǎo diǎn shuì, shǎo wán shǒujī",
+          "translation": "The doctor suggests I sleep earlier and use my phone less.",
+          "audio": "hsk5-u1-l2-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jianyi means to suggest and zao dian means earlier. Shouji means mobile phone. Aoye means to stay up late, which often makes sleep worse.",
+          "say": "Jyen-yee means to suggest and zow dee-en means earlier. Sho-jee means mobile phone. Ow-yeh means to stay up late, which often makes sleep worse.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk5-u1-l2-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "坚持锻炼以后，我精神好多了。",
+          "pinyin": "jiānchí duànliàn yǐhòu, wǒ jīngshen hǎo duō le",
+          "translation": "After keeping up exercise, my energy is much better.",
+          "audio": "hsk5-u1-l2-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "锻炼", "pinyin": "duànliàn", "english": "to exercise; work out", "audio": "hsk5-u1-l2-v1.mp3" },
+        { "id": "v2", "hanzi": "跑步", "pinyin": "pǎobù", "english": "to run; jogging", "audio": "hsk5-u1-l2-v2.mp3" },
+        { "id": "v3", "hanzi": "游泳", "pinyin": "yóuyǒng", "english": "to swim", "audio": "hsk5-u1-l2-v3.mp3" },
+        { "id": "v4", "hanzi": "打球", "pinyin": "dǎqiú", "english": "to play ball", "audio": "hsk5-u1-l2-v4.mp3" },
+        { "id": "v5", "hanzi": "有时候", "pinyin": "yǒushíhou", "english": "sometimes", "audio": "hsk5-u1-l2-v5.mp3" },
+        { "id": "v6", "hanzi": "失眠", "pinyin": "shīmián", "english": "insomnia", "audio": "hsk5-u1-l2-v6.mp3" },
+        { "id": "v7", "hanzi": "建议", "pinyin": "jiànyì", "english": "to suggest; suggestion", "audio": "hsk5-u1-l2-v7.mp3" },
+        { "id": "v8", "hanzi": "早点", "pinyin": "zǎodiǎn", "english": "earlier; a bit early", "audio": "hsk5-u1-l2-v8.mp3" },
+        { "id": "v9", "hanzi": "手机", "pinyin": "shǒujī", "english": "mobile phone", "audio": "hsk5-u1-l2-v9.mp3" },
+        { "id": "v10", "hanzi": "熬夜", "pinyin": "áoyè", "english": "to stay up late", "audio": "hsk5-u1-l2-v10.mp3" },
+        { "id": "v11", "hanzi": "坚持", "pinyin": "jiānchí", "english": "to keep up; persist", "audio": "hsk5-u1-l2-v11.mp3" },
+        { "id": "v12", "hanzi": "精神", "pinyin": "jīngshen", "english": "energy; spirits", "audio": "hsk5-u1-l2-v12.mp3" },
+        { "id": "v13", "hanzi": "健身房", "pinyin": "jiànshēnfáng", "english": "gym", "audio": "hsk5-u1-l2-v13.mp3" },
+        { "id": "v14", "hanzi": "睡", "pinyin": "shuì", "english": "to sleep", "audio": "hsk5-u1-l2-v14.mp3" },
+        { "id": "v15", "hanzi": "健康", "pinyin": "jiànkāng", "english": "healthy; health", "audio": "hsk5-u1-l2-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我每天早上去跑步。", "pinyin": "wǒ měitiān zǎoshang qù pǎobù", "english": "I go running every morning.", "audio": "hsk5-u1-l2-s1.mp3" },
+        { "id": "s2", "hanzi": "我有时候去游泳。", "pinyin": "wǒ yǒu shíhou qù yóuyǒng", "english": "Sometimes I go swimming.", "audio": "hsk5-u1-l2-s2.mp3" },
+        { "id": "s3", "hanzi": "最近我睡得不好。", "pinyin": "zuìjìn wǒ shuì de bù hǎo", "english": "Recently I have not been sleeping well.", "audio": "hsk5-u1-l2-s3.mp3" },
+        { "id": "s4", "hanzi": "医生建议我早点睡。", "pinyin": "yīshēng jiànyì wǒ zǎo diǎn shuì", "english": "The doctor suggests I sleep earlier.", "audio": "hsk5-u1-l2-s4.mp3" },
+        { "id": "s5", "hanzi": "不要常常熬夜。", "pinyin": "búyào chángcháng áoyè", "english": "Try not to stay up late often.", "audio": "hsk5-u1-l2-s5.mp3" },
+        { "id": "s6", "hanzi": "坚持锻炼以后我精神好多了。", "pinyin": "jiānchí duànliàn yǐhòu wǒ jīngshen hǎo duō le", "english": "After keeping up exercise, my energy is much better.", "audio": "hsk5-u1-l2-s6.mp3" },
+        { "id": "s7", "hanzi": "晚上我少玩手机。", "pinyin": "wǎnshang wǒ shǎo wán shǒujī", "english": "In the evening I use my phone less.", "audio": "hsk5-u1-l2-s7.mp3" },
+        { "id": "s8", "hanzi": "健身房离家不远。", "pinyin": "jiànshēnfáng lí jiā bù yuǎn", "english": "The gym is not far from home.", "audio": "hsk5-u1-l2-s8.mp3" }
+      ]
+    }
+  ],
+  "hsk6-u1": [
+    {
+      "id": "hsk6-u1-l2",
+      "title": "News and plans",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will read simple news and talk about plans. Xinwen means news and baodao means a report. Longer sentences often put time and place before the main action.",
+          "say": "In this lesson you will read simple news and talk about plans. Shen-wen means news and bow-dow means a report. Longer sentences often put time and place before the main action.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk6-u1-l2-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "报纸上说，明天有一场音乐会。",
+          "pinyin": "bàozhǐ shang shuō, míngtiān yǒu yì chǎng yīnyuèhuì",
+          "translation": "The newspaper says there will be a concert tomorrow.",
+          "audio": "hsk6-u1-l2-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Baozhi means newspaper and shang means on. Yi chang is a word used for an event. Yinyuehui means concert.",
+          "say": "Bow-jhr means newspaper and shang means on. Ee chang is a word used for an event. Yin-yweh-hway means concert.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk6-u1-l2-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "会议推迟到下周五。",
+          "pinyin": "huìyì tuīchí dào xià zhōu wǔ",
+          "translation": "The meeting has been postponed to next Friday.",
+          "audio": "hsk6-u1-l2-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Huiyi means meeting and tuichi means to postpone. Xia zhou means next week. Wu means Friday; the weekdays are numbered one through six.",
+          "say": "Hway-yee means meeting and tway-chr means to postpone. Shya joh means next week. Woo means Friday; the weekdays are numbered one through six.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk6-u1-l2-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "主办方预计会有很多人参加。",
+          "pinyin": "zhǔbànfāng yùjì huì yǒu hěn duō rén cānjiā",
+          "translation": "The organizers expect many people to attend.",
+          "audio": "hsk6-u1-l2-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zhubanfang means the organizers and yuji means to estimate or expect. Canjia means to take part. Yujing means a forecast.",
+          "say": "Joo-ban-fang means the organizers and yoo-jee means to estimate or expect. Tsan-jya means to take part. Yoo-jing means a forecast.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk6-u1-l2-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "虽然还没公布，但是消息已经传开了。",
+          "pinyin": "suīrán hái méi gōngbù, dànshì xiāoxi yǐjīng chuánkāi le",
+          "translation": "Although it has not been announced yet, the news has spread.",
+          "audio": "hsk6-u1-l2-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Gongbu means to announce and xiaoxi means news or a message. Chuankai means to spread. Haimei means not yet and yijing means already.",
+          "say": "Gong-boo means to announce and shyow-see means news or a message. Chwan-kai means to spread. Hai-may means not yet and yee-jing means already.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk6-u1-l2-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我打算关注这件事的进展。",
+          "pinyin": "wǒ dǎsuàn guānzhù zhè jiàn shì de jìnzhǎn",
+          "translation": "I plan to follow the progress of this matter.",
+          "audio": "hsk6-u1-l2-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "新闻", "pinyin": "xīnwén", "english": "news", "audio": "hsk6-u1-l2-v1.mp3" },
+        { "id": "v2", "hanzi": "报道", "pinyin": "bàodào", "english": "report; to report", "audio": "hsk6-u1-l2-v2.mp3" },
+        { "id": "v3", "hanzi": "报纸", "pinyin": "bàozhǐ", "english": "newspaper", "audio": "hsk6-u1-l2-v3.mp3" },
+        { "id": "v4", "hanzi": "消息", "pinyin": "xiāoxi", "english": "message; news", "audio": "hsk6-u1-l2-v4.mp3" },
+        { "id": "v5", "hanzi": "会议", "pinyin": "huìyì", "english": "meeting", "audio": "hsk6-u1-l2-v5.mp3" },
+        { "id": "v6", "hanzi": "推迟", "pinyin": "tuīchí", "english": "to postpone", "audio": "hsk6-u1-l2-v6.mp3" },
+        { "id": "v7", "hanzi": "参加", "pinyin": "cānjiā", "english": "to participate", "audio": "hsk6-u1-l2-v7.mp3" },
+        { "id": "v8", "hanzi": "预计", "pinyin": "yùjì", "english": "to estimate; expect", "audio": "hsk6-u1-l2-v8.mp3" },
+        { "id": "v9", "hanzi": "公布", "pinyin": "gōngbù", "english": "to announce", "audio": "hsk6-u1-l2-v9.mp3" },
+        { "id": "v10", "hanzi": "进展", "pinyin": "jìnzhǎn", "english": "progress", "audio": "hsk6-u1-l2-v10.mp3" },
+        { "id": "v11", "hanzi": "关注", "pinyin": "guānzhù", "english": "to follow; pay attention", "audio": "hsk6-u1-l2-v11.mp3" },
+        { "id": "v12", "hanzi": "举行", "pinyin": "jǔxíng", "english": "to hold (an event)", "audio": "hsk6-u1-l2-v12.mp3" },
+        { "id": "v13", "hanzi": "采访", "pinyin": "cǎifǎng", "english": "to interview", "audio": "hsk6-u1-l2-v13.mp3" },
+        { "id": "v14", "hanzi": "记者", "pinyin": "jìzhě", "english": "journalist", "audio": "hsk6-u1-l2-v14.mp3" },
+        { "id": "v15", "hanzi": "现场", "pinyin": "xiànchǎng", "english": "scene; on site", "audio": "hsk6-u1-l2-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "报纸上说，明天有一场音乐会。", "pinyin": "bàozhǐ shang shuō, míngtiān yǒu yì chǎng yīnyuèhuì", "english": "The newspaper says there will be a concert tomorrow.", "audio": "hsk6-u1-l2-s1.mp3" },
+        { "id": "s2", "hanzi": "会议推迟到下周五。", "pinyin": "huìyì tuīchí dào xià zhōu wǔ", "english": "The meeting has been postponed to next Friday.", "audio": "hsk6-u1-l2-s2.mp3" },
+        { "id": "s3", "hanzi": "主办方预计会有很多人参加。", "pinyin": "zhǔbànfāng yùjì huì yǒu hěn duō rén cānjiā", "english": "The organizers expect many people to attend.", "audio": "hsk6-u1-l2-s3.mp3" },
+        { "id": "s4", "hanzi": "消息已经传开了。", "pinyin": "xiāoxi yǐjīng chuánkāi le", "english": "The news has spread.", "audio": "hsk6-u1-l2-s4.mp3" },
+        { "id": "s5", "hanzi": "记者采访了参加者。", "pinyin": "jìzhě cǎifǎng le cānjiā zhě", "english": "The journalist interviewed the participants.", "audio": "hsk6-u1-l2-s5.mp3" },
+        { "id": "s6", "hanzi": "活动下个月举行。", "pinyin": "huódòng xià ge yuè jǔxíng", "english": "The event will be held next month.", "audio": "hsk6-u1-l2-s6.mp3" },
+        { "id": "s7", "hanzi": "我打算关注这件事的进展。", "pinyin": "wǒ dǎsuàn guānzhù zhè jiàn shì de jìnzhǎn", "english": "I plan to follow the progress of this matter.", "audio": "hsk6-u1-l2-s7.mp3" },
+        { "id": "s8", "hanzi": "现场有很多人。", "pinyin": "xiànchǎng yǒu hěn duō rén", "english": "There are many people at the scene.", "audio": "hsk6-u1-l2-s8.mp3" }
+      ]
+    }
+  ],
+  "hsk7-u1": [
+    {
+      "id": "hsk7-u1-l2",
+      "title": "Culture and comparison",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will compare customs and describe cultural differences. Wenhua means culture and chuantong means tradition. Advanced Chinese often uses gentle words such as xiangsi, similar, and chayi, difference.",
+          "say": "In this lesson you will compare customs and describe cultural differences. Wen-hwah means culture and chwan-tong means tradition. Advanced Chinese often uses gentle words such as shyang-see, similar, and chah-yee, difference.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk7-u1-l2-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "两个国家的饮食文化有很多相似之处。",
+          "pinyin": "liǎng ge guójiā de yǐnshí wénhuà yǒu hěn duō xiāngsì zhī chù",
+          "translation": "The food cultures of the two countries have many similarities.",
+          "audio": "hsk7-u1-l2-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Yinshi means food and drink. Guojia means country. Xiangsi means similar and zhi chu means point or aspect. Yu means with or and in formal writing.",
+          "say": "Yin-shr means food and drink. Gwo-jya means country. Shyang-see means similar and jhr choo means point or aspect. Yoo means with or and in formal writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk7-u1-l2-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "虽然习俗不同，但是彼此都很尊重。",
+          "pinyin": "suīrán xísú bù tóng, dànshì bǐcǐ dōu hěn zūnzhòng",
+          "translation": "Although the customs differ, they respect each other.",
+          "audio": "hsk7-u1-l2-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Xisu means custom and butong means different. Bici means each other and zunzhong means to respect. Dou means both or all.",
+          "say": "See-soo means custom and boo-tong means different. Bee-see means each other and dzoon-jong means to respect. Doh means both or all.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk7-u1-l2-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "相比之下，这里的节奏更慢一些。",
+          "pinyin": "xiāngbǐ zhī xià, zhèlǐ de jiézòu gèng màn yìxiē",
+          "translation": "By comparison, the pace here is a little slower.",
+          "audio": "hsk7-u1-l2-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Xiangbi zhixia means by comparison. Jiezou means rhythm or pace. Geng means more and yixie means a little. Man means slow, the opposite of kuai.",
+          "say": "Shyang-bee jhr shya means by comparison. Jyeh-dzoh means rhythm or pace. Geng means more and ee-syeh means a little. Man means slow, the opposite of kwai.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk7-u1-l2-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这种差异背后有深厚的历史原因。",
+          "pinyin": "zhè zhǒng chāyì bèihòu yǒu shēnhòu de lìshǐ yuányīn",
+          "translation": "Behind this difference there are deep historical reasons.",
+          "audio": "hsk7-u1-l2-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Chayi means difference and beihou means behind. Shenhou means deep and lishi means history. Yuanyin means cause or reason, a formal word for why.",
+          "say": "Chah-yee means difference and bay-ho means behind. Shen-ho means deep and lee-shr means history. Ywen-yin means cause or reason, a formal word for why.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "hsk7-u1-l2-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "交流的意义在于互相学习。",
+          "pinyin": "jiāoliú de yìyì zài yú hùxiāng xuéxí",
+          "translation": "The value of exchange lies in learning from each other.",
+          "audio": "hsk7-u1-l2-b10.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "文化", "pinyin": "wénhuà", "english": "culture", "audio": "hsk7-u1-l2-v1.mp3" },
+        { "id": "v2", "hanzi": "传统", "pinyin": "chuántǒng", "english": "tradition", "audio": "hsk7-u1-l2-v2.mp3" },
+        { "id": "v3", "hanzi": "习俗", "pinyin": "xísú", "english": "custom", "audio": "hsk7-u1-l2-v3.mp3" },
+        { "id": "v4", "hanzi": "差异", "pinyin": "chāyì", "english": "difference", "audio": "hsk7-u1-l2-v4.mp3" },
+        { "id": "v5", "hanzi": "相似", "pinyin": "xiāngsì", "english": "similar", "audio": "hsk7-u1-l2-v5.mp3" },
+        { "id": "v6", "hanzi": "相比", "pinyin": "xiāngbǐ", "english": "compared with", "audio": "hsk7-u1-l2-v6.mp3" },
+        { "id": "v7", "hanzi": "尊重", "pinyin": "zūnzhòng", "english": "to respect", "audio": "hsk7-u1-l2-v7.mp3" },
+        { "id": "v8", "hanzi": "彼此", "pinyin": "bǐcǐ", "english": "each other", "audio": "hsk7-u1-l2-v8.mp3" },
+        { "id": "v9", "hanzi": "交流", "pinyin": "jiāoliú", "english": "exchange; communication", "audio": "hsk7-u1-l2-v9.mp3" },
+        { "id": "v10", "hanzi": "历史", "pinyin": "lìshǐ", "english": "history", "audio": "hsk7-u1-l2-v10.mp3" },
+        { "id": "v11", "hanzi": "原因", "pinyin": "yuányīn", "english": "reason; cause", "audio": "hsk7-u1-l2-v11.mp3" },
+        { "id": "v12", "hanzi": "节奏", "pinyin": "jiézòu", "english": "rhythm; pace", "audio": "hsk7-u1-l2-v12.mp3" },
+        { "id": "v13", "hanzi": "深厚", "pinyin": "shēnhòu", "english": "deep; profound", "audio": "hsk7-u1-l2-v13.mp3" },
+        { "id": "v14", "hanzi": "包容", "pinyin": "bāoróng", "english": "to be inclusive", "audio": "hsk7-u1-l2-v14.mp3" },
+        { "id": "v15", "hanzi": "背后", "pinyin": "bèihòu", "english": "behind", "audio": "hsk7-u1-l2-v15.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "两个国家的饮食文化有很多相似之处。", "pinyin": "liǎng ge guójiā de yǐnshí wénhuà yǒu hěn duō xiāngsì zhī chù", "english": "The food cultures of the two countries have many similarities.", "audio": "hsk7-u1-l2-s1.mp3" },
+        { "id": "s2", "hanzi": "虽然习俗不同，但是彼此尊重。", "pinyin": "suīrán xísú bù tóng, dànshì bǐcǐ zūnzhòng", "english": "Although the customs differ, they respect each other.", "audio": "hsk7-u1-l2-s2.mp3" },
+        { "id": "s3", "hanzi": "相比之下，这里的节奏更慢一些。", "pinyin": "xiāngbǐ zhī xià, zhèlǐ de jiézòu gèng màn yìxiē", "english": "By comparison, the pace here is a little slower.", "audio": "hsk7-u1-l2-s3.mp3" },
+        { "id": "s4", "hanzi": "这种差异背后有历史原因。", "pinyin": "zhè zhǒng chāyì bèihòu yǒu lìshǐ yuányīn", "english": "Behind this difference there are deep historical reasons.", "audio": "hsk7-u1-l2-s4.mp3" },
+        { "id": "s5", "hanzi": "交流的意义在于互相学习。", "pinyin": "jiāoliú de yìyì zài yú hùxiāng xuéxí", "english": "The value of exchange lies in learning from each other.", "audio": "hsk7-u1-l2-s5.mp3" },
+        { "id": "s6", "hanzi": "传统习俗值得尊重。", "pinyin": "chuántǒng xísú zhídé zūnzhòng", "english": "Traditional customs deserve respect.", "audio": "hsk7-u1-l2-s6.mp3" },
+        { "id": "s7", "hanzi": "两种语言有很多不同。", "pinyin": "liǎng zhǒng yǔyán yǒu hěn duō bùtóng", "english": "The two languages have many differences.", "audio": "hsk7-u1-l2-s7.mp3" },
+        { "id": "s8", "hanzi": "我们应该互相包容。", "pinyin": "wǒmen yīnggāi hùxiāng bāoróng", "english": "We should be inclusive toward each other.", "audio": "hsk7-u1-l2-s8.mp3" }
+      ]
+    }
+  ]
+}

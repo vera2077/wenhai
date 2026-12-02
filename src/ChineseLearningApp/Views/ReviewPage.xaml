@@ -1,0 +1,80 @@
+<UserControl FontFamily="{StaticResource AppFontFamily}"
+    x:Class="ChineseLearningApp.Views.ReviewPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer VerticalScrollBarVisibility="Visible" HorizontalScrollBarVisibility="Disabled">
+        <Grid Padding="32">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="Review" FontSize="30" FontWeight="SemiBold" />
+            <StackPanel Grid.Row="1" Spacing="4" Margin="0,8,0,16">
+                <TextBlock
+                    Text="Only items you have actually encountered appear here. Nothing is owed on any particular day."
+                    Opacity="0.7"
+                    TextWrapping="Wrap" />
+                <TextBlock Text="{Binding SummaryText}" FontSize="12" Opacity="0.6" />
+                <TextBlock Text="{Binding NoticeText}" FontSize="13" Opacity="0.7" TextWrapping="Wrap" />
+                <TextBlock Text="{Binding EmptyText}" TextWrapping="Wrap" FontSize="13" Opacity="0.75" />
+            </StackPanel>
+
+            <Grid Grid.Row="2">
+                <ListView ItemsSource="{Binding Rows}" ScrollViewer.VerticalScrollBarVisibility="Disabled">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnSpacing="10" RowSpacing="8">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" MinWidth="28" />
+                                    <ColumnDefinition Width="Auto" MinWidth="52" />
+                                    <ColumnDefinition Width="*" MinWidth="0" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock
+                                    Text="{Binding Hanzi}"
+                                    FontSize="18"
+                                    VerticalAlignment="Center" />
+                                <TextBlock
+                                    Grid.Column="1"
+                                    Text="{Binding Pinyin}"
+                                    Opacity="0.7"
+                                    VerticalAlignment="Center" />
+                                <TextBlock
+                                    Grid.Column="2"
+                                    Text="{Binding English}"
+                                    VerticalAlignment="Center"
+                                    TextWrapping="Wrap" />
+                                <TextBlock
+                                    Grid.Column="3"
+                                    Text="{Binding WeaknessText}"
+                                    ToolTipService.ToolTip="{Binding SkillName}"
+                                    Opacity="0.6"
+                                    VerticalAlignment="Center"
+                                    TextWrapping="Wrap" />
+
+                                <StackPanel
+                                    Grid.Row="1"
+                                    Grid.ColumnSpan="4"
+                                    Orientation="Horizontal"
+                                    Spacing="8"
+                                    HorizontalAlignment="Right">
+                                    <Button Content="Play" Command="{Binding PlayCommand}" />
+                                    <Button Content="Got it" Command="{Binding CorrectCommand}" />
+                                    <Button Content="Again" Command="{Binding WrongCommand}" />
+                                </StackPanel>
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

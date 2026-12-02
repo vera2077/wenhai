@@ -1,0 +1,2036 @@
+{
+  "level": 5,
+  "unitId": "hsk5-u1",
+  "lessons": [
+    {
+      "id": "exam-l5-l01",
+      "title": "Sighs, Seat Belts, and Safekeeping",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words about feelings and safety. 唉 (ài) is a sigh of tiredness, while 哎 (āi) is a quick call to get someone's attention; the tone changes the job the word does. 哎呀 (āiyā) is the bigger exclamation you use when something surprises you.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l01-b1.mp3",
+          "say": "This lesson gathers words about feelings and safety. 唉 (eye) is a sigh of tiredness, while 哎 (eye) is a quick call to get someone's attention; the tone changes the job the word does. 哎呀 (eye ya) is the bigger exclamation you use when something surprises you."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "哎呀，安全带还没系好呢！",
+          "pinyin": "āiyā ānquándài hái méi xì hǎo ne",
+          "translation": "Oh dear, the seat belt isn't fastened yet!",
+          "audio": "exam-l5-l01-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Two verbs here both mean 'keep,' but they split neatly. 保持 (bǎochí) keeps a state going, as in 保持安静 (bǎochí ānjìng, stay quiet); 保留 (bǎoliú) holds something back or saves it for later. 保存 (bǎocún) is closer to storing something safely.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l01-b3.mp3",
+          "say": "Two verbs here both mean 'keep,' but they split neatly. 保持 (bow chee) keeps a state going, as in 保持安静 (bow chee an jing, stay quiet); 保留 (bow lyo) holds something back or saves it for later. 保存 (bow tsun) is closer to storing something safely."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "请把这份报告保存好，也保留一份副本。",
+          "pinyin": "qǐng bǎ zhè fèn bàogào bǎocún hǎo yě bǎoliú yí fèn fùběn",
+          "translation": "Please save this report well and keep a copy too.",
+          "audio": "exam-l5-l01-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The 保 (bǎo) family clusters around protection. 保安 (bǎo'ān) is a security guard, 保险 (bǎoxiǎn) is insurance, and 保护 (bǎohù) is the plain verb 'protect.' Notice that 保险 can also work as an adjective meaning 'safe.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l01-b5.mp3",
+          "say": "The 保 (bow) family clusters around protection. 保安 (bow'an) is a security guard, 保险 (bow shyen) is insurance, and 保护 (bow hoo) is the plain verb 'protect.' Notice that 保险 can also work as an adjective meaning 'safe.'"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "保安说，把包裹放在保险柜里比较保险。",
+          "pinyin": "bǎo'ān shuō bǎ bāoguǒ fàng zài bǎoxiǎn guì lǐ bǐjiào bǎoxiǎn",
+          "translation": "The guard said it is safer to put the parcel in the safe.",
+          "audio": "exam-l5-l01-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "For news language, 报道 (bàodào) is a news story or the act of covering it, while 报告 (bàogào) is a formal report you present. 报到 (bàodào) shares the sound with 报道 but means checking in on arrival, so context does the separating.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l01-b7.mp3",
+          "say": "For news language, 报道 (bow dow) is a news story or the act of covering it, while 报告 (bow gow) is a formal report you present. 报到 (bow dow) shares the sound with 报道 but means checking in on arrival, so context does the separating."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "报到以后，他看了一篇关于会议的报道。",
+          "pinyin": "bàodào yǐhòu tā kàn le yì piān guānyú huìyì de bàodào",
+          "translation": "After checking in, he read a news report about the meeting.",
+          "audio": "exam-l5-l01-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "包含 (bāohán) and 包括 (bāokuò) both mean 'include,' but 包含 often describes what a thing holds inside it, while 包括 lists members of a set. In writing, 包括 is the safer neutral choice for a list.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l01-b9.mp3",
+          "say": "包含 (bow han) and 包括 (bow koo) both mean 'include,' but 包含 often describes what a thing holds inside it, while 包括 lists members of a set. In writing, 包括 is the safer neutral choice for a list."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "价格包含早餐，也包括晚餐吗？",
+          "pinyin": "jiàgé bāohán zǎocān yě bāokuò wǎncān ma",
+          "translation": "Does the price include breakfast, and dinner as well?",
+          "audio": "exam-l5-l01-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Time words here are concrete: 傍晚 (bàngwǎn) is the soft light before full dark, 半夜 (bànyè) is the middle of the night, and 熬夜 (áoyè) is staying awake past bedtime. 暗 (àn) simply means dim or dark.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l01-b11.mp3",
+          "say": "Time words here are concrete: 傍晚 (bahng wan) is the soft light before full dark, 半夜 (ban yeh) is the middle of the night, and 熬夜 (ow yeh) is staying awake past bedtime. 暗 (an) simply means dim or dark."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "傍晚天就暗了，别熬夜到半夜。",
+          "pinyin": "bàngwǎn tiān jiù àn le bié áoyè dào bànyè",
+          "translation": "It gets dark by dusk; do not stay up until midnight.",
+          "audio": "exam-l5-l01-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "唉",
+          "pinyin": "ài",
+          "english": "sigh of tiredness or sadness",
+          "audio": "exam-l5-l01-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "哎",
+          "pinyin": "āi",
+          "english": "hey; oh (to get attention)",
+          "audio": "exam-l5-l01-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "爱护",
+          "pinyin": "àihù",
+          "english": "care for and protect",
+          "audio": "exam-l5-l01-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "哎呀",
+          "pinyin": "āiyā",
+          "english": "oh dear; ouch",
+          "audio": "exam-l5-l01-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "暗",
+          "pinyin": "àn",
+          "english": "dark; dim",
+          "audio": "exam-l5-l01-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "安",
+          "pinyin": "ān",
+          "english": "calm; steady; to install",
+          "audio": "exam-l5-l01-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "安全带",
+          "pinyin": "ānquándài",
+          "english": "seat belt",
+          "audio": "exam-l5-l01-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "安慰",
+          "pinyin": "ānwèi",
+          "english": "comfort; console",
+          "audio": "exam-l5-l01-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "安装",
+          "pinyin": "ānzhuāng",
+          "english": "install; fix in place",
+          "audio": "exam-l5-l01-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "熬夜",
+          "pinyin": "áoyè",
+          "english": "stay up late",
+          "audio": "exam-l5-l01-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "白",
+          "pinyin": "bái",
+          "english": "white; in vain",
+          "audio": "exam-l5-l01-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "傍晚",
+          "pinyin": "bàngwǎn",
+          "english": "early evening; dusk",
+          "audio": "exam-l5-l01-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "半夜",
+          "pinyin": "bànyè",
+          "english": "middle of the night",
+          "audio": "exam-l5-l01-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "薄",
+          "pinyin": "báo",
+          "english": "thin; not thick",
+          "audio": "exam-l5-l01-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "宝",
+          "pinyin": "bǎo",
+          "english": "treasure; precious thing",
+          "audio": "exam-l5-l01-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "保",
+          "pinyin": "bǎo",
+          "english": "protect; guarantee",
+          "audio": "exam-l5-l01-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "保安",
+          "pinyin": "bǎo'ān",
+          "english": "security guard",
+          "audio": "exam-l5-l01-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "宝贝",
+          "pinyin": "bǎobèi",
+          "english": "darling; precious little thing",
+          "audio": "exam-l5-l01-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "保持",
+          "pinyin": "bǎochí",
+          "english": "keep; maintain",
+          "audio": "exam-l5-l01-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "保存",
+          "pinyin": "bǎocún",
+          "english": "save; keep safe",
+          "audio": "exam-l5-l01-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "报到",
+          "pinyin": "bàodào",
+          "english": "register on arrival; check in",
+          "audio": "exam-l5-l01-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "报道",
+          "pinyin": "bàodào",
+          "english": "news report; cover in the news",
+          "audio": "exam-l5-l01-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "报告",
+          "pinyin": "bàogào",
+          "english": "report; give a report",
+          "audio": "exam-l5-l01-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "宝贵",
+          "pinyin": "bǎoguì",
+          "english": "valuable; precious",
+          "audio": "exam-l5-l01-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "包裹",
+          "pinyin": "bāoguǒ",
+          "english": "parcel; wrap up",
+          "audio": "exam-l5-l01-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "包含",
+          "pinyin": "bāohán",
+          "english": "contain; include",
+          "audio": "exam-l5-l01-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "报警",
+          "pinyin": "bàojǐng",
+          "english": "call the police; report to police",
+          "audio": "exam-l5-l01-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "包括",
+          "pinyin": "bāokuò",
+          "english": "include; cover",
+          "audio": "exam-l5-l01-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "保留",
+          "pinyin": "bǎoliú",
+          "english": "keep; reserve; retain",
+          "audio": "exam-l5-l01-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "保险",
+          "pinyin": "bǎoxiǎn",
+          "english": "insurance; safe",
+          "audio": "exam-l5-l01-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "唉，我今天真累，还是别熬夜了。",
+          "pinyin": "ài wǒ jīntiān zhēn lèi háishì bié áoyè le",
+          "english": "Ah, I'm really tired today; I'd better not stay up late.",
+          "audio": "exam-l5-l01-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "哎，你看那边，保安正在帮人安装安全带。",
+          "pinyin": "āi nǐ kàn nàbiān bǎo'ān zhèngzài bāng rén ānzhuāng ānquándài",
+          "english": "Hey, look over there: the security guard is helping someone fit a seat belt.",
+          "audio": "exam-l5-l01-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "哎呀，我的宝贝包裹掉在地上了。",
+          "pinyin": "āiyā wǒ de bǎobèi bāoguǒ diào zài dìshàng le",
+          "english": "Oh no, my precious parcel fell on the ground.",
+          "audio": "exam-l5-l01-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "天暗了，傍晚的风很凉，我们保持安静。",
+          "pinyin": "tiān àn le bàngwǎn de fēng hěn liáng wǒmen bǎochí ānjìng",
+          "english": "It's getting dark; the evening wind is cool, so let's stay quiet.",
+          "audio": "exam-l5-l01-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "半夜他还在熬夜，脸色很白。",
+          "pinyin": "bànyè tā háizài áoyè liǎnsè hěn bái",
+          "english": "At midnight he was still awake, and his face looked pale.",
+          "audio": "exam-l5-l01-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这本薄薄的书很宝贵，请你保存好。",
+          "pinyin": "zhè běn báobáo de shū hěn bǎoguì qǐng nǐ bǎocún hǎo",
+          "english": "This thin book is precious; please keep it safe.",
+          "audio": "exam-l5-l01-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "保险公司的电话安慰了我，也让我保留了希望。",
+          "pinyin": "bǎoxiǎn gōngsī de diànhuà ānwèi le wǒ yě ràng wǒ bǎoliú le xīwàng",
+          "english": "The call from the insurance company comforted me and let me hold on to hope.",
+          "audio": "exam-l5-l01-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "报告里包含了很多数据，也包括我们的建议。",
+          "pinyin": "bàogào lǐ bāohán le hěn duō shùjù yě bāokuò le wǒmen de jiànyì",
+          "english": "The report contains a lot of data and includes our suggestions as well.",
+          "audio": "exam-l5-l01-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "报道说，那起事故后有人立刻报警。",
+          "pinyin": "bàodào shuō nà qǐ shìgù hòu yǒurén lìkè bàojǐng",
+          "english": "The news report says someone called the police right after the accident.",
+          "audio": "exam-l5-l01-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "报到以后，请把这张表保存好。",
+          "pinyin": "bàodào yǐhòu qǐng bǎ zhè zhāng biǎo bǎocún hǎo",
+          "english": "After you check in, please keep this form safe.",
+          "audio": "exam-l5-l01-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他把宝物放进保险箱，然后安心地睡了。",
+          "pinyin": "tā bǎ bǎowù fàngjìn bǎoxiǎnxiāng ránhòu ānxīn de shuì le",
+          "english": "He put the treasure in the safe and then slept easy.",
+          "audio": "exam-l5-l01-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "校长教我们要爱护书本，也要保护自己。",
+          "pinyin": "xiàozhǎng jiào wǒmen yào àihù shūběn yě yào bǎohù zìjǐ",
+          "english": "Our principal taught us to care for books and to protect ourselves.",
+          "audio": "exam-l5-l01-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l02",
+      "title": "Rain, Records, and Reading Between the Lines",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Weather and grumbling open this lesson. 暴雨 (bàoyǔ) is a downpour, stronger than plain rain, and 抱怨 (bàoyuàn) is to complain. The common pattern is 抱怨 plus a noun, or 抱怨说 (bàoyuàn shuō) to complain that something happened.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l02-b1.mp3",
+          "say": "Weather and grumbling open this lesson. 暴雨 (bow ew) is a downpour, stronger than plain rain, and 抱怨 (bow yewan) is to complain. The common pattern is 抱怨 plus a noun, or 抱怨说 (bow yewan shoo) to complain that something happened."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "暴雨下了一下午，大家都在抱怨天气。",
+          "pinyin": "bàoyǔ xià le yí xiàwǔ dàjiā dōu zài bàoyuàn tiānqì",
+          "translation": "The downpour lasted all afternoon and everyone complained about the weather.",
+          "audio": "exam-l5-l02-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "On a package, 包装 (bāozhuāng) is the wrapping or the act of packing, and 保质期 (bǎozhìqī) is the date until which food is at its best. 标志 (biāozhì) is the sign or logo printed on it. All three are neutral everyday nouns.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l02-b3.mp3",
+          "say": "On a package, 包装 (bow jwahng) is the wrapping or the act of packing, and 保质期 (bow jee chee) is the date until which food is at its best. 标志 (byow jee) is the sign or logo printed on it. All three are neutral everyday nouns."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "包装上的标志看不清，保质期是哪天？",
+          "pinyin": "bāozhuāng shàng de biāozhì kàn bù qīng bǎozhìqī shì nǎ tiān",
+          "translation": "The label on the packaging is hard to read; what is the best-before date?",
+          "audio": "exam-l5-l02-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For 把握 (bǎwò), the literal sense is a firm grip, but in speech it means confidence. Frequent partners are 有把握 (yǒu bǎwò, confident) and 没把握 (méi bǎwò, not confident). 本领 (běnlǐng) is a practical skill someone has mastered.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l02-b5.mp3",
+          "say": "For 把握 (bah woh), the literal sense is a firm grip, but in speech it means confidence. Frequent partners are 有把握 (yo bah woh, confident) and 没把握 (may bah woh, not confident). 本领 (ben ling) is a practical skill someone has mastered."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "别看比分落后，他很有把握。",
+          "pinyin": "bié kàn bǐfēn luòhòu tā hěn yǒu bǎwò",
+          "translation": "Never mind the score; he is confident.",
+          "audio": "exam-l5-l02-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The character 背 has two lives here: 背 (bèi) is the back of the body, and 背后 (bèihòu) means behind someone or behind the scenes. 背景 (bèijǐng) is a background, whether of a photo or a family, and 被子 (bèizi) is the quilt on a bed.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l02-b7.mp3",
+          "say": "The character 背 has two lives here: 背 (bay) is the back of the body, and 背后 (bay hoh) means behind someone or behind the scenes. 背景 (bay jing) is a background, whether of a photo or a family, and 被子 (bay dzee) is the quilt on a bed."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他的表情很平静，背景音乐很轻。",
+          "pinyin": "tā de biǎoqíng hěn píngjìng bèijǐng yīnyuè hěn qīng",
+          "translation": "His expression was calm and the background music was soft.",
+          "audio": "exam-l5-l02-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "本 (běn) as an adverb means 'originally' or 'on one's own.' 本人 (běnrén) is a formal way to say 'myself' on forms; 本地 (běndì) means local. 本质 (běnzhì) is the abstract essence of a thing, a more bookish word.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l02-b9.mp3",
+          "say": "本 (ben) as an adverb means 'originally' or 'on one's own.' 本人 (ben ren) is a formal way to say 'myself' on forms; 本地 (ben dee) means local. 本质 (ben jee) is the abstract essence of a thing, a more bookish word."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "标题表明了彼此的想法，比例却不合适。",
+          "pinyin": "biāotí biǎomíng le bǐcǐ de xiǎngfǎ bǐlì què bù héshì",
+          "translation": "The title revealed what each of them thought, but the proportion was not right.",
+          "audio": "exam-l5-l02-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "必 (bì) means must and usually appears in compounds like 必须 (bìxū). 便 (biàn) here means 'then,' a slightly written connector. 便利 (biànlì) is convenient, and 便利店 (biànlìdiàn) is the small shop that stays open late.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l02-b11.mp3",
+          "say": "必 (bee) means must and usually appears in compounds like 必须 (bee shew). 便 (byen) here means 'then,' a slightly written connector. 便利 (byen lee) is convenient, and 便利店 (byen lee dyen) is the small shop that stays open late."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "毕竟是本地，便利店便开得晚。",
+          "pinyin": "bìjìng shì běndì biànlìdiàn biàn kāi de wǎn",
+          "translation": "After all, since it is local, the convenience store stays open late.",
+          "audio": "exam-l5-l02-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "暴雨",
+          "pinyin": "bàoyǔ",
+          "english": "heavy rain; downpour",
+          "audio": "exam-l5-l02-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "抱怨",
+          "pinyin": "bàoyuàn",
+          "english": "complain; grumble",
+          "audio": "exam-l5-l02-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "保质期",
+          "pinyin": "bǎozhìqī",
+          "english": "shelf life; best-before date",
+          "audio": "exam-l5-l02-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "包装",
+          "pinyin": "bāozhuāng",
+          "english": "packaging; wrap",
+          "audio": "exam-l5-l02-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "把握",
+          "pinyin": "bǎwò",
+          "english": "confidence; firm grasp",
+          "audio": "exam-l5-l02-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "背",
+          "pinyin": "bèi",
+          "english": "back of the body; carry on the back",
+          "audio": "exam-l5-l02-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "背后",
+          "pinyin": "bèihòu",
+          "english": "behind; in the background",
+          "audio": "exam-l5-l02-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "背景",
+          "pinyin": "bèijǐng",
+          "english": "background; setting",
+          "audio": "exam-l5-l02-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "被子",
+          "pinyin": "bèizi",
+          "english": "quilt; comforter",
+          "audio": "exam-l5-l02-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "本",
+          "pinyin": "běn",
+          "english": "this; original; on one's own",
+          "audio": "exam-l5-l02-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "本地",
+          "pinyin": "běndì",
+          "english": "local; of this area",
+          "audio": "exam-l5-l02-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "本领",
+          "pinyin": "běnlǐng",
+          "english": "skill; ability",
+          "audio": "exam-l5-l02-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "本人",
+          "pinyin": "běnrén",
+          "english": "the person himself; myself",
+          "audio": "exam-l5-l02-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "本质",
+          "pinyin": "běnzhì",
+          "english": "essential nature; essence",
+          "audio": "exam-l5-l02-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "必",
+          "pinyin": "bì",
+          "english": "must; certainly",
+          "audio": "exam-l5-l02-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "便",
+          "pinyin": "biàn",
+          "english": "then; conveniently",
+          "audio": "exam-l5-l02-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "变动",
+          "pinyin": "biàndòng",
+          "english": "change; shift",
+          "audio": "exam-l5-l02-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "便利",
+          "pinyin": "biànlì",
+          "english": "convenient; handy",
+          "audio": "exam-l5-l02-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "便利店",
+          "pinyin": "biànlìdiàn",
+          "english": "convenience store",
+          "audio": "exam-l5-l02-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "表达",
+          "pinyin": "biǎodá",
+          "english": "express; convey",
+          "audio": "exam-l5-l02-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "表面",
+          "pinyin": "biǎomiàn",
+          "english": "surface; outward appearance",
+          "audio": "exam-l5-l02-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "表明",
+          "pinyin": "biǎomíng",
+          "english": "show clearly; indicate",
+          "audio": "exam-l5-l02-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "表情",
+          "pinyin": "biǎoqíng",
+          "english": "facial expression; look",
+          "audio": "exam-l5-l02-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "标题",
+          "pinyin": "biāotí",
+          "english": "title; headline",
+          "audio": "exam-l5-l02-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "标志",
+          "pinyin": "biāozhì",
+          "english": "sign; symbol; mark",
+          "audio": "exam-l5-l02-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "彼此",
+          "pinyin": "bǐcǐ",
+          "english": "each other; mutually",
+          "audio": "exam-l5-l02-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "别",
+          "pinyin": "bié",
+          "english": "don't; leave; another",
+          "audio": "exam-l5-l02-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "比分",
+          "pinyin": "bǐfēn",
+          "english": "score in a game",
+          "audio": "exam-l5-l02-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "毕竟",
+          "pinyin": "bìjìng",
+          "english": "after all; in the end",
+          "audio": "exam-l5-l02-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "比例",
+          "pinyin": "bǐlì",
+          "english": "ratio; proportion",
+          "audio": "exam-l5-l02-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "暴雨来了，我们抱怨天气，却还是走进便利店。",
+          "pinyin": "bàoyǔ lái le wǒmen bàoyuàn tiānqì què háishì zǒujìn biànlìdiàn",
+          "english": "The downpour arrived; we grumbled about the weather but still went into the convenience store.",
+          "audio": "exam-l5-l02-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "请看包装上的保质期和标志。",
+          "pinyin": "qǐng kàn bāozhuāng shàng de bǎozhìqī hé biāozhì",
+          "english": "Please look at the shelf life and the mark on the packaging.",
+          "audio": "exam-l5-l02-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他对赢得比赛很有把握，因为他的本领很强。",
+          "pinyin": "tā duì yíngdé bǐsài hěn yǒu bǎwò yīnwèi tā de běnlǐng hěn qiáng",
+          "english": "He is confident about winning the match because his skill is strong.",
+          "audio": "exam-l5-l02-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他的背有点疼，就靠在被子旁边休息。",
+          "pinyin": "tā de bèi yǒudiǎn téng jiù kào zài bèizi pángbiān xiūxi",
+          "english": "His back hurt a bit, so he rested beside the quilt.",
+          "audio": "exam-l5-l02-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "照片的背景是本地的一条老街。",
+          "pinyin": "zhàopiàn de bèijǐng shì běndì de yì tiáo lǎo jiē",
+          "english": "The background of the photo is an old local street.",
+          "audio": "exam-l5-l02-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "本人认为，这件事的本质很简单。",
+          "pinyin": "běnrén rènwéi zhè jiàn shì de běnzhì hěn jiǎndān",
+          "english": "In my view, the essence of this matter is simple.",
+          "audio": "exam-l5-l02-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "你必须先做完，然后便可以离开。",
+          "pinyin": "nǐ bìxū xiān zuòwán ránhòu biàn kěyǐ líkāi",
+          "english": "You must finish it first; then you may leave.",
+          "audio": "exam-l5-l02-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "计划有了变动，但交通还是很便利。",
+          "pinyin": "jìhuà yǒule biàndòng dàn jiāotōng háishì hěn biànlì",
+          "english": "The plan changed, but transportation is still convenient.",
+          "audio": "exam-l5-l02-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "她用微笑表达理解，脸上的表情很温和。",
+          "pinyin": "tā yòng wēixiào biǎodá lǐjiě liǎnshàng de biǎoqíng hěn wēnhé",
+          "english": "She expressed understanding with a smile; her expression was gentle.",
+          "audio": "exam-l5-l02-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "文章的标题和表面意思不同，本来就表明了作者的想法。",
+          "pinyin": "wénzhāng de biāotí hé biǎomiàn yìsi bùtóng běnlái jiù biǎomíng le zuòzhě de xiǎngfǎ",
+          "english": "The headline differs from the surface meaning; it showed the author's idea all along.",
+          "audio": "exam-l5-l02-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他们彼此看了看比分，毕竟比赛已经结束了。",
+          "pinyin": "tāmen bǐcǐ kànle kàn bǐfēn bìjìng bǐsài yǐjīng jiéshù le",
+          "english": "They glanced at each other and at the score; after all, the game was over.",
+          "audio": "exam-l5-l02-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "别看这个比例小，背后的问题很重要。",
+          "pinyin": "bié kàn zhège bǐlì xiǎo bèihòu de wèntí hěn zhòngyào",
+          "english": "Don't judge by the small proportion; the issue behind it matters.",
+          "audio": "exam-l5-l02-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l03",
+      "title": "Avoiding Trouble and Finding Words",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "避免 (bìmiǎn) means to avoid, and it usually takes a noun or a verb phrase rather than a whole clause. 步行 (bùxíng) means 'on foot,' and 博物馆 (bówùguǎn) is a museum. Together they make a natural travel sentence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l03-b1.mp3",
+          "say": "避免 (bee myen) means to avoid, and it usually takes a noun or a verb phrase rather than a whole clause. 步行 (boo shing) means 'on foot,' and 博物馆 (boh woo gwan) is a museum. Together they make a natural travel sentence."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我们步行去博物馆，避免坐车太挤。",
+          "pinyin": "wǒmen bùxíng qù bówùguǎn bìmiǎn zuò chē tài jǐ",
+          "translation": "We walked to the museum to avoid the crowded bus.",
+          "audio": "exam-l5-l03-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "闭幕式 (bìmùshì) is the closing ceremony, the partner of 开幕式 (kāimùshì). 饼 (bǐng) is any flat round cake or biscuit, so it turns up in many food names. Both are concrete, everyday nouns.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l03-b3.mp3",
+          "say": "闭幕式 (bee moo shee) is the closing ceremony, the partner of 开幕式 (keye moo shee). 饼 (bing) is any flat round cake or biscuit, so it turns up in many food names. Both are concrete, everyday nouns."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "闭幕式后，每人分到一块饼。",
+          "pinyin": "bìmùshì hòu měi rén fēn dào yí kuài bǐng",
+          "translation": "After the closing ceremony, each person received a cake.",
+          "audio": "exam-l5-l03-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "病房 (bìngfáng) is a hospital ward and 病情 (bìngqíng) is how an illness is progressing. 必需 (bìxū) is a verb meaning 'need,' while 必要 (bìyào) is an adjective meaning 'necessary.' The difference is small but real.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l03-b5.mp3",
+          "say": "病房 (bing fahng) is a hospital ward and 病情 (bing ching) is how an illness is progressing. 必需 (bee shew) is a verb meaning 'need,' while 必要 (bee yow) is an adjective meaning 'necessary.' The difference is small but real."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "病房里灯光柔和，病情也稳定了。",
+          "pinyin": "bìngfáng lǐ dēngguāng róuhé bìngqíng yě wěndìng le",
+          "translation": "The light in the ward was soft and the patient's condition had stabilized.",
+          "audio": "exam-l5-l03-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "比喻 (bǐyù) is a comparison or metaphor, and 采用 (cǎiyòng) means to adopt or use a method. 才 (cái) in this lesson is a noun for talent, as in 有才 (yǒu cái, talented), not the adverb 'only then.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l03-b7.mp3",
+          "say": "比喻 (bee ew) is a comparison or metaphor, and 采用 (tseye yohng) means to adopt or use a method. 才 (tseye) in this lesson is a noun for talent, as in 有才 (yo tseye, talented), not the adverb 'only then.'"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个比喻很妙，我们决定采用。",
+          "pinyin": "zhège bǐyù hěn miào wǒmen juédìng cǎiyòng",
+          "translation": "That metaphor is clever; we have decided to use it.",
+          "audio": "exam-l5-l03-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "拨打 (bōdǎ) is used specifically with phone numbers: 拨打电话 (bōdǎ diànhuà). 玻璃 (bōli) is glass, and its second syllable is neutral. 藏 (cáng) means to hide, often followed by 在 (zài) to say where.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l03-b9.mp3",
+          "say": "拨打 (boh dah) is used specifically with phone numbers: 拨打电话 (boh dah dyen hoo). 玻璃 (boh lee) is glass, and its second syllable is neutral. 藏 (tsahng) means to hide, often followed by 在 (dzeye) to say where."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他拨打号码时，把玻璃杯藏到身后。",
+          "pinyin": "tā bōdǎ hàomǎ shí bǎ bōli bēi cáng dào shēnhòu",
+          "translation": "As he dialed the number, he hid the glass behind him.",
+          "audio": "exam-l5-l03-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The negative prefix 不 (bù) builds several useful words here: 不利 (búlì) unfavorable, 不良 (bùliáng) unhealthy or bad, 不幸 (búxìng) unfortunate, and 不足 (bùzú) not enough. 不要紧 (búyàojǐn) softens bad news, meaning 'it is nothing serious.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l03-b11.mp3",
+          "say": "The negative prefix 不 (boo) builds several useful words here: 不利 (boo lee) unfavorable, 不良 (boo lyahng) unhealthy or bad, 不幸 (boo shing) unfortunate, and 不足 (boo dzoo) not enough. 不要紧 (boo yow jeen) softens bad news, meaning 'it is nothing serious.'"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "天气不利，不过不要紧，我们慢慢来。",
+          "pinyin": "tiānqì búlì búguò búyàojǐn wǒmen mànmàn lái",
+          "translation": "The weather is not ideal, but no matter, we will take our time.",
+          "audio": "exam-l5-l03-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "避免",
+          "pinyin": "bìmiǎn",
+          "english": "avoid; steer clear of",
+          "audio": "exam-l5-l03-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "闭幕式",
+          "pinyin": "bìmùshì",
+          "english": "closing ceremony",
+          "audio": "exam-l5-l03-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "饼",
+          "pinyin": "bǐng",
+          "english": "flat cake; biscuit",
+          "audio": "exam-l5-l03-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "病房",
+          "pinyin": "bìngfáng",
+          "english": "hospital ward",
+          "audio": "exam-l5-l03-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "病情",
+          "pinyin": "bìngqíng",
+          "english": "patient's condition",
+          "audio": "exam-l5-l03-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "必然",
+          "pinyin": "bìrán",
+          "english": "inevitable; certain",
+          "audio": "exam-l5-l03-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "必需",
+          "pinyin": "bìxū",
+          "english": "needed; essential",
+          "audio": "exam-l5-l03-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "必要",
+          "pinyin": "bìyào",
+          "english": "necessary; needed",
+          "audio": "exam-l5-l03-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "比喻",
+          "pinyin": "bǐyù",
+          "english": "metaphor; compare to",
+          "audio": "exam-l5-l03-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "拨打",
+          "pinyin": "bōdǎ",
+          "english": "dial a phone number",
+          "audio": "exam-l5-l03-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "玻璃",
+          "pinyin": "bōli",
+          "english": "glass; glass pane",
+          "audio": "exam-l5-l03-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "博物馆",
+          "pinyin": "bówùguǎn",
+          "english": "museum",
+          "audio": "exam-l5-l03-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "补充",
+          "pinyin": "bǔchōng",
+          "english": "add; supplement",
+          "audio": "exam-l5-l03-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "不得了",
+          "pinyin": "bùdéliǎo",
+          "english": "terribly; extremely",
+          "audio": "exam-l5-l03-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "不符",
+          "pinyin": "bùfú",
+          "english": "not match; not conform",
+          "audio": "exam-l5-l03-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "不利",
+          "pinyin": "búlì",
+          "english": "unfavorable; harmful",
+          "audio": "exam-l5-l03-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "不良",
+          "pinyin": "bùliáng",
+          "english": "bad; unhealthy",
+          "audio": "exam-l5-l03-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "不然",
+          "pinyin": "bùrán",
+          "english": "otherwise; if not",
+          "audio": "exam-l5-l03-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "不幸",
+          "pinyin": "búxìng",
+          "english": "unfortunate; unhappy",
+          "audio": "exam-l5-l03-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "步行",
+          "pinyin": "bùxíng",
+          "english": "walk; go on foot",
+          "audio": "exam-l5-l03-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "不要紧",
+          "pinyin": "búyàojǐn",
+          "english": "no big deal; never mind",
+          "audio": "exam-l5-l03-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "不足",
+          "pinyin": "bùzú",
+          "english": "not enough; shortage",
+          "audio": "exam-l5-l03-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "才",
+          "pinyin": "cái",
+          "english": "talent; ability",
+          "audio": "exam-l5-l03-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "采访",
+          "pinyin": "cǎifǎng",
+          "english": "interview; cover as a reporter",
+          "audio": "exam-l5-l03-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "裁判",
+          "pinyin": "cáipàn",
+          "english": "referee; judge",
+          "audio": "exam-l5-l03-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "采取",
+          "pinyin": "cǎiqǔ",
+          "english": "adopt; take measures",
+          "audio": "exam-l5-l03-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "彩色",
+          "pinyin": "cǎisè",
+          "english": "colorful; in color",
+          "audio": "exam-l5-l03-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "采用",
+          "pinyin": "cǎiyòng",
+          "english": "use; adopt",
+          "audio": "exam-l5-l03-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "藏",
+          "pinyin": "cáng",
+          "english": "hide; hide away",
+          "audio": "exam-l5-l03-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "参考",
+          "pinyin": "cānkǎo",
+          "english": "consult; reference",
+          "audio": "exam-l5-l03-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "为了避免堵车，我们步行去博物馆。",
+          "pinyin": "wèile bìmiǎn dǔchē wǒmen bùxíng qù bówùguǎn",
+          "english": "To avoid traffic jams, we walked to the museum.",
+          "audio": "exam-l5-l03-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "闭幕式以后，他们在小店里买了饼和水。",
+          "pinyin": "bìmùshì yǐhòu tāmen zài xiǎo diàn lǐ mǎi le bǐng hé shuǐ",
+          "english": "After the closing ceremony, they bought cakes and water at a small shop.",
+          "audio": "exam-l5-l03-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "医生在病房里看病情，说休息是必需的。",
+          "pinyin": "yīshēng zài bìngfáng lǐ kàn bìngqíng shuō xiūxi shì bìxū de",
+          "english": "The doctor checked her condition in the ward and said rest is essential.",
+          "audio": "exam-l5-l03-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "有必要时就拨打这个号码，不然会打扰别人。",
+          "pinyin": "yǒu bìyào shí jiù bōdǎ zhège hàomǎ bùrán huì dǎrǎo biérén",
+          "english": "Only dial this number if necessary; otherwise you will disturb others.",
+          "audio": "exam-l5-l03-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他把玻璃杯藏在彩色盒子后面。",
+          "pinyin": "tā bǎ bōli bēi cáng zài cǎisè hézi hòumiàn",
+          "english": "He hid the glass behind a colorful box.",
+          "audio": "exam-l5-l03-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "补充的数据不足，也和事实不符。",
+          "pinyin": "bǔchōng de shùjù bùzú yě hé shìshí bùfú",
+          "english": "The added data is insufficient and also conflicts with the facts.",
+          "audio": "exam-l5-l03-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "天气不好对旅行不利，我们只好改计划。",
+          "pinyin": "tiānqì bùhǎo duì lǚxíng búlì wǒmen zhǐhǎo gǎi jìhuà",
+          "english": "Bad weather is unfavorable for travel, so we had to change plans.",
+          "audio": "exam-l5-l03-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "听到不幸的消息，她难过得不得了。",
+          "pinyin": "tīngdào búxìng de xiāoxi tā nánguò de bùdéliǎo",
+          "english": "Hearing the sad news, she was extremely upset.",
+          "audio": "exam-l5-l03-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这种不良习惯会让你不舒服，不过不要紧，改掉就行。",
+          "pinyin": "zhè zhǒng bùliáng xíguàn huì ràng nǐ bù shūfu búguò búyàojǐn gǎidiào jiù xíng",
+          "english": "This unhealthy habit may make you uncomfortable, but it is no big deal: just change it.",
+          "audio": "exam-l5-l03-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他很有才，写的文章采用了很多比喻。",
+          "pinyin": "tā hěn yǒu cái xiě de wénzhāng cǎiyòng le hěn duō bǐyù",
+          "english": "He is very talented; his writing uses many metaphors.",
+          "audio": "exam-l5-l03-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "记者采访了裁判，参考了比赛记录。",
+          "pinyin": "jìzhě cǎifǎng le cáipàn cānkǎo le bǐsài jìlù",
+          "english": "The reporter interviewed the referee and consulted the match records.",
+          "audio": "exam-l5-l03-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我们采取了新的方法，成功是必然的。",
+          "pinyin": "wǒmen cǎiqǔ le xīn de fāngfǎ chénggōng shì bìrán de",
+          "english": "We adopted a new method; success is inevitable.",
+          "audio": "exam-l5-l03-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l04",
+      "title": "Measuring, Making, and Long Views",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "餐饮 (cānyǐn) is a formal umbrella term for food and drink service; 参与 (cānyù) is to take part, and 操作 (cāozuò) is to operate a device or a process. All three are common in notices and news reports.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l04-b1.mp3",
+          "say": "餐饮 (tsan yeen) is a formal umbrella term for food and drink service; 参与 (tsan ew) is to take part, and 操作 (tsow dzoo) is to operate a device or a process. All three are common in notices and news reports."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "大家参与了餐饮活动，还学了炒菜。",
+          "pinyin": "dàjiā cānyù le cānyǐn huódòng hái xué le chǎo cài",
+          "translation": "Everyone joined the dining event and also learned to stir-fry.",
+          "audio": "exam-l5-l04-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "册 (cè) is a measure word for books and also means a volume. 测 (cè) is the plain verb 'measure,' which grows into 测试 (cèshì, a test). 长度 (chángdù) is length, built on the same 长 (cháng) sound.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l04-b3.mp3",
+          "say": "册 (tsuh) is a measure word for books and also means a volume. 测 (tsuh) is the plain verb 'measure,' which grows into 测试 (tsuh shee, a test). 长度 (chahng doo) is length, built on the same 长 (chahng) sound."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我测了这本书的长度，一共两册。",
+          "pinyin": "wǒ cè le zhè běn shū de chángdù yígòng liǎng cè",
+          "translation": "I measured the book's length; it has two volumes in all.",
+          "audio": "exam-l5-l04-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "曾 (céng) and 曾经 (céngjīng) both point to something that happened before, and 曾经 is the fuller form heard more often in speech. 产品 (chǎnpǐn) is a product, while 产量 (chǎnliàng) is the amount produced.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l04-b5.mp3",
+          "say": "曾 (tsung) and 曾经 (tsung jing) both point to something that happened before, and 曾经 is the fuller form heard more often in speech. 产品 (chan peen) is a product, while 产量 (chan lyahng) is the amount produced."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他曾在这里测试过产品，产量提高了。",
+          "pinyin": "tā céng zài zhèlǐ cèshì guò chǎnpǐn chǎnliàng tígāo le",
+          "translation": "He once tested products here; output increased.",
+          "audio": "exam-l5-l04-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "差别 (chābié) is a concrete difference between things, while 差距 (chājù) is a gap, often in level or quality. 长处 (chángchù) turns the same 长 (cháng) into 'strength,' meaning a person's good point.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l04-b7.mp3",
+          "say": "差别 (chah byeh) is a concrete difference between things, while 差距 (chah jew) is a gap, often in level or quality. 长处 (chahng choo) turns the same 长 (chahng) into 'strength,' meaning a person's good point."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "两家店的差别小，差距也小。",
+          "pinyin": "liǎng jiā diàn de chābié xiǎo chājù yě xiǎo",
+          "translation": "The difference between the two shops is small, and so is the gap.",
+          "audio": "exam-l5-l04-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Three time words share 长 (cháng): 长期 (chángqī) long-term, 长久 (chángjiǔ) lasting, and 长远 (chángyuǎn) far-sighted. 常识 (chángshí) is common sense, and 尝试 (chángshì) is to try something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l04-b9.mp3",
+          "say": "Three time words share 长 (chahng): 长期 (chahng chee) long-term, 长久 (chahng jyo) lasting, and 长远 (chahng yewan) far-sighted. 常识 (chahng shee) is common sense, and 尝试 (chahng shee) is to try something."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "在合适的场所尝试，长期才有长远收获。",
+          "pinyin": "zài héshì de chǎngsuǒ chángshì chángqī cái yǒu chángyuǎn shōuhuò",
+          "translation": "Try it in a suitable place; over time the gains last.",
+          "audio": "exam-l5-l04-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "超 (chāo) means beyond or super, and 超出 (chāochū) is the full verb 'exceed.' 朝 (cháo) means toward or facing, while 吵 (chǎo) is noisy or to quarrel and 炒 (chǎo) is to stir-fry; context keeps them apart.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l04-b11.mp3",
+          "say": "超 (chow) means beyond or super, and 超出 (chow choo) is the full verb 'exceed.' 朝 (chow) means toward or facing, while 吵 (chow) is noisy or to quarrel and 炒 (chow) is to stir-fry; context keeps them apart."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他朝窗外看，发现费用超出了预算。",
+          "pinyin": "tā cháo chuāngwài kàn fāxiàn fèiyòng chāochū le yùsuàn",
+          "translation": "He looked out the window and found that costs had exceeded the budget.",
+          "audio": "exam-l5-l04-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "餐饮",
+          "pinyin": "cānyǐn",
+          "english": "food and drink; catering",
+          "audio": "exam-l5-l04-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "参与",
+          "pinyin": "cānyù",
+          "english": "take part in; participate",
+          "audio": "exam-l5-l04-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "操作",
+          "pinyin": "cāozuò",
+          "english": "operate; handle",
+          "audio": "exam-l5-l04-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "册",
+          "pinyin": "cè",
+          "english": "volume; booklet; measure word",
+          "audio": "exam-l5-l04-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "测",
+          "pinyin": "cè",
+          "english": "measure; test",
+          "audio": "exam-l5-l04-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "曾",
+          "pinyin": "céng",
+          "english": "once; at one time",
+          "audio": "exam-l5-l04-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "曾经",
+          "pinyin": "céngjīng",
+          "english": "ever; once before",
+          "audio": "exam-l5-l04-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "测试",
+          "pinyin": "cèshì",
+          "english": "test; trial run",
+          "audio": "exam-l5-l04-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "插",
+          "pinyin": "chā",
+          "english": "insert; plug in",
+          "audio": "exam-l5-l04-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "差别",
+          "pinyin": "chābié",
+          "english": "difference",
+          "audio": "exam-l5-l04-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "拆",
+          "pinyin": "chāi",
+          "english": "take apart; dismantle",
+          "audio": "exam-l5-l04-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "差距",
+          "pinyin": "chājù",
+          "english": "gap; disparity",
+          "audio": "exam-l5-l04-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "产",
+          "pinyin": "chǎn",
+          "english": "produce; make",
+          "audio": "exam-l5-l04-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "长处",
+          "pinyin": "chángchù",
+          "english": "strong point; advantage",
+          "audio": "exam-l5-l04-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "长度",
+          "pinyin": "chángdù",
+          "english": "length",
+          "audio": "exam-l5-l04-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "长久",
+          "pinyin": "chángjiǔ",
+          "english": "long-lasting; lasting",
+          "audio": "exam-l5-l04-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "长期",
+          "pinyin": "chángqī",
+          "english": "long-term",
+          "audio": "exam-l5-l04-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "常识",
+          "pinyin": "chángshí",
+          "english": "common sense; basic knowledge",
+          "audio": "exam-l5-l04-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "尝试",
+          "pinyin": "chángshì",
+          "english": "try; attempt",
+          "audio": "exam-l5-l04-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "场所",
+          "pinyin": "chǎngsuǒ",
+          "english": "place; venue",
+          "audio": "exam-l5-l04-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "长途",
+          "pinyin": "chángtú",
+          "english": "long-distance",
+          "audio": "exam-l5-l04-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "长远",
+          "pinyin": "chángyuǎn",
+          "english": "far-sighted",
+          "audio": "exam-l5-l04-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "产量",
+          "pinyin": "chǎnliàng",
+          "english": "output; yield",
+          "audio": "exam-l5-l04-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "产品",
+          "pinyin": "chǎnpǐn",
+          "english": "product; item made",
+          "audio": "exam-l5-l04-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "产业",
+          "pinyin": "chǎnyè",
+          "english": "industry; sector",
+          "audio": "exam-l5-l04-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "朝",
+          "pinyin": "cháo",
+          "english": "face; toward; dynasty",
+          "audio": "exam-l5-l04-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "吵",
+          "pinyin": "chǎo",
+          "english": "noisy; quarrel",
+          "audio": "exam-l5-l04-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "炒",
+          "pinyin": "chǎo",
+          "english": "stir-fry; sauté",
+          "audio": "exam-l5-l04-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "超",
+          "pinyin": "chāo",
+          "english": "exceed; super-",
+          "audio": "exam-l5-l04-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "超出",
+          "pinyin": "chāochū",
+          "english": "go beyond; exceed",
+          "audio": "exam-l5-l04-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这次餐饮活动大家都参与了。",
+          "pinyin": "zhè cì cānyǐn huódòng dàjiā dōu cānyù le",
+          "english": "Everyone took part in this dining event.",
+          "audio": "exam-l5-l04-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "请先插上电源，再操作这台机器。",
+          "pinyin": "qǐng xiān chā shàng diànyuán zài cāozuò zhè tái jīqì",
+          "english": "Plug in the power first, then operate this machine.",
+          "audio": "exam-l5-l04-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这本书分上下两册，我测过它的长度。",
+          "pinyin": "zhè běn shū fēn shàng xià liǎng cè wǒ cè guò tā de chángdù",
+          "english": "This book comes in two volumes; I measured its length.",
+          "audio": "exam-l5-l04-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他曾在这里工作，也曾经测试过产品。",
+          "pinyin": "tā céng zài zhèlǐ gōngzuò yě céngjīng cèshì guò chǎnpǐn",
+          "english": "He once worked here and has also tested products before.",
+          "audio": "exam-l5-l04-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这两家店的差别不大，价格差距也不明显。",
+          "pinyin": "zhè liǎng jiā diàn de chābié bú dà jiàgé chājù yě bù míngxiǎn",
+          "english": "The difference between these two shops is small, and the price gap is not obvious.",
+          "audio": "exam-l5-l04-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "工人把旧机器拆开，准备生产新产品。",
+          "pinyin": "gōngrén bǎ jiù jīqì chāikāi zhǔnbèi shēngchǎn xīn chǎnpǐn",
+          "english": "The worker took the old machine apart to prepare to make new products.",
+          "audio": "exam-l5-l04-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他的长处是有耐心，这也是长期合作的基础。",
+          "pinyin": "tā de chángchù shì yǒu nàixīn zhè yě shì chángqī hézuò de jīchǔ",
+          "english": "His strength is patience, which is also the basis for long-term cooperation.",
+          "audio": "exam-l5-l04-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "常识告诉我们，长久的健康比一时的成功更重要。",
+          "pinyin": "chángshí gàosu wǒmen chángjiǔ de jiànkāng bǐ yìshí de chénggōng gèng zhòngyào",
+          "english": "Common sense tells us lasting health matters more than fleeting success.",
+          "audio": "exam-l5-l04-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我们尝试在安静的场所谈话。",
+          "pinyin": "wǒmen chángshì zài ānjìng de chǎngsuǒ tánhuà",
+          "english": "We tried to talk in a quiet place.",
+          "audio": "exam-l5-l04-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "长途旅行要有长远计划，花费不能超出预算。",
+          "pinyin": "chángtú lǚxíng yào yǒu chángyuǎn jìhuà huāfèi bùnéng chāochū yùsuàn",
+          "english": "A long trip needs far-sighted plans, and costs must stay within budget.",
+          "audio": "exam-l5-l04-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "今年产量提高，产品卖给更多产业客户。",
+          "pinyin": "jīnnián chǎnliàng tígāo chǎnpǐn mài gěi gèng duō chǎnyè kèhù",
+          "english": "Output rose this year, and the products reached more industry clients.",
+          "audio": "exam-l5-l04-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他朝窗外看，听见有人吵架，还说这菜超咸，炒得太久。",
+          "pinyin": "tā cháo chuāngwài kàn tīngjiàn yǒurén chǎojià hái shuō zhè cài chāo xián chǎo de tài jiǔ le",
+          "english": "He looked toward the window, heard people arguing, and said the dish was super salty, stir-fried too long.",
+          "audio": "exam-l5-l04-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l05",
+      "title": "Speed, Costs, and Growing Up",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers 成 words and car words. 超级 (chāojí) means super, 超速 (chāosù) is speeding, and 车祸 (chēhuò) is a car crash. 车库 (chēkù) is a garage, and 车辆 (chēliàng) is a formal word for vehicles.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l05-b1.mp3",
+          "say": "This lesson gathers 成 words and car words. 超级 (chow jee) means super, 超速 (chow soo) is speeding, and 车祸 (chuh hoo) is a car crash. 车库 (chuh koo) is a garage, and 车辆 (chuh lyahng) is a formal word for vehicles."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他在城区超速，差点出车祸。",
+          "pinyin": "tā zài chéngqū chāosù chàdiǎn chū chēhuò",
+          "translation": "He sped in the city district and nearly had a crash.",
+          "audio": "exam-l5-l05-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "叉子 (chāzi) is a fork, with a light neutral second syllable. 橙子 (chéngzi) is the orange fruit; keep it apart from 橙色 (chéngsè), the color. 沉 (chén) can mean heavy or sink.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l05-b3.mp3",
+          "say": "叉子 (chah dzee) is a fork, with a light neutral second syllable. 橙子 (chung dzee) is the orange fruit; keep it apart from 橙色 (chung suh), the color. 沉 (chen) can mean heavy or sink."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "车辆停在车库里，他用叉子吃橙子。",
+          "pinyin": "chēliàng tíng zài chēkù lǐ tā yòng chāzi chī chéngzi",
+          "translation": "The vehicles were parked in the garage; he ate an orange with a fork.",
+          "audio": "exam-l5-l05-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The syllabus keeps two entries for 称 (chēng). One is 'call or name someone,' as in 称为 (chēngwéi, be called); the other is 'weigh.' 称赞 (chēngzàn) is to praise. Both entries stay separate in the word list.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l05-b5.mp3",
+          "say": "The syllabus keeps two entries for 称 (chung). One is 'call or name someone,' as in 称为 (chung way, be called); the other is 'weigh.' 称赞 (chung dzan) is to praise. Both entries stay separate in the word list."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "箱子很沉，称过以后才知道成本。",
+          "pinyin": "xiāngzi hěn chén chēng guò yǐhòu cái zhīdào chéngběn",
+          "translation": "The box was heavy; after weighing it we knew the cost.",
+          "audio": "exam-l5-l05-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "成本 (chéngběn) is cost. 承担 (chéngdān) is to take on a duty, and 承受 (chéngshòu) is to bear or endure something. 程度 (chéngdù) is degree or extent, a very common abstract noun.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l05-b7.mp3",
+          "say": "成本 (chung ben) is cost. 承担 (chung dan) is to take on a duty, and 承受 (chung shoh) is to bear or endure something. 程度 (chung doo) is degree or extent, a very common abstract noun."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "大家称他为老师，也称赞他的成果。",
+          "pinyin": "dàjiā chēng tā wéi lǎoshī yě chēngzàn tā de chéngguǒ",
+          "translation": "Everyone calls him teacher and also praises his results.",
+          "audio": "exam-l5-l05-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "成分 (chéngfèn) is an ingredient or component; 成果 (chéngguǒ) is a useful result; 成就 (chéngjiù) is a larger accomplishment; and 成长 (chéngzhǎng) is growing up. The shared 成 (chéng) ties the family together.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l05-b9.mp3",
+          "say": "成分 (chung fen) is an ingredient or component; 成果 (chung goo) is a useful result; 成就 (chung jyo) is a larger accomplishment; and 成长 (chung jahng) is growing up. The shared 成 (chung) ties the family together."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "成熟的成员能承受压力，公司也成长了。",
+          "pinyin": "chéngshú de chéngyuán néng chéngshòu yālì gōngsī yě chéngzhǎng le",
+          "translation": "Mature members handle pressure, and the company grew too.",
+          "audio": "exam-l5-l05-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "成立 (chénglì) means to establish or be founded. 成年 (chéngnián) is coming of age and 成人 (chéngrén) is an adult. 城区 (chéngqū) is a city district, 乘务员 (chéngwùyuán) is a crew member such as an attendant, and 程序 (chéngxù) is a procedure or program.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l05-b11.mp3",
+          "say": "成立 (chung lee) means to establish or be founded. 成年 (chung nyen) is coming of age and 成人 (chung ren) is an adult. 城区 (chung chew) is a city district, 乘务员 (chung woo yewan) is a crew member such as an attendant, and 程序 (chung shew) is a procedure or program."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "乘务员说程序改了，成年人先下车。",
+          "pinyin": "chéngwùyuán shuō chéngxù gǎi le chéngnián rén xiān xià chē",
+          "translation": "The attendant said the procedure had changed and adults should get off first.",
+          "audio": "exam-l5-l05-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "超级",
+          "pinyin": "chāojí",
+          "english": "super; extremely",
+          "audio": "exam-l5-l05-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "超速",
+          "pinyin": "chāosù",
+          "english": "speeding; go over the limit",
+          "audio": "exam-l5-l05-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "叉子",
+          "pinyin": "chāzi",
+          "english": "fork",
+          "audio": "exam-l5-l05-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "彻底",
+          "pinyin": "chèdǐ",
+          "english": "thorough; completely",
+          "audio": "exam-l5-l05-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "车祸",
+          "pinyin": "chēhuò",
+          "english": "car accident; crash",
+          "audio": "exam-l5-l05-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "车库",
+          "pinyin": "chēkù",
+          "english": "garage",
+          "audio": "exam-l5-l05-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "车辆",
+          "pinyin": "chēliàng",
+          "english": "vehicles; cars",
+          "audio": "exam-l5-l05-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "沉",
+          "pinyin": "chén",
+          "english": "sink; heavy; deep",
+          "audio": "exam-l5-l05-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "称",
+          "pinyin": "chēng",
+          "english": "call; refer to as",
+          "audio": "exam-l5-l05-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "称",
+          "pinyin": "chēng",
+          "english": "weigh; weigh up",
+          "audio": "exam-l5-l05-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "成本",
+          "pinyin": "chéngběn",
+          "english": "cost; production cost",
+          "audio": "exam-l5-l05-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "承担",
+          "pinyin": "chéngdān",
+          "english": "take on; bear",
+          "audio": "exam-l5-l05-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "程度",
+          "pinyin": "chéngdù",
+          "english": "degree; extent",
+          "audio": "exam-l5-l05-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "成分",
+          "pinyin": "chéngfèn",
+          "english": "ingredient; component",
+          "audio": "exam-l5-l05-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "成果",
+          "pinyin": "chéngguǒ",
+          "english": "result; achievement",
+          "audio": "exam-l5-l05-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "成就",
+          "pinyin": "chéngjiù",
+          "english": "accomplishment; achievement",
+          "audio": "exam-l5-l05-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "成立",
+          "pinyin": "chénglì",
+          "english": "establish; be set up",
+          "audio": "exam-l5-l05-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "成年",
+          "pinyin": "chéngnián",
+          "english": "come of age; reach adulthood",
+          "audio": "exam-l5-l05-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "城区",
+          "pinyin": "chéngqū",
+          "english": "city area; urban district",
+          "audio": "exam-l5-l05-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "成人",
+          "pinyin": "chéngrén",
+          "english": "adult; grown-up",
+          "audio": "exam-l5-l05-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "承认",
+          "pinyin": "chéngrèn",
+          "english": "admit; acknowledge",
+          "audio": "exam-l5-l05-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "承受",
+          "pinyin": "chéngshòu",
+          "english": "bear; endure",
+          "audio": "exam-l5-l05-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "成熟",
+          "pinyin": "chéngshú",
+          "english": "mature; ripe",
+          "audio": "exam-l5-l05-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "称为",
+          "pinyin": "chēngwéi",
+          "english": "be called; be known as",
+          "audio": "exam-l5-l05-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "乘务员",
+          "pinyin": "chéngwùyuán",
+          "english": "flight attendant; conductor",
+          "audio": "exam-l5-l05-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "程序",
+          "pinyin": "chéngxù",
+          "english": "procedure; program",
+          "audio": "exam-l5-l05-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "成员",
+          "pinyin": "chéngyuán",
+          "english": "member",
+          "audio": "exam-l5-l05-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "称赞",
+          "pinyin": "chēngzàn",
+          "english": "praise; compliment",
+          "audio": "exam-l5-l05-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "成长",
+          "pinyin": "chéngzhǎng",
+          "english": "grow; grow up",
+          "audio": "exam-l5-l05-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "橙子",
+          "pinyin": "chéngzi",
+          "english": "orange (fruit)",
+          "audio": "exam-l5-l05-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他在城区超速开车，差点出了车祸。",
+          "pinyin": "tā zài chéngqū chāosù kāichē chàdiǎn chūle chēhuò",
+          "english": "He sped through the city area and nearly had a car accident.",
+          "audio": "exam-l5-l05-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "车辆都停进车库，他才下车。",
+          "pinyin": "chēliàng dōu tíng jìn chēkù tā cái xià chē",
+          "english": "Once all the vehicles were in the garage, he got out.",
+          "audio": "exam-l5-l05-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "她用叉子吃橙子，吃得很慢。",
+          "pinyin": "tā yòng chāzi chī chéngzi chī de hěn màn",
+          "english": "She ate the orange with a fork, very slowly.",
+          "audio": "exam-l5-l05-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我们彻底检查了程序，问题终于清楚了。",
+          "pinyin": "wǒmen chèdǐ jiǎnchá le chéngxù wèntí zhōngyú qīngchu le",
+          "english": "We checked the program thoroughly, and the problem finally became clear.",
+          "audio": "exam-l5-l05-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "事实很清楚，他承认自己承担了责任。",
+          "pinyin": "shìshí hěn qīngchu tā chéngrèn zìjǐ chéngdān le zérèn",
+          "english": "The facts were clear; he admitted he had taken on the responsibility.",
+          "audio": "exam-l5-l05-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这箱货很沉，称过以后才知道成本。",
+          "pinyin": "zhè xiāng huò hěn chén chēng guò yǐhòu cái zhīdào chéngběn",
+          "english": "The crate was heavy; only after weighing it did we know the cost.",
+          "audio": "exam-l5-l05-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "大家称他为老师，他也被称为朋友。",
+          "pinyin": "dàjiā chēng tā wéi lǎoshī tā yě bèi chēngwéi péngyou",
+          "english": "Everyone calls him teacher; he is also called a friend.",
+          "audio": "exam-l5-l05-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "成熟的成员更能承受压力，也更容易取得成果。",
+          "pinyin": "chéngshú de chéngyuán gèng néng chéngshòu yālì yě gèng róngyì qǔdé chéngguǒ",
+          "english": "Mature members handle pressure better and are more likely to achieve results.",
+          "audio": "exam-l5-l05-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "公司成立后，他成年了，也成了成人。",
+          "pinyin": "gōngsī chénglì hòu tā chéngnián le yě chéngle chéngrén",
+          "english": "After the company was set up, he came of age and became an adult.",
+          "audio": "exam-l5-l05-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这份报告的成分分析，达到了很高的程度。",
+          "pinyin": "zhè fèn bàogào de chéngfēn fēnxī dádào le hěn gāo de chéngdù",
+          "english": "The ingredient analysis in this report reached a high level.",
+          "audio": "exam-l5-l05-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "乘务员称赞了那位超级热心的小伙子。",
+          "pinyin": "chéngwùyuán chēngzàn le nà wèi chāojí rèxīn de xiǎohuǒzi",
+          "english": "The flight attendant praised that extremely helpful young man.",
+          "audio": "exam-l5-l05-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他的成就让全家成长很多，大家都为他骄傲。",
+          "pinyin": "tā de chéngjiù ràng quánjiā chéngzhǎng hěn duō dàjiā dōu wèi tā jiāo'ào",
+          "english": "His achievement helped the whole family grow, and everyone is proud of him.",
+          "audio": "exam-l5-l05-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

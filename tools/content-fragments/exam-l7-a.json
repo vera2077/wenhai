@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l01",
+      "title": "Enduring, Soothing, and Pressing Buttons",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "挨 (ái) and 挨 (āi) are the same shape with two jobs: the first means to endure hardship, the second means to sit right beside something. Tone alone decides the sense, so listen for it in the first syllable of a sentence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l01-b1.mp3",
+          "say": "挨 (eye) and 挨 (eye) are the same shape with two jobs: the first means to endure hardship, the second means to sit right beside something. Tone alone decides the sense, so listen for it in the first syllable of a sentence."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他挨家挨户地敲门。",
+          "pinyin": "Tā āijiā-āihù de qiāomén.",
+          "translation": "He knocked from door to door.",
+          "audio": "exam-l7-l01-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The idiom 爱不释手 (àibúshìshǒu) paints someone holding a book or a gadget so fondly that putting it down feels impossible. It is neutral rather than lofty, and it suits everyday recommendations.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l01-b3.mp3",
+          "say": "The idiom 爱不释手 (eye boo shih shoh) paints someone holding a book or a gadget so fondly that putting it down feels impossible. It is neutral rather than lofty, and it suits everyday recommendations."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这本书真让人爱不释手。",
+          "pinyin": "Zhè běn shū zhēn ràng rén àibúshìshǒu.",
+          "translation": "This book really makes one unable to put it down.",
+          "audio": "exam-l7-l01-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Use 爱戴 (àidài) when affection is mixed with respect, usually for an elder or a leader. It is more formal than saying you simply like someone, and it often appears in public tributes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l01-b5.mp3",
+          "say": "Use 爱戴 (eye die) when affection is mixed with respect, usually for an elder or a leader. It is more formal than saying you simply like someone, and it often appears in public tributes."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "大家都爱戴这位老校长。",
+          "pinyin": "Dàjiā dōu àidài zhè wèi lǎo xiǎozhǎng.",
+          "translation": "Everyone holds this old principal in affection and respect.",
+          "audio": "exam-l7-l01-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "暧昧 (àimèi) describes something deliberately vague, from an unclear smile to an evasive answer. It often hints at unresolved romance, so choose it when clarity is absent on purpose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l01-b7.mp3",
+          "say": "暧昧 (eye may) describes something deliberately vague, from an unclear smile to an evasive answer. It often hints at unresolved romance, so choose it when clarity is absent on purpose."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他的态度有点儿暧昧。",
+          "pinyin": "Tā de tàidu yǒudiǎnr àimèi.",
+          "translation": "His attitude is a little ambiguous.",
+          "audio": "exam-l7-l01-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "安稳 (ānwěn) combines safety with steadiness: a firm bed, a secure post, a quiet mind. It is a warm approving word, common in descriptions of home and sleep.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l01-b9.mp3",
+          "say": "安稳 (ahn wuhn) combines safety with steadiness: a firm bed, a secure post, a quiet mind. It is a warm approving word, common in descriptions of home and sleep."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "孩子睡得很安稳。",
+          "pinyin": "Háizi shuì de hěn ānwěn.",
+          "translation": "The child slept soundly and peacefully.",
+          "audio": "exam-l7-l01-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The verb 熬 (áo) means to simmer something slowly, and by extension to struggle through a long hard stretch. It collocates with nights, winters, and difficult periods.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l01-b11.mp3",
+          "say": "The verb 熬 (ow) means to simmer something slowly, and by extension to struggle through a long hard stretch. It collocates with nights, winters, and difficult periods."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他熬过了一个漫长的冬天。",
+          "pinyin": "Tā áo guò le yí gè màncháng de dōngtiān.",
+          "translation": "He got through a long winter.",
+          "audio": "exam-l7-l01-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "挨",
+          "pinyin": "ái",
+          "english": "to suffer; to put up with",
+          "audio": "exam-l7-l01-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "癌",
+          "pinyin": "ái",
+          "english": "cancer",
+          "audio": "exam-l7-l01-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "挨",
+          "pinyin": "āi",
+          "english": "to be right next to; to edge close",
+          "audio": "exam-l7-l01-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "爱不释手",
+          "pinyin": "àibúshìshǒu",
+          "english": "to love something too much to put it down",
+          "audio": "exam-l7-l01-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "爱戴",
+          "pinyin": "àidài",
+          "english": "to love and respect; to adore",
+          "audio": "exam-l7-l01-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "挨家挨户",
+          "pinyin": "āijiā-āihù",
+          "english": "from house to house; door to door",
+          "audio": "exam-l7-l01-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "暧昧",
+          "pinyin": "àimèi",
+          "english": "ambiguous; deliberately vague",
+          "audio": "exam-l7-l01-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "爱慕",
+          "pinyin": "àimù",
+          "english": "to admire; to be fond of",
+          "audio": "exam-l7-l01-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "哀求",
+          "pinyin": "āiqiú",
+          "english": "to implore; to plead earnestly",
+          "audio": "exam-l7-l01-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "碍事",
+          "pinyin": "àishì",
+          "english": "to be in the way; to be of consequence",
+          "audio": "exam-l7-l01-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "爱惜",
+          "pinyin": "àixī",
+          "english": "to cherish; to value carefully",
+          "audio": "exam-l7-l01-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "癌症",
+          "pinyin": "áizhèng",
+          "english": "cancer (medical term)",
+          "audio": "exam-l7-l01-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "艾滋病",
+          "pinyin": "àizībìng",
+          "english": "AIDS",
+          "audio": "exam-l7-l01-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "暗地里",
+          "pinyin": "àndìlǐ",
+          "english": "secretly; behind the scenes",
+          "audio": "exam-l7-l01-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "安定",
+          "pinyin": "āndìng",
+          "english": "stable; settled",
+          "audio": "exam-l7-l01-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "安抚",
+          "pinyin": "ānfǔ",
+          "english": "to soothe; to pacify",
+          "audio": "exam-l7-l01-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "案件",
+          "pinyin": "ànjiàn",
+          "english": "legal case; court case",
+          "audio": "exam-l7-l01-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "按理",
+          "pinyin": "ànlǐ",
+          "english": "according to reason; normally",
+          "audio": "exam-l7-l01-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "安眠药",
+          "pinyin": "ānmiányào",
+          "english": "sleeping pills",
+          "audio": "exam-l7-l01-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "安宁",
+          "pinyin": "ānníng",
+          "english": "peaceful; tranquil",
+          "audio": "exam-l7-l01-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "按钮",
+          "pinyin": "ànniǔ",
+          "english": "button",
+          "audio": "exam-l7-l01-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "按说",
+          "pinyin": "ànshuō",
+          "english": "by rights; ordinarily",
+          "audio": "exam-l7-l01-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "安稳",
+          "pinyin": "ānwěn",
+          "english": "safe and steady; comfortable",
+          "audio": "exam-l7-l01-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "安详",
+          "pinyin": "ānxiáng",
+          "english": "serene; composed",
+          "audio": "exam-l7-l01-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "安心",
+          "pinyin": "ānxīn",
+          "english": "to be at ease; to feel relieved",
+          "audio": "exam-l7-l01-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "安逸",
+          "pinyin": "ānyì",
+          "english": "comfortable and leisurely",
+          "audio": "exam-l7-l01-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "安置",
+          "pinyin": "ānzhì",
+          "english": "to arrange; to settle someone",
+          "audio": "exam-l7-l01-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "暗中",
+          "pinyin": "ànzhōng",
+          "english": "in secret; in the dark",
+          "audio": "exam-l7-l01-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "熬",
+          "pinyin": "áo",
+          "english": "to simmer; to get through a hardship",
+          "audio": "exam-l7-l01-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "傲",
+          "pinyin": "ào",
+          "english": "proud; haughty",
+          "audio": "exam-l7-l01-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "凹",
+          "pinyin": "āo",
+          "english": "concave; sunken",
+          "audio": "exam-l7-l01-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "傲慢",
+          "pinyin": "àomàn",
+          "english": "arrogant; overbearing",
+          "audio": "exam-l7-l01-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "奥秘",
+          "pinyin": "àomì",
+          "english": "mystery; profound secret",
+          "audio": "exam-l7-l01-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "拔",
+          "pinyin": "bá",
+          "english": "to pull out; to uproot",
+          "audio": "exam-l7-l01-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "坝",
+          "pinyin": "bà",
+          "english": "dam; embankment",
+          "audio": "exam-l7-l01-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "扒",
+          "pinyin": "bā",
+          "english": "to dig up; to rake aside",
+          "audio": "exam-l7-l01-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "疤",
+          "pinyin": "bā",
+          "english": "scar",
+          "audio": "exam-l7-l01-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "把柄",
+          "pinyin": "bǎbǐng",
+          "english": "handle; a weakness that can be used against someone",
+          "audio": "exam-l7-l01-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "巴不得",
+          "pinyin": "bābudé",
+          "english": "to be dying to; to eagerly wish",
+          "audio": "exam-l7-l01-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "八成",
+          "pinyin": "bāchéng",
+          "english": "eighty percent; most likely",
+          "audio": "exam-l7-l01-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他挨家挨户地送通知。",
+          "pinyin": "Tā āijiā-āihù de sòng tōngzhī.",
+          "english": "He delivered the notice from door to door.",
+          "audio": "exam-l7-l01-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这本书我爱不释手。",
+          "pinyin": "Zhè běn shū wǒ àibúshìshǒu.",
+          "english": "I cannot put this book down.",
+          "audio": "exam-l7-l01-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "大家都很爱戴这位老校长。",
+          "pinyin": "Dàjiā dōu hěn àidài zhè wèi lǎo xiǎozhǎng.",
+          "english": "Everyone deeply respects this old principal.",
+          "audio": "exam-l7-l01-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他的态度有点儿暧昧。",
+          "pinyin": "Tā de tàidu yǒudiǎnr àimèi.",
+          "english": "His attitude is rather ambiguous.",
+          "audio": "exam-l7-l01-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "她哀求别人帮她。",
+          "pinyin": "Tā āiqiú biéren bāng tā.",
+          "english": "She pleaded with others to help her.",
+          "audio": "exam-l7-l01-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这件小事其实挺碍事的。",
+          "pinyin": "Zhè jiàn xiǎoshì qíshí tǐng àishì de.",
+          "english": "This small matter is actually quite in the way.",
+          "audio": "exam-l7-l01-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我们要爱惜每一粒粮食。",
+          "pinyin": "Wǒmen yào àixī měi yí lì liángshí.",
+          "english": "We should cherish every single grain of food.",
+          "audio": "exam-l7-l01-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "案件终于有了结果。",
+          "pinyin": "Ànjiàn zhōngyú yǒu le jiéguǒ.",
+          "english": "The case finally reached a conclusion.",
+          "audio": "exam-l7-l01-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "按理说，他应该知道这件事。",
+          "pinyin": "Ànlǐ shuō, tā yīnggāi zhīdào zhè jiàn shì.",
+          "english": "By rights, he ought to know about this.",
+          "audio": "exam-l7-l01-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "吃了安眠药以后，她安宁了许多。",
+          "pinyin": "Chī le ānmiányào yǐhòu, tā ānníng le xǔduō.",
+          "english": "After taking the sleeping pills, she was much more at ease.",
+          "audio": "exam-l7-l01-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "请把按钮按一下。",
+          "pinyin": "Qǐng bǎ ànniǔ àn yíxià.",
+          "english": "Please press the button.",
+          "audio": "exam-l7-l01-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他安详地坐在那里，显得很安稳。",
+          "pinyin": "Tā ānxiáng de zuò zài nàlǐ, xiǎnde hěn ānwěn.",
+          "english": "He sat there serenely and looked quite at peace.",
+          "audio": "exam-l7-l01-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l02",
+      "title": "Strikes, Gossip, and Standing Guard",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "霸道 (bàdào) describes someone who pushes ahead without regard for others. The tone is critical, though among friends a mild joke can soften it into playful teasing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l02-b1.mp3",
+          "say": "霸道 (bah dow) describes someone who pushes ahead without regard for others. The tone is critical, though among friends a mild joke can soften it into playful teasing."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他说话太霸道了。",
+          "pinyin": "Tā shuōhuà tài bàdào le.",
+          "translation": "He speaks far too domineeringly.",
+          "audio": "exam-l7-l02-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Use 罢工 (bàgōng) for a collective stoppage of work, not for one person staying home. The subject is normally a group such as staff, drivers, or factory hands.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l02-b3.mp3",
+          "say": "Use 罢工 (bah gong) for a collective stoppage of work, not for one person staying home. The subject is normally a group such as staff, drivers, or factory hands."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "工人们决定罢工。",
+          "pinyin": "Gōngrénmen juédìng bàgōng.",
+          "translation": "The workers decided to go on strike.",
+          "audio": "exam-l7-l02-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "把关 (bǎguān) once meant guarding a checkpost; now it means inspecting and approving. You will meet it in talk about quality, safety, and editorial review.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l02-b5.mp3",
+          "say": "把关 (bah gwan) once meant guarding a checkpost; now it means inspecting and approving. You will meet it in talk about quality, safety, and editorial review."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "把关的人很认真。",
+          "pinyin": "Bǎguān de rén hěn rènzhēn.",
+          "translation": "The person checking things is very conscientious.",
+          "audio": "exam-l7-l02-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The pattern 百般 (bǎibān) means in every possible way and usually modifies trying, explaining, or persuading. It leans slightly literary, so it suits narrative more than text messages.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l02-b7.mp3",
+          "say": "The pattern 百般 (bye ban) means in every possible way and usually modifies trying, explaining, or persuading. It leans slightly literary, so it suits narrative more than text messages."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他百般解释，可没人听。",
+          "pinyin": "Tā bǎibān jiěshì, kě méi rén tīng.",
+          "translation": "He explained every way he could, but no one listened.",
+          "audio": "exam-l7-l02-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "To call a dispute 摆平 (bǎipíng) is to say it has been smoothed over. This is conversational and works best for quarrels and paperwork, not for physical objects.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l02-b9.mp3",
+          "say": "To call a dispute 摆平 (bye ping) is to say it has been smoothed over. This is conversational and works best for quarrels and paperwork, not for physical objects."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这场争论终于摆平了。",
+          "pinyin": "Zhè chǎng zhēnglùn zhōngyú bǎipíng le.",
+          "translation": "This dispute was finally settled.",
+          "audio": "exam-l7-l02-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "拜托 (bàituō) is a soft, polite way to ask for a favor. It commonly opens an email or introduces a task you are handing to someone else.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l02-b11.mp3",
+          "say": "拜托 (bah twoh) is a soft, polite way to ask for a favor. It commonly opens an email or introduces a task you are handing to someone else."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这件事就拜托你了。",
+          "pinyin": "Zhè jiàn shì jiù bàituō nǐ le.",
+          "translation": "I'm leaving this matter in your hands, please.",
+          "audio": "exam-l7-l02-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "霸道",
+          "pinyin": "bàdào",
+          "english": "domineering; bossy",
+          "audio": "exam-l7-l02-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "罢工",
+          "pinyin": "bàgōng",
+          "english": "to go on strike",
+          "audio": "exam-l7-l02-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "八卦",
+          "pinyin": "bāguà",
+          "english": "gossip; the eight trigrams",
+          "audio": "exam-l7-l02-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "把关",
+          "pinyin": "bǎguān",
+          "english": "to check carefully; to guard a pass",
+          "audio": "exam-l7-l02-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "掰",
+          "pinyin": "bāi",
+          "english": "to break off with both hands; to split",
+          "audio": "exam-l7-l02-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "百般",
+          "pinyin": "bǎibān",
+          "english": "by every means; in every way",
+          "audio": "exam-l7-l02-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "摆动",
+          "pinyin": "bǎidòng",
+          "english": "to swing; to sway",
+          "audio": "exam-l7-l02-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "百分比",
+          "pinyin": "bǎifēnbǐ",
+          "english": "percentage",
+          "audio": "exam-l7-l02-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "百合",
+          "pinyin": "bǎihé",
+          "english": "lily",
+          "audio": "exam-l7-l02-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "败坏",
+          "pinyin": "bàihuài",
+          "english": "to corrupt; to ruin",
+          "audio": "exam-l7-l02-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "拜会",
+          "pinyin": "bàihuì",
+          "english": "to pay a formal visit to",
+          "audio": "exam-l7-l02-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "拜见",
+          "pinyin": "bàijiàn",
+          "english": "to call on; to pay respects to",
+          "audio": "exam-l7-l02-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "百科全书",
+          "pinyin": "bǎikē quánshū",
+          "english": "encyclopedia",
+          "audio": "exam-l7-l02-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "摆平",
+          "pinyin": "bǎipíng",
+          "english": "to settle; to smooth over a problem",
+          "audio": "exam-l7-l02-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "摆设",
+          "pinyin": "bǎishe",
+          "english": "ornament; something purely decorative",
+          "audio": "exam-l7-l02-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "柏树",
+          "pinyin": "bǎishù",
+          "english": "cypress tree",
+          "audio": "exam-l7-l02-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "拜托",
+          "pinyin": "bàituō",
+          "english": "to ask a favor of; please",
+          "audio": "exam-l7-l02-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "巴结",
+          "pinyin": "bājie",
+          "english": "to curry favor with; to fawn on",
+          "audio": "exam-l7-l02-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "罢了",
+          "pinyin": "bàle",
+          "english": "that is all; merely",
+          "audio": "exam-l7-l02-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "芭蕾",
+          "pinyin": "bālěi",
+          "english": "ballet",
+          "audio": "exam-l7-l02-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "罢免",
+          "pinyin": "bàmiǎn",
+          "english": "to dismiss from office; to remove",
+          "audio": "exam-l7-l02-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "扮",
+          "pinyin": "bàn",
+          "english": "to dress up as; to play a part",
+          "audio": "exam-l7-l02-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "伴",
+          "pinyin": "bàn",
+          "english": "companion; to accompany",
+          "audio": "exam-l7-l02-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "拌",
+          "pinyin": "bàn",
+          "english": "to mix; to stir together",
+          "audio": "exam-l7-l02-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "绊",
+          "pinyin": "bàn",
+          "english": "to trip; to catch one's foot",
+          "audio": "exam-l7-l02-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "扳",
+          "pinyin": "bān",
+          "english": "to pull; to turn a lever",
+          "audio": "exam-l7-l02-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "半边天",
+          "pinyin": "bànbiāntiān",
+          "english": "women as a social force; half the sky",
+          "audio": "exam-l7-l02-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "颁布",
+          "pinyin": "bānbù",
+          "english": "to promulgate; to issue formally",
+          "audio": "exam-l7-l02-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "半岛",
+          "pinyin": "bàndǎo",
+          "english": "peninsula",
+          "audio": "exam-l7-l02-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "半导体",
+          "pinyin": "bàndǎotǐ",
+          "english": "semiconductor",
+          "audio": "exam-l7-l02-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "斑点",
+          "pinyin": "bāndiǎn",
+          "english": "spot; speck",
+          "audio": "exam-l7-l02-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "颁发",
+          "pinyin": "bānfā",
+          "english": "to award; to issue",
+          "audio": "exam-l7-l02-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "磅",
+          "pinyin": "bàng",
+          "english": "pound (unit of weight)",
+          "audio": "exam-l7-l02-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "绑",
+          "pinyin": "bǎng",
+          "english": "to tie; to bind",
+          "audio": "exam-l7-l02-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "绑架",
+          "pinyin": "bǎngjià",
+          "english": "to kidnap",
+          "audio": "exam-l7-l02-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "帮手",
+          "pinyin": "bāngshou",
+          "english": "helper; assistant",
+          "audio": "exam-l7-l02-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "颁奖",
+          "pinyin": "bānjiǎng",
+          "english": "to present an award",
+          "audio": "exam-l7-l02-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "绊脚石",
+          "pinyin": "bànjiǎoshí",
+          "english": "stumbling block; obstacle",
+          "audio": "exam-l7-l02-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "半径",
+          "pinyin": "bànjìng",
+          "english": "radius",
+          "audio": "exam-l7-l02-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "板块",
+          "pinyin": "bǎnkuài",
+          "english": "plate; a sector of a market",
+          "audio": "exam-l7-l02-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他说话很霸道，大家都不喜欢。",
+          "pinyin": "Tā shuōhuà hěn bàdào, dàjiā dōu bù xǐhuan.",
+          "english": "He speaks domineeringly, so no one likes it.",
+          "audio": "exam-l7-l02-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "工人罢工要求加薪。",
+          "pinyin": "Gōngrén bàgōng yāoqiú jiāxīn.",
+          "english": "The workers went on strike demanding a raise.",
+          "audio": "exam-l7-l02-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "她爱听八卦。",
+          "pinyin": "Tā ài tīng bāguà.",
+          "english": "She loves listening to gossip.",
+          "audio": "exam-l7-l02-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "质检把关很严格。",
+          "pinyin": "Zhìjiǎn bǎguān hěn yángé.",
+          "english": "Quality control is very strict.",
+          "audio": "exam-l7-l02-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他把饼干掰成两半。",
+          "pinyin": "Tā bǎ bǐnggān bāi chéng liǎng bàn.",
+          "english": "He broke the biscuit into two halves.",
+          "audio": "exam-l7-l02-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "她百般解释，可没人相信。",
+          "pinyin": "Tā bǎibān jiěshì, kě méi rén xiāngxìn.",
+          "english": "She explained in every way, but nobody believed her.",
+          "audio": "exam-l7-l02-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "树枝在风中摆动。",
+          "pinyin": "Shùzhī zài fēng zhōng bǎidòng.",
+          "english": "The branches swayed in the wind.",
+          "audio": "exam-l7-l02-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这份文件的百分比算错了。",
+          "pinyin": "Zhè fèn wénjiàn de bǎifēnbǐ suàn cuò le.",
+          "english": "The percentage in this document was calculated wrongly.",
+          "audio": "exam-l7-l02-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "百合花放在桌上很好看。",
+          "pinyin": "Bǎihéhuā fàng zài zhuōshang hěn hǎokàn.",
+          "english": "The lilies look lovely on the table.",
+          "audio": "exam-l7-l02-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这种风气败坏了整个团队。",
+          "pinyin": "Zhè zhǒng fēngqì bàihuài le zhěnggè tuánduì.",
+          "english": "This attitude corrupted the whole team.",
+          "audio": "exam-l7-l02-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他明天要去拜见一位老先生。",
+          "pinyin": "Tā míngtiān yào qù bàijiàn yí wèi lǎo xiānsheng.",
+          "english": "He will call on an elderly gentleman tomorrow.",
+          "audio": "exam-l7-l02-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这件事终于摆平了。",
+          "pinyin": "Zhè jiàn shì zhōngyú bǎipíng le.",
+          "english": "This matter was finally smoothed over.",
+          "audio": "exam-l7-l02-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l03",
+      "title": "Companions, Crossings, and Copyright",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "伴侣 (bànlǚ) is a companion who shares daily life, often a spouse or a long-term partner. The word feels warmer than a plain reference to a colleague or an acquaintance.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l03-b1.mp3",
+          "say": "伴侣 (ban lyoo) is a companion who shares daily life, often a spouse or a long-term partner. The word feels warmer than a plain reference to a colleague or an acquaintance."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他们是很好的伴侣。",
+          "pinyin": "Tāmen shì hěn hǎo de bànlǚ.",
+          "translation": "They are very good companions.",
+          "audio": "exam-l7-l03-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "斑马线 (bānmǎxiàn) names the striped crossing that gives pedestrians priority. In speech people say walk at the striped crossing when reminding someone to cross safely.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l03-b3.mp3",
+          "say": "斑马线 (ban mah shen) names the striped crossing that gives pedestrians priority. In speech people say walk at the striped crossing when reminding someone to cross safely."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "过街请走斑马线。",
+          "pinyin": "Guò jiē qǐng zǒu bānmǎxiàn.",
+          "translation": "Please cross at the zebra crossing.",
+          "audio": "exam-l7-l03-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "版权 (bǎnquán) is the legal right attached to a book, a song, or an image. In formal writing it pairs with words meaning protect, transfer, and infringe.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l03-b5.mp3",
+          "say": "版权 (ban chwen) is the legal right attached to a book, a song, or an image. In formal writing it pairs with words meaning protect, transfer, and infringe."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这本书的版权归作者。",
+          "pinyin": "Zhè běn shū de bǎnquán guī zuòzhě.",
+          "translation": "The copyright of this book belongs to the author.",
+          "audio": "exam-l7-l03-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The set phrase 半途而废 (bàntú’érfèi) warns against abandoning a task halfway. It usually functions as gentle advice rather than a blunt accusation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l03-b7.mp3",
+          "say": "The set phrase 半途而废 (ban too er fee) warns against abandoning a task halfway. It usually functions as gentle advice rather than a blunt accusation."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "学语言不能半途而废。",
+          "pinyin": "Xué yǔyán bùnéng bàntú’érfèi.",
+          "translation": "You cannot give up halfway when learning a language.",
+          "audio": "exam-l7-l03-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "报酬 (bàochou) is payment for work. It is more neutral than the word for a regular salary and can cover a one-off fee as well as ongoing wages.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l03-b9.mp3",
+          "say": "报酬 (bow cho) is payment for work. It is more neutral than the word for a regular salary and can cover a one-off fee as well as ongoing wages."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他的报酬还算公平。",
+          "pinyin": "Tā de bàochou hái suàn gōngpíng.",
+          "translation": "His pay is fairly reasonable.",
+          "audio": "exam-l7-l03-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Note two neighbours: 报复 (bàofù) means revenge while 抱负 (bàofù) means ambition. They share a sound, so the surrounding words decide which one is meant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l03-b11.mp3",
+          "say": "Note two neighbours: 报复 (bow foo) means revenge while 抱负 (bow foo) means ambition. They share a sound, so the surrounding words decide which one is meant."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他有远大的抱负。",
+          "pinyin": "Tā yǒu yuǎndà de bàofù.",
+          "translation": "He has great ambitions.",
+          "audio": "exam-l7-l03-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "伴侣",
+          "pinyin": "bànlǚ",
+          "english": "companion; life partner",
+          "audio": "exam-l7-l03-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "斑马线",
+          "pinyin": "bānmǎxiàn",
+          "english": "zebra crossing",
+          "audio": "exam-l7-l03-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "搬迁",
+          "pinyin": "bānqiān",
+          "english": "to move house or office; relocation",
+          "audio": "exam-l7-l03-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "版权",
+          "pinyin": "bǎnquán",
+          "english": "copyright",
+          "audio": "exam-l7-l03-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "办事处",
+          "pinyin": "bànshìchù",
+          "english": "office; branch agency",
+          "audio": "exam-l7-l03-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "半数",
+          "pinyin": "bànshù",
+          "english": "half the number",
+          "audio": "exam-l7-l03-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "半途而废",
+          "pinyin": "bàntú’érfèi",
+          "english": "to give up halfway",
+          "audio": "exam-l7-l03-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "半信半疑",
+          "pinyin": "bànxìn-bànyí",
+          "english": "half believing and half doubting",
+          "audio": "exam-l7-l03-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "办学",
+          "pinyin": "bànxué",
+          "english": "to run a school",
+          "audio": "exam-l7-l03-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "伴奏",
+          "pinyin": "bànzòu",
+          "english": "to accompany musically; accompaniment",
+          "audio": "exam-l7-l03-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "报",
+          "pinyin": "bào",
+          "english": "to report; a newspaper",
+          "audio": "exam-l7-l03-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "豹",
+          "pinyin": "bào",
+          "english": "leopard",
+          "audio": "exam-l7-l03-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "煲",
+          "pinyin": "bāo",
+          "english": "to stew slowly in a pot",
+          "audio": "exam-l7-l03-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "剥",
+          "pinyin": "bāo",
+          "english": "to peel; to shell",
+          "audio": "exam-l7-l03-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "报案",
+          "pinyin": "bào'àn",
+          "english": "to report a case to the police",
+          "audio": "exam-l7-l03-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "包庇",
+          "pinyin": "bāobì",
+          "english": "to shield; to cover up for",
+          "audio": "exam-l7-l03-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "褒贬",
+          "pinyin": "bāobiǎn",
+          "english": "to praise and blame; to criticize",
+          "audio": "exam-l7-l03-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "报酬",
+          "pinyin": "bàochou",
+          "english": "reward; pay; remuneration",
+          "audio": "exam-l7-l03-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "报仇",
+          "pinyin": "bàochóu",
+          "english": "to take revenge",
+          "audio": "exam-l7-l03-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "报答",
+          "pinyin": "bàodá",
+          "english": "to repay a kindness; to return a favor",
+          "audio": "exam-l7-l03-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "报废",
+          "pinyin": "bàofèi",
+          "english": "to scrap; to discard as useless",
+          "audio": "exam-l7-l03-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "暴风骤雨",
+          "pinyin": "bàofēng-zhòuyǔ",
+          "english": "violent storm; tempest",
+          "audio": "exam-l7-l03-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "报复",
+          "pinyin": "bàofù",
+          "english": "to retaliate; to get even",
+          "audio": "exam-l7-l03-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "抱负",
+          "pinyin": "bàofù",
+          "english": "ambition; aspiration",
+          "audio": "exam-l7-l03-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "包袱",
+          "pinyin": "bāofu",
+          "english": "load; a burden one carries",
+          "audio": "exam-l7-l03-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "曝光",
+          "pinyin": "bàoguāng",
+          "english": "to expose; to make public",
+          "audio": "exam-l7-l03-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "饱和",
+          "pinyin": "bǎohé",
+          "english": "saturated",
+          "audio": "exam-l7-l03-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "饱经沧桑",
+          "pinyin": "bǎojīng-cāngsāng",
+          "english": "to have weathered many ups and downs",
+          "audio": "exam-l7-l03-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "宝库",
+          "pinyin": "bǎokù",
+          "english": "treasure house; rich store",
+          "audio": "exam-l7-l03-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "堡垒",
+          "pinyin": "bǎolěi",
+          "english": "fortress; stronghold",
+          "audio": "exam-l7-l03-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "暴利",
+          "pinyin": "bàolì",
+          "english": "exorbitant profit",
+          "audio": "exam-l7-l03-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "包罗万象",
+          "pinyin": "bāoluó-wànxiàng",
+          "english": "all-embracing; to cover everything",
+          "audio": "exam-l7-l03-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "爆满",
+          "pinyin": "bàomǎn",
+          "english": "to be packed; full to capacity",
+          "audio": "exam-l7-l03-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "饱满",
+          "pinyin": "bǎomǎn",
+          "english": "full; plump; abundant",
+          "audio": "exam-l7-l03-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "保密",
+          "pinyin": "bǎomì",
+          "english": "to keep secret; confidentiality",
+          "audio": "exam-l7-l03-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "保姆",
+          "pinyin": "bǎomǔ",
+          "english": "nanny; domestic helper",
+          "audio": "exam-l7-l03-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "包容",
+          "pinyin": "bāoróng",
+          "english": "to tolerate; to embrace differences",
+          "audio": "exam-l7-l03-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "宝石",
+          "pinyin": "bǎoshí",
+          "english": "gem; precious stone",
+          "audio": "exam-l7-l03-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "保守",
+          "pinyin": "bǎoshǒu",
+          "english": "conservative; to hold fast",
+          "audio": "exam-l7-l03-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "保卫",
+          "pinyin": "bǎowèi",
+          "english": "to defend; to safeguard",
+          "audio": "exam-l7-l03-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他们是多年的伴侣。",
+          "pinyin": "Tāmen shì duōnián de bànlǚ.",
+          "english": "They have been companions for many years.",
+          "audio": "exam-l7-l03-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "过马路要走斑马线。",
+          "pinyin": "Guò mǎlù yào zǒu bānmǎxiàn.",
+          "english": "Cross the road at the zebra crossing.",
+          "audio": "exam-l7-l03-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "公司要搬迁到郊区。",
+          "pinyin": "Gōngsī yào bānqiān dào jiāoqū.",
+          "english": "The company is moving to the suburbs.",
+          "audio": "exam-l7-l03-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这本书的版权受到保护。",
+          "pinyin": "Zhè běn shū de bǎnquán shòudào bǎohù.",
+          "english": "This book's copyright is protected.",
+          "audio": "exam-l7-l03-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "半数以上的人都赞成。",
+          "pinyin": "Bànshù yǐshàng de rén dōu zànchéng.",
+          "english": "More than half of the people are in favor.",
+          "audio": "exam-l7-l03-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "做事不能半途而废。",
+          "pinyin": "Zuò shì bùnéng bàntú’érfèi.",
+          "english": "You must not give up halfway through a task.",
+          "audio": "exam-l7-l03-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我对这个消息半信半疑。",
+          "pinyin": "Wǒ duì zhège xiāoxi bànxìn-bànyí.",
+          "english": "I am half convinced and half doubtful about this news.",
+          "audio": "exam-l7-l03-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "她一边做饭，一边听伴奏。",
+          "pinyin": "Tā yìbiān zuòfàn, yìbiān tīng bànzòu.",
+          "english": "She cooked while listening to the accompaniment.",
+          "audio": "exam-l7-l03-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "豹跑得很快。",
+          "pinyin": "Bào pǎo de hěn kuài.",
+          "english": "The leopard runs very fast.",
+          "audio": "exam-l7-l03-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "她把橘子剥开。",
+          "pinyin": "Tā bǎ júzi bāokāi.",
+          "english": "She peeled the orange.",
+          "audio": "exam-l7-l03-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他向警方报案。",
+          "pinyin": "Tā xiàng jǐngfāng bào'àn.",
+          "english": "He reported the case to the police.",
+          "audio": "exam-l7-l03-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他的报酬很高。",
+          "pinyin": "Tā de bàochou hěn gāo.",
+          "english": "His pay is very high.",
+          "audio": "exam-l7-l03-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l04",
+      "title": "Surrounded, Reimbursed, and Bandaged",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "When a building or a difficulty is hemmed in, use 包围 (bāowéi). The passive pattern with 被 is frequent, as in a house surrounded by floodwater.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l04-b1.mp3",
+          "say": "When a building or a difficulty is hemmed in, use 包围 (bow way). The passive pattern with 被 is frequent, as in a house surrounded by floodwater."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "房子被洪水包围了。",
+          "pinyin": "Fángzi bèi hóngshuǐ bāowéi le.",
+          "translation": "The house was surrounded by floodwater.",
+          "audio": "exam-l7-l04-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To 报销 (bàoxiāo) an expense is to hand in a receipt and get the money returned. Keep the verb separate from the noun for the claim form that starts the process.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l04-b3.mp3",
+          "say": "To 报销 (bow shaw) an expense is to hand in a receipt and get the money returned. Keep the verb separate from the noun for the claim form that starts the process."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这张票可以报销。",
+          "pinyin": "Zhè zhāng piào kěyǐ bàoxiāo.",
+          "translation": "This ticket can be reimbursed.",
+          "audio": "exam-l7-l04-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "保养 (bǎoyǎng) covers routine care that keeps a machine or a body working well, from oiling a bicycle to looking after your skin. It implies regular attention.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l04-b5.mp3",
+          "say": "保养 (bow yahng) covers routine care that keeps a machine or a body working well, from oiling a bicycle to looking after your skin. It implies regular attention."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他经常保养汽车。",
+          "pinyin": "Tā jīngcháng bǎoyǎng qìchē.",
+          "translation": "He regularly maintains his car.",
+          "audio": "exam-l7-l04-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "A 暴躁 (bàozào) temper flares at the slightest provocation. It is a mildly critical adjective suited to describing a person; it would be odd for a storm.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l04-b7.mp3",
+          "say": "A 暴躁 (bow zow) temper flares at the slightest provocation. It is a mildly critical adjective suited to describing a person; it would be odd for a storm."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他的脾气有点儿暴躁。",
+          "pinyin": "Tā de píqi yǒudiǎnr bàozào.",
+          "translation": "His temper is somewhat hot.",
+          "audio": "exam-l7-l04-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The 把手 (bǎshou) is the part you grip to pull a door or open a drawer. Do not confuse the noun with the plain verb 把 (bǎ), which means to hold or to place.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l04-b9.mp3",
+          "say": "The 把手 (bah sho) is the part you grip to pull a door or open a drawer. Do not confuse the noun with the plain verb 把 (bah), which means to hold or to place."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "门把手有点儿松。",
+          "pinyin": "Mén bǎshou yǒudiǎnr sōng.",
+          "translation": "The door handle is a little loose.",
+          "audio": "exam-l7-l04-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "To 背负 (bēifù) a load is to carry it on your back, and the word also describes shouldering duties. It pairs naturally with burdens, responsibilities, and hopes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l04-b11.mp3",
+          "say": "To 背负 (bay foo) a load is to carry it on your back, and the word also describes shouldering duties. It pairs naturally with burdens, responsibilities, and hopes."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他背负着家人的期望。",
+          "pinyin": "Tā bēifù zhe jiārén de qīwàng.",
+          "translation": "He carries his family's expectations.",
+          "audio": "exam-l7-l04-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "包围",
+          "pinyin": "bāowéi",
+          "english": "to surround; to encircle",
+          "audio": "exam-l7-l04-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "保鲜",
+          "pinyin": "bǎoxiān",
+          "english": "to keep fresh; food preservation",
+          "audio": "exam-l7-l04-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "报销",
+          "pinyin": "bàoxiāo",
+          "english": "to submit expenses; to reimburse",
+          "audio": "exam-l7-l04-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "保养",
+          "pinyin": "bǎoyǎng",
+          "english": "to maintain; to take care of",
+          "audio": "exam-l7-l04-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "保佑",
+          "pinyin": "bǎoyòu",
+          "english": "to bless; to watch over",
+          "audio": "exam-l7-l04-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "包扎",
+          "pinyin": "bāozā",
+          "english": "to bandage; to wrap up",
+          "audio": "exam-l7-l04-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "宝藏",
+          "pinyin": "bǎozàng",
+          "english": "treasure; buried riches",
+          "audio": "exam-l7-l04-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "暴躁",
+          "pinyin": "bàozào",
+          "english": "irritable; hot-tempered",
+          "audio": "exam-l7-l04-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "保重",
+          "pinyin": "bǎozhòng",
+          "english": "to take care of oneself",
+          "audio": "exam-l7-l04-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "爆竹",
+          "pinyin": "bàozhú",
+          "english": "firecracker",
+          "audio": "exam-l7-l04-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "把手",
+          "pinyin": "bǎshou",
+          "english": "handle; grip",
+          "audio": "exam-l7-l04-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "罢休",
+          "pinyin": "bàxiū",
+          "english": "to give up; to cease",
+          "audio": "exam-l7-l04-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "霸占",
+          "pinyin": "bàzhàn",
+          "english": "to seize by force; to occupy",
+          "audio": "exam-l7-l04-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "巴掌",
+          "pinyin": "bāzhang",
+          "english": "palm of the hand; a slap",
+          "audio": "exam-l7-l04-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "靶子",
+          "pinyin": "bǎzi",
+          "english": "target",
+          "audio": "exam-l7-l04-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "备",
+          "pinyin": "bèi",
+          "english": "to prepare; to be equipped with",
+          "audio": "exam-l7-l04-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "碑",
+          "pinyin": "bēi",
+          "english": "stele; stone monument",
+          "audio": "exam-l7-l04-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "悲哀",
+          "pinyin": "bēi'āi",
+          "english": "sorrow; grief",
+          "audio": "exam-l7-l04-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "卑鄙",
+          "pinyin": "bēibǐ",
+          "english": "mean; despicable",
+          "audio": "exam-l7-l04-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "悲惨",
+          "pinyin": "bēicǎn",
+          "english": "tragic; miserable",
+          "audio": "exam-l7-l04-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "备份",
+          "pinyin": "bèifèn",
+          "english": "backup; to back up",
+          "audio": "exam-l7-l04-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "背负",
+          "pinyin": "bēifù",
+          "english": "to bear; to carry on the back",
+          "audio": "exam-l7-l04-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "被告",
+          "pinyin": "bèigào",
+          "english": "defendant; the accused",
+          "audio": "exam-l7-l04-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "悲欢离合",
+          "pinyin": "bēihuān-líhé",
+          "english": "joys and sorrows; life's vicissitudes",
+          "audio": "exam-l7-l04-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "贝壳",
+          "pinyin": "bèiké",
+          "english": "seashell",
+          "audio": "exam-l7-l04-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "备课",
+          "pinyin": "bèikè",
+          "english": "to prepare a lesson",
+          "audio": "exam-l7-l04-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "背面",
+          "pinyin": "bèimiàn",
+          "english": "back; reverse side",
+          "audio": "exam-l7-l04-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "背叛",
+          "pinyin": "bèipàn",
+          "english": "to betray",
+          "audio": "exam-l7-l04-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "背诵",
+          "pinyin": "bèisòng",
+          "english": "to recite; to learn by heart",
+          "audio": "exam-l7-l04-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "悲痛",
+          "pinyin": "bēitòng",
+          "english": "deep grief; sorrow",
+          "audio": "exam-l7-l04-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "备忘录",
+          "pinyin": "bèiwànglù",
+          "english": "memo; memorandum",
+          "audio": "exam-l7-l04-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "卑微",
+          "pinyin": "bēiwēi",
+          "english": "humble; lowly",
+          "audio": "exam-l7-l04-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "背影",
+          "pinyin": "bèiyǐng",
+          "english": "a person's back seen from behind",
+          "audio": "exam-l7-l04-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "备战",
+          "pinyin": "bèizhàn",
+          "english": "to prepare for war or a contest",
+          "audio": "exam-l7-l04-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "奔",
+          "pinyin": "bèn",
+          "english": "to rush; to head for",
+          "audio": "exam-l7-l04-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "奔波",
+          "pinyin": "bēnbō",
+          "english": "to rush about; to be constantly on the move",
+          "audio": "exam-l7-l04-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "奔驰",
+          "pinyin": "bēnchí",
+          "english": "to speed along; to gallop",
+          "audio": "exam-l7-l04-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "笨蛋",
+          "pinyin": "bèndàn",
+          "english": "fool; dimwit",
+          "audio": "exam-l7-l04-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "本分",
+          "pinyin": "běnfèn",
+          "english": "one's duty; proper conduct",
+          "audio": "exam-l7-l04-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "奔赴",
+          "pinyin": "bēnfù",
+          "english": "to hurry to; to dash off to",
+          "audio": "exam-l7-l04-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "房子被大火包围了。",
+          "pinyin": "Fángzi bèi dàhuǒ bāowéi le.",
+          "english": "The house was surrounded by the big fire.",
+          "audio": "exam-l7-l04-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "冰箱能保鲜。",
+          "pinyin": "Bīngxiāng néng bǎoxiān.",
+          "english": "A refrigerator can keep food fresh.",
+          "audio": "exam-l7-l04-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "出差的费用可以报销。",
+          "pinyin": "Chūchāi de fèiyong kěyǐ bàoxiāo.",
+          "english": "Travel expenses can be reimbursed.",
+          "audio": "exam-l7-l04-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他每天保养汽车。",
+          "pinyin": "Tā měitiān bǎoyǎng qìchē.",
+          "english": "He maintains his car every day.",
+          "audio": "exam-l7-l04-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "奶奶保佑我们平安。",
+          "pinyin": "Nǎinai bǎoyòu wǒmen píng'ān.",
+          "english": "Grandma watches over our safety.",
+          "audio": "exam-l7-l04-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "护士给伤口包扎。",
+          "pinyin": "Hùshi gěi shāngkǒu bāozā.",
+          "english": "The nurse bandaged the wound.",
+          "audio": "exam-l7-l04-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他的脾气太暴躁了。",
+          "pinyin": "Tā de píqi tài bàozào le.",
+          "english": "His temper is far too fiery.",
+          "audio": "exam-l7-l04-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "出门前妈妈说保重。",
+          "pinyin": "Chūmén qián māma shuō bǎozhòng.",
+          "english": "Before I left, Mom told me to take care.",
+          "audio": "exam-l7-l04-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "小孩子喜欢放爆竹。",
+          "pinyin": "Xiǎoháizi xǐhuan fàng bàozhú.",
+          "english": "Children enjoy setting off firecrackers.",
+          "audio": "exam-l7-l04-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "门把手松了。",
+          "pinyin": "Mén bǎshou sōng le.",
+          "english": "The door handle has come loose.",
+          "audio": "exam-l7-l04-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "面对困难，他不肯罢休。",
+          "pinyin": "Miànduì kùnnan, tā bùkěn bàxiū.",
+          "english": "Faced with difficulty, he would not give up.",
+          "audio": "exam-l7-l04-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他背负着沉重的包袱。",
+          "pinyin": "Tā bēifù zhe chénzhòng de bāofu.",
+          "english": "He carried a heavy load on his back.",
+          "audio": "exam-l7-l04-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l05",
+      "title": "Hopping, Capital, and Debate",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "蹦 (bèng) is the light, playful hop of a child or a ball. It is far less formal than the general word for jumping and often sounds affectionate.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l05-b1.mp3",
+          "say": "蹦 (bung) is the light, playful hop of a child or a ball. It is far less formal than the general word for jumping and often sounds affectionate."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "孩子高兴得直蹦。",
+          "pinyin": "Háizi gāoxìng de zhí bèng.",
+          "translation": "The child hopped about with delight.",
+          "audio": "exam-l7-l05-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A 绷带 (bēngdài) is the strip of cloth or gauze wrapped around an injury. The verb 绷 (bēng) before it means to stretch something taut.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l05-b3.mp3",
+          "say": "A 绷带 (bung die) is the strip of cloth or gauze wrapped around an injury. The verb 绷 (bung) before it means to stretch something taut."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "护士换上了新绷带。",
+          "pinyin": "Hùshi huànshang le xīn bēngdài.",
+          "translation": "The nurse put on a fresh bandage.",
+          "audio": "exam-l7-l05-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "本钱 (běnqián) is the money a business starts with, the capital behind a venture. It also appears in talk about recouping what you put in.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l05-b5.mp3",
+          "say": "本钱 (ben chyen) is the money a business starts with, the capital behind a venture. It also appears in talk about recouping what you put in."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他做生意的本钱不多。",
+          "pinyin": "Tā zuò shēngyi de běnqián bù duō.",
+          "translation": "He has little capital for his business.",
+          "audio": "exam-l7-l05-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Someone's 本事 (běnshi) is the practical skill they can actually show. It is a spoken, complimentary word rather than a formal term for a qualification.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l05-b7.mp3",
+          "say": "Someone's 本事 (ben shih) is the practical skill they can actually show. It is a spoken, complimentary word rather than a formal term for a qualification."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这位师傅真有本事。",
+          "pinyin": "Zhè wèi shīfu zhēn yǒu běnshi.",
+          "translation": "This master really knows his craft.",
+          "audio": "exam-l7-l05-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The preposition 本着 (běnzhe) means acting on a principle, as in proceeding in a spirit of fairness. It belongs mostly to official notices and careful written Chinese.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l05-b9.mp3",
+          "say": "The preposition 本着 (ben juh) means acting on a principle, as in proceeding in a spirit of fairness. It belongs mostly to official notices and careful written Chinese."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我们本着公平的原则办事。",
+          "pinyin": "Wǒmen běnzhe gōngpíng de yuánzé bànshì.",
+          "translation": "We handle matters on the principle of fairness.",
+          "audio": "exam-l7-l05-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "A 辩论 (biànlùn) is a structured debate, while 辩解 (biànjiě) is the act of defending your own point. Reports of a discussion often mention both.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l05-b11.mp3",
+          "say": "A 辩论 (byen lwuhn) is a structured debate, while 辩解 (byen jyeh) is the act of defending your own point. Reports of a discussion often mention both."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他们在辩论中为自己辩解。",
+          "pinyin": "Tāmen zài biànlùn zhōng wèi zìjǐ biànjiě.",
+          "translation": "They defended themselves during the debate.",
+          "audio": "exam-l7-l05-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "蹦",
+          "pinyin": "bèng",
+          "english": "to hop; to bounce lightly",
+          "audio": "exam-l7-l05-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "绷",
+          "pinyin": "bēng",
+          "english": "to stretch tight; to tense",
+          "audio": "exam-l7-l05-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "绷带",
+          "pinyin": "bēngdài",
+          "english": "bandage",
+          "audio": "exam-l7-l05-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "迸发",
+          "pinyin": "bèngfā",
+          "english": "to burst forth; to break out",
+          "audio": "exam-l7-l05-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "崩溃",
+          "pinyin": "bēngkuì",
+          "english": "to collapse; to break down",
+          "audio": "exam-l7-l05-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "本钱",
+          "pinyin": "běnqián",
+          "english": "capital; initial stake",
+          "audio": "exam-l7-l05-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "本色",
+          "pinyin": "běnsè",
+          "english": "true colors; original character",
+          "audio": "exam-l7-l05-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "本事",
+          "pinyin": "běnshi",
+          "english": "practical skill; what one can do",
+          "audio": "exam-l7-l05-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "本性",
+          "pinyin": "běnxìng",
+          "english": "inborn nature; character",
+          "audio": "exam-l7-l05-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "本意",
+          "pinyin": "běnyì",
+          "english": "original intention",
+          "audio": "exam-l7-l05-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "本着",
+          "pinyin": "běnzhe",
+          "english": "in accordance with; acting on",
+          "audio": "exam-l7-l05-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "笨重",
+          "pinyin": "bènzhòng",
+          "english": "heavy and awkward; cumbersome",
+          "audio": "exam-l7-l05-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "笨拙",
+          "pinyin": "bènzhuō",
+          "english": "clumsy; awkward",
+          "audio": "exam-l7-l05-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "辩",
+          "pinyin": "biàn",
+          "english": "to argue; to debate",
+          "audio": "exam-l7-l05-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "扁",
+          "pinyin": "biǎn",
+          "english": "flat; thin",
+          "audio": "exam-l7-l05-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "辨别",
+          "pinyin": "biànbié",
+          "english": "to distinguish; to tell apart",
+          "audio": "exam-l7-l05-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "遍布",
+          "pinyin": "biànbù",
+          "english": "to be found everywhere; to spread over",
+          "audio": "exam-l7-l05-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "鞭策",
+          "pinyin": "biāncè",
+          "english": "to spur on; to urge forward",
+          "audio": "exam-l7-l05-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "编程",
+          "pinyin": "biānchéng",
+          "english": "to write code; programming",
+          "audio": "exam-l7-l05-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "贬低",
+          "pinyin": "biǎndī",
+          "english": "to belittle; to play down",
+          "audio": "exam-l7-l05-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "便饭",
+          "pinyin": "biànfàn",
+          "english": "a simple meal; everyday food",
+          "audio": "exam-l7-l05-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "变革",
+          "pinyin": "biàngé",
+          "english": "to transform; a far-reaching change",
+          "audio": "exam-l7-l05-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "变更",
+          "pinyin": "biàngēng",
+          "english": "to alter; to change a detail",
+          "audio": "exam-l7-l05-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "变故",
+          "pinyin": "biàngù",
+          "english": "an unexpected turn of events",
+          "audio": "exam-l7-l05-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "编号",
+          "pinyin": "biānhào",
+          "english": "to number; a serial number",
+          "audio": "exam-l7-l05-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "辩护",
+          "pinyin": "biànhù",
+          "english": "to defend in court; to plead for",
+          "audio": "exam-l7-l05-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "变换",
+          "pinyin": "biànhuàn",
+          "english": "to vary; to shift from one form to another",
+          "audio": "exam-l7-l05-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "变幻莫测",
+          "pinyin": "biànhuàn-mòcè",
+          "english": "constantly changing; unpredictable",
+          "audio": "exam-l7-l05-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "边疆",
+          "pinyin": "biānjiāng",
+          "english": "frontier; border region",
+          "audio": "exam-l7-l05-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "辩解",
+          "pinyin": "biànjiě",
+          "english": "to explain away; to justify oneself",
+          "audio": "exam-l7-l05-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "边界",
+          "pinyin": "biānjiè",
+          "english": "boundary; dividing line",
+          "audio": "exam-l7-l05-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "边境",
+          "pinyin": "biānjìng",
+          "english": "border area",
+          "audio": "exam-l7-l05-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "编剧",
+          "pinyin": "biānjù",
+          "english": "scriptwriter; to write a script",
+          "audio": "exam-l7-l05-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "辩论",
+          "pinyin": "biànlùn",
+          "english": "to debate; a formal debate",
+          "audio": "exam-l7-l05-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "编排",
+          "pinyin": "biānpái",
+          "english": "to arrange; to compile",
+          "audio": "exam-l7-l05-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "鞭炮",
+          "pinyin": "biānpào",
+          "english": "firecrackers",
+          "audio": "exam-l7-l05-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "变迁",
+          "pinyin": "biànqiān",
+          "english": "change over time; transition",
+          "audio": "exam-l7-l05-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "辨认",
+          "pinyin": "biànrèn",
+          "english": "to identify; to make out",
+          "audio": "exam-l7-l05-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "变通",
+          "pinyin": "biàntōng",
+          "english": "to be flexible; to adapt",
+          "audio": "exam-l7-l05-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "便携式",
+          "pinyin": "biànxiéshì",
+          "english": "portable",
+          "audio": "exam-l7-l05-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "小孩子在床上蹦。",
+          "pinyin": "Xiǎoháizi zài chuángshang bèng.",
+          "english": "The child is hopping on the bed.",
+          "audio": "exam-l7-l05-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他把绳子绷得很紧。",
+          "pinyin": "Tā bǎ shéngzi bēng de hěn jǐn.",
+          "english": "He pulled the rope very tight.",
+          "audio": "exam-l7-l05-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "医生给他缠上绷带。",
+          "pinyin": "Yīshēng gěi tā chánshang bēngdài.",
+          "english": "The doctor wrapped a bandage around him.",
+          "audio": "exam-l7-l05-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "掌声迸发出来。",
+          "pinyin": "Zhǎngshēng bèngfā chūlái.",
+          "english": "Applause burst forth.",
+          "audio": "exam-l7-l05-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "公司去年崩溃了。",
+          "pinyin": "Gōngsī qùnián bēngkuì le.",
+          "english": "The company collapsed last year.",
+          "audio": "exam-l7-l05-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他做生意的本钱不多。",
+          "pinyin": "Tā zuò shēngyi de běnqián bù duō.",
+          "english": "He has little capital for doing business.",
+          "audio": "exam-l7-l05-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "她终于露出了本色。",
+          "pinyin": "Tā zhōngyú lùchū le běnsè.",
+          "english": "She finally showed her true colours.",
+          "audio": "exam-l7-l05-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这位师傅很有本事。",
+          "pinyin": "Zhè wèi shīfu hěn yǒu běnshi.",
+          "english": "This master craftsman is very skilled.",
+          "audio": "exam-l7-l05-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他做事本着负责的态度。",
+          "pinyin": "Tā zuò shì běnzhe fùzé de tàidu.",
+          "english": "He works with a responsible attitude.",
+          "audio": "exam-l7-l05-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这个箱子又笨重又笨拙。",
+          "pinyin": "Zhège xiāngzi yòu bènzhòng yòu bènzhuō.",
+          "english": "This box is heavy and awkward to handle.",
+          "audio": "exam-l7-l05-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他们在辩论中辩解自己的观点。",
+          "pinyin": "Tāmen zài biànlùn zhōng biànjiě zìjǐ de guāndiǎn.",
+          "english": "They defended their own views during the debate.",
+          "audio": "exam-l7-l05-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这是一台便携式电脑。",
+          "pinyin": "Zhè shì yì tái biànxiéshì diànnǎo.",
+          "english": "This is a portable computer.",
+          "audio": "exam-l7-l05-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

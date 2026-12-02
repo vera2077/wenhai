@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l76",
+      "title": "Decisions and Auctions",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In meeting talk, 拍板 (pāibǎn) means to settle a question finally; it is neutral in tone and pairs with 终于 (zhōngyú). 拍卖 (pāimài) is the ordinary word for an auction. By contrast 判定 (pàndìng) and 判决 (pànjué) belong to formal, official writing.",
+          "say": "In meeting talk, pai ban (pie-bahn) means to settle a question finally; it is neutral in tone and pairs with zhong yu (jong-yoo). pai mai (pie-my) is the ordinary word for an auction. By contrast pan ding (pahn-ding) and pan jue (pahn-jweh) belong to formal, official writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l76-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他终于拍板了，我们开始拍卖吧。",
+          "pinyin": "tā zhōngyú pāibǎn le, wǒmen kāishǐ pāimài ba.",
+          "translation": "He finally made the decision, so let us start the auction.",
+          "audio": "exam-l7-l76-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "排查 (páichá) is a careful, item-by-item check, while 排斥 (páichì) is to reject or shut out. Both take concrete objects such as 线索 (xiànsuǒ, 'leads') or 可能 (kěnéng, 'possibility').",
+          "say": "pai cha (pie-chah) is a careful, item-by-item check, while pai chi (pie-chih) is to reject or shut out. Both take concrete objects such as xian suo (syahn-swoh, 'leads') or ke neng (keh-neng, 'possibility').",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l76-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "警方排查了线索，也没有排斥那种可能。",
+          "pinyin": "jǐngfāng páichá le xiànsuǒ, yě méiyǒu páichì nà zhǒng kěnéng.",
+          "translation": "The police checked the leads and did not rule out that possibility.",
+          "audio": "exam-l7-l76-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "排行榜 (páihángbǎng) is a published chart that orders items by score or popularity; it appears in news and reports. 攀升 (pānshēng) describes a steady climb and is common with prices or ranks.",
+          "say": "pai hang bang (pie-hahng-bahng) is a published chart that orders items by score or popularity; it appears in news and reports. pan sheng (pahn-sheng) describes a steady climb and is common with prices or ranks.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l76-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他在排行榜上看到名字攀升到了前面。",
+          "pinyin": "tā zài páihángbǎng shàng kàndào míngzì pānshēng dào le qiánmiàn.",
+          "translation": "He saw his name climb higher on the ranking chart.",
+          "audio": "exam-l7-l76-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "徘徊 (páihuái) is to pace or hover, often before a decision; 攀登 (pāndēng) is to climb a mountain. 派遣 (pàiqiǎn) is a formal dispatch, and 盼 (pàn) is usually followed by 着 (zhe) when it means looking forward to something.",
+          "say": "pai huai (pie-hwai) is to pace or hover, often before a decision; pan deng (pahn-deng) is to climb a mountain. pai qian (pie-chyahn) is a formal dispatch, and pan (pahn) is usually followed by zhe (jeh) when it means looking forward to something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l76-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "那个胖乎乎的孩子在棚边看螃蟹。",
+          "pinyin": "nà ge pànghūhū de háizi zài péng biān kàn pángxiè.",
+          "translation": "The chubby child was watching a crab beside the shed.",
+          "audio": "exam-l7-l76-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "胖乎乎 (pànghūhū) is a reduplicative, affectionate way to say chubby. 盘算 (pánsuan) is to reckon mentally; 盘旋 (pánxuán) is to circle in the air. 盆地 (péndì) is a geographical basin.",
+          "say": "pang hu hu (pahng-hoo-hoo) is a reduplicative, affectionate way to say chubby. pan suan (pahn-swahn) is to reckon mentally; pan xuan (pahn-syahn) is to circle in the air. pen di (pen-dee) is a geographical basin.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l76-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他盘算着行程，飞机在盆地上空盘旋。",
+          "pinyin": "tā pánsuan zhe xíngchéng, fēijī zài péndì shàngkōng pánxuán.",
+          "translation": "He went over his itinerary while the plane circled above the basin.",
+          "audio": "exam-l7-l76-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The 配 (pèi) family is productive: 佩戴 (pèidài) is wearing an accessory, 配件 (pèijiàn) a spare part, 配角 (pèijué) a supporting role, 配音 (pèiyīn) dubbing, 配置 (pèizhì) configuration, and 配偶 (pèi'ǒu) a spouse. 胚胎 (pēitāi) is an embryo and 配方 (pèifāng) a formula.",
+          "say": "pei (pay) family is productive: pei dai (pay-die) is wearing an accessory, pei jian (pay-jyahn) a spare part, pei jue (pay-jweh) a supporting role, pei yin (pay-yin) dubbing, pei zhi (pay-jih) configuration, and pei ou (pay-oh) a spouse. pei tai (pay-tie) is an embryo and pei fang (pay-fahng) a formula.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l76-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他抛弃旧观念，投身蓬勃的事业，碰过钉子也不退。",
+          "pinyin": "tā pāoqì jiù guānniàn, tóushēn péngbó de shìyè, pèngguo dīngzi yě bú tuì.",
+          "translation": "He dropped old ideas and threw himself into a thriving career; even after rebuffs he did not back down.",
+          "audio": "exam-l7-l76-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "拍板",
+          "pinyin": "pāibǎn",
+          "english": "to make the final call; decide firmly",
+          "audio": "exam-l7-l76-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "派别",
+          "pinyin": "pàibié",
+          "english": "faction; school of thought",
+          "audio": "exam-l7-l76-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "排查",
+          "pinyin": "páichá",
+          "english": "to screen or check thoroughly",
+          "audio": "exam-l7-l76-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "排斥",
+          "pinyin": "páichì",
+          "english": "to reject; shut out",
+          "audio": "exam-l7-l76-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "排行榜",
+          "pinyin": "páihángbǎng",
+          "english": "a chart ranking items by score or popularity",
+          "audio": "exam-l7-l76-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "徘徊",
+          "pinyin": "páihuái",
+          "english": "to pace back and forth; hover",
+          "audio": "exam-l7-l76-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "拍卖",
+          "pinyin": "pāimài",
+          "english": "auction; to auction off",
+          "audio": "exam-l7-l76-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "派遣",
+          "pinyin": "pàiqiǎn",
+          "english": "to dispatch or send on an assignment",
+          "audio": "exam-l7-l76-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "牌照",
+          "pinyin": "páizhào",
+          "english": "licence plate; permit",
+          "audio": "exam-l7-l76-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "判",
+          "pinyin": "pàn",
+          "english": "to judge or decide",
+          "audio": "exam-l7-l76-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "盼",
+          "pinyin": "pàn",
+          "english": "to look forward to; hope for",
+          "audio": "exam-l7-l76-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "攀",
+          "pinyin": "pān",
+          "english": "to pull oneself up; climb",
+          "audio": "exam-l7-l76-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "判处",
+          "pinyin": "pànchǔ",
+          "english": "to sentence (in court)",
+          "audio": "exam-l7-l76-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "攀登",
+          "pinyin": "pāndēng",
+          "english": "to climb or ascend",
+          "audio": "exam-l7-l76-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "判定",
+          "pinyin": "pàndìng",
+          "english": "to determine; judge",
+          "audio": "exam-l7-l76-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "胖乎乎",
+          "pinyin": "pànghūhū",
+          "english": "chubby; pleasantly plump",
+          "audio": "exam-l7-l76-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "旁人",
+          "pinyin": "pángrén",
+          "english": "other people; bystander",
+          "audio": "exam-l7-l76-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "螃蟹",
+          "pinyin": "pángxiè",
+          "english": "crab",
+          "audio": "exam-l7-l76-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "判决",
+          "pinyin": "pànjué",
+          "english": "court verdict; judgment",
+          "audio": "exam-l7-l76-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "叛逆",
+          "pinyin": "pànnì",
+          "english": "rebellious; a rebel",
+          "audio": "exam-l7-l76-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "攀升",
+          "pinyin": "pānshēng",
+          "english": "to climb steadily; rise",
+          "audio": "exam-l7-l76-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "盘算",
+          "pinyin": "pánsuan",
+          "english": "to reckon or plan in one's head",
+          "audio": "exam-l7-l76-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "盘旋",
+          "pinyin": "pánxuán",
+          "english": "to circle in the air; spiral",
+          "audio": "exam-l7-l76-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "刨",
+          "pinyin": "páo",
+          "english": "to plane or dig out",
+          "audio": "exam-l7-l76-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "炮",
+          "pinyin": "pào",
+          "english": "cannon; firecracker",
+          "audio": "exam-l7-l76-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "跑龙套",
+          "pinyin": "pǎo lóngtào",
+          "english": "to play a bit part; be an extra",
+          "audio": "exam-l7-l76-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "泡沫",
+          "pinyin": "pàomò",
+          "english": "foam; bubble",
+          "audio": "exam-l7-l76-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "抛弃",
+          "pinyin": "pāoqì",
+          "english": "to abandon; cast aside",
+          "audio": "exam-l7-l76-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "佩戴",
+          "pinyin": "pèidài",
+          "english": "to wear or carry an accessory",
+          "audio": "exam-l7-l76-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "配方",
+          "pinyin": "pèifāng",
+          "english": "formula; recipe",
+          "audio": "exam-l7-l76-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "配件",
+          "pinyin": "pèijiàn",
+          "english": "spare part; accessory",
+          "audio": "exam-l7-l76-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "配角",
+          "pinyin": "pèijué",
+          "english": "supporting role",
+          "audio": "exam-l7-l76-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "配偶",
+          "pinyin": "pèi'ǒu",
+          "english": "spouse",
+          "audio": "exam-l7-l76-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "胚胎",
+          "pinyin": "pēitāi",
+          "english": "embryo",
+          "audio": "exam-l7-l76-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "配音",
+          "pinyin": "pèiyīn",
+          "english": "to dub a film or recording",
+          "audio": "exam-l7-l76-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "配置",
+          "pinyin": "pèizhì",
+          "english": "to configure; configuration",
+          "audio": "exam-l7-l76-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "盆地",
+          "pinyin": "péndì",
+          "english": "basin, lowland surrounded by hills",
+          "audio": "exam-l7-l76-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "棚",
+          "pinyin": "péng",
+          "english": "shed; simple shelter",
+          "audio": "exam-l7-l76-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "碰钉子",
+          "pinyin": "pèng dīngzi",
+          "english": "to hit a snag; be rebuffed",
+          "audio": "exam-l7-l76-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "蓬勃",
+          "pinyin": "péngbó",
+          "english": "vigorous; flourishing",
+          "audio": "exam-l7-l76-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "老板终于拍板了，决定拍卖那批旧设备。",
+          "pinyin": "lǎobān zhōngyú pāibǎn le, juédìng pāimài nà pī jiù shèbèi.",
+          "english": "The boss finally made the call and decided to auction off that batch of old equipment.",
+          "audio": "exam-l7-l76-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "调查组逐一排查线索，没有排斥任何可能性。",
+          "pinyin": "diàocházǔ zhúyī páichá xiànsuǒ, méiyǒu páichì rènhé kěnéngxìng.",
+          "english": "The investigation team checked each lead one by one and ruled out no possibility.",
+          "audio": "exam-l7-l76-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他在排行榜上看到自己的名字攀升到了第一位。",
+          "pinyin": "tā zài páihángbǎng shàng kàndào zìjǐ de míngzì pānshēng dào le dì-yī wèi.",
+          "english": "He saw his name climb to the top spot on the ranking chart.",
+          "audio": "exam-l7-l76-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "旁人劝他别攀，他却在山脚徘徊后坚持攀登。",
+          "pinyin": "pángrén quàn tā bié pān, tā què zài shān jiǎoxià páihuái hòu jiānchí pāndēng.",
+          "english": "Others urged him not to climb, but after pacing at the foot of the mountain he insisted on ascending.",
+          "audio": "exam-l7-l76-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "公司派遣他去主管部门申请牌照，他盼着当天办完。",
+          "pinyin": "gōngsī pàiqiǎn tā qù zhǔguǎn bùmén shēnqǐng páizhào, tā pàn zhe dàngtiān bànwán.",
+          "english": "The company dispatched him to apply for a permit; he hoped it would be done that day.",
+          "audio": "exam-l7-l76-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "法官判得仔细，判决后判处他缓刑。",
+          "pinyin": "fǎguān pàn de zǐxì, pànjué hòu pànchǔ tā huǎnxíng.",
+          "english": "The judge ruled carefully and, after the verdict, gave him a suspended sentence.",
+          "audio": "exam-l7-l76-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "不同派别的专家都判定那只是经济泡沫，不必紧张。",
+          "pinyin": "bùtóng pàibié de zhuānjiā dōu pàndìng nà zhǐshì jīngjì pàomò, bùbì jǐnzhāng.",
+          "english": "Specialists from different schools all judged it to be no more than an economic bubble, so there was no cause for alarm.",
+          "audio": "exam-l7-l76-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "那个胖乎乎的小孩在棚子里追螃蟹。",
+          "pinyin": "nà ge pànghūhū de xiǎohái zài péngzi lǐ zhuī pángxiè.",
+          "english": "The chubby little kid was chasing a crab inside the shed.",
+          "audio": "exam-l7-l76-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他盘算着行程，飞机在盆地上空盘旋。",
+          "pinyin": "tā pánsuan zhe xíngchéng, fēijī zài péndì shàngkōng pánxuán.",
+          "english": "He was going over his itinerary while the plane circled above the basin.",
+          "audio": "exam-l7-l76-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "她佩戴着配件演配角，配音也很出色。",
+          "pinyin": "tā pèidài zhe pèijiàn yǎn pèijué, pèiyīn yě hěn chūsè.",
+          "english": "She wore the accessories to play a supporting role, and her dubbing was excellent too.",
+          "audio": "exam-l7-l76-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "实验室配置了新设备，配偶二人研究胚胎配方。",
+          "pinyin": "shíyànshì pèizhì le xīn shèbèi, pèi'ǒu èr rén yánjiū pēitāi pèifāng.",
+          "english": "The lab was fitted with new equipment, and the married couple studied an embryo formula.",
+          "audio": "exam-l7-l76-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他抛弃旧炮，投身蓬勃的演艺圈，跑龙套时碰过钉子，却学会刨根问底。",
+          "pinyin": "tā pāoqì jiù pào, tóushēn péngbó de yǎnyìquān, pǎo lóngtào shí pèngguo dīngzi, què xuéhuì páogēn-wèndǐ.",
+          "english": "He abandoned the old cannon and threw himself into a thriving career; while playing bit parts and meeting rebuffs, he learned to dig to the bottom of things.",
+          "audio": "exam-l7-l76-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l77",
+      "title": "Coincidences and Cooking",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "捧场 (pěngchǎng) means to turn up and cheer someone on; it is warm and slightly informal, common with 朋友 (péngyou). 鹏程万里 (péngchéng-wànlǐ) is a set phrase wishing someone a brilliant road ahead and suits letters or speeches.",
+          "say": "peng chang (peng-chahng) means to turn up and cheer someone on; it is warm and slightly informal, common with peng you (peng-yo). peng cheng wan li (peng-cheng-wahn-lee) is a set phrase wishing someone a brilliant road ahead and suits letters or speeches.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l77-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "朋友们来捧场，祝他鹏程万里。",
+          "pinyin": "péngyoumen lái pěngchǎng, zhù tā péngchéng-wànlǐ.",
+          "translation": "Friends came to cheer him on and wished him a splendid future.",
+          "audio": "exam-l7-l77-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "抨击 (pēngjī) is strong public criticism, usually aimed at ideas or policies, while 偏见 (piānjiàn) is the biased view being attacked. 篇幅 (piānfú) refers to the length of a piece of writing, not physical space.",
+          "say": "peng ji (peng-jee) is strong public criticism, usually aimed at ideas or policies, while pian jian (pyahn-jyahn) is the biased view being attacked. pian fu (pyahn-foo) refers to the length of a piece of writing, not physical space.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l77-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "评论家抨击偏见，文章篇幅很短。",
+          "pinyin": "pínglùnjiā pēngjī piānjiàn, wénzhāng piānfú hěn duǎn.",
+          "translation": "The critic attacked the prejudice in a very short article.",
+          "audio": "exam-l7-l77-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "碰巧 (pèngqiǎo) marks a lucky coincidence and often sits at the start of a clause. 喷泉 (pēnquán) and 澎湃 (péngpài) describe water: a fountain sprays, while waves roar. 僻静 (pìjìng) describes a quiet, out-of-the-way spot.",
+          "say": "peng qiao (peng-chow) marks a lucky coincidence and often sits at the start of a clause. pen quan (pen-chwan) and peng pai (peng-pie) describe water: a fountain sprays, while waves roar. pi jing (pee-jing) describes a quiet, out-of-the-way spot.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l77-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他碰巧在僻静处看见喷泉，水声澎湃。",
+          "pinyin": "tā pèngqiǎo zài pìjìng chù kànjiàn pēnquán, shuǐshēng péngpài.",
+          "translation": "He happened to see a fountain in a quiet spot, its sound surging.",
+          "audio": "exam-l7-l77-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "烹饪 (pēngrèn) and 烹调 (pēngtiáo) both cover cooking; 烹调 leans toward seasoning and technique. Note 膨胀 (péngzhàng) for expansion and 飘浮 (piāofú) / 漂浮 (piāofú) for floating in air versus on water.",
+          "say": "peng ren (peng-ren) and peng tiao (peng-tyow) both cover cooking; peng tiao leans toward seasoning and technique. Note peng zhang (peng-jahng) for expansion and piao fu (pyow-foo) for floating in air versus on water.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l77-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "她爱烹饪，喜欢烹调，气球却膨胀了。",
+          "pinyin": "tā ài pēngrèn, xǐhuan pēngtiáo, qìqiú què péngzhàng le.",
+          "translation": "She loves cooking and preparing dishes, but the balloon expanded.",
+          "audio": "exam-l7-l77-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "偏 (piān) is a productive root: 偏爱 (piān'ài) is to favor, 偏差 (piānchā) a deviation, 偏僻 (piānpì) remote. 偏偏 (piānpiān) signals that things go against expectation. 偏旁 (piānpáng) means a character radical.",
+          "say": "pian (pyahn) is a productive root: pian ai (pyahn-eye) is to favor, pian cha (pyahn-chah) a deviation, pian pi (pyahn-pee) remote. pian pian (pyahn-pyahn) signals that things go against expectation. pian pang (pyahn-pahng) means a character radical.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l77-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他偏爱偏远的地方，回来时疲惫又疲倦。",
+          "pinyin": "tā piān'ài piānyuǎn de dìfang, huílái shí píbèi yòu píjuàn.",
+          "translation": "He favors remote places and returns exhausted and weary.",
+          "audio": "exam-l7-l77-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "漂泊 (piāobó) is drifting or wandering, 漂流 (piāoliú) floating downstream, and 飘扬 (piāoyáng) fluttering in the wind. 票房 (piàofáng) is box-office receipts; 披露 (pīlù) is to disclose. 聘 (pìn) is the formal verb for hiring.",
+          "say": "piao bo (pyow-boh) is drifting or wandering, piao liu (pyow-lyo) floating downstream, and piao yang (pyow-yahng) fluttering in the wind. piao fang (pyow-fahng) is box-office receipts; pi lu (pee-loo) is to disclose. pin (pin) is the formal verb for hiring.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l77-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "公司披露票房，还聘人做皮革批发。",
+          "pinyin": "gōngsī pīlù piàofáng, hái pìn rén zuò pígé pīfā.",
+          "translation": "The company disclosed box-office figures and hired people for leather wholesale.",
+          "audio": "exam-l7-l77-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "捧场",
+          "pinyin": "pěngchǎng",
+          "english": "to turn up and cheer someone on",
+          "audio": "exam-l7-l77-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "鹏程万里",
+          "pinyin": "péngchéng-wànlǐ",
+          "english": "a brilliant future ahead",
+          "audio": "exam-l7-l77-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "抨击",
+          "pinyin": "pēngjī",
+          "english": "to attack or criticize strongly",
+          "audio": "exam-l7-l77-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "澎湃",
+          "pinyin": "péngpài",
+          "english": "surging; roaring",
+          "audio": "exam-l7-l77-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "碰巧",
+          "pinyin": "pèngqiǎo",
+          "english": "by coincidence",
+          "audio": "exam-l7-l77-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "烹饪",
+          "pinyin": "pēngrèn",
+          "english": "cooking as a skill or pastime",
+          "audio": "exam-l7-l77-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "烹调",
+          "pinyin": "pēngtiáo",
+          "english": "to cook with seasoning; prepare a dish",
+          "audio": "exam-l7-l77-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "膨胀",
+          "pinyin": "péngzhàng",
+          "english": "to expand; inflate",
+          "audio": "exam-l7-l77-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "喷泉",
+          "pinyin": "pēnquán",
+          "english": "fountain",
+          "audio": "exam-l7-l77-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "脾",
+          "pinyin": "pí",
+          "english": "spleen; temper",
+          "audio": "exam-l7-l77-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "劈",
+          "pinyin": "pī",
+          "english": "to split or chop with an axe",
+          "audio": "exam-l7-l77-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "偏",
+          "pinyin": "piān",
+          "english": "inclined; biased; rather",
+          "audio": "exam-l7-l77-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "偏爱",
+          "pinyin": "piān'ài",
+          "english": "to favor; have a preference for",
+          "audio": "exam-l7-l77-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "偏差",
+          "pinyin": "piānchā",
+          "english": "deviation; margin of error",
+          "audio": "exam-l7-l77-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "片段",
+          "pinyin": "piànduàn",
+          "english": "fragment; excerpt",
+          "audio": "exam-l7-l77-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "篇幅",
+          "pinyin": "piānfú",
+          "english": "length of a piece of writing",
+          "audio": "exam-l7-l77-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "偏见",
+          "pinyin": "piānjiàn",
+          "english": "prejudice; bias",
+          "audio": "exam-l7-l77-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "偏离",
+          "pinyin": "piānlí",
+          "english": "to stray from; deviate",
+          "audio": "exam-l7-l77-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "偏旁",
+          "pinyin": "piānpáng",
+          "english": "character radical",
+          "audio": "exam-l7-l77-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "偏僻",
+          "pinyin": "piānpì",
+          "english": "remote; out of the way",
+          "audio": "exam-l7-l77-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "偏偏",
+          "pinyin": "piānpiān",
+          "english": "contrary to expectation; precisely",
+          "audio": "exam-l7-l77-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "偏向",
+          "pinyin": "piānxiàng",
+          "english": "tendency; to lean toward",
+          "audio": "exam-l7-l77-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "偏远",
+          "pinyin": "piānyuǎn",
+          "english": "distant; remote",
+          "audio": "exam-l7-l77-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "片子",
+          "pinyin": "piānzi",
+          "english": "film; a thin slice",
+          "audio": "exam-l7-l77-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "漂泊",
+          "pinyin": "piāobó",
+          "english": "to wander; drift about",
+          "audio": "exam-l7-l77-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "票房",
+          "pinyin": "piàofáng",
+          "english": "box-office receipts",
+          "audio": "exam-l7-l77-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "飘浮",
+          "pinyin": "piāofú",
+          "english": "to float in air",
+          "audio": "exam-l7-l77-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "漂浮",
+          "pinyin": "piāofú",
+          "english": "to float on water",
+          "audio": "exam-l7-l77-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "漂流",
+          "pinyin": "piāoliú",
+          "english": "to drift downstream; go rafting",
+          "audio": "exam-l7-l77-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "飘扬",
+          "pinyin": "piāoyáng",
+          "english": "to flutter or wave in the wind",
+          "audio": "exam-l7-l77-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "疲惫",
+          "pinyin": "píbèi",
+          "english": "exhausted; very tired",
+          "audio": "exam-l7-l77-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "撇",
+          "pinyin": "piě",
+          "english": "to toss aside; left-falling stroke",
+          "audio": "exam-l7-l77-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "批发",
+          "pinyin": "pīfā",
+          "english": "wholesale",
+          "audio": "exam-l7-l77-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "皮革",
+          "pinyin": "pígé",
+          "english": "leather",
+          "audio": "exam-l7-l77-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "屁股",
+          "pinyin": "pìgu",
+          "english": "buttocks; bottom",
+          "audio": "exam-l7-l77-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "僻静",
+          "pinyin": "pìjìng",
+          "english": "secluded and quiet",
+          "audio": "exam-l7-l77-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "疲倦",
+          "pinyin": "píjuàn",
+          "english": "weary; tired",
+          "audio": "exam-l7-l77-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "披露",
+          "pinyin": "pīlù",
+          "english": "to disclose; reveal",
+          "audio": "exam-l7-l77-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "媲美",
+          "pinyin": "pìměi",
+          "english": "to compare favorably with; rival",
+          "audio": "exam-l7-l77-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "聘",
+          "pinyin": "pìn",
+          "english": "to hire; engage",
+          "audio": "exam-l7-l77-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "朋友们都来捧场，祝愿他鹏程万里。",
+          "pinyin": "péngyoumen dōu lái pěngchǎng, zhùyuàn tā péngchéng-wànlǐ.",
+          "english": "Friends all came to show their support and wished him a brilliant future.",
+          "audio": "exam-l7-l77-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "评论家抨击了这种偏见，文章篇幅不长却很有力。",
+          "pinyin": "pínglùnjiā pēngjī le zhè zhǒng piānjiàn, wénzhāng piānfú bù cháng què hěn yǒu lì.",
+          "english": "The critic attacked this prejudice; the article was short but forceful.",
+          "audio": "exam-l7-l77-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他碰巧在僻静的小路旁看到喷泉，水声澎湃。",
+          "pinyin": "tā pèngqiǎo zài pìjìng de xiǎolù páng kàndào pēnquán, shuǐshēng péngpài.",
+          "english": "By chance he saw a fountain beside a quiet lane, its sound roaring.",
+          "audio": "exam-l7-l77-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "她爱烹饪，尤其喜欢烹调海鲜。",
+          "pinyin": "tā ài pēngrèn, yóuqí xǐhuan pēngtiáo hǎixiān.",
+          "english": "She loves cooking, especially preparing seafood.",
+          "audio": "exam-l7-l77-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "气球膨胀后飘浮在空中，纸船则漂浮在水面。",
+          "pinyin": "qìqiú péngzhàng hòu piāofú zài kōngzhōng, zhǐchuán zé piāofú zài shuǐmiàn.",
+          "english": "After the balloon expanded it floated in the air, while the paper boat drifted on the water.",
+          "audio": "exam-l7-l77-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他偏爱偏远的地方，常独自漂泊漂流，回来时疲惫又疲倦。",
+          "pinyin": "tā piān'ài piānyuǎn de dìfang, cháng dúzì piāobó piāoliú, huílái shí píbèi yòu píjuàn.",
+          "english": "He prefers remote places and often wanders and drifts alone, coming back weary and tired.",
+          "audio": "exam-l7-l77-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这个片段里有偏差，方向也偏离主题，显得偏向主观。",
+          "pinyin": "zhège piànduàn lǐ yǒu piānchā, fāngxiàng yě piānlí zhǔtí, xiǎnde piānxiàng zhǔguān.",
+          "english": "This excerpt contains a deviation, the direction strays from the theme, and it leans subjective.",
+          "audio": "exam-l7-l77-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "老师讲偏旁时偏偏提到那个片子，大家笑了。",
+          "pinyin": "lǎoshī jiǎng piānpáng shí piānpiān tídào nàge piànzi, dàjiā xiào le.",
+          "english": "When the teacher was explaining character radicals, he happened to mention that film, and everyone laughed.",
+          "audio": "exam-l7-l77-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他脾气倔，说话常偏，顺手把木柴劈开。",
+          "pinyin": "tā píqi juè, shuōhuà cháng piān, shùnshǒu bǎ mùchái pī kāi.",
+          "english": "He has a stubborn temper, tends to speak off the point, and casually splits the firewood.",
+          "audio": "exam-l7-l77-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "公司披露了票房数字，并与同行媲美。",
+          "pinyin": "gōngsī pīlù le piàofáng shùzì, bìng yǔ tóngháng pìměi.",
+          "english": "The company disclosed the box-office figures and invited comparison with its peers.",
+          "audio": "exam-l7-l77-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他撇开杂事，去批发市场买皮革，还聘了专人把关。",
+          "pinyin": "tā piěkāi záshì, qù pīfā shìchǎng mǎi pígé, hái pìn le zhuānrén bǎguān.",
+          "english": "He set aside odd jobs, went to the wholesale market for leather, and hired a specialist to check quality.",
+          "audio": "exam-l7-l77-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "彩旗飘扬，他坐在垫子上，拍拍屁股站起来。",
+          "pinyin": "cǎiqí piāoyáng, tā zuò zài diànzi shàng, pāipai pìgu zhànqǐlái.",
+          "english": "Colorful flags fluttered; he sat on a cushion, then patted his bottom and stood up.",
+          "audio": "exam-l7-l77-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l78",
+      "title": "Assessment and Fairness",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "拼搏 (pīnbó) is to strive with all one's might, often paired with 品德 (pǐndé) when talking about character. 颇 (pō) is a literary adverb meaning 'quite'; it sounds more formal than 很 (hěn).",
+          "say": "pin bo (pin-boh) is to strive with all one's might, often paired with pin de (pin-deh) when talking about character. po (poh) is a literary adverb meaning 'quite'; it sounds more formal than hen (hen).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l78-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他拼搏多年，品德颇受好评。",
+          "pinyin": "tā pīnbó duōnián, pǐndé pō shòu hǎopíng.",
+          "translation": "He strove for years, and his character was widely praised.",
+          "audio": "exam-l7-l78-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "贫乏 (pínfá) and 贫穷 (pínqióng) both describe lack: the first is about resources or content, the second about money. 平淡 (píngdàn) is plain or uneventful, and 平和 (pínghé) is calm in manner.",
+          "say": "pin fa (pin-fah) and pin qiong (pin-chyong) both describe lack: the first is about resources or content, the second about money. ping dan (ping-dahn) is plain or uneventful, and ping he (ping-heh) is calm in manner.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l78-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这里资源贫乏，生活平淡，他却心态平和。",
+          "pinyin": "zhèlǐ zīyuán pínfá, shēnghuó píngdàn, tā què xīntài pínghé.",
+          "translation": "Resources here are scarce and life is plain, yet his outlook stays calm.",
+          "audio": "exam-l7-l78-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "屏蔽 (píngbì) means to block or filter out signals. 平面 (píngmiàn) is a flat surface, 平行 (píngxíng) parallel. 瓶颈 (píngjǐng) is a bottleneck and is widely used for progress that has stalled.",
+          "say": "ping bi (ping-bee) means to block or filter out signals. ping mian (ping-myahn) is a flat surface, ping xing (ping-shing) parallel. ping jing (ping-jing) is a bottleneck and is widely used for progress that has stalled.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l78-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "评委评定作品，评判得很认真。",
+          "pinyin": "píngwěi píngdìng zuòpǐn, píngpàn de hěn rènzhēn.",
+          "translation": "The judges assessed the works and evaluated them carefully.",
+          "audio": "exam-l7-l78-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "评委 (píngwěi) are panel judges; 评定 (píngdìng) is to assess and 评判 (píngpàn) to judge a dispute. 评审 (píngshěn) is the formal review of a proposal. 平庸 (píngyōng) means mediocre.",
+          "say": "ping wei (ping-way) are panel judges; ping ding (ping-ding) is to assess and ping pan (ping-pahn) to judge a dispute. ping shen (ping-shen) is the formal review of a proposal. ping yong (ping-yong) means mediocre.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l78-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "道路平坦，车行平稳，越过平原。",
+          "pinyin": "dàolù píngtǎn, chēxíng píngwěn, yuèguò píngyuán.",
+          "translation": "The road was flat and the ride smooth as they crossed the plain.",
+          "audio": "exam-l7-l78-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "拼命 (pīnmìng) means desperately or to risk everything; 频频 (pínpín) is again and again. 泼冷水 (pō lěngshuǐ) is the idiomatic way to say someone dampens your enthusiasm. 平价 (píngjià) means reasonably priced.",
+          "say": "pin ming (pin-ming) means desperately or to risk everything; pin pin (pin-pin) is again and again. po leng shui (poh-leng-shway) is the idiomatic way to say someone dampens your enthusiasm. ping jia (ping-jyah) means reasonably priced.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l78-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他拼命工作，频频出差，还被泼冷水。",
+          "pinyin": "tā pīnmìng gōngzuò, pínpín chūchāi, hái bèi pō lěngshuǐ.",
+          "translation": "He worked hard and traveled often, yet others dampened his enthusiasm.",
+          "audio": "exam-l7-l78-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "聘用 (pìnyòng) and 聘任 (pìnrèn) are formal hiring verbs; 凭证 (píngzhèng) is a voucher or proof. 破案 (pò'àn) is to solve a case and 批判 (pīpàn) to criticize sternly. 譬如 (pìrú) introduces an example.",
+          "say": "pin yong (pin-yong) and pin ren (pin-ren) are formal hiring verbs; ping zheng (ping-jeng) is a voucher or proof. po an (poh-ahn) is to solve a case and pi pan (pee-pahn) to criticize sternly. pi ru (pee-roo) introduces an example.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l78-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "警方根据凭证破案，批判了坏人。",
+          "pinyin": "jǐngfāng gēnjù píngzhèng pò'àn, pīpàn le huàirén.",
+          "translation": "The police solved the case using the evidence and condemned the wrongdoers.",
+          "audio": "exam-l7-l78-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "拼搏",
+          "pinyin": "pīnbó",
+          "english": "to strive with all one's might",
+          "audio": "exam-l7-l78-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "品德",
+          "pinyin": "pǐndé",
+          "english": "moral character; virtue",
+          "audio": "exam-l7-l78-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "贫乏",
+          "pinyin": "pínfá",
+          "english": "lacking; deficient",
+          "audio": "exam-l7-l78-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "屏蔽",
+          "pinyin": "píngbì",
+          "english": "to block or filter out",
+          "audio": "exam-l7-l78-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "平淡",
+          "pinyin": "píngdàn",
+          "english": "plain; uneventful",
+          "audio": "exam-l7-l78-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "评定",
+          "pinyin": "píngdìng",
+          "english": "to assess; evaluate",
+          "audio": "exam-l7-l78-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "平房",
+          "pinyin": "píngfáng",
+          "english": "single-story house",
+          "audio": "exam-l7-l78-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "平和",
+          "pinyin": "pínghé",
+          "english": "calm; gentle in manner",
+          "audio": "exam-l7-l78-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "平价",
+          "pinyin": "píngjià",
+          "english": "reasonably priced; at a fair price",
+          "audio": "exam-l7-l78-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "瓶颈",
+          "pinyin": "píngjǐng",
+          "english": "bottleneck; a stalled point",
+          "audio": "exam-l7-l78-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "平面",
+          "pinyin": "píngmiàn",
+          "english": "flat surface; plane",
+          "audio": "exam-l7-l78-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "评判",
+          "pinyin": "píngpàn",
+          "english": "to judge or appraise",
+          "audio": "exam-l7-l78-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "平日",
+          "pinyin": "píngrì",
+          "english": "weekdays; ordinary days",
+          "audio": "exam-l7-l78-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "评审",
+          "pinyin": "píngshěn",
+          "english": "to review or evaluate formally",
+          "audio": "exam-l7-l78-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "萍水相逢",
+          "pinyin": "píngshuǐ-xiāngféng",
+          "english": "a chance meeting of strangers",
+          "audio": "exam-l7-l78-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "平坦",
+          "pinyin": "píngtǎn",
+          "english": "flat and even; level",
+          "audio": "exam-l7-l78-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "评委",
+          "pinyin": "píngwěi",
+          "english": "panel judge; member of a jury",
+          "audio": "exam-l7-l78-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "平稳",
+          "pinyin": "píngwěn",
+          "english": "stable; smooth",
+          "audio": "exam-l7-l78-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "平息",
+          "pinyin": "píngxī",
+          "english": "to calm down; subside",
+          "audio": "exam-l7-l78-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "平行",
+          "pinyin": "píngxíng",
+          "english": "parallel; to run alongside",
+          "audio": "exam-l7-l78-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "平庸",
+          "pinyin": "píngyōng",
+          "english": "mediocre; unremarkable",
+          "audio": "exam-l7-l78-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "平原",
+          "pinyin": "píngyuán",
+          "english": "plain; broad flatland",
+          "audio": "exam-l7-l78-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "屏障",
+          "pinyin": "píngzhàng",
+          "english": "barrier; protective screen",
+          "audio": "exam-l7-l78-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "凭证",
+          "pinyin": "píngzhèng",
+          "english": "voucher; proof; certificate",
+          "audio": "exam-l7-l78-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "拼接",
+          "pinyin": "pīnjiē",
+          "english": "to join or splice together",
+          "audio": "exam-l7-l78-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "拼命",
+          "pinyin": "pīnmìng",
+          "english": "desperately; risking everything",
+          "audio": "exam-l7-l78-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "频频",
+          "pinyin": "pínpín",
+          "english": "again and again; frequently",
+          "audio": "exam-l7-l78-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "贫穷",
+          "pinyin": "pínqióng",
+          "english": "poor; impoverished",
+          "audio": "exam-l7-l78-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "聘任",
+          "pinyin": "pìnrèn",
+          "english": "to appoint to a post",
+          "audio": "exam-l7-l78-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "品位",
+          "pinyin": "pǐnwèi",
+          "english": "taste; level of quality",
+          "audio": "exam-l7-l78-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "品味",
+          "pinyin": "pǐnwèi",
+          "english": "to savor; taste",
+          "audio": "exam-l7-l78-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "品行",
+          "pinyin": "pǐnxíng",
+          "english": "conduct; behavior",
+          "audio": "exam-l7-l78-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "聘用",
+          "pinyin": "pìnyòng",
+          "english": "to employ; hire",
+          "audio": "exam-l7-l78-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "批判",
+          "pinyin": "pīpàn",
+          "english": "to criticize or denounce",
+          "audio": "exam-l7-l78-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "匹配",
+          "pinyin": "pǐpèi",
+          "english": "to match; be compatible",
+          "audio": "exam-l7-l78-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "譬如",
+          "pinyin": "pìrú",
+          "english": "for example",
+          "audio": "exam-l7-l78-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "颇",
+          "pinyin": "pō",
+          "english": "quite; rather (literary)",
+          "audio": "exam-l7-l78-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "泼冷水",
+          "pinyin": "pō lěngshuǐ",
+          "english": "to dampen someone's enthusiasm",
+          "audio": "exam-l7-l78-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "破案",
+          "pinyin": "pò’àn",
+          "english": "to solve a criminal case",
+          "audio": "exam-l7-l78-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "迫不及待",
+          "pinyin": "pòbùjídài",
+          "english": "can hardly wait; impatient",
+          "audio": "exam-l7-l78-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他拼搏多年，品德颇受好评。",
+          "pinyin": "tā pīnbó duōnián, pǐndé pō shòu hǎopíng.",
+          "english": "He strove for years, and his character was widely praised.",
+          "audio": "exam-l7-l78-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这里资源贫乏，生活平淡，他却心态平和。",
+          "pinyin": "zhèlǐ zīyuán pínfá, shēnghuó píngdàn, tā què xīntài pínghé.",
+          "english": "Resources here are scarce and life is plain, yet his outlook stays calm.",
+          "audio": "exam-l7-l78-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "软件屏蔽了干扰，图案在平面上保持平行。",
+          "pinyin": "ruǎnjiàn píngbì le gānrǎo, tú'àn zài píngmiàn shàng bǎochí píngxíng.",
+          "english": "The software blocked interference, and the pattern stayed parallel on the flat surface.",
+          "audio": "exam-l7-l78-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "评委评定作品，评判时态度平和，不看平庸之作。",
+          "pinyin": "píngwěi píngdìng zuòpǐn, píngpàn shí tàidù pínghé, bù kàn píngyōng zhī zuò.",
+          "english": "The judges assessed the works, evaluating with an even temper and ignoring mediocre pieces.",
+          "audio": "exam-l7-l78-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他住在平房里，平日爱喝茶品味生活，虽贫穷却有品位，品行端正。",
+          "pinyin": "tā zhù zài píngfáng lǐ, píngrì ài hē chá pǐnwèi shēnghuó, suī pínqióng què yǒu pǐnwèi, pǐnxíng duānzhèng.",
+          "english": "He lives in a single-story house and on ordinary days enjoys tea and savoring life; though poor he has refinement and upright conduct.",
+          "audio": "exam-l7-l78-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "两人萍水相逢，却很投缘，谈得很投机。",
+          "pinyin": "liǎng rén píngshuǐ-xiāngféng, què hěn tóuyuán, tán de hěn tóujī.",
+          "english": "The two met by chance yet got along well and talked happily.",
+          "audio": "exam-l7-l78-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "道路平坦，车行平稳，很快越过了平原。",
+          "pinyin": "dàolù píngtǎn, chēxíng píngwěn, hěn kuài yuèguò le píngyuán.",
+          "english": "The road was flat and the ride smooth, and they soon crossed the plain.",
+          "audio": "exam-l7-l78-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "风浪平息后，屏障般的堤岸保护着农田。",
+          "pinyin": "fēnglàng píngxī hòu, píngzhàng bān de dī'àn bǎohù zhe nóngtián.",
+          "english": "After the waves calmed, the barrier-like embankment protected the farmland.",
+          "audio": "exam-l7-l78-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他拼命工作，频频出差，想解开瓶颈，却被朋友泼冷水，说不如买平价货。",
+          "pinyin": "tā pīnmìng gōngzuò, pínpín chūchāi, xiǎng jiěkāi píngjǐng, què bèi péngyou pō lěngshuǐ, shuō bùrú mǎi píngjià huò.",
+          "english": "He worked desperately and traveled frequently to break through the bottleneck, but a friend dampened his enthusiasm and suggested buying cheaper goods instead.",
+          "audio": "exam-l7-l78-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "警方根据凭证破案，并批判了销毁证据的人。",
+          "pinyin": "jǐngfāng gēnjù píngzhèng pò'àn, bìng pīpàn le xiāohuǐ zhèngjù de rén.",
+          "english": "The police solved the case on the basis of the evidence and condemned those who destroyed proof.",
+          "audio": "exam-l7-l78-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "公司聘用他担任顾问，聘任期满后再评审一次。",
+          "pinyin": "gōngsī pìnyòng tā dānrèn gùwèn, pìnrèn qīmǎn hòu zài píngshěn yí cì.",
+          "english": "The company hired him as a consultant, and after the appointment ended they reviewed him once more.",
+          "audio": "exam-l7-l78-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "譬如匹配和拼接这类活儿，他做得又快又好，迫不及待想试新的。",
+          "pinyin": "pìrú pǐpèi hé pīnjiē zhè lèi huó'r, tā zuò de yòu kuài yòu hǎo, pòbùjídài xiǎng shì xīn de.",
+          "english": "For tasks like matching and splicing, he works quickly and well and can hardly wait to try new ones.",
+          "audio": "exam-l7-l78-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l79",
+      "title": "Cracking and Brewing",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "破除 (pòchú) is to abolish or break with something old, while 迫害 (pòhài) is to persecute people. 强盗 (qiángdào) and 抢夺 (qiǎngduó) belong to the language of crime reports.",
+          "say": "po chu (poh-choo) is to abolish or break with something old, while po hai (poh-hi) is to persecute people. qiang dao (chyahng-dao) and qiang duo (chyahng-dwoh) belong to the language of crime reports.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l79-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他们破除旧规矩，迫害好人。",
+          "pinyin": "tāmen pòchú jiù guīju, pòhài hǎorén.",
+          "translation": "They broke with the old rules and persecuted good people.",
+          "audio": "exam-l7-l79-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "破解 (pòjiě) is to crack a code or puzzle; 破旧 (pòjiù) simply means old and worn. 破例 (pòlì) is making an exception and 魄力 (pòlì) is boldness, same sound but different characters.",
+          "say": "po jie (poh-jyeh) is to crack a code or puzzle; po jiu (poh-jyo) simply means old and worn. po li (poh-lee) is making an exception and po li (poh-lee) is boldness, same sound but different characters.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l79-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "谈判破裂，希望破灭，关系也破碎。",
+          "pinyin": "tánpàn pòliè, xīwàng pòmiè, guānxì yě pòsuì.",
+          "translation": "Talks broke down, hopes were shattered, and relations fell apart.",
+          "audio": "exam-l7-l79-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "破裂 (pòliè), 破灭 (pòmiè) and 破碎 (pòsuì) form a family of broken words: relations rupture, hopes shatter, objects crumble. 迫使 (pòshǐ) is to compel.",
+          "say": "po lie (poh-lyeh), po mie (poh-myeh) and po sui (poh-sway) form a family of broken words: relations rupture, hopes shatter, objects crumble. po shi (poh-shih) is to compel.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l79-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他坐在瀑布边弹谱，旁边有人打扑克。",
+          "pinyin": "tā zuò zài pùbù biān tán pǔ, pángbiān yǒurén dǎ pūkè.",
+          "translation": "He sat beside the waterfall playing a score while others played cards.",
+          "audio": "exam-l7-l79-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "扑面而来 (pūmiàn’érlái) describes something coming straight at you, often a smell or breeze. 瀑布 (pùbù) is a waterfall and 谱 (pǔ) a music score. 扑克 (pūkè) is playing cards.",
+          "say": "pu mian er lai (poo-myahn-ahrlai) describes something coming straight at you, often a smell or breeze. pu bu (poo-boo) is a waterfall and pu (poo) a music score. pu ke (poo-keh) is playing cards.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l79-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "她沏完茶给门上漆，门栓却卡住了。",
+          "pinyin": "tā qī wán chá gěi mén shàng qī, ménshuān qiǎ zhù le.",
+          "translation": "After brewing tea she painted the door, but the bolt got stuck.",
+          "audio": "exam-l7-l79-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "沏 (qī) is to brew tea; 漆 (qī) is paint or lacquer. 卡 (qiǎ) means to jam or get stuck. 掐 (qiā) is to pinch, and 恰到好处 (qiàdào-hǎochù) means exactly right.",
+          "say": "qi (chee) is to brew tea; qi (chee) is paint or lacquer. qia (chyah) means to jam or get stuck. qia (chyah) is to pinch, and qia dao hao chu (chyah-dao-how-choo) means exactly right.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l79-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他迁到新居，签了合同，拜访前辈。",
+          "pinyin": "tā qiān dào xīnjū, qiān le hétong, bàifǎng qiánbèi.",
+          "translation": "He moved to a new home, signed a contract, and called on an elder.",
+          "audio": "exam-l7-l79-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "迁 (qiān) is to move house and 签 (qiān) is to sign. 前辈 (qiánbèi) is an elder or predecessor; 前程 (qiánchéng) one's prospects. 潜伏 (qiánfú) is to lie low and 虔诚 (qiánchéng) devout.",
+          "say": "qian (chyahn) is to move house and qian (chyahn) is to sign. qian bei (chyahn-bay) is an elder or predecessor; qian cheng (chyahn-cheng) one's prospects. qian fu (chyahn-foo) is to lie low and qian cheng (chyahn-cheng) devout.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l79-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "浓烟把他呛得直咳，罪名是强加的。",
+          "pinyin": "nóngyān bǎ tā qiàng de zhí ké, zuìmíng shì qiángjiā de.",
+          "translation": "Thick smoke made him cough hard and the charge against him was imposed.",
+          "audio": "exam-l7-l79-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "破除",
+          "pinyin": "pòchú",
+          "english": "to abolish; break with the old",
+          "audio": "exam-l7-l79-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "迫害",
+          "pinyin": "pòhài",
+          "english": "to persecute",
+          "audio": "exam-l7-l79-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "破解",
+          "pinyin": "pòjiě",
+          "english": "to crack or decipher",
+          "audio": "exam-l7-l79-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "破旧",
+          "pinyin": "pòjiù",
+          "english": "old and worn; shabby",
+          "audio": "exam-l7-l79-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "破例",
+          "pinyin": "pòlì",
+          "english": "to make an exception",
+          "audio": "exam-l7-l79-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "魄力",
+          "pinyin": "pòlì",
+          "english": "boldness; daring spirit",
+          "audio": "exam-l7-l79-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "破裂",
+          "pinyin": "pòliè",
+          "english": "to rupture; break apart",
+          "audio": "exam-l7-l79-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "破灭",
+          "pinyin": "pòmiè",
+          "english": "to shatter; come to nothing",
+          "audio": "exam-l7-l79-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "迫使",
+          "pinyin": "pòshǐ",
+          "english": "to force; compel",
+          "audio": "exam-l7-l79-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "破碎",
+          "pinyin": "pòsuì",
+          "english": "broken; shattered into pieces",
+          "audio": "exam-l7-l79-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "谱",
+          "pinyin": "pǔ",
+          "english": "music score; a family record",
+          "audio": "exam-l7-l79-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "瀑布",
+          "pinyin": "pùbù",
+          "english": "waterfall",
+          "audio": "exam-l7-l79-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "扑克",
+          "pinyin": "pūkè",
+          "english": "playing cards; poker",
+          "audio": "exam-l7-l79-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "铺路",
+          "pinyin": "pūlù",
+          "english": "to pave the way or road",
+          "audio": "exam-l7-l79-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "扑面而来",
+          "pinyin": "pūmiàn’érlái",
+          "english": "to come right at one's face",
+          "audio": "exam-l7-l79-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "菩萨",
+          "pinyin": "púsà",
+          "english": "Bodhisattva",
+          "audio": "exam-l7-l79-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "朴实",
+          "pinyin": "pǔshí",
+          "english": "simple and honest; unpretentious",
+          "audio": "exam-l7-l79-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "沏",
+          "pinyin": "qī",
+          "english": "to brew tea",
+          "audio": "exam-l7-l79-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "漆",
+          "pinyin": "qī",
+          "english": "paint; lacquer",
+          "audio": "exam-l7-l79-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "卡",
+          "pinyin": "qiǎ",
+          "english": "to jam; get stuck; a checkpoint",
+          "audio": "exam-l7-l79-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "掐",
+          "pinyin": "qiā",
+          "english": "to pinch",
+          "audio": "exam-l7-l79-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "恰到好处",
+          "pinyin": "qiàdào-hǎochù",
+          "english": "exactly right; to a tee",
+          "audio": "exam-l7-l79-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "迁",
+          "pinyin": "qiān",
+          "english": "to move; relocate",
+          "audio": "exam-l7-l79-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "签",
+          "pinyin": "qiān",
+          "english": "to sign; a signature",
+          "audio": "exam-l7-l79-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "前辈",
+          "pinyin": "qiánbèi",
+          "english": "an elder; predecessor",
+          "audio": "exam-l7-l79-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "千变万化",
+          "pinyin": "qiānbiàn-wànhuà",
+          "english": "ever-changing; myriad transformations",
+          "audio": "exam-l7-l79-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "钱财",
+          "pinyin": "qiáncái",
+          "english": "money; wealth",
+          "audio": "exam-l7-l79-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "牵扯",
+          "pinyin": "qiānchě",
+          "english": "to involve; implicate",
+          "audio": "exam-l7-l79-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "前程",
+          "pinyin": "qiánchéng",
+          "english": "future prospects; career path",
+          "audio": "exam-l7-l79-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "虔诚",
+          "pinyin": "qiánchéng",
+          "english": "devout; pious",
+          "audio": "exam-l7-l79-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "千方百计",
+          "pinyin": "qiānfāng-bǎijì",
+          "english": "by every possible means",
+          "audio": "exam-l7-l79-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "潜伏",
+          "pinyin": "qiánfú",
+          "english": "to lie low; go into hiding",
+          "audio": "exam-l7-l79-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "前赴后继",
+          "pinyin": "qiánfù-hòujì",
+          "english": "to press forward in successive waves",
+          "audio": "exam-l7-l79-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "呛",
+          "pinyin": "qiàng",
+          "english": "to choke on smoke or food (reading qiang4)",
+          "audio": "exam-l7-l79-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "呛",
+          "pinyin": "qiāng",
+          "english": "to choke; cough from irritation (reading qiang1)",
+          "audio": "exam-l7-l79-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "腔",
+          "pinyin": "qiāng",
+          "english": "cavity; tune; accent",
+          "audio": "exam-l7-l79-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "枪毙",
+          "pinyin": "qiāngbì",
+          "english": "to execute by firing squad",
+          "audio": "exam-l7-l79-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "强盗",
+          "pinyin": "qiángdào",
+          "english": "robber; bandit",
+          "audio": "exam-l7-l79-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "抢夺",
+          "pinyin": "qiǎngduó",
+          "english": "to seize by force; snatch",
+          "audio": "exam-l7-l79-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "强加",
+          "pinyin": "qiángjiā",
+          "english": "to impose; force upon",
+          "audio": "exam-l7-l79-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "一伙强盗抢夺钱财，破除旧规矩，迫害无辜。",
+          "pinyin": "yì huǒ qiángdào qiǎngduó qiáncái, pòchú jiù guīju, pòhài wúgū.",
+          "english": "A gang of robbers seized money, broke the old rules, and persecuted the innocent.",
+          "audio": "exam-l7-l79-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "专家破解了密码，那台破旧机器也能重新运转。",
+          "pinyin": "zhuānjiā pòjiě le mìmǎ, nà tái pòjiù jīqì yě néng chóngxīn yùnzhuǎn.",
+          "english": "The expert cracked the code, and the worn-out machine could run again.",
+          "audio": "exam-l7-l79-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "老板破例给他机会，看中他的魄力。",
+          "pinyin": "lǎobǎn pòlì gěi tā jīhuì, kànzhòng tā de pòlì.",
+          "english": "The boss made an exception and gave him a chance, impressed by his boldness.",
+          "audio": "exam-l7-l79-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "谈判破裂，希望破灭，双方关系也破碎了。",
+          "pinyin": "tánpàn pòliè, xīwàng pòmiè, shuāngfāng guānxì yě pòsuì le.",
+          "english": "The talks broke down, hopes were shattered, and the relationship between the two sides fell apart.",
+          "audio": "exam-l7-l79-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "大火迫使村民撤离，浓烟扑面而来。",
+          "pinyin": "dàhuǒ pòshǐ cūnmín chèlí, nóngyān pūmiàn’érlái.",
+          "english": "The fire forced villagers to evacuate as thick smoke came right at them.",
+          "audio": "exam-l7-l79-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他坐在瀑布边，弹出熟悉的曲谱，旁边有人打扑克。",
+          "pinyin": "tā zuò zài pùbù biān, tán chū shúxī de qǔpǔ, pángbiān yǒurén dǎ pūkè.",
+          "english": "He sat beside the waterfall, played a familiar score, while others played cards nearby.",
+          "audio": "exam-l7-l79-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "村民铺路修桥，菩萨庙前老人很朴实。",
+          "pinyin": "cūnmín pūlù xiūqiáo, púsà miào qián lǎorén hěn pǔshí.",
+          "english": "Villagers paved roads and built bridges; the elders in front of the Bodhisattva temple were simple and honest.",
+          "audio": "exam-l7-l79-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "她沏完茶，用当地腔调聊天，把新漆涂在门上，门栓却卡住了。",
+          "pinyin": "tā qī wán chá, yòng dāngdì qiāngdiào liáotiān, bǎ xīn qī tú zài mén shàng, ménshuān qiǎ zhù le.",
+          "english": "After brewing tea, she chatted in the local accent and painted fresh lacquer on the door, but the bolt got stuck.",
+          "audio": "exam-l7-l79-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他掐着手指算了算，被茶呛了一下，回答仍恰到好处。",
+          "pinyin": "tā qiā zhe shǒuzhǐ suànle suàn, bèi chá qiāng le yíxià, huídá réng qiàdào-hǎochù.",
+          "english": "He counted on his fingers and choked on his tea, yet answered perfectly.",
+          "audio": "exam-l7-l79-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他迁到新居，签了合同，牵扯到旧事，便虔诚地拜访前辈。",
+          "pinyin": "tā qiān dào xīnjū, qiān le hétong, qiānchě dào jiùshì, biàn qiánchéng de bàifǎng qiánbèi.",
+          "english": "He moved to a new home, signed a contract; since old matters were involved, he devoutly called on an elder.",
+          "audio": "exam-l7-l79-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "局势千变万化，他千方百计潜伏下来，前赴后继地努力。",
+          "pinyin": "júshì qiānbiàn-wànhuà, tā qiānfāng-bǎijì qiánfú xiàlái, qiánfù-hòujì de nǔlì.",
+          "english": "The situation changed in countless ways; he used every means to lie low and pressed forward in wave after wave.",
+          "audio": "exam-l7-l79-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "浓烟把他呛得直咳，罪名又是强加的，他差点被枪毙。",
+          "pinyin": "nóngyān bǎ tā qiàng de zhí ké, zuìmíng yòu shì qiángjiā de, tā chàdiǎn bèi qiāngbì.",
+          "english": "Thick smoke made him cough hard, and with a charge imposed on him he nearly faced a firing squad.",
+          "audio": "exam-l7-l79-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l80",
+      "title": "Potential and Progress",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "抢劫 (qiǎngjié) is to rob, 强行 (qiángxíng) to do something by force, and 谴责 (qiǎnzé) to condemn. These are formal news-report words; note the 抢 and 强 characters.",
+          "say": "qiang jie (chyahng-jyeh) is to rob, qiang xing (chyahng-shing) to do something by force, and qian ze (chyahn-zeh) to condemn. These are formal news-report words.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l80-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "强盗抢劫后强行离开。",
+          "pinyin": "qiángdào qiǎngjié hòu qiángxíng líkāi.",
+          "translation": "The robbers left by force after the robbery.",
+          "audio": "exam-l7-l80-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "强势 (qiángshì) and 强硬 (qiángyìng) both describe a tough stance, while 强占 (qiángzhàn) is seizing by force and 强制 (qiángzhì) is compulsion. 牵挂 (qiānguà) is to worry about someone.",
+          "say": "qiang shi (chyahng-shih) and qiang ying (chyahng-ying) both describe a tough stance, while qiang zhan (chyahng-jahn) is seizing by force and qiang zhi (chyahng-jih) is compulsion. qian gua (chyahn-gwah) is to worry about someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l80-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他态度强势强硬，还想强占土地。",
+          "pinyin": "tā tàidu qiángshì qiángyìng, hái xiǎng qiángzhàn tǔdì.",
+          "translation": "His stance was tough and unyielding, and he wanted to seize land by force.",
+          "audio": "exam-l7-l80-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "强劲 (qiángjìng) is strong and robust; 抢眼 (qiǎngyǎn) is eye-catching. 强项 (qiángxiàng) is a strong point and 潜能 (qiánnéng) potential. 潜心 (qiánxīn) means to devote oneself deeply.",
+          "say": "qiang jing (chyahng-jing) is strong and robust; qiang yan (chyahng-yahn) is eye-catching. qiang xiang (chyahng-syahng) is a strong point and qian neng (chyahn-neng) potential. qian xin (chyahn-shin) means to devote oneself deeply.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l80-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他的强项是谈判，潜能慢慢显现。",
+          "pinyin": "tā de qiángxiàng shì tánpàn, qiánnéng mànmàn xiǎnxiàn.",
+          "translation": "His forte is negotiation, and his potential emerged gradually.",
+          "audio": "exam-l7-l80-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "潜入 (qiánrù) is to slip into a place; 潜水 (qiánshuǐ) is diving and 潜艇 (qiántǐng) a submarine. 前沿 (qiányán) is the cutting edge. 签署 (qiānshǔ) is to sign a document.",
+          "say": "qian ru (chyahn-roo) is to slip into a place; qian shui (chyahn-shway) is diving and qian ting (chyahn-ting) a submarine. qian yan (chyahn-yahn) is the cutting edge. qian shu (chyahn-shoo) is to sign a document.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l80-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "强劲的风中，横幅格外抢眼。",
+          "pinyin": "qiángjìng de fēng zhōng, héngfú géwài qiǎngyǎn.",
+          "translation": "In the strong wind the banner was especially eye-catching.",
+          "audio": "exam-l7-l80-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "前夕 (qiánxī) is the eve of an event; 浅显 (qiǎnxiǎn) is simple in wording and 歉意 (qiànyì) a feeling of regret. 谦逊 (qiānxùn) is modest and 潜移默化 (qiányí-mòhuà) is subtle, gradual influence.",
+          "say": "qian xi (chyahn-shee) is the eve of an event; qian xian (chyahn-syahn) is simple in wording and qian yi (chyahn-yee) a feeling of regret. qian xun (chyahn-syun) is modest and qian yi mo hua (chyahn-yee-moh-hwah) is subtle, gradual influence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l80-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "前夕，他潜心研究浅显的问题，心里有歉意。",
+          "pinyin": "qiánxī, tā qiánxīn yánjiū qiǎnxiǎn de wèntí, xīnlǐ yǒu qiànyì.",
+          "translation": "On the eve he studied the simple problem intently, feeling regret inside.",
+          "audio": "exam-l7-l80-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "千钧一发 (qiānjūn-yífà) describes a hair's-breadth crisis; 千军万马 (qiānjūn-wànmǎ) an enormous force. 牵制 (qiānzhì) is to hold in check. 签约 (qiānyuē) is to sign a contract, 潜在 (qiánzài) latent, and 迁就 (qiānjiù) to accommodate.",
+          "say": "qian jun yi fa (chyahn-jun-ee-fah) describes a hair's-breadth crisis; qian jun wan ma (chyahn-jun-wahn-mah) an enormous force. qian zhi (chyahn-jih) is to hold in check. qian yue (chyahn-yweh) is to sign a contract, qian zai (chyahn-zai) latent, and qian jiu (chyahn-jyo) to accommodate.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l80-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "签署协议后，他们牵头迁徙。",
+          "pinyin": "qiānshǔ xiéyì hòu, tāmen qiāntóu qiānxǐ.",
+          "translation": "After signing the agreement, they led the migration.",
+          "audio": "exam-l7-l80-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "抢劫",
+          "pinyin": "qiǎngjié",
+          "english": "to rob; commit a robbery",
+          "audio": "exam-l7-l80-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "强劲",
+          "pinyin": "qiángjìng",
+          "english": "strong; robust",
+          "audio": "exam-l7-l80-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "强势",
+          "pinyin": "qiángshì",
+          "english": "tough; dominant in attitude",
+          "audio": "exam-l7-l80-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "牵挂",
+          "pinyin": "qiānguà",
+          "english": "to worry about; care deeply for",
+          "audio": "exam-l7-l80-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "强项",
+          "pinyin": "qiángxiàng",
+          "english": "strong point; forte",
+          "audio": "exam-l7-l80-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "强行",
+          "pinyin": "qiángxíng",
+          "english": "forcibly; against one's will",
+          "audio": "exam-l7-l80-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "抢眼",
+          "pinyin": "qiǎngyǎn",
+          "english": "eye-catching; striking",
+          "audio": "exam-l7-l80-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "强硬",
+          "pinyin": "qiángyìng",
+          "english": "tough and unyielding",
+          "audio": "exam-l7-l80-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "强占",
+          "pinyin": "qiángzhàn",
+          "english": "to occupy by force",
+          "audio": "exam-l7-l80-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "强制",
+          "pinyin": "qiángzhì",
+          "english": "to compel; mandatory",
+          "audio": "exam-l7-l80-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "迁就",
+          "pinyin": "qiānjiù",
+          "english": "to accommodate; yield to",
+          "audio": "exam-l7-l80-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "千军万马",
+          "pinyin": "qiānjūn-wànmǎ",
+          "english": "an immense force; a huge army",
+          "audio": "exam-l7-l80-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "千钧一发",
+          "pinyin": "qiānjūn-yífà",
+          "english": "a hair's-breadth crisis",
+          "audio": "exam-l7-l80-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "潜能",
+          "pinyin": "qiánnéng",
+          "english": "potential; untapped ability",
+          "audio": "exam-l7-l80-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "欠缺",
+          "pinyin": "qiànquē",
+          "english": "to lack; a deficiency",
+          "audio": "exam-l7-l80-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "前任",
+          "pinyin": "qiánrèn",
+          "english": "predecessor; former holder",
+          "audio": "exam-l7-l80-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "潜入",
+          "pinyin": "qiánrù",
+          "english": "to slip into; infiltrate",
+          "audio": "exam-l7-l80-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "牵涉",
+          "pinyin": "qiānshè",
+          "english": "to involve; concern",
+          "audio": "exam-l7-l80-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "签署",
+          "pinyin": "qiānshǔ",
+          "english": "to sign a document",
+          "audio": "exam-l7-l80-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "潜水",
+          "pinyin": "qiánshuǐ",
+          "english": "to dive; scuba diving",
+          "audio": "exam-l7-l80-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "前所未有",
+          "pinyin": "qiánsuǒwèiyǒu",
+          "english": "unprecedented",
+          "audio": "exam-l7-l80-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "前台",
+          "pinyin": "qiántái",
+          "english": "front desk; front stage",
+          "audio": "exam-l7-l80-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "欠条",
+          "pinyin": "qiàntiáo",
+          "english": "IOU; a promise-to-pay note",
+          "audio": "exam-l7-l80-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "潜艇",
+          "pinyin": "qiántǐng",
+          "english": "submarine",
+          "audio": "exam-l7-l80-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "牵头",
+          "pinyin": "qiāntóu",
+          "english": "to take the lead in organizing",
+          "audio": "exam-l7-l80-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "前无古人",
+          "pinyin": "qiánwúgǔrén",
+          "english": "without precedent; no predecessors",
+          "audio": "exam-l7-l80-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "前夕",
+          "pinyin": "qiánxī",
+          "english": "the eve of an event",
+          "audio": "exam-l7-l80-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "迁徙",
+          "pinyin": "qiānxǐ",
+          "english": "to migrate",
+          "audio": "exam-l7-l80-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "前线",
+          "pinyin": "qiánxiàn",
+          "english": "front line; battlefront",
+          "audio": "exam-l7-l80-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "浅显",
+          "pinyin": "qiǎnxiǎn",
+          "english": "simple and clear; easy to grasp",
+          "audio": "exam-l7-l80-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "潜心",
+          "pinyin": "qiánxīn",
+          "english": "to devote oneself; concentrate",
+          "audio": "exam-l7-l80-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "谦逊",
+          "pinyin": "qiānxùn",
+          "english": "modest; humble",
+          "audio": "exam-l7-l80-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "前沿",
+          "pinyin": "qiányán",
+          "english": "cutting edge; frontier",
+          "audio": "exam-l7-l80-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "歉意",
+          "pinyin": "qiànyì",
+          "english": "a feeling of regret; apology",
+          "audio": "exam-l7-l80-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "迁移",
+          "pinyin": "qiānyí",
+          "english": "to move or migrate",
+          "audio": "exam-l7-l80-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "潜移默化",
+          "pinyin": "qiányí-mòhuà",
+          "english": "to influence subtly over time",
+          "audio": "exam-l7-l80-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "签约",
+          "pinyin": "qiānyuē",
+          "english": "to sign a contract",
+          "audio": "exam-l7-l80-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "潜在",
+          "pinyin": "qiánzài",
+          "english": "latent; underlying",
+          "audio": "exam-l7-l80-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "谴责",
+          "pinyin": "qiǎnzé",
+          "english": "to condemn; denounce",
+          "audio": "exam-l7-l80-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "牵制",
+          "pinyin": "qiānzhì",
+          "english": "to restrain; hold in check",
+          "audio": "exam-l7-l80-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "强盗抢劫后强行撤离，警方强烈谴责。",
+          "pinyin": "qiángdào qiǎngjié hòu qiángxíng chèlí, jǐngfāng qiángliè qiǎnzé.",
+          "english": "After the robbery the bandits forced their way out, and the police strongly condemned the act.",
+          "audio": "exam-l7-l80-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他态度强势又强硬，强占土地，还想强制别人服从。",
+          "pinyin": "tā tàidu qiángshì yòu qiángyìng, qiángzhàn tǔdì, hái xiǎng qiángzhì biérén fúcong.",
+          "english": "His stance was tough and unyielding; he seized land by force and wanted to compel others to obey.",
+          "audio": "exam-l7-l80-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "她牵挂在远方前线的亲人，也牵涉到一笔旧账。",
+          "pinyin": "tā qiānguà zài yuǎnfāng qiánxiàn de qīnrén, yě qiānshè dào yì bǐ jiùzhàng.",
+          "english": "She worried about relatives on the distant front line, and was also involved in an old account.",
+          "audio": "exam-l7-l80-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "强劲的风中，红色横幅格外抢眼，场面前所未有。",
+          "pinyin": "qiángjìng de fēng zhōng, hóngsè héngfú géwài qiǎngyǎn, chǎngmiàn qiánsuǒwèiyǒu.",
+          "english": "In the strong wind, the red banner was especially eye-catching, an unprecedented sight.",
+          "audio": "exam-l7-l80-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他的强项是谈判，潜能却在潜心研究中慢慢显现。",
+          "pinyin": "tā de qiángxiàng shì tánpàn, qiánnéng què zài qiánxīn yánjiū zhōng mànmàn xiǎnxiàn.",
+          "english": "His forte is negotiation, but his potential slowly emerged through concentrated research.",
+          "audio": "exam-l7-l80-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "前任经理签了欠条，在前台等他。",
+          "pinyin": "qiánrèn jīnglǐ qiān le qiàntiáo, zài qiántái děng tā.",
+          "english": "The former manager signed an IOU and waited at the front desk.",
+          "audio": "exam-l7-l80-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他潜入水中潜水，看见潜艇和水下的前沿基地。",
+          "pinyin": "tā qiánrù shuǐ zhōng qiánshuǐ, kànjiàn qiántǐng hé shuǐxià de qiányán jīdì.",
+          "english": "He slipped into the water to dive and saw a submarine and an undersea forward base.",
+          "audio": "exam-l7-l80-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "签署协议后，他们牵头迁徙，把家属迁移到新居。",
+          "pinyin": "qiānshǔ xiéyì hòu, tāmen qiāntóu qiānxǐ, bǎ jiāshǔ qiānyí dào xīnjū.",
+          "english": "After signing the agreement, they led the migration and moved their families to new homes.",
+          "audio": "exam-l7-l80-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "前夕，他潜心研究浅显的问题，歉意藏在心里。",
+          "pinyin": "qiánxī, tā qiánxīn yánjiū qiǎnxiǎn de wèntí, qiànyì cáng zài xīnlǐ.",
+          "english": "On the eve, he studied the simple problem intently, with regret hidden in his heart.",
+          "audio": "exam-l7-l80-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他谦逊地解释，这种变化是潜移默化的，前无古人。",
+          "pinyin": "tā qiānxùn de jiěshì, zhè zhǒng biànhuà shì qiányí-mòhuà de, qiánwúgǔrén.",
+          "english": "He modestly explained that this change was subtle and without precedent.",
+          "audio": "exam-l7-l80-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "千钧一发之际，千军万马般的队伍把他牵制住。",
+          "pinyin": "qiānjūn-yífà zhī jì, qiānjūn-wànmǎ bān de duìwu bǎ tā qiānzhì zhù.",
+          "english": "At a critical moment, an immense force held him in check.",
+          "audio": "exam-l7-l80-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "签约后，潜在的欠缺显现，他迁就同伴，仍谦逊前行。",
+          "pinyin": "qiānyuē hòu, qiánzài de qiànquē xiǎnxiàn, tā qiānjiù tóngbàn, réng qiānxùn qiánxíng.",
+          "english": "After the contract was signed, latent shortcomings appeared; he accommodated his companions and still pressed modestly forward.",
+          "audio": "exam-l7-l80-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

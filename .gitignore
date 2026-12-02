@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Generated narration (19,112 MP3s, ~262 MB) - regenerate with tools/generate_audio.py
+src/ChineseLearningApp/Assets/Audio/
+
+# Generated full dictionary (~30 MB) - rebuild with tools/build_full_dictionary.py
+src/ChineseLearningApp/Assets/Content/dictionary-full.json
+
+# Upstream dictionary datasets (CC-CEDICT / ECDICT)
+tools/datasets/
+
+# Installer staging and Microsoft redistributables
+installer/payload/
+installer/Runtime/*.msix
+installer-output/
+
+# Release packaging
+release/
+
+# Audio optimizer backup
+tools/audio-backup-48k/
+tools/.audio-optimize-tmp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs and OS/editor noise
+*.log
+Thumbs.db
+.DS_Store

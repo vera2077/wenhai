@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l11",
+      "title": "Attention, Checking and Change",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about paying close attention. 操心 (cāoxīn) is everyday fussing, while 查处 (cháchǔ) is a formal investigation. Register makes the difference.",
+          "say": "This lesson is about paying close attention. tsow-sheen is everyday fussing, while chah-choo is a formal investigation. Register makes the difference.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l11-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "别为小事操心，按常理办就行。",
+          "pinyin": "Bié wèi xiǎoshì cāoxīn, àn chánglǐ bàn jiù xíng.",
+          "translation": "Do not fuss over small matters; just handle them as common sense suggests.",
+          "audio": "exam-l7-l11-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "测定 (cèdìng) and 测算 (cèsuàn) are close cousins: one fixes a measured value, the other works out an estimate. 测验 (cèyàn) is the school test that checks what you learned.",
+          "say": "tsuh-deeng and tsuh-swahn are close cousins: one fixes a measured value, the other works out an estimate. tsuh-yen is the school test that checks what you learned.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l11-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "测定和测算的结果相吻合，测验也过关了。",
+          "pinyin": "Cèdìng hé cèsuàn de jiéguǒ xiāng wěnhé, cèyàn yě guòguān le.",
+          "translation": "The measured and calculated results agree, and the test was passed as well.",
+          "audio": "exam-l7-l11-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "岔 (chà) is a fork in the road, and 查处 (cháchǔ) often happens at checkpoints. 差额 (chā'é) is a gap in an amount; pair it with 查获 (cháhuò) for goods inspectors seize.",
+          "say": "chah is a fork in the road, and chah-choo often happens at checkpoints. chah-uh is a gap in an amount; pair it with chah-hwoh for goods inspectors seize.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l11-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "岔路口查处了几辆运柴油的货车。",
+          "pinyin": "Chà lùkǒu cháchǔ le jǐ liàng yùn cháiyóu de huòchē.",
+          "translation": "Several trucks carrying diesel were investigated at the fork.",
+          "audio": "exam-l7-l11-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "A common pattern is 察觉 (chájué) followed by a whole clause: you notice that something is happening. 察看 (chákàn) is more deliberate, like inspecting a site.",
+          "say": "A common pattern is chah-jyueh followed by a whole clause: you notice that something is happening. chah-kahn is more deliberate, like inspecting a site.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l11-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "拆迁之前，他察觉有人在察看院子。",
+          "pinyin": "Chāiqiān zhī qián, tā chájué yǒurén zài chákàn yuànzi.",
+          "translation": "Before the demolition, he noticed someone inspecting the yard.",
+          "audio": "exam-l7-l11-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Group the hand verbs: 铲 (chǎn) is a shovel, 掺 (chān) means to mix something in, and 搀 (chān) means to steady a person by the arm. Same sound, different characters.",
+          "say": "Group the hand verbs: chahn is a shovel, chahn means to mix something in, and chahn means to steady a person by the arm. Same sound, different characters.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l11-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他拿铲掺了点沙，又搀着老人过桥。",
+          "pinyin": "Tā ná chǎn chān le diǎn shā, yòu chān zhe lǎorén guò qiáo.",
+          "translation": "He used a shovel to mix in some sand, then helped an old man across the bridge.",
+          "audio": "exam-l7-l11-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For time and feeling, 刹那 (chànà) is a split second and 颤抖 (chàndǒu) is a tremble. 长期以来 (chángqī yǐlái) frames a habit stretching over years and suits formal writing.",
+          "say": "For time and feeling, chah-nah is a split second and chahn-doe is a tremble. chahng-chee ee-lai frames a habit stretching over years and suits formal writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l11-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "刹那间灯灭了，她颤抖着抓住我的手。",
+          "pinyin": "Chànà jiān dēng miè le, tā chàndǒu zhe zhuāzhù wǒ de shǒu.",
+          "translation": "In an instant the lights went out, and she trembled as she grabbed my hand.",
+          "audio": "exam-l7-l11-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "操心",
+          "pinyin": "cāoxīn",
+          "english": "to worry; to fuss over something",
+          "audio": "exam-l7-l11-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "草药",
+          "pinyin": "cǎoyào",
+          "english": "herbal medicine",
+          "audio": "exam-l7-l11-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "嘈杂",
+          "pinyin": "cáozá",
+          "english": "noisy; clamorous",
+          "audio": "exam-l7-l11-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "操纵",
+          "pinyin": "cāozòng",
+          "english": "to operate; to manipulate",
+          "audio": "exam-l7-l11-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "测定",
+          "pinyin": "cèdìng",
+          "english": "to measure and determine",
+          "audio": "exam-l7-l11-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "侧面",
+          "pinyin": "cèmiàn",
+          "english": "side; flank; an indirect angle",
+          "audio": "exam-l7-l11-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "蹭",
+          "pinyin": "cèng",
+          "english": "to rub against; to scrape",
+          "audio": "exam-l7-l11-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "层出不穷",
+          "pinyin": "céngchū-bùqióng",
+          "english": "to keep appearing; one after another",
+          "audio": "exam-l7-l11-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "测算",
+          "pinyin": "cèsuàn",
+          "english": "to estimate by calculation",
+          "audio": "exam-l7-l11-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "测验",
+          "pinyin": "cèyàn",
+          "english": "a test; a quiz",
+          "audio": "exam-l7-l11-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "侧重",
+          "pinyin": "cèzhòng",
+          "english": "to emphasize; to focus on",
+          "audio": "exam-l7-l11-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "岔",
+          "pinyin": "chà",
+          "english": "a fork; a branch in a road",
+          "audio": "exam-l7-l11-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "查处",
+          "pinyin": "cháchǔ",
+          "english": "to investigate and deal with",
+          "audio": "exam-l7-l11-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "差错",
+          "pinyin": "chācuò",
+          "english": "a mistake; an error",
+          "audio": "exam-l7-l11-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "差额",
+          "pinyin": "chā'é",
+          "english": "a difference in amount; a gap",
+          "audio": "exam-l7-l11-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "查获",
+          "pinyin": "cháhuò",
+          "english": "to seize; to uncover illegal goods",
+          "audio": "exam-l7-l11-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "拆迁",
+          "pinyin": "chāiqiān",
+          "english": "to demolish and relocate",
+          "audio": "exam-l7-l11-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "柴油",
+          "pinyin": "cháiyóu",
+          "english": "diesel fuel",
+          "audio": "exam-l7-l11-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "察觉",
+          "pinyin": "chájué",
+          "english": "to notice; to become aware of",
+          "audio": "exam-l7-l11-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "察看",
+          "pinyin": "chákàn",
+          "english": "to look over; to inspect",
+          "audio": "exam-l7-l11-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "查明",
+          "pinyin": "chámíng",
+          "english": "to find out; to ascertain",
+          "audio": "exam-l7-l11-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "馋",
+          "pinyin": "chán",
+          "english": "to crave; greedy for food",
+          "audio": "exam-l7-l11-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "缠",
+          "pinyin": "chán",
+          "english": "to wind around; to pester",
+          "audio": "exam-l7-l11-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "铲",
+          "pinyin": "chǎn",
+          "english": "a shovel; to shovel",
+          "audio": "exam-l7-l11-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "掺",
+          "pinyin": "chān",
+          "english": "to mix in; to blend",
+          "audio": "exam-l7-l11-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "搀",
+          "pinyin": "chān",
+          "english": "to steady someone by the arm",
+          "audio": "exam-l7-l11-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "刹那",
+          "pinyin": "chànà",
+          "english": "an instant; a split second",
+          "audio": "exam-l7-l11-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "颤抖",
+          "pinyin": "chàndǒu",
+          "english": "to tremble; to shake",
+          "audio": "exam-l7-l11-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "倡导",
+          "pinyin": "chàngdǎo",
+          "english": "to advocate; to promote",
+          "audio": "exam-l7-l11-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "偿还",
+          "pinyin": "chánghuán",
+          "english": "to repay; to pay back",
+          "audio": "exam-l7-l11-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "敞开",
+          "pinyin": "chǎngkāi",
+          "english": "to open wide; wide open",
+          "audio": "exam-l7-l11-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "猖狂",
+          "pinyin": "chāngkuáng",
+          "english": "frenzied; rampant",
+          "audio": "exam-l7-l11-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "常理",
+          "pinyin": "chánglǐ",
+          "english": "common sense; what is normal",
+          "audio": "exam-l7-l11-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "唱片",
+          "pinyin": "chàngpiàn",
+          "english": "a music record",
+          "audio": "exam-l7-l11-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "长期以来",
+          "pinyin": "chángqī yǐlái",
+          "english": "for a long time; over a long period",
+          "audio": "exam-l7-l11-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "常人",
+          "pinyin": "chángrén",
+          "english": "an ordinary person",
+          "audio": "exam-l7-l11-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "昌盛",
+          "pinyin": "chāngshèng",
+          "english": "prosperous; flourishing",
+          "audio": "exam-l7-l11-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "常态",
+          "pinyin": "chángtài",
+          "english": "a normal state; the usual condition",
+          "audio": "exam-l7-l11-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "畅谈",
+          "pinyin": "chàngtán",
+          "english": "to talk freely; to chat heartily",
+          "audio": "exam-l7-l11-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "长效",
+          "pinyin": "chángxiào",
+          "english": "a long-term effect; lasting",
+          "audio": "exam-l7-l11-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "别为小事操心，按常理办就行。",
+          "pinyin": "Bié wèi xiǎoshì cāoxīn, àn chánglǐ bàn jiù xíng.",
+          "english": "Do not fuss over small matters; just handle them as common sense suggests.",
+          "audio": "exam-l7-l11-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这碗草药汤能缓解咳嗽。",
+          "pinyin": "Zhè wǎn cǎoyào tāng néng huǎnjiě késou.",
+          "english": "This bowl of herbal soup can ease a cough.",
+          "audio": "exam-l7-l11-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "候车室很嘈杂，他把窗户敞开透气。",
+          "pinyin": "Hòuchēshì hěn cáozá, tā bǎ chuānghu chǎngkāi tòuqì.",
+          "english": "The waiting room was noisy, so he opened the window for some air.",
+          "audio": "exam-l7-l11-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "机器由电脑操纵，几乎不出差错。",
+          "pinyin": "Jīqì yóu diànnǎo cāozòng, jīhū bù chū chācuò.",
+          "english": "The machine is computer-operated and almost never makes a mistake.",
+          "audio": "exam-l7-l11-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "测定和测算的结果相吻合，测验也过关了。",
+          "pinyin": "Cèdìng hé cèsuàn de jiéguǒ xiāng wěnhé, cèyàn yě guòguān le.",
+          "english": "The measured and calculated results agree, and the test was passed as well.",
+          "audio": "exam-l7-l11-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "长期以来，他从侧面分析，侧重看长效。",
+          "pinyin": "Chángqī yǐlái, tā cóng cèmiàn fēnxī, cèzhòng kàn chángxiào.",
+          "english": "Over a long period he has analyzed from another angle, focusing on lasting effects.",
+          "audio": "exam-l7-l11-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "岔路口查处了几辆运柴油的货车。",
+          "pinyin": "Chà lùkǒu cháchǔ le jǐ liàng yùn cháiyóu de huòchē.",
+          "english": "Several trucks carrying diesel were investigated at the fork.",
+          "audio": "exam-l7-l11-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "差额不大，但查获的假货层出不穷。",
+          "pinyin": "Chā'é bú dà, dàn cháhuò de jiǎhuò céngchū-bùqióng.",
+          "english": "The gap is small, yet the fake goods uncovered keep multiplying.",
+          "audio": "exam-l7-l11-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "拆迁之前，他察觉有人在察看院子。",
+          "pinyin": "Chāiqiān zhī qián, tā chájué yǒurén zài chákàn yuànzi.",
+          "english": "Before the demolition, he noticed someone inspecting the yard.",
+          "audio": "exam-l7-l11-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "查明真相以后，他馋得缠着我要那盘菜。",
+          "pinyin": "Chámíng zhēnxiàng yǐhòu, tā chán de chán zhe wǒ yào nà pán cài.",
+          "english": "Once the truth was out, he kept pestering me for that dish, craving it.",
+          "audio": "exam-l7-l11-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他拿铲掺了点沙，又搀着老人过桥。",
+          "pinyin": "Tā ná chǎn chān le diǎn shā, yòu chān zhe lǎorén guò qiáo.",
+          "english": "He used a shovel to mix in some sand, then helped an old man across the bridge.",
+          "audio": "exam-l7-l11-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "刹那间灯灭了，她颤抖着抓住我的手。",
+          "pinyin": "Chànà jiān dēng miè le, tā chàndǒu zhe zhuāzhù wǒ de shǒu.",
+          "english": "In an instant the lights went out, and she trembled as she grabbed my hand.",
+          "audio": "exam-l7-l11-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l12",
+      "title": "From Proposal to Product",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson follows an idea from a first proposal to a finished product. 倡议 (chàngyì) starts a plan; 产物 (chǎnwù) is what comes out of it.",
+          "say": "This lesson follows an idea from a first proposal to a finished product. chahng-yee starts a plan; chahn-woo is what comes out of it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l12-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他倡议保护产权，大家表示赞同。",
+          "pinyin": "Tā chàngyì bǎohù chǎnquán, dàjiā biǎoshì zàntóng.",
+          "translation": "He proposed protecting property rights, and everyone agreed.",
+          "audio": "exam-l7-l12-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "产权 (chǎnquán) is a formal term for ownership rights, and 产业链 (chǎnyèliàn) links firms along one line of production. Both are common in business writing.",
+          "say": "chahn-chwan is a formal term for ownership rights, and chahn-yeh-lyen links firms along one line of production. Both are common in business writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l12-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "产量有了长足的增长，产值也提高了；车间功不可没。",
+          "pinyin": "Chǎnliàng yǒule chángzú de zēngzhǎng, chǎnzhí yě tígāo le; chējiān gōng bùkě mò.",
+          "translation": "Output grew substantially, output value rose too, and the workshop deserves credit.",
+          "audio": "exam-l7-l12-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "阐释 (chǎnshì) and 阐述 (chǎnshù) both mean to explain, but 阐释 leans toward interpretation while 阐述 is a plain, orderly statement.",
+          "say": "chahn-shih and chahn-shu both mean to explain, but chahn-shih leans toward interpretation while chahn-shu is a plain, orderly statement.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l12-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他阐释了计划，又阐述了理由，并呈给经理看。",
+          "pinyin": "Tā chǎnshì le jìhuà, yòu chǎnshù le lǐyóu, bìng chéng gěi jīnglǐ kàn.",
+          "translation": "He explained the plan, set out the reasons, and showed it to the manager.",
+          "audio": "exam-l7-l12-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Several words build on chao. 潮 (cháo) is a tide or a trend, 潮水 (cháoshuǐ) is the tidal water, and 炒作 (chǎozuò) is buzz stirred up on purpose.",
+          "say": "Several words build on chow. chow is a tide or a trend, chow-shway is the tidal water, and chow-tsoh is buzz stirred up on purpose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l12-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "潮水退去，沙滩上留下不少杂物。",
+          "pinyin": "Cháoshuǐ tuìqù, shātān shang liúxià bùshǎo záwù.",
+          "translation": "As the tide went out, it left debris on the sand.",
+          "audio": "exam-l7-l12-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "For inserting yourself: 插手 (chāshǒu) means to meddle, 插嘴 (chāzuǐ) is cutting into a conversation. 诧异 (chàyì) is the surprise you feel when someone does it unasked.",
+          "say": "For inserting yourself: cha-show means to meddle, cha-tsway is cutting into a conversation. chah-yee is the surprise you feel when someone does it unasked.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l12-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "大家诧异地看着他撤走椅子，车队也撤离了。",
+          "pinyin": "Dàjiā chàyì de kànzhe tā chèzǒu yǐzi, chēduì yě chèlí le.",
+          "translation": "Everyone watched in surprise as he removed the chairs, and the convoy pulled out too.",
+          "audio": "exam-l7-l12-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Workshop vocabulary: 车间 (chējiān) is the workshop, 承包 (chéngbāo) is taking a contract, and 成品 (chéngpǐn) is the finished item. 成年 (chéngnián) marks reaching adulthood.",
+          "say": "Workshop vocabulary: cheh-jyen is the workshop, cheng-bow is taking a contract, and cheng-pin is the finished item. cheng-nyen marks reaching adulthood.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l12-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他承包了车间，把成品按时交出。",
+          "pinyin": "Tā chéngbāo le chējiān, bǎ chéngpǐn ànshí jiāochū.",
+          "translation": "He took the contract for the workshop and handed over the finished goods on time.",
+          "audio": "exam-l7-l12-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "倡议",
+          "pinyin": "chàngyì",
+          "english": "a proposal; to propose an initiative",
+          "audio": "exam-l7-l12-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "长征",
+          "pinyin": "chángzhēng",
+          "english": "a long march; an arduous journey",
+          "audio": "exam-l7-l12-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "长足",
+          "pinyin": "chángzú",
+          "english": "substantial; marked, of progress",
+          "audio": "exam-l7-l12-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "产权",
+          "pinyin": "chǎnquán",
+          "english": "property rights",
+          "audio": "exam-l7-l12-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "缠绕",
+          "pinyin": "chánrào",
+          "english": "to twine around; to entangle",
+          "audio": "exam-l7-l12-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "阐释",
+          "pinyin": "chǎnshì",
+          "english": "to explain; to interpret",
+          "audio": "exam-l7-l12-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "阐述",
+          "pinyin": "chǎnshù",
+          "english": "to state; to set forth",
+          "audio": "exam-l7-l12-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "产物",
+          "pinyin": "chǎnwù",
+          "english": "a product; an outcome",
+          "audio": "exam-l7-l12-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "产业链",
+          "pinyin": "chǎnyèliàn",
+          "english": "an industrial chain",
+          "audio": "exam-l7-l12-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "产值",
+          "pinyin": "chǎnzhí",
+          "english": "output value",
+          "audio": "exam-l7-l12-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "潮",
+          "pinyin": "cháo",
+          "english": "a tide; a trend; damp",
+          "audio": "exam-l7-l12-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "超标",
+          "pinyin": "chāobiāo",
+          "english": "to exceed the standard",
+          "audio": "exam-l7-l12-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "嘲弄",
+          "pinyin": "cháonòng",
+          "english": "to mock; to ridicule",
+          "audio": "exam-l7-l12-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "钞票",
+          "pinyin": "chāopiào",
+          "english": "a banknote",
+          "audio": "exam-l7-l12-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "超前",
+          "pinyin": "chāoqián",
+          "english": "ahead of time; advanced",
+          "audio": "exam-l7-l12-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "潮水",
+          "pinyin": "cháoshuǐ",
+          "english": "tidewater; a tidal current",
+          "audio": "exam-l7-l12-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "抄袭",
+          "pinyin": "chāoxí",
+          "english": "to plagiarize; to copy",
+          "audio": "exam-l7-l12-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "巢穴",
+          "pinyin": "cháoxué",
+          "english": "a nest; a lair",
+          "audio": "exam-l7-l12-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "炒作",
+          "pinyin": "chǎozuò",
+          "english": "to hype; promotional buzz",
+          "audio": "exam-l7-l12-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "插曲",
+          "pinyin": "chāqǔ",
+          "english": "an interlude; an episode",
+          "audio": "exam-l7-l12-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "插手",
+          "pinyin": "chāshǒu",
+          "english": "to meddle; to get involved",
+          "audio": "exam-l7-l12-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "插图",
+          "pinyin": "chātú",
+          "english": "an illustration",
+          "audio": "exam-l7-l12-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "诧异",
+          "pinyin": "chàyì",
+          "english": "surprised; astonished",
+          "audio": "exam-l7-l12-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "插嘴",
+          "pinyin": "chāzuǐ",
+          "english": "to cut in; to interrupt",
+          "audio": "exam-l7-l12-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "撤",
+          "pinyin": "chè",
+          "english": "to withdraw; to remove",
+          "audio": "exam-l7-l12-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "扯",
+          "pinyin": "chě",
+          "english": "to pull; to drag; to chat",
+          "audio": "exam-l7-l12-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "车间",
+          "pinyin": "chējiān",
+          "english": "a workshop",
+          "audio": "exam-l7-l12-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "撤离",
+          "pinyin": "chèlí",
+          "english": "to evacuate; to pull out",
+          "audio": "exam-l7-l12-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "沉淀",
+          "pinyin": "chéndiàn",
+          "english": "to settle; sediment",
+          "audio": "exam-l7-l12-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "沉甸甸",
+          "pinyin": "chéndiàndiàn",
+          "english": "heavy; weighty",
+          "audio": "exam-l7-l12-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "呈",
+          "pinyin": "chéng",
+          "english": "to present; to show",
+          "audio": "exam-l7-l12-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "秤",
+          "pinyin": "chèng",
+          "english": "a scale; a balance",
+          "audio": "exam-l7-l12-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "承包",
+          "pinyin": "chéngbāo",
+          "english": "to contract; to take on",
+          "audio": "exam-l7-l12-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "成才",
+          "pinyin": "chéngcái",
+          "english": "to become capable; to mature",
+          "audio": "exam-l7-l12-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "成家",
+          "pinyin": "chéngjiā",
+          "english": "to marry; to start a family",
+          "audio": "exam-l7-l12-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "成家立业",
+          "pinyin": "chéngjiā-lìyè",
+          "english": "to marry and establish a career",
+          "audio": "exam-l7-l12-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "承接",
+          "pinyin": "chéngjiē",
+          "english": "to take on; to accept work",
+          "audio": "exam-l7-l12-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "诚恳",
+          "pinyin": "chéngkěn",
+          "english": "sincere; earnest",
+          "audio": "exam-l7-l12-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "成年",
+          "pinyin": "chéngnián",
+          "english": "grown up; adulthood",
+          "audio": "exam-l7-l12-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "成品",
+          "pinyin": "chéngpǐn",
+          "english": "a finished product",
+          "audio": "exam-l7-l12-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他倡议保护产权，大家表示赞同。",
+          "pinyin": "Tā chàngyì bǎohù chǎnquán, dàjiā biǎoshì zàntóng.",
+          "english": "He proposed protecting property rights, and everyone agreed.",
+          "audio": "exam-l7-l12-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这条路走得艰难，像一次长征。",
+          "pinyin": "Zhè tiáo lù zǒu de jiānnán, xiàng yí cì chángzhēng.",
+          "english": "The road was hard going, like a long march.",
+          "audio": "exam-l7-l12-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "产量有了长足的增长，产值也提高了；车间功不可没。",
+          "pinyin": "Chǎnliàng yǒule chángzú de zēngzhǎng, chǎnzhí yě tígāo le; chējiān gōng bùkě mò.",
+          "english": "Output grew substantially, output value rose too, and the workshop deserves credit.",
+          "audio": "exam-l7-l12-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "藤蔓缠绕着树干，像一条产业链。",
+          "pinyin": "Téngmàn chánrào zhe shùgàn, xiàng yì tiáo chǎnyèliàn.",
+          "english": "Vines twine around the trunk, like an industrial chain.",
+          "audio": "exam-l7-l12-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他阐释了计划，又阐述了理由，并呈给经理看。",
+          "pinyin": "Tā chǎnshì le jìhuà, yòu chǎnshù le lǐyóu, bìng chéng gěi jīnglǐ kàn.",
+          "english": "He explained the plan, set out the reasons, and showed it to the manager.",
+          "audio": "exam-l7-l12-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这是合作的产物，不是抄袭的结果。",
+          "pinyin": "Zhè shì hézuò de chǎnwù, bú shì chāoxí de jiéguǒ.",
+          "english": "This is the product of cooperation, not the result of copying.",
+          "audio": "exam-l7-l12-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "潮水退去，沙滩上留下不少杂物。",
+          "pinyin": "Cháoshuǐ tuìqù, shātān shang liúxià bùshǎo záwù.",
+          "english": "As the tide went out, it left debris on the sand.",
+          "audio": "exam-l7-l12-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这批货超标了，不能当成品卖。",
+          "pinyin": "Zhè pī huò chāobiāo le, bùnéng dàng chéngpǐn mài.",
+          "english": "This batch exceeds the standard and cannot be sold as finished goods.",
+          "audio": "exam-l7-l12-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "别嘲弄他，他的诚恳值得尊重。",
+          "pinyin": "Bié cháonòng tā, tā de chéngkěn zhídé zūnzhòng.",
+          "english": "Do not mock him; his sincerity deserves respect.",
+          "audio": "exam-l7-l12-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "钞票还在手里，超前的炒作就已开始。",
+          "pinyin": "Chāopiào hái zài shǒulǐ, chāoqián de chǎozuò jiù yǐ kāishǐ.",
+          "english": "The banknotes were still in hand, but the hype had already started ahead of time.",
+          "audio": "exam-l7-l12-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "书中的插图和插曲都很有意思；他插嘴问了一句，又插手帮忙。",
+          "pinyin": "Shū zhōng de chātú hé chāqǔ dōu hěn yǒu yìsi; tā chāzuǐ wèn le yí jù, yòu chāshǒu bāngmáng.",
+          "english": "The illustrations and episodes in the book are engaging; he cut in with a question, then lent a hand.",
+          "audio": "exam-l7-l12-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "大家诧异地看着他撤走椅子，车队也撤离了。",
+          "pinyin": "Dàjiā chàyì de kànzhe tā chèzǒu yǐzi, chēduì yě chèlí le.",
+          "english": "Everyone watched in surprise as he removed the chairs, and the convoy pulled out too.",
+          "audio": "exam-l7-l12-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l13",
+      "title": "Walls, Moods and Steady Habits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Many words here begin with cheng, which can mean become or sincere. 城墙 (chéngqiáng) is a wall, while 诚意 (chéngyì) is sincerity.",
+          "say": "Many words here begin with cheng, which can mean become or sincere. cheng-chahng is a wall, while cheng-yee is sincerity.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l13-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "城墙很厚，承载着这座城的历史。",
+          "pinyin": "Chéngqiáng hěn hòu, chéngzài zhe zhè zuò chéng de lìshǐ.",
+          "translation": "The city wall is thick and carries the history of the city.",
+          "audio": "exam-l7-l13-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To help someone succeed is 成全 (chéngquán); to take shape is 成型 (chéngxíng). 成群结队 (chéngqún-jiéduì) means going around in groups.",
+          "say": "To help someone succeed is cheng-chwan; to take shape is cheng-shing. cheng-chyun-jyeh-dway means going around in groups.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l13-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "大家成群结队去看灯，衬托得小城很热闹。",
+          "pinyin": "Dàjiā chéngqún-jiéduì qù kàn dēng, chèntuō de xiǎo chéng hěn rènao.",
+          "translation": "Crowds went in groups to see the lanterns, setting off the town's lively mood.",
+          "audio": "exam-l7-l13-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Words with chen describe weight of feeling: 沉浸 (chénjìn) is being absorbed, 沉闷 (chénmèn) is a dull mood, and 沉着 (chénzhuó) is calm composure.",
+          "say": "Words with chen describe weight of feeling: chen-jin is being absorbed, chen-men is a dull mood, and chen-jwoh is calm composure.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l13-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他成天沉浸在设计里，样子有些沉稳。",
+          "pinyin": "Tā chéngtiān chénjìn zài shèjì lǐ, yàngzi yǒuxiē chénwěn.",
+          "translation": "He is absorbed in design all day and comes across as calm and steady.",
+          "audio": "exam-l7-l13-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "When you lay things out for viewing, use 陈列 (chénliè); when you tell a story formally, use 陈述 (chénshù). The tone of 陈旧 (chénjiù) is negative: worn and dated.",
+          "say": "When you lay things out for viewing, use chen-lyeh; when you tell a story formally, use chen-shu. The tone of chen-jyou is negative: worn and dated.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l13-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "陈列的东西太陈旧，显得沉闷。",
+          "pinyin": "Chénliè de dōngxi tài chénjiù, xiǎnde chénmèn.",
+          "translation": "The items on display are too dated and feel dull.",
+          "audio": "exam-l7-l13-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Two time adverbs: 趁早 (chènzǎo) urges early action, while 迟迟 (chíchí) describes someone slow to get moving. 彻夜 (chèyè) means through the whole night.",
+          "say": "Two time adverbs: chen-tzow urges early action, while chih-chih describes someone slow to get moving. cheh-yeh means through the whole night.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l13-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他陈述完就沉思起来，彻夜未眠，清晨才沉睡过去。",
+          "pinyin": "Tā chénshù wán jiù chénsī qǐlái, chèyè wèi mián, qīngchén cái chénshuì guòqù.",
+          "translation": "After stating his case he sank into thought, stayed awake all night, and only slept deeply at dawn.",
+          "audio": "exam-l7-l13-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The chi group is busy: 吃苦 (chīkǔ) is enduring hardship, 吃亏 (chīkuī) is losing out, and 吃力 (chīlì) is finding something strenuous. 痴迷 (chīmí) is obsession.",
+          "say": "The chi group is busy: chih-koo is enduring hardship, chih-kway is losing out, and chih-lee is finding something strenuous. chih-mee is obsession.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l13-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他吃苦多，吃亏也多，但从不痴迷吃喝玩乐。",
+          "pinyin": "Tā chīkǔ duō, chīkuī yě duō, dàn cóngbù chīmí chī-hē-wán-lè.",
+          "translation": "He has known hardship and loss, but never falls for a life of eating, drinking and merrymaking.",
+          "audio": "exam-l7-l13-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "城墙",
+          "pinyin": "chéngqiáng",
+          "english": "a city wall",
+          "audio": "exam-l7-l13-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "逞强",
+          "pinyin": "chěngqiáng",
+          "english": "to show off one's strength; to act tough",
+          "audio": "exam-l7-l13-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "澄清",
+          "pinyin": "chéngqīng",
+          "english": "clear; to clarify",
+          "audio": "exam-l7-l13-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "成全",
+          "pinyin": "chéngquán",
+          "english": "to help someone succeed; to make it possible",
+          "audio": "exam-l7-l13-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "成群结队",
+          "pinyin": "chéngqún-jiéduì",
+          "english": "in groups; in droves",
+          "audio": "exam-l7-l13-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "成天",
+          "pinyin": "chéngtiān",
+          "english": "all day long",
+          "audio": "exam-l7-l13-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "成心",
+          "pinyin": "chéngxīn",
+          "english": "deliberately; on purpose",
+          "audio": "exam-l7-l13-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "成型",
+          "pinyin": "chéngxíng",
+          "english": "to take shape; formed",
+          "audio": "exam-l7-l13-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "诚意",
+          "pinyin": "chéngyì",
+          "english": "sincerity; good faith",
+          "audio": "exam-l7-l13-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "承载",
+          "pinyin": "chéngzài",
+          "english": "to carry; to bear a load or meaning",
+          "audio": "exam-l7-l13-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "诚挚",
+          "pinyin": "chéngzhì",
+          "english": "sincere; earnest",
+          "audio": "exam-l7-l13-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "趁机",
+          "pinyin": "chènjī",
+          "english": "to seize the opportunity",
+          "audio": "exam-l7-l13-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "沉浸",
+          "pinyin": "chénjìn",
+          "english": "to immerse oneself; absorbed",
+          "audio": "exam-l7-l13-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "陈旧",
+          "pinyin": "chénjiù",
+          "english": "old; out of date",
+          "audio": "exam-l7-l13-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "陈列",
+          "pinyin": "chénliè",
+          "english": "to display; to exhibit",
+          "audio": "exam-l7-l13-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "沉闷",
+          "pinyin": "chénmèn",
+          "english": "gloomy; oppressive; dull",
+          "audio": "exam-l7-l13-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "沉迷",
+          "pinyin": "chénmí",
+          "english": "to be obsessed; to indulge in",
+          "audio": "exam-l7-l13-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "陈述",
+          "pinyin": "chénshù",
+          "english": "to state; to narrate",
+          "audio": "exam-l7-l13-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "沉睡",
+          "pinyin": "chénshuì",
+          "english": "to sleep deeply",
+          "audio": "exam-l7-l13-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "沉思",
+          "pinyin": "chénsī",
+          "english": "to ponder; lost in thought",
+          "audio": "exam-l7-l13-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "衬托",
+          "pinyin": "chèntuō",
+          "english": "to set off; to contrast with",
+          "audio": "exam-l7-l13-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "沉稳",
+          "pinyin": "chénwěn",
+          "english": "calm and steady",
+          "audio": "exam-l7-l13-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "称心如意",
+          "pinyin": "chènxīn-rúyì",
+          "english": "just as one wishes; fully satisfying",
+          "audio": "exam-l7-l13-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "趁早",
+          "pinyin": "chènzǎo",
+          "english": "as early as possible; before it is too late",
+          "audio": "exam-l7-l13-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "沉着",
+          "pinyin": "chénzhuó",
+          "english": "calm; composed",
+          "audio": "exam-l7-l13-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "撤退",
+          "pinyin": "chètuì",
+          "english": "to withdraw; to retreat",
+          "audio": "exam-l7-l13-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "彻夜",
+          "pinyin": "chèyè",
+          "english": "all night long",
+          "audio": "exam-l7-l13-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "持",
+          "pinyin": "chí",
+          "english": "to hold; to keep; to support",
+          "audio": "exam-l7-l13-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "迟迟",
+          "pinyin": "chíchí",
+          "english": "slow to act; delayed",
+          "audio": "exam-l7-l13-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "痴呆",
+          "pinyin": "chīdāi",
+          "english": "dull-witted; demented",
+          "audio": "exam-l7-l13-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "赤道",
+          "pinyin": "chìdào",
+          "english": "the equator",
+          "audio": "exam-l7-l13-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "尺度",
+          "pinyin": "chǐdù",
+          "english": "scale; standard; a measure",
+          "audio": "exam-l7-l13-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "迟钝",
+          "pinyin": "chídùn",
+          "english": "slow-witted; insensitive",
+          "audio": "exam-l7-l13-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "吃喝玩乐",
+          "pinyin": "chī-hē-wán-lè",
+          "english": "to eat, drink and be merry",
+          "audio": "exam-l7-l13-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "迟缓",
+          "pinyin": "chíhuǎn",
+          "english": "slow; sluggish",
+          "audio": "exam-l7-l13-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "吃苦",
+          "pinyin": "chīkǔ",
+          "english": "to endure hardship",
+          "audio": "exam-l7-l13-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "吃亏",
+          "pinyin": "chīkuī",
+          "english": "to suffer a loss; to be at a disadvantage",
+          "audio": "exam-l7-l13-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "吃力",
+          "pinyin": "chīlì",
+          "english": "strenuous; to find something hard",
+          "audio": "exam-l7-l13-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "痴迷",
+          "pinyin": "chīmí",
+          "english": "to be infatuated; obsessed",
+          "audio": "exam-l7-l13-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "驰名",
+          "pinyin": "chímíng",
+          "english": "famous; renowned",
+          "audio": "exam-l7-l13-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "城墙很厚，承载着这座城的历史。",
+          "pinyin": "Chéngqiáng hěn hòu, chéngzài zhe zhè zuò chéng de lìshǐ.",
+          "english": "The city wall is thick and carries the history of the city.",
+          "audio": "exam-l7-l13-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "别逞强，有困难就直说。",
+          "pinyin": "Bié chěngqiáng, yǒu kùnnán jiù zhí shuō.",
+          "english": "Do not act tough; just say so if you are having trouble.",
+          "audio": "exam-l7-l13-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他把事情澄清以后，大家才明白。",
+          "pinyin": "Tā bǎ shìqing chéngqīng yǐhòu, dàjiā cái míngbai.",
+          "english": "Only after he clarified the matter did everyone understand.",
+          "audio": "exam-l7-l13-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我有诚意，你别成心为难他。",
+          "pinyin": "Wǒ yǒu chéngyì, nǐ bié chéngxīn wéinán tā.",
+          "english": "I am sincere, so do not deliberately make things hard for him.",
+          "audio": "exam-l7-l13-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "大家成群结队去看灯，衬托得小城很热闹。",
+          "pinyin": "Dàjiā chéngqún-jiéduì qù kàn dēng, chèntuō de xiǎo chéng hěn rènao.",
+          "english": "Crowds went in groups to see the lanterns, setting off the town's lively mood.",
+          "audio": "exam-l7-l13-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他成天沉浸在设计里，样子有些沉稳。",
+          "pinyin": "Tā chéngtiān chénjìn zài shèjì lǐ, yàngzi yǒuxiē chénwěn.",
+          "english": "He is absorbed in design all day and comes across as calm and steady.",
+          "audio": "exam-l7-l13-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "陈列的东西太陈旧，显得沉闷。",
+          "pinyin": "Chénliè de dōngxi tài chénjiù, xiǎnde chénmèn.",
+          "english": "The items on display are too dated and feel dull.",
+          "audio": "exam-l7-l13-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他沉迷游戏，反应也迟钝了。",
+          "pinyin": "Tā chénmí yóuxì, fǎnyìng yě chídùn le.",
+          "english": "He is absorbed in games, and his reactions have become slow.",
+          "audio": "exam-l7-l13-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他陈述完就沉思起来，彻夜未眠，清晨才沉睡过去。",
+          "pinyin": "Tā chénshù wán jiù chénsī qǐlái, chèyè wèi mián, qīngchén cái chénshuì guòqù.",
+          "english": "After stating his case he sank into thought, stayed awake all night, and only slept deeply at dawn.",
+          "audio": "exam-l7-l13-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这家店驰名全国，饭菜称心如意。",
+          "pinyin": "Zhè jiā diàn chímíng quánguó, fàncài chènxīn-rúyì.",
+          "english": "This restaurant is famous nationwide and the food is just what you want.",
+          "audio": "exam-l7-l13-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他吃苦多，吃亏也多，但从不痴迷吃喝玩乐。",
+          "pinyin": "Tā chīkǔ duō, chīkuī yě duō, dàn cóngbù chīmí chī-hē-wán-lè.",
+          "english": "He has known hardship and loss, but never falls for a life of eating, drinking and merrymaking.",
+          "audio": "exam-l7-l13-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "做这件事很吃力，尺度也难拿，你趁早找人帮忙。",
+          "pinyin": "Zuò zhè jiàn shì hěn chīlì, chǐdù yě nán ná, nǐ chènzǎo zhǎo rén bāngmáng.",
+          "english": "This task is strenuous and the standard is hard to judge, so look for help early.",
+          "audio": "exam-l7-l13-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l14",
+      "title": "Balance, Tides and Planning",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Balance is the thread here: 持平 (chípíng) means holding steady, and 赤字 (chìzì) is a deficit on the books.",
+          "say": "Balance is the thread here: chih-ping means holding steady, and chih-tz is a deficit on the books.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l14-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "物价持平，赤字却扩大了。",
+          "pinyin": "Wùjià chípíng, chìzì què kuò dà le.",
+          "translation": "Prices held steady, but the deficit grew.",
+          "audio": "exam-l7-l14-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The chi sound branches in two directions. 池塘 (chítáng) is a pond and 耻辱 (chǐrǔ) is humiliation; 迟疑 (chíyí) is hesitation, while 迟早 (chízǎo) means sooner or later.",
+          "say": "The chi sound branches in two directions. chih-tahng is a pond and chih-roo is humiliation; chih-yee is hesitation, while chih-tzow means sooner or later.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l14-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他迟疑了一下，迟早会打定主意。",
+          "pinyin": "Tā chíyí le yíxià, chízǎo huì dǎdìng zhǔyi.",
+          "translation": "He hesitated a moment; sooner or later he will make up his mind.",
+          "audio": "exam-l7-l14-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The prefix chong means again: 重返 (chóngfǎn) is returning, 重现 (chóngxiàn) is reappearing, and 重申 (chóngshēn) is restating a point.",
+          "say": "The prefix chong means again: chong-fan is returning, chong-shyen is reappearing, and chong-shen is restating a point.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l14-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他重申了计划，又筹办了抽查，资金也已筹措到位。",
+          "pinyin": "Tā chóngshēn le jìhuà, yòu chóubàn le chōuchá, zījīn yě yǐ chóucuò dàowèi.",
+          "translation": "He restated the plan, organized spot checks, and secured the funding.",
+          "audio": "exam-l7-l14-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Another chong family means full of: 充沛 (chōngpèi) is abundant energy, 充裕 (chōngyù) is ample time or money. 憧憬 (chōngjǐng) is looking forward with hope.",
+          "say": "Another chong family means full of: chong-pay is abundant energy, chong-yoo is ample time or money. chong-jing is looking forward with hope.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l14-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我憧憬着去冲浪，精力充沛，时间也充裕。",
+          "pinyin": "Wǒ chōngjǐng zhe qù chōnglàng, jīnglì chōngpèi, shíjiān yě chōngyù.",
+          "translation": "I look forward to going surfing, with plenty of energy and ample time.",
+          "audio": "exam-l7-l14-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The chou group covers planning: 筹 (chóu) is to plan or raise funds, 筹办 (chóubàn) is to organize, 筹措 (chóucuò) is to secure money. 丑恶 (chǒu'è) is ugly and evil.",
+          "say": "The chou group covers planning: cho is to plan or raise funds, cho-ban is to organize, cho-tsoh is to secure money. cho-uh is ugly and evil.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l14-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他筹办了抽查，又筹措了经费。",
+          "pinyin": "Tā chóubàn le chōuchá, yòu chóucuò le jīngfèi.",
+          "translation": "He organized the spot checks and secured the budget.",
+          "audio": "exam-l7-l14-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For force and feeling: 冲撞 (chōngzhuàng) is a collision, 冲刺 (chōngcì) is a sprint, and 仇恨 (chóuhèn) is deep hatred. Register note: 仇恨 is strong, so use it with care.",
+          "say": "For force and feeling: chong-jwahng is a collision, chong-ts is a sprint, and choh-hen is deep hatred. Register note: choh-hen is strong, so use it with care.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l14-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "两车冲撞之后，他怀着仇恨离开了。",
+          "pinyin": "Liǎng chē chōngzhuàng zhīhòu, tā huáizhe chóuhèn líkāi le.",
+          "translation": "After the two cars collided, he left with hatred in his heart.",
+          "audio": "exam-l7-l14-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "持平",
+          "pinyin": "chípíng",
+          "english": "to stay level; to hold steady",
+          "audio": "exam-l7-l14-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "耻辱",
+          "pinyin": "chǐrǔ",
+          "english": "humiliation; disgrace",
+          "audio": "exam-l7-l14-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "池塘",
+          "pinyin": "chítáng",
+          "english": "a pond",
+          "audio": "exam-l7-l14-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "耻笑",
+          "pinyin": "chǐxiào",
+          "english": "to laugh at; to mock",
+          "audio": "exam-l7-l14-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "痴心",
+          "pinyin": "chīxīn",
+          "english": "an infatuation; a fond wish",
+          "audio": "exam-l7-l14-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "迟疑",
+          "pinyin": "chíyí",
+          "english": "to hesitate",
+          "audio": "exam-l7-l14-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "迟早",
+          "pinyin": "chízǎo",
+          "english": "sooner or later",
+          "audio": "exam-l7-l14-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "持之以恒",
+          "pinyin": "chízhī-yǐhéng",
+          "english": "to persevere; to keep at it",
+          "audio": "exam-l7-l14-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "赤字",
+          "pinyin": "chìzì",
+          "english": "a deficit",
+          "audio": "exam-l7-l14-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "宠",
+          "pinyin": "chǒng",
+          "english": "to favor; to spoil",
+          "audio": "exam-l7-l14-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "充",
+          "pinyin": "chōng",
+          "english": "to fill; to charge",
+          "audio": "exam-l7-l14-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "宠爱",
+          "pinyin": "chǒng'ài",
+          "english": "to dote on; to pamper",
+          "audio": "exam-l7-l14-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "充斥",
+          "pinyin": "chōngchì",
+          "english": "to fill; to be flooded with",
+          "audio": "exam-l7-l14-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "重重",
+          "pinyin": "chóngchóng",
+          "english": "layer upon layer; numerous",
+          "audio": "exam-l7-l14-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "冲刺",
+          "pinyin": "chōngcì",
+          "english": "to sprint; to make a final push",
+          "audio": "exam-l7-l14-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "充当",
+          "pinyin": "chōngdāng",
+          "english": "to serve as; to act as",
+          "audio": "exam-l7-l14-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "重叠",
+          "pinyin": "chóngdié",
+          "english": "to overlap",
+          "audio": "exam-l7-l14-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "重返",
+          "pinyin": "chóngfǎn",
+          "english": "to return to",
+          "audio": "exam-l7-l14-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "崇高",
+          "pinyin": "chónggāo",
+          "english": "lofty; noble",
+          "audio": "exam-l7-l14-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "重合",
+          "pinyin": "chónghé",
+          "english": "to coincide; to overlap",
+          "audio": "exam-l7-l14-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "崇敬",
+          "pinyin": "chóngjìng",
+          "english": "to revere; to respect deeply",
+          "audio": "exam-l7-l14-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "憧憬",
+          "pinyin": "chōngjǐng",
+          "english": "to look forward to; to envision",
+          "audio": "exam-l7-l14-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "冲浪",
+          "pinyin": "chōnglàng",
+          "english": "to surf",
+          "audio": "exam-l7-l14-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "充沛",
+          "pinyin": "chōngpèi",
+          "english": "abundant; vigorous",
+          "audio": "exam-l7-l14-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "崇尚",
+          "pinyin": "chóngshàng",
+          "english": "to advocate; to value highly",
+          "audio": "exam-l7-l14-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "重申",
+          "pinyin": "chóngshēn",
+          "english": "to reaffirm; to restate",
+          "audio": "exam-l7-l14-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "冲洗",
+          "pinyin": "chōngxǐ",
+          "english": "to rinse; to flush",
+          "audio": "exam-l7-l14-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "重现",
+          "pinyin": "chóngxiàn",
+          "english": "to reappear; to recur",
+          "audio": "exam-l7-l14-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "充裕",
+          "pinyin": "chōngyù",
+          "english": "plentiful; ample",
+          "audio": "exam-l7-l14-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "冲撞",
+          "pinyin": "chōngzhuàng",
+          "english": "to collide; to bump into",
+          "audio": "exam-l7-l14-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "重组",
+          "pinyin": "chóngzǔ",
+          "english": "to reorganize",
+          "audio": "exam-l7-l14-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "仇",
+          "pinyin": "chóu",
+          "english": "hatred; an enemy",
+          "audio": "exam-l7-l14-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "稠",
+          "pinyin": "chóu",
+          "english": "thick; dense",
+          "audio": "exam-l7-l14-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "筹",
+          "pinyin": "chóu",
+          "english": "to plan; to raise funds",
+          "audio": "exam-l7-l14-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "瞅",
+          "pinyin": "chǒu",
+          "english": "to glance; to look",
+          "audio": "exam-l7-l14-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "筹办",
+          "pinyin": "chóubàn",
+          "english": "to arrange; to organize",
+          "audio": "exam-l7-l14-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "抽查",
+          "pinyin": "chōuchá",
+          "english": "to spot-check",
+          "audio": "exam-l7-l14-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "筹措",
+          "pinyin": "chóucuò",
+          "english": "to raise money; to arrange",
+          "audio": "exam-l7-l14-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "丑恶",
+          "pinyin": "chǒu'è",
+          "english": "ugly and evil",
+          "audio": "exam-l7-l14-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "仇恨",
+          "pinyin": "chóuhèn",
+          "english": "hatred; resentment",
+          "audio": "exam-l7-l14-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "物价持平，赤字却扩大了。",
+          "pinyin": "Wùjià chípíng, chìzì què kuò dà le.",
+          "english": "Prices held steady, but the deficit grew.",
+          "audio": "exam-l7-l14-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "池塘边有人耻笑他，他感到耻辱。",
+          "pinyin": "Chítáng biān yǒurén chǐxiào tā, tā gǎndào chǐrǔ.",
+          "english": "By the pond people laughed at him, and he felt humiliated.",
+          "audio": "exam-l7-l14-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他迟疑了一下，迟早会打定主意。",
+          "pinyin": "Tā chíyí le yíxià, chízǎo huì dǎdìng zhǔyi.",
+          "english": "He hesitated a moment; sooner or later he will make up his mind.",
+          "audio": "exam-l7-l14-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "只要持之以恒，痴心也会成真。",
+          "pinyin": "Zhǐyào chízhī-yǐhéng, chīxīn yě huì chéngzhēn.",
+          "english": "With perseverance, even a fond wish can come true.",
+          "audio": "exam-l7-l14-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "孩子被宠爱，性格也变娇了。",
+          "pinyin": "Háizi bèi chǒng'ài, xìnggé yě biàn jiāo le.",
+          "english": "The child is pampered and has become rather soft.",
+          "audio": "exam-l7-l14-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "市场上充斥着重重假货，手机也充电不足。",
+          "pinyin": "Shìchǎng shang chōngchì zhe chóngchóng jiǎhuò, shǒujī yě chōngdiàn bùzú.",
+          "english": "The market is flooded with layers of fake goods, and the phone is low on charge.",
+          "audio": "exam-l7-l14-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他冲刺了一会儿，充当领队，带大家重返旧地。",
+          "pinyin": "Tā chōngcì le yíhuìr, chōngdāng lǐngduì, dài dàjiā chóngfǎn jiùdì.",
+          "english": "He sprinted for a while, served as leader, and took everyone back to the old place.",
+          "audio": "exam-l7-l14-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "两幅画重叠，旧景重现，颜色部分重合。",
+          "pinyin": "Liǎng fú huà chóngdié, jiù jǐng chóngxiàn, yánsè bùfen chónghé.",
+          "english": "The two pictures overlap, an old scene returns, and the colors partly coincide.",
+          "audio": "exam-l7-l14-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他崇尚崇高的理想，也很崇敬老师。",
+          "pinyin": "Tā chóngshàng chónggāo de lǐxiǎng, yě hěn chóngjìng lǎoshī.",
+          "english": "He values lofty ideals and deeply respects his teacher.",
+          "audio": "exam-l7-l14-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我憧憬着去冲浪，精力充沛，时间也充裕。",
+          "pinyin": "Wǒ chōngjǐng zhe qù chōnglàng, jīnglì chōngpèi, shíjiān yě chōngyù.",
+          "english": "I look forward to going surfing, with plenty of energy and ample time.",
+          "audio": "exam-l7-l14-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他重申了计划，又筹办了抽查，资金也已筹措到位。",
+          "pinyin": "Tā chóngshēn le jìhuà, yòu chóubàn le chōuchá, zījīn yě yǐ chóucuò dàowèi.",
+          "english": "He restated the plan, organized spot checks, and secured the funding.",
+          "audio": "exam-l7-l14-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "仇人见面，眼里只剩仇恨；汤太稠，他瞅了一眼就皱眉。",
+          "pinyin": "Chóurén jiànmiàn, yǎnlǐ zhǐ shèng chóuhèn; tāng tài chóu, tā chǒu le yìyǎn jiù zhòuméi.",
+          "english": "When enemies meet, nothing but hatred remains; the soup was too thick, so he glanced at it and frowned.",
+          "audio": "exam-l7-l14-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l15",
+      "title": "Plans, Goods and Getting Around",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This closing lesson gathers words for laying plans and moving through the city. 筹划 (chóuhuà) is planning, 筹集 (chóují) is raising funds.",
+          "say": "This closing lesson gathers words for laying plans and moving through the city. choh-hwah is planning, choh-jee is raising funds.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l15-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他们筹划了很久，备好筹码，终于筹到资金。",
+          "pinyin": "Tāmen chóuhuà le hěn jiǔ, bèi hǎo chóumǎ, zhōngyú chóudào zījīn.",
+          "translation": "They planned for a long time, got their chips ready, and finally raised the money.",
+          "audio": "exam-l7-l15-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The chou sound carries both ugly and planning senses: 丑陋 (chǒulòu) is ugly, 愁眉苦脸 (chóuméi-kǔliǎn) is a long face, while 筹码 (chóumǎ) is a chip or bargaining counter.",
+          "say": "The chou sound carries both ugly and planning senses: cho-lo is ugly, cho-may-koo-lyen is a long face, while cho-mah is a chip or bargaining counter.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l15-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "抽样调查显示，顾客愁眉苦脸。",
+          "pinyin": "Chōuyàng diàochá xiǎnshì, gùkè chóuméi-kǔliǎn.",
+          "translation": "A sample survey showed customers wearing worried looks.",
+          "audio": "exam-l7-l15-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Hands at work: 锄 (chú) is a hoe, 踹 (chuài) is a kick, and 揣 (chuāi) is tucking something into your coat. 揣测 (chuǎicè) is guessing, 揣摩 (chuǎimó) is careful pondering.",
+          "say": "Hands at work: cho is a hoe, chwai is a kick, and chwai is tucking something into your coat. chwai-tseh is guessing, chwai-moh is careful pondering.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l15-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他用锄翻地，踹开石头，又把手揣进怀里。",
+          "pinyin": "Tā yòng chú fān dì, chuàikāi shítou, yòu bǎ shǒu chuāi jìn huái lǐ.",
+          "translation": "He hoed the ground, kicked a stone aside, and tucked his hands into his coat.",
+          "audio": "exam-l7-l15-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The chuan group is wide: 船舶 (chuánbó) are vessels, 传单 (chuándān) are flyers, 传媒 (chuánméi) is the media, and 穿着 (chuānzhuó) is how one dresses.",
+          "say": "The chuan group is wide: chwan-boh are vessels, chwan-dan are flyers, chwan-may is the media, and chwan-jwoh is how one dresses.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l15-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "船舶靠岸，人们发传单，传媒也来了。",
+          "pinyin": "Chuánbó kào'àn, rénmen fā chuándān, chuánméi yě lái le.",
+          "translation": "The ships docked, people handed out flyers, and the media arrived.",
+          "audio": "exam-l7-l15-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Words of movement need care: 穿梭 (chuānsuō) is shuttling about, 穿越 (chuānyuè) is crossing through, and 川流不息 (chuānliú-bùxī) describes a stream that never stops.",
+          "say": "Words of movement need care: chwan-soh is shuttling about, chwan-yueh is crossing through, and chwan-lyoo-boo-shee describes a stream that never stops.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l15-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "街上川流不息，他穿梭其间，看人们穿着入时。",
+          "pinyin": "Jiē shang chuānliú-bùxī, tā chuānsuō qíjiān, kàn rénmen chuānzhuó rùshí.",
+          "translation": "The street was a steady stream; he moved through it, watching how smartly people dressed.",
+          "audio": "exam-l7-l15-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Finally, chu words for making and leaving: 创 (chuàng) means to create, 出厂 (chūchǎng) is leaving the factory, 出丑 (chūchǒu) is making a fool of oneself, and 触动 (chùdòng) is being moved.",
+          "say": "Finally, chu words for making and leaving: chwang means to create, choo-chahng is leaving the factory, choo-cho is making a fool of oneself, and choo-doong is being moved.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l15-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "创始人看到出厂的产品，深受触动。",
+          "pinyin": "Chuàngshǐrén kàndào chūchǎng de chǎnpǐn, shēn shòu chùdòng.",
+          "translation": "The founder saw the products coming off the line and was deeply moved.",
+          "audio": "exam-l7-l15-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "筹划",
+          "pinyin": "chóuhuà",
+          "english": "to plan; to map out",
+          "audio": "exam-l7-l15-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "筹集",
+          "pinyin": "chóují",
+          "english": "to raise funds; to collect",
+          "audio": "exam-l7-l15-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "丑陋",
+          "pinyin": "chǒulòu",
+          "english": "ugly; unsightly",
+          "audio": "exam-l7-l15-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "筹码",
+          "pinyin": "chóumǎ",
+          "english": "a chip; a bargaining counter",
+          "audio": "exam-l7-l15-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "愁眉苦脸",
+          "pinyin": "chóuméi-kǔliǎn",
+          "english": "to wear a worried look; a long face",
+          "audio": "exam-l7-l15-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "稠密",
+          "pinyin": "chóumì",
+          "english": "dense; thickly settled",
+          "audio": "exam-l7-l15-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "抽签",
+          "pinyin": "chōuqiān",
+          "english": "to draw lots",
+          "audio": "exam-l7-l15-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "仇人",
+          "pinyin": "chóurén",
+          "english": "an enemy; a personal foe",
+          "audio": "exam-l7-l15-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "抽屉",
+          "pinyin": "chōuti",
+          "english": "a drawer",
+          "audio": "exam-l7-l15-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "丑闻",
+          "pinyin": "chǒuwén",
+          "english": "a scandal",
+          "audio": "exam-l7-l15-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "抽样",
+          "pinyin": "chōuyàng",
+          "english": "to sample; sampling",
+          "audio": "exam-l7-l15-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "锄",
+          "pinyin": "chú",
+          "english": "a hoe; to hoe",
+          "audio": "exam-l7-l15-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "踹",
+          "pinyin": "chuài",
+          "english": "to kick; to stomp",
+          "audio": "exam-l7-l15-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "揣",
+          "pinyin": "chuāi",
+          "english": "to tuck into one's coat",
+          "audio": "exam-l7-l15-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "揣测",
+          "pinyin": "chuǎicè",
+          "english": "to guess; to conjecture",
+          "audio": "exam-l7-l15-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "揣摩",
+          "pinyin": "chuǎimó",
+          "english": "to ponder; to work something out",
+          "audio": "exam-l7-l15-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "喘",
+          "pinyin": "chuǎn",
+          "english": "to pant; to breathe heavily",
+          "audio": "exam-l7-l15-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "船舶",
+          "pinyin": "chuánbó",
+          "english": "vessels; ships",
+          "audio": "exam-l7-l15-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "传单",
+          "pinyin": "chuándān",
+          "english": "a leaflet; a flyer",
+          "audio": "exam-l7-l15-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "创",
+          "pinyin": "chuàng",
+          "english": "to create; to start",
+          "audio": "exam-l7-l15-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "窗帘",
+          "pinyin": "chuānglián",
+          "english": "a curtain",
+          "audio": "exam-l7-l15-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "创伤",
+          "pinyin": "chuāngshāng",
+          "english": "a wound; trauma",
+          "audio": "exam-l7-l15-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "创始人",
+          "pinyin": "chuàngshǐrén",
+          "english": "a founder",
+          "audio": "exam-l7-l15-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "床位",
+          "pinyin": "chuángwèi",
+          "english": "a bed; a berth",
+          "audio": "exam-l7-l15-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "川流不息",
+          "pinyin": "chuānliú-bùxī",
+          "english": "a never-ending stream of people or traffic",
+          "audio": "exam-l7-l15-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "传媒",
+          "pinyin": "chuánméi",
+          "english": "the media; the press",
+          "audio": "exam-l7-l15-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "串门",
+          "pinyin": "chuànmén",
+          "english": "to drop in on neighbors",
+          "audio": "exam-l7-l15-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "传奇",
+          "pinyin": "chuánqí",
+          "english": "a legend; a legendary tale",
+          "audio": "exam-l7-l15-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "传人",
+          "pinyin": "chuánrén",
+          "english": "an heir; a successor",
+          "audio": "exam-l7-l15-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "穿梭",
+          "pinyin": "chuānsuō",
+          "english": "to shuttle back and forth",
+          "audio": "exam-l7-l15-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "传闻",
+          "pinyin": "chuánwén",
+          "english": "a rumor; hearsay",
+          "audio": "exam-l7-l15-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "喘息",
+          "pinyin": "chuǎnxī",
+          "english": "to gasp for breath; a breather",
+          "audio": "exam-l7-l15-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "传言",
+          "pinyin": "chuányán",
+          "english": "a rumor; word going around",
+          "audio": "exam-l7-l15-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "穿越",
+          "pinyin": "chuānyuè",
+          "english": "to cross; to pass through",
+          "audio": "exam-l7-l15-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "穿着",
+          "pinyin": "chuānzhuó",
+          "english": "one's way of dressing; attire",
+          "audio": "exam-l7-l15-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "储备",
+          "pinyin": "chǔbèi",
+          "english": "to store up; reserves",
+          "audio": "exam-l7-l15-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "出厂",
+          "pinyin": "chūchǎng",
+          "english": "to leave the factory",
+          "audio": "exam-l7-l15-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "出丑",
+          "pinyin": "chūchǒu",
+          "english": "to make a fool of oneself",
+          "audio": "exam-l7-l15-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "橱窗",
+          "pinyin": "chúchuāng",
+          "english": "a shop window; a display window",
+          "audio": "exam-l7-l15-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "触动",
+          "pinyin": "chùdòng",
+          "english": "to touch; to move emotionally",
+          "audio": "exam-l7-l15-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他们筹划了很久，备好筹码，终于筹到资金。",
+          "pinyin": "Tāmen chóuhuà le hěn jiǔ, bèi hǎo chóumǎ, zhōngyú chóudào zījīn.",
+          "english": "They planned for a long time, got their chips ready, and finally raised the money.",
+          "audio": "exam-l7-l15-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "那间屋子丑陋又拥挤，人口稠密。",
+          "pinyin": "Nà jiān wūzi chǒulòu yòu yōngjǐ, rénkǒu chóumì.",
+          "english": "That room is ugly and cramped, with dense occupancy.",
+          "audio": "exam-l7-l15-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "抽签的结果出来了，他成了仇人的对手。",
+          "pinyin": "Chōuqiān de jiéguǒ chūlái le, tā chéngle chóurén de duìshǒu.",
+          "english": "The lot was drawn, and he became the enemy's rival.",
+          "audio": "exam-l7-l15-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他拉开窗帘和抽屉，看到报纸上的丑闻。",
+          "pinyin": "Tā lākāi chuānglián hé chōuti, kàndào bàozhǐ shang de chǒuwén.",
+          "english": "He drew the curtain and opened the drawer, then saw the scandal in the paper.",
+          "audio": "exam-l7-l15-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "抽样调查显示，顾客愁眉苦脸。",
+          "pinyin": "Chōuyàng diàochá xiǎnshì, gùkè chóuméi-kǔliǎn.",
+          "english": "A sample survey showed customers wearing worried looks.",
+          "audio": "exam-l7-l15-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他用锄翻地，踹开石头，又把手揣进怀里。",
+          "pinyin": "Tā yòng chú fān dì, chuàikāi shítou, yòu bǎ shǒu chuāi jìn huái lǐ.",
+          "english": "He hoed the ground, kicked a stone aside, and tucked his hands into his coat.",
+          "audio": "exam-l7-l15-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "别揣测他的心思，慢慢揣摩就好。",
+          "pinyin": "Bié chuǎicè tā de xīnsi, mànmān chuǎimó jiù hǎo.",
+          "english": "Do not guess at his thoughts; take your time working them out.",
+          "audio": "exam-l7-l15-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他跑得直喘，喘息了好一会儿才说话。",
+          "pinyin": "Tā pǎo de zhí chuǎn, chuǎnxī le hǎo yíhuìr cái shuōhuà.",
+          "english": "He ran until he was panting and needed a good breather before speaking.",
+          "audio": "exam-l7-l15-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "船舶靠岸，人们发传单，传媒也来了。",
+          "pinyin": "Chuánbó kào'àn, rénmen fā chuándān, chuánméi yě lái le.",
+          "english": "The ships docked, people handed out flyers, and the media arrived.",
+          "audio": "exam-l7-l15-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "创始人回到厂里，看到储备的原料、出厂的产品和橱窗里的样品。",
+          "pinyin": "Chuàngshǐrén huídào chǎng lǐ, kàndào chǔbèi de yuánliào, chūchǎng de chǎnpǐn hé chúchuāng lǐ de yàngpǐn.",
+          "english": "The founder returned to the factory and saw the stored raw materials, the finished goods leaving the line, and the samples in the window.",
+          "audio": "exam-l7-l15-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "街上川流不息，他穿梭其间，看人们穿着入时。",
+          "pinyin": "Jiē shang chuānliú-bùxī, tā chuānsuō qíjiān, kàn rénmen chuānzhuó rùshí.",
+          "english": "The street was a steady stream; he moved through it, watching how smartly people dressed.",
+          "audio": "exam-l7-l15-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "关于那件传奇的传闻和传言很多，穿越沙漠的人也带回故事；他的话触动了我。",
+          "pinyin": "Guānyú nà jiàn chuánqí de chuánwén hé chuányán hěn duō, chuānyuè shāmò de rén yě dài huí gùshi; tā de huà chùdòng le wǒ.",
+          "english": "There were many rumors and stories about that legend; travelers crossing the desert brought tales back; his words moved me.",
+          "audio": "exam-l7-l15-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

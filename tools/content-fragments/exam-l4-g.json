@@ -1,0 +1,1490 @@
+{
+  "level": 4,
+  "unitId": "hsk4-u1",
+  "lessons": [
+    {
+      "id": "exam-l4-l31",
+      "title": "A Courtyard Full of Small Plans",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word yuànzi (院子) is a yard, often the open ground shared by a few homes. In yuē (约), the same sound means to arrange a meeting, and a yuēhuì (约会) is that meeting. Yuē can also mean roughly, so read the sentence around it.",
+          "say": "The word ywan dzu (院子) is a yard, often the open ground shared by a few homes. In yweh (约), the same sound means to arrange a meeting, and a yweh-hway (约会) is that meeting. Yweh can also mean roughly, so read the sentence around it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l31-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我们在院子里约好，下午一起看杂志。",
+          "pinyin": "Wǒmen zài yuànzi lǐ yuē hǎo, xiàwǔ yìqǐ kàn zázhì.",
+          "translation": "We arranged in the yard to look at magazines together this afternoon.",
+          "audio": "exam-l4-l31-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A zǎochen (早晨) is early morning, while zǎocān (早餐) is the meal you eat then. The sky may hold a yún (云), a cloud, and the whole scene can feel yúkuài (愉快), or pleasant. These words often appear together in descriptions of weather and mood.",
+          "say": "A dzao chen (早晨) is early morning, while dzao tzan (早餐) is the meal you eat then. The sky may hold a yoon (云), a cloud, and the whole scene can feel yoo kwai (愉快), or pleasant. These words often appear together in descriptions of weather and mood.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l31-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "早晨的云很白，早餐也吃得很愉快。",
+          "pinyin": "Zǎochen de yún hěn bái, zǎocān yě chī de hěn yúkuài.",
+          "translation": "The morning clouds are white, and breakfast was a pleasant meal too.",
+          "audio": "exam-l4-l31-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Before class, yùxí (预习) means to look at the new material ahead of time, and yǔfǎ (语法) is the grammar you study. If you do it zàicì (再次), you are doing it one more time. Note that yǔfǎ is usually a mass noun; you would say xué yǔfǎ, not yí gè yǔfǎ.",
+          "say": "Before class, yoo shee (预习) means to look at the new material ahead of time, and yoo fah (语法) is the grammar you study. If you do it dzai tsz (再次), you are doing it one more time. Note that yoo fah is usually a mass noun; you would say syweh yoo fah, not ee geh yoo fah.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l31-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我再预习一次语法，然后才去上课。",
+          "pinyin": "Wǒ zài yùxí yí cì yǔfǎ, ránhòu cái qù shàngkè.",
+          "translation": "I will review the grammar once more, and only then go to class.",
+          "audio": "exam-l4-l31-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The one who carries zérèn (责任), responsibility, is often called a zhě (者), a person of that kind. A company that wants staff will zhāopìn (招聘), which means to advertise a post and hire. In writing, zhě is a suffix, not a standalone word.",
+          "say": "The one who carries dze ren (责任), responsibility, is often called a jeh (者), a person of that kind. A company that wants staff will jow pin (招聘), which means to advertise a post and hire. In writing, jeh is a suffix, not a standalone word.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l31-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "招聘的人问起证件，我把证放在桌上。",
+          "pinyin": "Zhāopìn de rén wèn qǐ zhèngjiàn, wǒ bǎ zhèng fàng zài zhuō shang.",
+          "translation": "The person doing the hiring asked about documents, so I put my ID card on the table.",
+          "audio": "exam-l4-l31-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zànshí (暂时) means for a short while, and zàntíng (暂停) is to pause something for that while. When a meeting feels too long, you might say zánmen zàntíng yíxià. Pairing the two sounds natural: a temporary stop. Avoid using zànshí for a permanent change.",
+          "say": "Dzan shih (暂时) means for a short while, and dzan ting (暂停) is to pause something for that while. When a meeting feels too long, you might say dzan men dzan ting ee sya. Pairing the two sounds natural: a temporary stop. Avoid using dzan shih for a permanent change.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l31-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我们暂时暂停，等大家都坐好再说。",
+          "pinyin": "Wǒmen zànshí zàntíng, děng dàjiā dōu zuò hǎo zàishuō.",
+          "translation": "Let's pause for a short while and talk again once everyone is seated.",
+          "audio": "exam-l4-l31-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zēngjiā (增加) is to go up in amount, and zēngzhǎng (增长) is to grow in size or number. Zhěnggè (整个) means the whole of something, while zhèngcháng (正常) describes the ordinary, expected state. News reports often pair zēngjiā with numbers and zēngzhǎng with rates.",
+          "say": "Dzeng jya (增加) is to go up in amount, and dzeng jang (增长) is to grow in size or number. Jeng geh (整个) means the whole of something, while jeng chang (正常) describes the ordinary, expected state. News reports often pair dzeng jya with numbers and dzeng jang with rates.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l31-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "游客增加了，整个村子还是正常开放。",
+          "pinyin": "Yóukè zēngjiā le, zhěnggè cūnzi háishì zhèngcháng kāifàng.",
+          "translation": "Visitor numbers have risen, and the whole village is still open as usual.",
+          "audio": "exam-l4-l31-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "院子",
+          "pinyin": "yuànzi",
+          "english": "an open yard beside a home",
+          "audio": "exam-l4-l31-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "约",
+          "pinyin": "yuē",
+          "english": "to arrange a time; roughly",
+          "audio": "exam-l4-l31-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "月饼",
+          "pinyin": "yuèbing",
+          "english": "a sweet round festival pastry",
+          "audio": "exam-l4-l31-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "阅读",
+          "pinyin": "yuèdú",
+          "english": "to read for study or pleasure",
+          "audio": "exam-l4-l31-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "月份",
+          "pinyin": "yuèfèn",
+          "english": "one of the twelve months",
+          "audio": "exam-l4-l31-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "约会",
+          "pinyin": "yuēhuì",
+          "english": "a meeting, often a romantic one",
+          "audio": "exam-l4-l31-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "语法",
+          "pinyin": "yǔfǎ",
+          "english": "the rules that govern a language",
+          "audio": "exam-l4-l31-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "愉快",
+          "pinyin": "yúkuài",
+          "english": "cheerful and at ease",
+          "audio": "exam-l4-l31-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "云",
+          "pinyin": "yún",
+          "english": "a white shape floating in the sky",
+          "audio": "exam-l4-l31-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "允许",
+          "pinyin": "yǔnxǔ",
+          "english": "to give permission",
+          "audio": "exam-l4-l31-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "于是",
+          "pinyin": "yúshì",
+          "english": "and so; that is why",
+          "audio": "exam-l4-l31-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "预习",
+          "pinyin": "yùxí",
+          "english": "to study new material before class",
+          "audio": "exam-l4-l31-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "再次",
+          "pinyin": "zàicì",
+          "english": "one more time",
+          "audio": "exam-l4-l31-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "再说",
+          "pinyin": "zàishuō",
+          "english": "to put off talking about something",
+          "audio": "exam-l4-l31-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "暂时",
+          "pinyin": "zànshí",
+          "english": "for a short while only",
+          "audio": "exam-l4-l31-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "暂停",
+          "pinyin": "zàntíng",
+          "english": "to stop for a brief moment",
+          "audio": "exam-l4-l31-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "早餐",
+          "pinyin": "zǎocān",
+          "english": "the first meal of the day",
+          "audio": "exam-l4-l31-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "早晨",
+          "pinyin": "zǎochen",
+          "english": "the early hours of the morning",
+          "audio": "exam-l4-l31-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "杂志",
+          "pinyin": "zázhì",
+          "english": "a magazine with articles and pictures",
+          "audio": "exam-l4-l31-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "增加",
+          "pinyin": "zēngjiā",
+          "english": "to make an amount larger",
+          "audio": "exam-l4-l31-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "增长",
+          "pinyin": "zēngzhǎng",
+          "english": "to grow in number or size",
+          "audio": "exam-l4-l31-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "责任",
+          "pinyin": "zérèn",
+          "english": "work one is answerable for",
+          "audio": "exam-l4-l31-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "着",
+          "pinyin": "zháo",
+          "english": "to catch fire or fall asleep",
+          "audio": "exam-l4-l31-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "着火",
+          "pinyin": "zháohuǒ",
+          "english": "to start burning",
+          "audio": "exam-l4-l31-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "招聘",
+          "pinyin": "zhāopìn",
+          "english": "to advertise a job and hire staff",
+          "audio": "exam-l4-l31-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "者",
+          "pinyin": "zhě",
+          "english": "a suffix for a person of that kind",
+          "audio": "exam-l4-l31-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "证",
+          "pinyin": "zhèng",
+          "english": "an identity card or document",
+          "audio": "exam-l4-l31-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "整",
+          "pinyin": "zhěng",
+          "english": "whole; neat and orderly",
+          "audio": "exam-l4-l31-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "正常",
+          "pinyin": "zhèngcháng",
+          "english": "ordinary and as expected",
+          "audio": "exam-l4-l31-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "整个",
+          "pinyin": "zhěnggè",
+          "english": "the entire thing or group",
+          "audio": "exam-l4-l31-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我在院子里阅读杂志。",
+          "pinyin": "Wǒ zài yuànzi lǐ yuèdú zázhì.",
+          "english": "I read magazines in the courtyard.",
+          "audio": "exam-l4-l31-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "早晨的云很白，看着让人愉快。",
+          "pinyin": "Zǎochen de yún hěn bái, kàn zhe ràng rén yúkuài.",
+          "english": "The morning clouds are white, and watching them is pleasant.",
+          "audio": "exam-l4-l31-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "中秋节的月饼又圆又甜。",
+          "pinyin": "Zhōngqiū Jié de yuèbing yòu yuán yòu tián.",
+          "english": "The Mid-Autumn mooncakes are both round and sweet.",
+          "audio": "exam-l4-l31-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这个月份她有两个约会。",
+          "pinyin": "Zhège yuèfèn tā yǒu liǎng gè yuēhuì.",
+          "english": "She has two appointments this month.",
+          "audio": "exam-l4-l31-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我们约好在书店见面。",
+          "pinyin": "Wǒmen yuē hǎo zài shūdiàn jiànmiàn.",
+          "english": "We agreed to meet at the bookshop.",
+          "audio": "exam-l4-l31-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "老师允许我们提前交卷，于是大家都笑了。",
+          "pinyin": "Lǎoshī yǔnxǔ wǒmen tíqián jiāojuàn, yúshì dàjiā dōu xiào le.",
+          "english": "The teacher let us hand in our papers early, so everyone smiled.",
+          "audio": "exam-l4-l31-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我再次预习语法，心里更明白了。",
+          "pinyin": "Wǒ zàicì yùxí yǔfǎ, xīnlǐ gèng míngbai le.",
+          "english": "I went over the grammar once more and understood it better.",
+          "audio": "exam-l4-l31-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "时间不够，明天再说。",
+          "pinyin": "Shíjiān bú gòu, míngtiān zàishuō.",
+          "english": "There is not enough time; let us talk about it tomorrow.",
+          "audio": "exam-l4-l31-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我们暂时暂停，喝点水。",
+          "pinyin": "Wǒmen zànshí zàntíng, hē diǎn shuǐ.",
+          "english": "Let us pause for a short while and have some water.",
+          "audio": "exam-l4-l31-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "责任在身，参赛者不能退缩。",
+          "pinyin": "Zérèn zài shēn, cānsàizhě bù néng tuìsuō.",
+          "english": "With responsibility on their shoulders, the contestants cannot back down.",
+          "audio": "exam-l4-l31-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "炉子着火了，大家都很着急。",
+          "pinyin": "Lúzi zháohuǒ le, dàjiā dōu hěn zháojí.",
+          "english": "The stove caught fire and everyone was worried.",
+          "audio": "exam-l4-l31-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "今年游客增加了，收入也增长了，整个小镇更热闹。",
+          "pinyin": "Jīnnián yóukè zēngjiā le, shōurù yě zēngzhǎng le, zhěnggè xiǎo zhèn gèng rènao.",
+          "english": "Visitor numbers rose this year, income grew too, and the whole town is livelier.",
+          "audio": "exam-l4-l31-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l32",
+      "title": "Just Right, Just in Time",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Zhènghǎo (正好) means exactly right or just in time, and zhèngshì (正式) describes something done in an official way. Zhēnzhèng (真正) means genuine. A useful collocation is zhēnzhèng de péngyou, a real friend. Do not swap zhèngshì for zhēnzhèng; one is about form, the other about truth.",
+          "say": "Jeng how (正好) means exactly right or just in time, and jeng shih (正式) describes something done in an official way. Jen jeng (真正) means genuine. A useful collocation is jen jeng de peng yow, a real friend. Do not swap jeng shih for jen jeng; one is about form, the other about truth.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l32-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "时间正好，我们开始正式讨论。",
+          "pinyin": "Shíjiān zhènghǎo, wǒmen kāishǐ zhèngshì tǎolùn.",
+          "translation": "The time is just right, so we will begin the formal discussion.",
+          "audio": "exam-l4-l32-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zhěnglǐ (整理) is to put things in order, and zhèngjiàn (证件) is an official document that proves who you are. To zhèngmíng (证明) something is to show it is true. In paperwork you often hear zhèngjiàn and zhèngmíng in the same sentence, but they are not the same word.",
+          "say": "Jeng lee (整理) is to put things in order, and jeng jyen (证件) is an official document that proves who you are. To jeng ming (证明) something is to show it is true. In paperwork you often hear jeng jyen and jeng ming in the same sentence, but they are not the same word.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l32-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "证件整理好了，证明也带来了。",
+          "pinyin": "Zhèngjiàn zhěnglǐ hǎo le, zhèngmíng yě dài lái le.",
+          "translation": "The documents are in order, and I have brought the proof as well.",
+          "audio": "exam-l4-l32-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zhīchí (支持) is to back someone, and zhǐchū (指出) is to point something out. The verb zhǐ (指) means to point or refer. When you add chū, the sense becomes to identify a problem. Both are common in classroom feedback and team meetings.",
+          "say": "Jih chih (支持) is to back someone, and jih choo (指出) is to point something out. The verb jih (指) means to point or refer. When you add choo, the sense becomes to identify a problem. Both are common in classroom feedback and team meetings.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l32-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他指出问题，也支持我们的想法。",
+          "pinyin": "Tā zhǐchū wèntí, yě zhīchí wǒmen de xiǎngfǎ.",
+          "translation": "He pointed out the problem and also supported our idea.",
+          "audio": "exam-l4-l32-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zhīqián (之前), zhīhòu (之后), zhījiān (之间) and zhīzhōng (之中) all use the particle zhī (之). Zhiqian means before, zhi hou means after, zhi jian means between, and zhi zhong means among. The particle itself is classical; these four are everyday words, so learn them as fixed pairs.",
+          "say": "Jih chyen (之前), jih ho (之后), jih jyen (之间) and jih jong (之中) all use the particle jee (之). Jih chyen means before, jih ho means after, jih jyen means between, and jih jong means among. The particle itself is classical; these four are everyday words, so learn them as fixed pairs.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l32-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "吃饭之前，我们之间聊了很久。",
+          "pinyin": "Chīfàn zhīqián, wǒmen zhījiān liáo le hěn jiǔ.",
+          "translation": "Before the meal, we talked for a long time between ourselves.",
+          "audio": "exam-l4-l32-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zhíjiē (直接) means straight or without an intermediary; zhǐhǎo (只好) means you have no choice but to do something. Zhīfù (支付) is the act of paying, and zhǐjīn (纸巾) is a tissue. Note that these syllables share a spelling but carry different tones, so listen closely in zhǐhǎo and zhǐjīn.",
+          "say": "Jih jyeh (直接) means straight or without an intermediary; jih how (只好) means you have no choice but to do something. Jih foo (支付) is the act of paying, and jih jin (纸巾) is a tissue. Note that these syllables share a spelling but carry different tones, so listen closely in jih how and jih jin.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l32-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我没带纸巾，只好直接去买。",
+          "pinyin": "Wǒ méi dài zhǐjīn, zhǐhǎo zhíjiē qù mǎi.",
+          "translation": "I did not bring a tissue, so I had to go and buy one directly.",
+          "audio": "exam-l4-l32-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zhīshi (知识) is knowledge, not a countable object, so you say hěn duō zhīshi rather than sān gè zhīshi. Zhíwù (植物) is a plant and does take a classifier: yì kē zhíwù. Zhìliàng (质量) is quality, and zhòngdiǎn (重点) is the key point or priority. Zhòng (重) means heavy; do not confuse it with zhòng (种), to plant.",
+          "say": "Jih shr (知识) is knowledge, not a countable object, so you say hen dwah jih shr rather than san geh jih shr. Jih woo (植物) is a plant and does take a classifier: ee keh jih woo. Jih lyang (质量) is quality, and jong dyan (重点) is the key point or priority. Jong (重) means heavy; do not confuse it with jong (种), to plant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l32-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这些植物质量好，重点是职业花匠种的。",
+          "pinyin": "Zhèxiē zhíwù zhìliàng hǎo, zhòngdiǎn shì zhíyè huājiàng zhòng de.",
+          "translation": "These plants are of good quality; the key is that a professional gardener grew them.",
+          "audio": "exam-l4-l32-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "正好",
+          "pinyin": "zhènghǎo",
+          "english": "at exactly the right moment",
+          "audio": "exam-l4-l32-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "证件",
+          "pinyin": "zhèngjiàn",
+          "english": "an official ID paper or card",
+          "audio": "exam-l4-l32-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "整理",
+          "pinyin": "zhěnglǐ",
+          "english": "to arrange things neatly",
+          "audio": "exam-l4-l32-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "证明",
+          "pinyin": "zhèngmíng",
+          "english": "to show that something is true",
+          "audio": "exam-l4-l32-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "正确",
+          "pinyin": "zhèngquè",
+          "english": "free from mistakes",
+          "audio": "exam-l4-l32-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "正式",
+          "pinyin": "zhèngshì",
+          "english": "carried out in an official manner",
+          "audio": "exam-l4-l32-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "真正",
+          "pinyin": "zhēnzhèng",
+          "english": "real and genuine",
+          "audio": "exam-l4-l32-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "值",
+          "pinyin": "zhí",
+          "english": "to be worth a certain value",
+          "audio": "exam-l4-l32-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "指",
+          "pinyin": "zhǐ",
+          "english": "to point at; to mean",
+          "audio": "exam-l4-l32-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "之",
+          "pinyin": "zhī",
+          "english": "a classical helper word like de",
+          "audio": "exam-l4-l32-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "支持",
+          "pinyin": "zhīchí",
+          "english": "to give support or backing",
+          "audio": "exam-l4-l32-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "指出",
+          "pinyin": "zhǐchū",
+          "english": "to call attention to a problem",
+          "audio": "exam-l4-l32-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "值得",
+          "pinyin": "zhídé",
+          "english": "deserving of the effort",
+          "audio": "exam-l4-l32-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "支付",
+          "pinyin": "zhīfù",
+          "english": "to hand over money",
+          "audio": "exam-l4-l32-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "只好",
+          "pinyin": "zhǐhǎo",
+          "english": "with no other option",
+          "audio": "exam-l4-l32-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "之后",
+          "pinyin": "zhīhòu",
+          "english": "after that moment",
+          "audio": "exam-l4-l32-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "之间",
+          "pinyin": "zhījiān",
+          "english": "the space separating two things",
+          "audio": "exam-l4-l32-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "直接",
+          "pinyin": "zhíjiē",
+          "english": "without anyone in between",
+          "audio": "exam-l4-l32-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "纸巾",
+          "pinyin": "zhǐjīn",
+          "english": "a soft paper square for wiping",
+          "audio": "exam-l4-l32-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "质量",
+          "pinyin": "zhìliàng",
+          "english": "the degree of goodness of a thing",
+          "audio": "exam-l4-l32-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "之前",
+          "pinyin": "zhīqián",
+          "english": "before that moment",
+          "audio": "exam-l4-l32-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "至少",
+          "pinyin": "zhìshǎo",
+          "english": "no fewer than",
+          "audio": "exam-l4-l32-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "知识",
+          "pinyin": "zhīshi",
+          "english": "facts and skills one has learned",
+          "audio": "exam-l4-l32-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "植物",
+          "pinyin": "zhíwù",
+          "english": "a living plant",
+          "audio": "exam-l4-l32-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "职业",
+          "pinyin": "zhíyè",
+          "english": "a person's line of work",
+          "audio": "exam-l4-l32-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "之中",
+          "pinyin": "zhīzhōng",
+          "english": "among a number of things",
+          "audio": "exam-l4-l32-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "种",
+          "pinyin": "zhòng",
+          "english": "to put seeds in the ground",
+          "audio": "exam-l4-l32-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "重",
+          "pinyin": "zhòng",
+          "english": "having great weight; important",
+          "audio": "exam-l4-l32-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "中餐",
+          "pinyin": "zhōngcān",
+          "english": "a meal cooked in Chinese style",
+          "audio": "exam-l4-l32-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "重点",
+          "pinyin": "zhòngdiǎn",
+          "english": "the chief point to focus on",
+          "audio": "exam-l4-l32-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我们正好赶上中餐时间。",
+          "pinyin": "Wǒmen zhènghǎo gǎn shàng zhōngcān shíjiān.",
+          "english": "We arrived just in time for the Chinese meal.",
+          "audio": "exam-l4-l32-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "出发前，我把证件整理好了。",
+          "pinyin": "Chūfā qián, wǒ bǎ zhèngjiàn zhěnglǐ hǎo le.",
+          "english": "Before setting off, I got my documents in order.",
+          "audio": "exam-l4-l32-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这张纸能证明答案正确。",
+          "pinyin": "Zhè zhāng zhǐ néng zhèngmíng dá'àn zhèngquè.",
+          "english": "This sheet can prove that the answer is correct.",
+          "audio": "exam-l4-l32-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "在正式会议上，大家都支持我的计划。",
+          "pinyin": "Zài zhèngshì huìyì shang, dàjiā dōu zhīchí wǒ de jìhuà.",
+          "english": "At the formal meeting, everyone supported my plan.",
+          "audio": "exam-l4-l32-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "好的知识真正值得分享。",
+          "pinyin": "Hǎo de zhīshi zhēnzhèng zhídé fēnxiǎng.",
+          "english": "Good knowledge is truly worth sharing.",
+          "audio": "exam-l4-l32-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他指着那盆植物，说它很值钱。",
+          "pinyin": "Tā zhǐ zhe nà pén zhíwù, shuō tā hěn zhí qián.",
+          "english": "He pointed at the potted plant and said it was worth a lot.",
+          "audio": "exam-l4-l32-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "三位同学之中，有两位喜欢中餐。",
+          "pinyin": "Sān wèi tóngxué zhīzhōng, yǒu liǎng wèi xǐhuan zhōngcān.",
+          "english": "Among the three classmates, two like Chinese food.",
+          "audio": "exam-l4-l32-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "老师直接指出了我的错误。",
+          "pinyin": "Lǎoshī zhíjiē zhǐchū le wǒ de cuòwù.",
+          "english": "The teacher pointed out my mistake directly.",
+          "audio": "exam-l4-l32-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我支付了纸巾和饮料的钱。",
+          "pinyin": "Wǒ zhīfù le zhǐjīn hé yǐnliào de qián.",
+          "english": "I paid for the tissues and the drinks.",
+          "audio": "exam-l4-l32-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "车没来，我只好走路，之后才到。",
+          "pinyin": "Chē méi lái, wǒ zhǐhǎo zǒu lù, zhīhòu cái dào.",
+          "english": "The bus did not come, so I had to walk and arrived afterwards.",
+          "audio": "exam-l4-l32-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "之前的两节课之间，至少有十分钟。",
+          "pinyin": "Zhīqián de liǎng jié kè zhījiān, zhìshǎo yǒu shí fēnzhōng.",
+          "english": "Between the two earlier classes there was at least ten minutes.",
+          "audio": "exam-l4-l32-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我种的花质量不错，重点在土壤。",
+          "pinyin": "Wǒ zhòng de huā zhìliàng búcuò, zhòngdiǎn zài tǔrǎng.",
+          "english": "The flowers I planted are of good quality; the key is the soil.",
+          "audio": "exam-l4-l32-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l33",
+      "title": "Careful Work, Fresh Plans",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Zhōngnián (中年) is the middle stretch of life, and zhòngshì (重视) means to value or care about something. A person who zhòngshì health pays attention to it. Note that zhòng carries the fourth tone here, while zhōng in zhōngnián is first tone.",
+          "say": "Jong nyen (中年) is the middle stretch of life, and jong shih (重视) means to value or care about something. A person who jong shih health pays attention to it. Note that jong carries the fourth tone here, while jong in jong nyen is first tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l33-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "到了中年，他更重视周围的安静。",
+          "pinyin": "Dào le zhōngnián, tā gèng zhòngshì zhōuwéi de ānjìng.",
+          "translation": "On reaching middle age, he values the quiet around him more.",
+          "audio": "exam-l4-l33-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zhù (祝) is to wish someone well, and zhùhè (祝贺) is to congratulate them on a specific success. Zhùmíng (著名) means famous. You can say zhù nǐ hǎoyùn, wish you luck, but use zhùhè after good news arrives.",
+          "say": "Joo (祝) is to wish someone well, and joo heh (祝贺) is to congratulate them on a specific success. Joo ming (著名) means famous. You can say joo knee how yun, wish you luck, but use joo heh after good news arrives.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l33-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "大家祝贺他，我也祝他顺利。",
+          "pinyin": "Dàjiā zhùhè tā, wǒ yě zhù tā shùnlì.",
+          "translation": "Everyone congratulated him, and I wished him success too.",
+          "audio": "exam-l4-l33-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zhuàn (赚) is to earn money, and zhuǎn (转) is to turn or switch. Zhuǎnfā (转发) is to forward a message, and zhuǎnjī (转机) is a turning point. The character zhuan appears in all three, but the tone changes with the meaning: zhuàn for earning, zhuǎn for turning.",
+          "say": "Jwan (赚) is to earn money, and jwan (转) is to turn or switch. Jwan fah (转发) is to forward a message, and jwan jee (转机) is a turning point. The character zhuan appears in all three, but the tone changes with the meaning: jwan for earning, jwan for turning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l33-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他赚了钱，又转发消息，事情有了转机。",
+          "pinyin": "Tā zhuàn le qián, yòu zhuǎnfā xiāoxi, shìqing yǒu le zhuǎnjī.",
+          "translation": "He earned money and forwarded the news; things took a turn.",
+          "audio": "exam-l4-l33-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zhuānmén (专门) means specially or for a particular purpose, and zhuānyè (专业) is a field of study or a professional level. Zhuāng (装) can mean to pack, to install, or to pretend. Context tells you which sense is meant, so do not translate it as just one English word.",
+          "say": "Jwan men (专门) means specially or for a particular purpose, and jwan yeh (专业) is a field of study or a professional level. Jwang (装) can mean to pack, to install, or to pretend. Context tells you which sense is meant, so do not translate it as just one English word.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l33-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他专门装好设备，准备专业课。",
+          "pinyin": "Tā zhuānmén zhuāng hǎo shèbèi, zhǔnbèi zhuānyè kè.",
+          "translation": "He specially installed the equipment to prepare for the professional class.",
+          "audio": "exam-l4-l33-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zhǔn (准) can mean accurate, permitted, or almost ready. With què it becomes zhǔnquè (准确), exact; with shí it becomes zhǔnshí (准时), on time. A zhǔyi (主意) is an idea or a plan. In speech, hǎo zhǔyi is a very common way to praise a suggestion.",
+          "say": "Joon (准) can mean accurate, permitted, or almost ready. With chweh it becomes joon chweh (准确), exact; with shih it becomes joon shih (准时), on time. A joo ee (主意) is an idea or a plan. In speech, how joo ee is a very common way to praise a suggestion.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l33-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "时间准，计划也准确，我们准时出发。",
+          "pinyin": "Shíjiān zhǔn, jìhuà yě zhǔnquè, wǒmen zhǔnshí chūfā.",
+          "translation": "The time is right, the plan is exact, and we set off on time.",
+          "audio": "exam-l4-l33-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The self- words form a small family: zì (自) is self or from, zìxí (自习) is studying on your own, zìxué (自学) is teaching yourself, zìxìn (自信) is confidence, and zìrán (自然) is nature or natural. Zǐxì (仔细) means careful, and zǒngjié (总结) is a summary.",
+          "say": "The self words form a small family: tsz (自) is self or from, tsz shee (自习) is studying on your own, tsz sweh (自学) is teaching yourself, tsz sheen (自信) is confidence, and tsz ran (自然) is nature or natural. Tz shee (仔细) means careful, and tzong jyeh (总结) is a summary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l33-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我们租了房，组里尊重我，还给我留了座。",
+          "pinyin": "Wǒmen zū le fáng, zǔ lǐ zūnzhòng wǒ, hái gěi wǒ liú le zuò.",
+          "translation": "We rented a room; the group respects me and even saved me a seat.",
+          "audio": "exam-l4-l33-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "中年",
+          "pinyin": "zhōngnián",
+          "english": "the middle phase of adult life",
+          "audio": "exam-l4-l33-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "重视",
+          "pinyin": "zhòngshì",
+          "english": "to treat something as important",
+          "audio": "exam-l4-l33-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "周围",
+          "pinyin": "zhōuwéi",
+          "english": "the area on all sides of a place",
+          "audio": "exam-l4-l33-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "祝",
+          "pinyin": "zhù",
+          "english": "to express a wish for someone",
+          "audio": "exam-l4-l33-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "赚",
+          "pinyin": "zhuàn",
+          "english": "to earn money",
+          "audio": "exam-l4-l33-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "转",
+          "pinyin": "zhuǎn",
+          "english": "to change course or direction",
+          "audio": "exam-l4-l33-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "转发",
+          "pinyin": "zhuǎnfā",
+          "english": "to pass a message onward",
+          "audio": "exam-l4-l33-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "装",
+          "pinyin": "zhuāng",
+          "english": "to pack, fit, or put on an act",
+          "audio": "exam-l4-l33-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "转机",
+          "pinyin": "zhuǎnjī",
+          "english": "a chance for things to improve",
+          "audio": "exam-l4-l33-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "专门",
+          "pinyin": "zhuānmén",
+          "english": "for one special purpose",
+          "audio": "exam-l4-l33-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "专业",
+          "pinyin": "zhuānyè",
+          "english": "a field of study or expertise",
+          "audio": "exam-l4-l33-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "祝贺",
+          "pinyin": "zhùhè",
+          "english": "to offer good wishes on a success",
+          "audio": "exam-l4-l33-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "著名",
+          "pinyin": "zhùmíng",
+          "english": "known widely by many people",
+          "audio": "exam-l4-l33-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "准",
+          "pinyin": "zhǔn",
+          "english": "exact, permitted, or almost ready",
+          "audio": "exam-l4-l33-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "准确",
+          "pinyin": "zhǔnquè",
+          "english": "free from error; precise",
+          "audio": "exam-l4-l33-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "准时",
+          "pinyin": "zhǔnshí",
+          "english": "arriving at the stated time",
+          "audio": "exam-l4-l33-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "主意",
+          "pinyin": "zhǔyi",
+          "english": "a thought or a plan",
+          "audio": "exam-l4-l33-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "自",
+          "pinyin": "zì",
+          "english": "self; starting from",
+          "audio": "exam-l4-l33-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "资料",
+          "pinyin": "zīliào",
+          "english": "notes and data gathered for work",
+          "audio": "exam-l4-l33-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "自然",
+          "pinyin": "zìrán",
+          "english": "the natural world; unforced",
+          "audio": "exam-l4-l33-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "自习",
+          "pinyin": "zìxí",
+          "english": "studying alone without a teacher",
+          "audio": "exam-l4-l33-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "仔细",
+          "pinyin": "zǐxì",
+          "english": "paying close attention to detail",
+          "audio": "exam-l4-l33-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "自信",
+          "pinyin": "zìxìn",
+          "english": "belief in one's own ability",
+          "audio": "exam-l4-l33-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "自学",
+          "pinyin": "zìxué",
+          "english": "learning by oneself",
+          "audio": "exam-l4-l33-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "总结",
+          "pinyin": "zǒngjié",
+          "english": "a brief statement of the main points",
+          "audio": "exam-l4-l33-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "组",
+          "pinyin": "zǔ",
+          "english": "a small body of people",
+          "audio": "exam-l4-l33-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "租",
+          "pinyin": "zū",
+          "english": "to pay money for the use of something",
+          "audio": "exam-l4-l33-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "最终",
+          "pinyin": "zuìzhōng",
+          "english": "in the end; after everything",
+          "audio": "exam-l4-l33-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "尊重",
+          "pinyin": "zūnzhòng",
+          "english": "to hold someone in high regard",
+          "audio": "exam-l4-l33-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "座",
+          "pinyin": "zuò",
+          "english": "a chair or place to sit",
+          "audio": "exam-l4-l33-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "中年人更重视健康。",
+          "pinyin": "Zhōngnián rén gèng zhòngshì jiànkāng.",
+          "english": "People in middle age pay more attention to health.",
+          "audio": "exam-l4-l33-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "周围很安静，自然的声音听得清。",
+          "pinyin": "Zhōuwéi hěn ānjìng, zìrán de shēngyīn tīng de qīng.",
+          "english": "The surroundings are quiet, and the sounds of nature are easy to hear.",
+          "audio": "exam-l4-l33-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我先祝他好运，再向他祝贺。",
+          "pinyin": "Wǒ xiān zhù tā hǎoyùn, zài xiàng tā zhùhè.",
+          "english": "I first wished him good luck, then congratulated him.",
+          "audio": "exam-l4-l33-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他赚钱以后转去学设计。",
+          "pinyin": "Tā zhuàn qián yǐhòu zhuǎn qù xué shèjì.",
+          "english": "After earning money, he switched to studying design.",
+          "audio": "exam-l4-l33-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我把照片转发给朋友，又装好新软件。",
+          "pinyin": "Wǒ bǎ zhàopiàn zhuǎnfā gěi péngyou, yòu zhuāng hǎo xīn ruǎnjiàn.",
+          "english": "I forwarded the photo to a friend and installed the new software.",
+          "audio": "exam-l4-l33-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "事情有了转机，最终大家笑了。",
+          "pinyin": "Shìqing yǒu le zhuǎnjī, zuìzhōng dàjiā xiào le.",
+          "english": "Things took a turn for the better, and in the end everyone smiled.",
+          "audio": "exam-l4-l33-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他专门研究专业课程的设计。",
+          "pinyin": "Tā zhuānmén yánjiū zhuānyè kèchéng de shèjì.",
+          "english": "He specially studies the design of professional courses.",
+          "audio": "exam-l4-l33-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他的表很准，所以时间准确，也总是准时。",
+          "pinyin": "Tā de biǎo hěn zhǔn, suǒyǐ shíjiān zhǔnquè, yě zǒngshì zhǔnshí.",
+          "english": "His watch is accurate, so the time is exact and he is always on time.",
+          "audio": "exam-l4-l33-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他自己想出好主意。",
+          "pinyin": "Tā zìjǐ xiǎng chū hǎo zhǔyi.",
+          "english": "He thought of a good idea on his own.",
+          "audio": "exam-l4-l33-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我仔细看资料，然后写总结。",
+          "pinyin": "Wǒ zǐxì kàn zīliào, ránhòu xiě zǒngjié.",
+          "english": "I read the materials carefully and then wrote a summary.",
+          "audio": "exam-l4-l33-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我自习时也自学英语，慢慢有了自信。",
+          "pinyin": "Wǒ zìxí shí yě zìxué Yīngyǔ, mànmàn yǒu le zìxìn.",
+          "english": "During self-study I also teach myself English, and slowly gained confidence.",
+          "audio": "exam-l4-l33-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我们租了一间房，组里的人都很尊重我，还给我留了座位。",
+          "pinyin": "Wǒmen zū le yì jiān fáng, zǔ lǐ de rén dōu hěn zūnzhòng wǒ, hái gěi wǒ liú le zuòwèi.",
+          "english": "We rented a room; the people in the group respect me and saved me a seat.",
+          "audio": "exam-l4-l33-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l34",
+      "title": "The Writer's Desk",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Zuòjiā (作家) is a writer, and zuòzhě (作者) is the author of a particular text. A zuòpǐn (作品) is the work itself, such as a story or a painting. You can say yí wèi zuòjiā for a writer, but yí bù zuòpǐn for a work; the classifier changes with the noun.",
+          "say": "Dzwah jya (作家) is a writer, and dzwah jeh (作者) is the author of a particular text. A dzwah pin (作品) is the work itself, such as a story or a painting. You can say ee way dzwah jya for a writer, but ee boo dzwah pin for a work; the classifier changes with the noun.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l34-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这位作家的作品很有名。",
+          "pinyin": "Zhè wèi zuòjiā de zuòpǐn hěn yǒumíng.",
+          "translation": "This writer's works are well known.",
+          "audio": "exam-l4-l34-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zuòmèng (做梦) literally means to dream a dream, and zuòwén (作文) is a written composition. A zuòfǎ (做法) is a way of doing something. All three begin with zuò, but only the context tells you whether the action is dreaming, composing, or a method.",
+          "say": "Dzwah meng (做梦) literally means to dream a dream, and dzwah wen (作文) is a written composition. A dzwah fah (做法) is a way of doing something. All three begin with dzwah, but only the context tells you whether the action is dreaming, composing, or a method.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l34-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我昨晚做梦，今天写一篇作文。",
+          "pinyin": "Wǒ zuówǎn zuòmèng, jīntiān xiě yì piān zuòwén.",
+          "translation": "I dreamed last night, and today I am writing a composition.",
+          "audio": "exam-l4-l34-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zuòwéi (作为) means as or in the role of, and zuòyòng (作用) is a role or an effect. These two often appear near each other: zuòwéi péngyou, nǐ de zuòyòng hěn dà. Note that zuòyòng can refer to a function as well as a person's part in a group.",
+          "say": "Dzwah wei (作为) means as or in the role of, and dzwah yong (作用) is a role or an effect. These two often appear near each other: dzwah wei peng yow, nee de dzwah yong hen dah. Note that dzwah yong can refer to a function as well as a person's part in a group.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l34-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "作为朋友，我的作用不大，但座位是留的。",
+          "pinyin": "Zuòwéi péngyou, wǒ de zuòyòng bú dà, dàn zuòwèi shì liú de.",
+          "translation": "As a friend, my role is small, but the seat is reserved.",
+          "audio": "exam-l4-l34-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zuǒyòu (左右) means left and right, and it also means approximately when it follows a number. Compare wǒ zuǒyòu de rén, the people beside me, with shí diǎn zuǒyòu, around ten o'clock. The second use is extremely common in spoken estimates.",
+          "say": "Dzwah yo (左右) means left and right, and it also means approximately when it follows a number. Compare woh dzwah yo de ren, the people beside me, with shr dyan dzwah yo, around ten o'clock. The second use is extremely common in spoken estimates.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l34-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "十点左右，左右的人都来了。",
+          "pinyin": "Shí diǎn zuǒyòu, zuǒyòu de rén dōu lái le.",
+          "translation": "Around ten o'clock, the people on both sides had arrived.",
+          "audio": "exam-l4-l34-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zuòwèi (座位) is a seat, and it takes the classifier gè: yí gè zuòwèi. In a theater you might say zhǎo zuòwèi, to look for a seat. Do not confuse zuòwèi with zuòwéi, which is the word for as or in the role of; the second syllable and tone differ.",
+          "say": "Dzwah way (座位) is a seat, and it takes the classifier geh: ee geh dzwah way. In a theater you might say jow dzwah way, to look for a seat. Do not confuse dzwah way with dzwah wei, which is the word for as or in the role of; the second syllable and tone differ.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l34-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我找到座位，作者就坐在旁边。",
+          "pinyin": "Wǒ zhǎodào zuòwèi, zuòzhě jiù zuò zài pángbiān.",
+          "translation": "I found a seat, and the author sat beside me.",
+          "audio": "exam-l4-l34-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The zuò family is wide: zuòfǎ is a method, zuòpǐn is a work, zuòwén is a composition, zuòmèng is to dream, zuòjiā is a writer, zuòzhě is an author, zuòwéi is as, zuòwèi is a seat, and zuòyòng is a role. Zuǒyòu is the odd one out, since it means left and right or about.",
+          "say": "The dzwah family is wide: dzwah fah is a method, dzwah pin is a work, dzwah wen is a composition, dzwah meng is to dream, dzwah jya is a writer, dzwah jeh is an author, dzwah wei is as, dzwah way is a seat, and dzwah yong is a role. Dzwah yo is the odd one out, since it means left and right or about.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l34-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "做法很多，作品也不同，但作者只有一个。",
+          "pinyin": "Zuòfǎ hěn duō, zuòpǐn yě bù tóng, dàn zuòzhě zhǐ yǒu yí gè.",
+          "translation": "There are many methods and different works, but there is only one author.",
+          "audio": "exam-l4-l34-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "做法",
+          "pinyin": "zuòfǎ",
+          "english": "the manner in which a task is done",
+          "audio": "exam-l4-l34-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "作家",
+          "pinyin": "zuòjiā",
+          "english": "a person who writes books or stories",
+          "audio": "exam-l4-l34-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "做梦",
+          "pinyin": "zuòmèng",
+          "english": "to have a dream while asleep",
+          "audio": "exam-l4-l34-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "作品",
+          "pinyin": "zuòpǐn",
+          "english": "a finished piece of creative work",
+          "audio": "exam-l4-l34-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "作为",
+          "pinyin": "zuòwéi",
+          "english": "in the capacity of",
+          "audio": "exam-l4-l34-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "座位",
+          "pinyin": "zuòwèi",
+          "english": "a place one can sit",
+          "audio": "exam-l4-l34-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "作文",
+          "pinyin": "zuòwén",
+          "english": "a short piece of writing for practice",
+          "audio": "exam-l4-l34-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "作用",
+          "pinyin": "zuòyòng",
+          "english": "the part something plays",
+          "audio": "exam-l4-l34-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "左右",
+          "pinyin": "zuǒyòu",
+          "english": "left and right; also about",
+          "audio": "exam-l4-l34-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "作者",
+          "pinyin": "zuòzhě",
+          "english": "the person who created a written work",
+          "audio": "exam-l4-l34-v10.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这位作家的作品很受欢迎。",
+          "pinyin": "Zhè wèi zuòjiā de zuòpǐn hěn shòu huānyíng.",
+          "english": "This writer's works are very popular.",
+          "audio": "exam-l4-l34-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "作者小时候写过一篇作文。",
+          "pinyin": "Zuòzhě xiǎoshíhou xiě guò yì piān zuòwén.",
+          "english": "The author wrote a composition as a child.",
+          "audio": "exam-l4-l34-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我昨晚做梦，梦见了大海。",
+          "pinyin": "Wǒ zuówǎn zuòmèng, mèng jiàn le dàhǎi.",
+          "english": "I dreamed last night about the sea.",
+          "audio": "exam-l4-l34-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我的座位在教室右边，左右都是朋友。",
+          "pinyin": "Wǒ de zuòwèi zài jiàoshì yòubiān, zuǒyòu dōu shì péngyou.",
+          "english": "My seat is on the right of the classroom, with friends on both sides.",
+          "audio": "exam-l4-l34-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "作为组长，他的作用很重要。",
+          "pinyin": "Zuòwéi zǔzhǎng, tā de zuòyòng hěn zhòngyào.",
+          "english": "As the group leader, his role is very important.",
+          "audio": "exam-l4-l34-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这个做法简单，大家都学会。",
+          "pinyin": "Zhège zuòfǎ jiǎndān, dàjiā dōu xué huì.",
+          "english": "This method is simple, and everyone has learned it.",
+          "audio": "exam-l4-l34-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他个子高，大概一米八左右。",
+          "pinyin": "Tā gèzi gāo, dàgài yì mǐ bā zuǒyòu.",
+          "english": "He is tall, about one meter eighty.",
+          "audio": "exam-l4-l34-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这幅作品的作者是一位老人。",
+          "pinyin": "Zhè fú zuòpǐn de zuòzhě shì yí wèi lǎorén.",
+          "english": "The author of this work is an elderly person.",
+          "audio": "exam-l4-l34-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我想当作家，所以认真写作文。",
+          "pinyin": "Wǒ xiǎng dāng zuòjiā, suǒyǐ rènzhēn xiě zuòwén.",
+          "english": "I want to be a writer, so I write compositions seriously.",
+          "audio": "exam-l4-l34-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "她常做梦，梦里出现美丽的作品。",
+          "pinyin": "Tā cháng zuòmèng, mèng lǐ chūxiàn měilì de zuòpǐn.",
+          "english": "She often dreams, and beautiful works appear in her dreams.",
+          "audio": "exam-l4-l34-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "作为新手，我先学基本做法。",
+          "pinyin": "Zuòwéi xīnshǒu, wǒ xiān xué jīběn zuòfǎ.",
+          "english": "As a beginner, I first learn the basic method.",
+          "audio": "exam-l4-l34-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这个座位的作用只是临时休息。",
+          "pinyin": "Zhège zuòwèi de zuòyòng zhǐshì línshí xiūxi.",
+          "english": "The role of this seat is just for a temporary rest.",
+          "audio": "exam-l4-l34-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

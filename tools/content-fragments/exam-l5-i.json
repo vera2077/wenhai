@@ -1,0 +1,2036 @@
+{
+  "level": 5,
+  "unitId": "hsk5-u1",
+  "lessons": [
+    {
+      "id": "exam-l5-l41",
+      "title": "Warm Days, Colorful Stages",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This set gathers words built on the sound wù: wēnnuǎn means warm, while wǔshù means martial arts. The shared sound is a memory hook, not a shared meaning.",
+          "say": "This set gathers words built on the sound woo: wen-noo-ahn means warm, while woo-shoo means martial arts. The shared sound is a memory hook, not a shared meaning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l41-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "今天的雾很大，可是舞台上的舞蹈很好看。",
+          "pinyin": "Jīntiān de wù hěn dà, kěshì wǔtái shang de wǔdǎo hěn hǎokàn.",
+          "translation": "The fog is heavy today, but the dance on the stage is still lovely.",
+          "audio": "exam-l5-l41-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Use xiǎnde when something appears a certain way to the eye; it is softer than stating a fact. Add the suffix huà to xiàndài to make the verb for modernize.",
+          "say": "Use syan-deh when something appears a certain way to the eye; it is softer than stating a fact. Add the suffix hwah to syan-dye to make the verb for modernize.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l41-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我握着旧相册，觉得卧室也变得温暖了。",
+          "pinyin": "Wǒ wò zhe jiù xiàngcè, juéde wòshì yě biàn de wēnnuǎn le.",
+          "translation": "Holding the old album, I felt the bedroom grow warm as well.",
+          "audio": "exam-l5-l41-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The prefix wú means no or not, so wúguān is unrelated and wúxiào is invalid. wúnài describes the feeling of having no choice.",
+          "say": "The prefix woo means no or not, so woo-gwan is unrelated and woo-shyow is invalid. woo-nai describes the feeling of having no choice.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l41-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "物价上涨和物质无关，我很无奈。",
+          "pinyin": "Wùjià shàngzhǎng hé wùzhì wúguān, wǒ hěn wúnài.",
+          "translation": "The price rise has nothing to do with material goods, and I feel helpless.",
+          "audio": "exam-l5-l41-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "xiāng points to a hometown or village, while xiàngcè is the album you keep photos in. The tone change separates two quite different ideas.",
+          "say": "shyang points to a hometown or village, while shyang-tseh is the album you keep photos in. The tone change separates two quite different ideas.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l41-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "县里的现代化公路修好了，现场很热闹。",
+          "pinyin": "Xiàn li de xiàndàihuà gōnglù xiū hǎo le, xiànchǎng hěn rènao.",
+          "translation": "The modernized road in the county is finished, and the site is lively.",
+          "audio": "exam-l5-l41-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "xì can name a university department; xián means free or idle. Combine place words like xiànchǎng with verbs of seeing to say what happened on the spot.",
+          "say": "shee can name a university department; shen means free or idle. Combine place words like shen-chahng with verbs of seeing to say what happened on the spot.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l41-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "闲的时候我去看戏，那里显得很现代。",
+          "pinyin": "Xián de shíhou wǒ qù kàn xì, nàli xiǎnde hěn xiàndài.",
+          "translation": "When free I go to a play; the place looks quite modern.",
+          "audio": "exam-l5-l41-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For color, reach for wǔyán-liùsè, a lively four-character phrase. For everyday objects, use wùpǐn, a neutral word that suits both homes and offices.",
+          "say": "For color, reach for woo-yen lyoo-seh, a lively four-character phrase. For everyday objects, use woo-pin, a neutral word that suits both homes and offices.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l41-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "那些物品五颜六色，放在舞台边很漂亮。",
+          "pinyin": "Nàxiē wùpǐn wǔyán-liùsè, fàng zài wǔtái biān hěn piàoliang.",
+          "translation": "Those colorful items look lovely placed beside the stage.",
+          "audio": "exam-l5-l41-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "温暖",
+          "pinyin": "wēnnuǎn",
+          "english": "warm; to warm up",
+          "audio": "exam-l5-l41-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "文学",
+          "pinyin": "wénxué",
+          "english": "literature",
+          "audio": "exam-l5-l41-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "握",
+          "pinyin": "wò",
+          "english": "to hold; to grasp",
+          "audio": "exam-l5-l41-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "卧室",
+          "pinyin": "wòshì",
+          "english": "bedroom",
+          "audio": "exam-l5-l41-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "握手",
+          "pinyin": "wòshǒu",
+          "english": "to shake hands",
+          "audio": "exam-l5-l41-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "雾",
+          "pinyin": "wù",
+          "english": "fog",
+          "audio": "exam-l5-l41-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "舞蹈",
+          "pinyin": "wǔdǎo",
+          "english": "dance",
+          "audio": "exam-l5-l41-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "无关",
+          "pinyin": "wúguān",
+          "english": "unrelated; irrelevant",
+          "audio": "exam-l5-l41-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "物价",
+          "pinyin": "wùjià",
+          "english": "prices of goods",
+          "audio": "exam-l5-l41-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "物理",
+          "pinyin": "wùlǐ",
+          "english": "physics",
+          "audio": "exam-l5-l41-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "无奈",
+          "pinyin": "wúnài",
+          "english": "helpless; at a loss",
+          "audio": "exam-l5-l41-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "物品",
+          "pinyin": "wùpǐn",
+          "english": "article; item",
+          "audio": "exam-l5-l41-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "无数",
+          "pinyin": "wúshù",
+          "english": "countless",
+          "audio": "exam-l5-l41-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "武术",
+          "pinyin": "wǔshù",
+          "english": "martial arts",
+          "audio": "exam-l5-l41-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "舞台",
+          "pinyin": "wǔtái",
+          "english": "stage",
+          "audio": "exam-l5-l41-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "无限",
+          "pinyin": "wúxiàn",
+          "english": "unlimited; boundless",
+          "audio": "exam-l5-l41-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "无效",
+          "pinyin": "wúxiào",
+          "english": "invalid; ineffective",
+          "audio": "exam-l5-l41-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "五颜六色",
+          "pinyin": "wǔyán-liùsè",
+          "english": "colorful; many-colored",
+          "audio": "exam-l5-l41-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "物业",
+          "pinyin": "wùyè",
+          "english": "property management",
+          "audio": "exam-l5-l41-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "物质",
+          "pinyin": "wùzhì",
+          "english": "matter; material",
+          "audio": "exam-l5-l41-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "戏",
+          "pinyin": "xì",
+          "english": "play; drama",
+          "audio": "exam-l5-l41-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "系",
+          "pinyin": "xì",
+          "english": "university department",
+          "audio": "exam-l5-l41-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "闲",
+          "pinyin": "xián",
+          "english": "idle; free",
+          "audio": "exam-l5-l41-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "县",
+          "pinyin": "xiàn",
+          "english": "county",
+          "audio": "exam-l5-l41-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "现场",
+          "pinyin": "xiànchǎng",
+          "english": "scene; on the spot",
+          "audio": "exam-l5-l41-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "现代",
+          "pinyin": "xiàndài",
+          "english": "modern; contemporary",
+          "audio": "exam-l5-l41-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "现代化",
+          "pinyin": "xiàndàihuà",
+          "english": "to modernize",
+          "audio": "exam-l5-l41-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "显得",
+          "pinyin": "xiǎnde",
+          "english": "to appear; to look",
+          "audio": "exam-l5-l41-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "乡",
+          "pinyin": "xiāng",
+          "english": "hometown; countryside",
+          "audio": "exam-l5-l41-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "相册",
+          "pinyin": "xiàngcè",
+          "english": "photo album",
+          "audio": "exam-l5-l41-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "今天很温暖，我想去公园走走。",
+          "pinyin": "Jīntiān hěn wēnnuǎn, wǒ xiǎng qù gōngyuán zǒuzou.",
+          "english": "It is warm today, so I feel like taking a walk in the park.",
+          "audio": "exam-l5-l41-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他在文学系读书，见到朋友常常握手。",
+          "pinyin": "Tā zài wénxué xì dúshū, jiàndào péngyou chángcháng wòshǒu.",
+          "english": "He studies in the literature department and often shakes hands when meeting friends.",
+          "audio": "exam-l5-l41-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "雾太大了，舞台上的舞蹈看得不清楚。",
+          "pinyin": "Wù tài dà le, wǔtái shang de wǔdǎo kàn de bù qīngchu.",
+          "english": "The fog is so thick that the dancing on stage is hard to make out.",
+          "audio": "exam-l5-l41-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我握着那本旧相册，想起了乡下的外婆。",
+          "pinyin": "Wǒ wò zhe nà běn jiù xiàngcè, xiǎngqǐ le xiāngxia de wàipó.",
+          "english": "Holding that old photo album, I thought of my grandmother in the countryside.",
+          "audio": "exam-l5-l41-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "卧室的墙上挂着五颜六色的画。",
+          "pinyin": "Wòshì de qiáng shang guà zhe wǔyán-liùsè de huà.",
+          "english": "Colorful pictures hang on the bedroom wall.",
+          "audio": "exam-l5-l41-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "物价和物质需求无关，这让我很无奈。",
+          "pinyin": "Wùjià hé wùzhì xūqiú wúguān, zhè ràng wǒ hěn wúnài.",
+          "english": "Prices have nothing to do with material demand, which leaves me at a loss.",
+          "audio": "exam-l5-l41-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "物理老师讲到了无限和无数这两个词。",
+          "pinyin": "Wùlǐ lǎoshī jiǎng dào le wúxiàn hé wúshù zhè liǎng ge cí.",
+          "english": "The physics teacher talked about the two words for infinity and countlessness.",
+          "audio": "exam-l5-l41-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这张票无效，我们看不了武术表演了。",
+          "pinyin": "Zhè zhāng piào wúxiào, wǒmen kàn bu liǎo wǔshù biǎoyǎn le.",
+          "english": "This ticket is no longer valid, so we cannot see the martial arts performance.",
+          "audio": "exam-l5-l41-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "物业说现代设备显得很漂亮，可我觉得一般。",
+          "pinyin": "Wùyè shuō xiàndài shèbèi xiǎnde hěn piàoliang, kě wǒ juéde yìbān.",
+          "english": "The property manager says the modern equipment looks impressive, but I think it is ordinary.",
+          "audio": "exam-l5-l41-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这个县在修一条现代化的路，现场很热闹。",
+          "pinyin": "Zhège xiàn zài xiū yì tiáo xiàndàihuà de lù, xiànchǎng hěn rènao.",
+          "english": "This county is building a modern road, and the site is busy.",
+          "audio": "exam-l5-l41-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "闲下来的时候，我宁愿看戏也不想逛商场。",
+          "pinyin": "Xián xiàlai de shíhou, wǒ nìngyuàn kàn xì yě bù xiǎng guàng shāngchǎng.",
+          "english": "When I have free time I would rather watch a play than wander around a mall.",
+          "audio": "exam-l5-l41-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我把物品放在现场，转身去买水了。",
+          "pinyin": "Wǒ bǎ wùpǐn fàng zài xiànchǎng, zhuǎnshēn qù mǎi shuǐ le.",
+          "english": "I set my things down at the site and turned to buy some water.",
+          "audio": "exam-l5-l41-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l42",
+      "title": "Getting Along in a Changing City",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "xiāngchǔ is about getting along, while xiāngsì is about looking alike. Both begin with xiāng, which suggests a two-way link.",
+          "say": "shyang-choo is about getting along, while shyang-sih is about looking alike. Both begin with shyang, which suggests a two-way link.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l42-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我们相处得不错，一起想念乡村的朋友。",
+          "pinyin": "Wǒmen xiāngchǔ de búcuò, yìqǐ xiǎngniàn xiāngcūn de péngyou.",
+          "translation": "We get along well and often miss our friends in the village.",
+          "audio": "exam-l5-l42-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "xiāngdāng means quite or fairly; xiāngduì means relative or comparatively. Use them to soften a claim rather than make it absolute.",
+          "say": "shyang-dahng means quite or fairly; shyang-dway means relative or comparatively. Use them to soften a claim rather than make it absolute.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l42-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "橡皮不见了，抽屉里却有响声。",
+          "pinyin": "Xiàngpí bú jiàn le, chōuti li què yǒu xiǎngshēng.",
+          "translation": "The eraser is gone, but there is a noise in the drawer.",
+          "audio": "exam-l5-l42-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "xiāngguān means related, and xiànshí means reality. In reports, xiànxiàng names a phenomenon and xiànzhuàng names the current situation.",
+          "say": "shyang-gwan means related, and shen-shih means reality. In reports, shen-syang names a phenomenon and shen-jwang names the current situation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l42-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这个项目相当先进，线路也很清楚。",
+          "pinyin": "Zhège xiàngmù xiāngdāng xiānjìn, xiànlù yě hěn qīngchu.",
+          "translation": "This project is quite advanced, and the routes are clear.",
+          "audio": "exam-l5-l42-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "xiāofèi is to spend or consume; a xiāofèizhě is the person doing it. xiāoliàng counts how much sold, and xiàolǜ measures efficiency.",
+          "say": "shyow-fay is to spend or consume; a shyow-fay-jeh is the person doing it. shyow-lyang counts how much sold, and shyow-lyoo measures efficiency.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l42-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "享受阳光时，我显示出的心态很积极。",
+          "pinyin": "Xiǎngshòu yángguāng shí, wǒ xiǎnshì chū de xīntài hěn jījí.",
+          "translation": "While enjoying the sun, the attitude I showed was quite positive.",
+          "audio": "exam-l5-l42-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "xiāoshòu means sales, and xiǎoxíng describes something small in size. A xiéyì is an agreement people sign after negotiation.",
+          "say": "shyow-show means sales, and shyow-shing describes something small in size. A shyeh-yee is an agreement people sign after negotiation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l42-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "限制消费以后，销量没有下降。",
+          "pinyin": "Xiànzhì xiāofèi yǐhòu, xiāoliàng méiyǒu xiàjiàng.",
+          "translation": "After limiting consumption, sales did not fall.",
+          "audio": "exam-l5-l42-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Use xū when something is needed, and xūqiú for demand. xūxīn describes an open, teachable attitude rather than a need.",
+          "say": "Use shoo when something is needed, and shoo-choo for demand. shoo-shin describes an open, teachable attitude rather than a need.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l42-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "显然，这位小姐消化得很快。",
+          "pinyin": "Xiǎnrán, zhè wèi xiǎojiě xiāohuà de hěn kuài.",
+          "translation": "Clearly, this young lady digests things quickly.",
+          "audio": "exam-l5-l42-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "相处",
+          "pinyin": "xiāngchǔ",
+          "english": "to get along with",
+          "audio": "exam-l5-l42-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "乡村",
+          "pinyin": "xiāngcūn",
+          "english": "village; countryside",
+          "audio": "exam-l5-l42-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "相当",
+          "pinyin": "xiāngdāng",
+          "english": "quite; fairly",
+          "audio": "exam-l5-l42-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "相对",
+          "pinyin": "xiāngduì",
+          "english": "relative; comparatively",
+          "audio": "exam-l5-l42-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "相关",
+          "pinyin": "xiāngguān",
+          "english": "related; relevant",
+          "audio": "exam-l5-l42-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "项目",
+          "pinyin": "xiàngmù",
+          "english": "project; item",
+          "audio": "exam-l5-l42-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "想念",
+          "pinyin": "xiǎngniàn",
+          "english": "to miss; to long for",
+          "audio": "exam-l5-l42-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "橡皮",
+          "pinyin": "xiàngpí",
+          "english": "eraser",
+          "audio": "exam-l5-l42-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "向上",
+          "pinyin": "xiàngshàng",
+          "english": "upward",
+          "audio": "exam-l5-l42-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "响声",
+          "pinyin": "xiǎngshēng",
+          "english": "sound; noise",
+          "audio": "exam-l5-l42-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "享受",
+          "pinyin": "xiǎngshòu",
+          "english": "to enjoy",
+          "audio": "exam-l5-l42-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "相似",
+          "pinyin": "xiāngsì",
+          "english": "similar; alike",
+          "audio": "exam-l5-l42-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "想象",
+          "pinyin": "xiǎngxiàng",
+          "english": "to imagine",
+          "audio": "exam-l5-l42-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "象征",
+          "pinyin": "xiàngzhēng",
+          "english": "to symbolize; symbol",
+          "audio": "exam-l5-l42-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "先后",
+          "pinyin": "xiānhòu",
+          "english": "in sequence; one after another",
+          "audio": "exam-l5-l42-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "先进",
+          "pinyin": "xiānjìn",
+          "english": "advanced",
+          "audio": "exam-l5-l42-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "线路",
+          "pinyin": "xiànlù",
+          "english": "route; line",
+          "audio": "exam-l5-l42-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "显然",
+          "pinyin": "xiǎnrán",
+          "english": "obvious; clearly",
+          "audio": "exam-l5-l42-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "现实",
+          "pinyin": "xiànshí",
+          "english": "reality; practical",
+          "audio": "exam-l5-l42-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "显示",
+          "pinyin": "xiǎnshì",
+          "english": "to display; to show",
+          "audio": "exam-l5-l42-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "现象",
+          "pinyin": "xiànxiàng",
+          "english": "phenomenon",
+          "audio": "exam-l5-l42-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "限制",
+          "pinyin": "xiànzhì",
+          "english": "to limit; restriction",
+          "audio": "exam-l5-l42-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "现状",
+          "pinyin": "xiànzhuàng",
+          "english": "current situation",
+          "audio": "exam-l5-l42-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "消费",
+          "pinyin": "xiāofèi",
+          "english": "to consume; spending",
+          "audio": "exam-l5-l42-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "消费者",
+          "pinyin": "xiāofèizhě",
+          "english": "consumer",
+          "audio": "exam-l5-l42-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "消化",
+          "pinyin": "xiāohuà",
+          "english": "to digest",
+          "audio": "exam-l5-l42-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "消极",
+          "pinyin": "xiāojí",
+          "english": "negative; passive",
+          "audio": "exam-l5-l42-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "小姐",
+          "pinyin": "xiǎojiě",
+          "english": "Miss; young lady",
+          "audio": "exam-l5-l42-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "销量",
+          "pinyin": "xiāoliàng",
+          "english": "sales volume",
+          "audio": "exam-l5-l42-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "效率",
+          "pinyin": "xiàolǜ",
+          "english": "efficiency",
+          "audio": "exam-l5-l42-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他们俩相处得很好，一起在乡村住了半年。",
+          "pinyin": "Tāmen liǎ xiāngchǔ de hěn hǎo, yìqǐ zài xiāngcūn zhù le bàn nián.",
+          "english": "The two of them get along well and lived in a village together for half a year.",
+          "audio": "exam-l5-l42-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这个项目相当复杂，进度却相对顺利。",
+          "pinyin": "Zhège xiàngmù xiāngdāng fùzá, jìndù què xiāngduì shùnlì.",
+          "english": "This project is quite complex, but its progress is comparatively smooth.",
+          "audio": "exam-l5-l42-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我很想念那位相关的负责人，想问他一个问题。",
+          "pinyin": "Wǒ hěn xiǎngniàn nà wèi xiāngguān de fùzé rén, xiǎng wèn tā yí ge wèntí.",
+          "english": "I really miss the person in charge who was involved and want to ask him a question.",
+          "audio": "exam-l5-l42-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我的橡皮不见了，抽屉里传来响声。",
+          "pinyin": "Wǒ de xiàngpí bú jiàn le, chōuti li chuánlái xiǎngshēng.",
+          "english": "My eraser is gone, and a noise came from the drawer.",
+          "audio": "exam-l5-l42-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他把椅子向上抬，动作显得很小心。",
+          "pinyin": "Tā bǎ yǐzi xiàngshàng tái, dòngzuò xiǎnde hěn xiǎoxīn.",
+          "english": "He lifted the chair upward, moving very carefully.",
+          "audio": "exam-l5-l42-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "坐在窗边享受阳光，是我想象中的假期。",
+          "pinyin": "Zuò zài chuāngbiān xiǎngshòu yángguāng, shì wǒ xiǎngxiàng zhōng de jiàqī.",
+          "english": "Sitting by the window enjoying the sunshine is the holiday I imagined.",
+          "audio": "exam-l5-l42-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这对双胞胎很相似，笑容象征着好运。",
+          "pinyin": "Zhè duì shuāngbāotāi hěn xiāngsì, xiàoróng xiàngzhēng zhe hǎo yùn.",
+          "english": "The twins look very similar, and their smiles symbolize good luck.",
+          "audio": "exam-l5-l42-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我们先讨论方案，先后决定了三件事。",
+          "pinyin": "Wǒmen xiān tǎolùn fāng'àn, xiānhòu juédìng le sān jiàn shì.",
+          "english": "We discussed the plan first and then decided on three things in sequence.",
+          "audio": "exam-l5-l42-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "先进的线路显示在运行图上，情况显然不错。",
+          "pinyin": "Xiānjìn de xiànlù xiǎnshì zài yùnxíng tú shang, qíngkuàng xiǎnrán búcuò.",
+          "english": "The advanced routes are shown on the operation map, and the situation is clearly good.",
+          "audio": "exam-l5-l42-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这个现象和现实有距离，我们看看现状再说。",
+          "pinyin": "Zhège xiànxiàng hé xiànshí yǒu jùlí, wǒmen kànkan xiànzhuàng zài shuō.",
+          "english": "This phenomenon is far from reality; let us look at the current situation first.",
+          "audio": "exam-l5-l42-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "公司限制消费，消费者却更有耐心。",
+          "pinyin": "Gōngsī xiànzhì xiāofèi, xiāofèizhě què gèng yǒu nàixīn.",
+          "english": "The company limits spending, yet consumers are more patient.",
+          "audio": "exam-l5-l42-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "消化慢会影响效率，小姐别为销量太消极。",
+          "pinyin": "Xiāohuà màn huì yǐngxiǎng xiàolǜ, xiǎojiě bié wèi xiāoliàng tài xiāojí.",
+          "english": "Slow digestion can hurt efficiency; miss, do not be so negative about sales volume.",
+          "audio": "exam-l5-l42-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l43",
+      "title": "Routes, Signs and Small Details",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "xiāoshī means to vanish, while xiāoshòu means to sell. The two share a sound but belong to very different stories.",
+          "say": "shyow-shih means to vanish, while shyow-show means to sell. The two share a sound but belong to very different stories.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l43-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "雾消失了，销售员开始整理小店的货物。",
+          "pinyin": "Wù xiāoshī le, xiāoshòu yuán kāishǐ zhěnglǐ xiǎo diàn de huòwù.",
+          "translation": "The fog vanished, and the sales clerk began tidying the shop's goods.",
+          "audio": "exam-l5-l43-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "xiǎoyú means less than; xiàzài is to download. xīcān refers to Western-style food, and a xīguǎn is the straw you drink through.",
+          "say": "shyow-yoo means less than; shyah-dzai is to download. see-tsan refers to Western-style food, and a see-gwan is the straw you drink through.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l43-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "行程表上写着：先行动，再形成计划。",
+          "pinyin": "Xíngchéng biǎo shang xiě zhe: xiān xíngdòng, zài xíngchéng jìhuà.",
+          "translation": "The itinerary reads: act first, then form the plan.",
+          "audio": "exam-l5-l43-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "A fine detail is xìjié, and to describe is xíngróng. If you mail a letter, look for the xìnfēng and write the address clearly.",
+          "say": "A fine detail is shee-jyeh, and to describe is shing-rong. If you mail a letter, look for the shin-feng and write the address clearly.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l43-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "行人很多，车行驶得很慢。",
+          "pinyin": "Xíngrén hěn duō, chē xíngshǐ de hěn màn.",
+          "translation": "There are many pedestrians, and the car is moving slowly.",
+          "audio": "exam-l5-l43-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "xíngchéng can be an itinerary or the verb to form. Context decides: a travel plan versus a shape taking shape.",
+          "say": "shing-cheng can be an itinerary or the verb to form. Context decides: a travel plan versus a shape taking shape.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l43-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个形状很特别，形容起来不容易。",
+          "pinyin": "Zhège xíngzhuàng hěn tèbié, xíngróng qǐlái bù róngyì.",
+          "translation": "This shape is unusual and not easy to describe.",
+          "audio": "exam-l5-l43-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "xíngshì can mean form or situation depending on context. xíngwéi is behavior, and xìngzhì is the nature of a thing.",
+          "say": "shing-shih can mean form or situation depending on context. shing-way is behavior, and shing-jih is the nature of a thing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l43-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "新郎和新娘走在一起，形象很幸运。",
+          "pinyin": "Xīnláng hé xīnniáng zǒu zài yìqǐ, xíngxiàng hěn xìngyùn.",
+          "translation": "The bridegroom and bride walk together, looking truly lucky.",
+          "audio": "exam-l5-l43-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "xīnláng is the bridegroom and xīnniáng the bride. xìngyùn means lucky, a warm word for a happy day.",
+          "say": "shin-lang is the bridegroom and shin-nyang the bride. shing-yun means lucky, a warm word for a happy day.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l43-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "协议写得很细，写作时也用得上这些细节。",
+          "pinyin": "Xiéyì xiě de hěn xì, xiězuò shí yě yòng de shàng zhèxiē xìjié.",
+          "translation": "The agreement is written in detail, and these details help when writing.",
+          "audio": "exam-l5-l43-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "消失",
+          "pinyin": "xiāoshī",
+          "english": "to disappear; to vanish",
+          "audio": "exam-l5-l43-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "销售",
+          "pinyin": "xiāoshòu",
+          "english": "to sell; sales",
+          "audio": "exam-l5-l43-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "小型",
+          "pinyin": "xiǎoxíng",
+          "english": "small-sized",
+          "audio": "exam-l5-l43-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "小于",
+          "pinyin": "xiǎoyú",
+          "english": "less than; smaller than",
+          "audio": "exam-l5-l43-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "下载",
+          "pinyin": "xiàzài",
+          "english": "to download",
+          "audio": "exam-l5-l43-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "西餐",
+          "pinyin": "xīcān",
+          "english": "Western-style meal",
+          "audio": "exam-l5-l43-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "斜",
+          "pinyin": "xié",
+          "english": "slanting; tilted",
+          "audio": "exam-l5-l43-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "协议",
+          "pinyin": "xiéyì",
+          "english": "agreement; deal",
+          "audio": "exam-l5-l43-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "写作",
+          "pinyin": "xiězuò",
+          "english": "writing; composition",
+          "audio": "exam-l5-l43-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "吸管",
+          "pinyin": "xīguǎn",
+          "english": "drinking straw",
+          "audio": "exam-l5-l43-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "细节",
+          "pinyin": "xìjié",
+          "english": "fine detail",
+          "audio": "exam-l5-l43-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "戏剧",
+          "pinyin": "xìjù",
+          "english": "drama; theater",
+          "audio": "exam-l5-l43-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "信封",
+          "pinyin": "xìnfēng",
+          "english": "envelope",
+          "audio": "exam-l5-l43-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "行程",
+          "pinyin": "xíngchéng",
+          "english": "itinerary; route",
+          "audio": "exam-l5-l43-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "形成",
+          "pinyin": "xíngchéng",
+          "english": "to form; take shape",
+          "audio": "exam-l5-l43-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "行动",
+          "pinyin": "xíngdòng",
+          "english": "action; to act",
+          "audio": "exam-l5-l43-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "行人",
+          "pinyin": "xíngrén",
+          "english": "pedestrian",
+          "audio": "exam-l5-l43-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "形容",
+          "pinyin": "xíngróng",
+          "english": "to describe",
+          "audio": "exam-l5-l43-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "形式",
+          "pinyin": "xíngshì",
+          "english": "form; format",
+          "audio": "exam-l5-l43-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "形势",
+          "pinyin": "xíngshì",
+          "english": "situation; circumstances",
+          "audio": "exam-l5-l43-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "行驶",
+          "pinyin": "xíngshǐ",
+          "english": "to drive; to travel",
+          "audio": "exam-l5-l43-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "行为",
+          "pinyin": "xíngwéi",
+          "english": "behavior; conduct",
+          "audio": "exam-l5-l43-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "形象",
+          "pinyin": "xíngxiàng",
+          "english": "image; appearance",
+          "audio": "exam-l5-l43-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "幸运",
+          "pinyin": "xìngyùn",
+          "english": "lucky; good fortune",
+          "audio": "exam-l5-l43-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "性质",
+          "pinyin": "xìngzhì",
+          "english": "nature; quality",
+          "audio": "exam-l5-l43-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "形状",
+          "pinyin": "xíngzhuàng",
+          "english": "shape; outline",
+          "audio": "exam-l5-l43-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "行走",
+          "pinyin": "xíngzǒu",
+          "english": "to walk; move on foot",
+          "audio": "exam-l5-l43-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "新郎",
+          "pinyin": "xīnláng",
+          "english": "bridegroom",
+          "audio": "exam-l5-l43-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "心理",
+          "pinyin": "xīnlǐ",
+          "english": "psychology; mental",
+          "audio": "exam-l5-l43-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "新娘",
+          "pinyin": "xīnniáng",
+          "english": "bride",
+          "audio": "exam-l5-l43-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "雾慢慢消失了，销售人员在街上走着。",
+          "pinyin": "Wù mànmàn xiāoshī le, xiāoshòu rényuán zài jiē shang zǒuzhe.",
+          "english": "The fog gradually vanished while salespeople walked along the street.",
+          "audio": "exam-l5-l43-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这家小店规模小于大型商场，只卖小型电器。",
+          "pinyin": "Zhè jiā xiǎo diàn guīmó xiǎoyú dàxíng shāngchǎng, zhǐ mài xiǎoxíng diànqì.",
+          "english": "This small shop is smaller than a big mall and sells only small appliances.",
+          "audio": "exam-l5-l43-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我下载了一份协议，准备在咖啡馆写作。",
+          "pinyin": "Wǒ xiàzài le yí fèn xiéyì, zhǔnbèi zài kāfēiguǎn xiězuò.",
+          "english": "I downloaded an agreement and got ready to write at the cafe.",
+          "audio": "exam-l5-l43-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他喝西餐汤时用的吸管有点斜。",
+          "pinyin": "Tā hē xīcān tāng shí yòng de xīguǎn yǒudiǎn xié.",
+          "english": "The straw he used for the Western soup was a bit tilted.",
+          "audio": "exam-l5-l43-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这封信封上的细节很特别，值得形容一下。",
+          "pinyin": "Zhè fēng xìnfēng shang de xìjié hěn tèbié, zhídé xíngróng yíxià.",
+          "english": "The details on this envelope are special and worth describing.",
+          "audio": "exam-l5-l43-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "行程表显示形势变了，我们得马上行动。",
+          "pinyin": "Xíngchéng biǎo xiǎnshì xíngshì biàn le, wǒmen děi mǎshàng xíngdòng.",
+          "english": "The itinerary shows the situation has changed, so we must act at once.",
+          "audio": "exam-l5-l43-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "行人走在人行道上，一辆车慢慢行驶过来。",
+          "pinyin": "Xíngrén zǒu zài rénxíngdào shang, yí liàng chē mànmàn xíngshǐ guòlái.",
+          "english": "Pedestrians walked on the sidewalk as a car slowly drove over.",
+          "audio": "exam-l5-l43-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这种行为的形式虽然简单，性质却很严重。",
+          "pinyin": "Zhè zhǒng xíngwéi de xíngshì suīrán jiǎndān, xìngzhì què hěn yánzhòng.",
+          "english": "The form of this behavior is simple, but its nature is serious.",
+          "audio": "exam-l5-l43-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "图片的形状很奇怪，看着像新郎的礼服。",
+          "pinyin": "Túpiàn de xíngzhuàng hěn qíguài, kànzhe xiàng xīnláng de lǐfú.",
+          "english": "The shape in the picture is odd, looking like a bridegroom's suit.",
+          "audio": "exam-l5-l43-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "新娘很幸运，心理压力也不大。",
+          "pinyin": "Xīnniáng hěn xìngyùn, xīnlǐ yālì yě bú dà.",
+          "english": "The bride is lucky and feels little psychological pressure.",
+          "audio": "exam-l5-l43-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他们行走在舞台上，形成了新的形象。",
+          "pinyin": "Tāmen xíngzǒu zài wǔtái shang, xíngchéng le xīn de xíngxiàng.",
+          "english": "They walked across the stage, forming a new image.",
+          "audio": "exam-l5-l43-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "戏剧里那句台词，形容了年轻的恋人。",
+          "pinyin": "Xìjù li nà jù táicí, xíngróng le niánqīng de liànrén.",
+          "english": "That line in the play describes the young lovers.",
+          "audio": "exam-l5-l43-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l44",
+      "title": "Trust, Study and New Ways",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "xìnrèn is to trust, while xīnshǎng is to appreciate. A good xīntài, or mindset, makes both easier.",
+          "say": "shing-ren is to trust, while shin-shahng is to appreciate. A good shin-tie, or mindset, makes both easier.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l44-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我信任这位新人，也欣赏他的西装。",
+          "pinyin": "Wǒ xìnrèn zhè wèi xīnrén, yě xīnshǎng tā de xīzhuāng.",
+          "translation": "I trust this newcomer and also like his suit.",
+          "audio": "exam-l5-l44-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "xīnxíng means new type; xìtǒng means system. xìnyòng is credit, the quality that makes others willing to deal with you.",
+          "say": "shin-shing means new type; shee-tong means system. shin-yong is credit, the quality that makes others willing to deal with you.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l44-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "新型机器吸收得很快，系统也稳定。",
+          "pinyin": "Xīnxíng jīqì xīshōu de hěn kuài, xìtǒng yě wěndìng.",
+          "translation": "The new machine absorbs quickly, and the system is stable too.",
+          "audio": "exam-l5-l44-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "xiūgǎi is to revise text, and xiūjiàn is to build a structure. xiūxián refers to leisure time.",
+          "say": "shyoo-gai is to revise text, and shyoo-jyen is to build a structure. shyoo-shen refers to leisure time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l44-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我们修改了计划，又修建了休闲区。",
+          "pinyin": "Wǒmen xiūgǎi le jìhuà, yòu xiūjiàn le xiūxián qū.",
+          "translation": "We revised the plan and built a leisure area.",
+          "audio": "exam-l5-l44-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "xuānbù is to announce, and xuānchuán is to publicize. A xuǎnshǒu is a contestant in a competition.",
+          "say": "shwan-boo is to announce, and shwan-chwan is to publicize. A shwan-show is a contestant in a competition.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l44-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "只需三分钟，老师就宣布了学分的事。",
+          "pinyin": "Zhǐ xū sān fēnzhōng, lǎoshī jiù xuānbù le xuéfēn de shì.",
+          "translation": "In just three minutes the teacher announced the credit matter.",
+          "audio": "exam-l5-l44-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "xuéfēn are credits, xuékē is a field of study, and xuélì is academic background. xuéshù means academic.",
+          "say": "shweh-fen are credits, shweh-keh is a field of study, and shweh-lee is academic background. shweh-shoo means academic.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l44-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "雪糕卖得很快，宣传也起了作用。",
+          "pinyin": "Xuěgāo mài de hěn kuài, xuānchuán yě qǐ le zuòyòng.",
+          "translation": "The ice cream bars sold fast, and the advertising helped.",
+          "audio": "exam-l5-l44-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "xùnliàn is training; xúnwèn is to ask about something. xúnzhǎo means to look for, and xūqiú means demand.",
+          "say": "shwun-lyen is training; shwun-wen is to ask about something. shwun-jow means to look for, and shoo-choo means demand.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l44-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "呀，学者们迅速地询问了学生的需求。",
+          "pinyin": "Yā, xuézhě men xùnsù de xúnwèn le xuésheng de xūqiú.",
+          "translation": "Oh, the scholars quickly asked about the students' needs.",
+          "audio": "exam-l5-l44-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "信任",
+          "pinyin": "xìnrèn",
+          "english": "to trust",
+          "audio": "exam-l5-l44-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "新人",
+          "pinyin": "xīnrén",
+          "english": "newcomer; newlywed",
+          "audio": "exam-l5-l44-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "欣赏",
+          "pinyin": "xīnshǎng",
+          "english": "to appreciate; admire",
+          "audio": "exam-l5-l44-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "心态",
+          "pinyin": "xīntài",
+          "english": "mindset; attitude",
+          "audio": "exam-l5-l44-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "新型",
+          "pinyin": "xīnxíng",
+          "english": "new type; new model",
+          "audio": "exam-l5-l44-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "信用",
+          "pinyin": "xìnyòng",
+          "english": "credit; trustworthiness",
+          "audio": "exam-l5-l44-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "吸收",
+          "pinyin": "xīshōu",
+          "english": "to absorb; take in",
+          "audio": "exam-l5-l44-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "系统",
+          "pinyin": "xìtǒng",
+          "english": "system; systematic",
+          "audio": "exam-l5-l44-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "修改",
+          "pinyin": "xiūgǎi",
+          "english": "to revise; modify",
+          "audio": "exam-l5-l44-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "修建",
+          "pinyin": "xiūjiàn",
+          "english": "to build; construct",
+          "audio": "exam-l5-l44-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "休闲",
+          "pinyin": "xiūxián",
+          "english": "leisure; to relax",
+          "audio": "exam-l5-l44-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "西装",
+          "pinyin": "xīzhuāng",
+          "english": "suit; business wear",
+          "audio": "exam-l5-l44-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "需",
+          "pinyin": "xū",
+          "english": "to need; require",
+          "audio": "exam-l5-l44-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "宣布",
+          "pinyin": "xuānbù",
+          "english": "to announce; declare",
+          "audio": "exam-l5-l44-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "宣传",
+          "pinyin": "xuānchuán",
+          "english": "to publicize; promote",
+          "audio": "exam-l5-l44-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "选手",
+          "pinyin": "xuǎnshǒu",
+          "english": "contestant; competitor",
+          "audio": "exam-l5-l44-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "学分",
+          "pinyin": "xuéfēn",
+          "english": "academic credit",
+          "audio": "exam-l5-l44-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "雪糕",
+          "pinyin": "xuěgāo",
+          "english": "ice cream bar",
+          "audio": "exam-l5-l44-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "学科",
+          "pinyin": "xuékē",
+          "english": "field of study; subject",
+          "audio": "exam-l5-l44-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "学历",
+          "pinyin": "xuélì",
+          "english": "educational background",
+          "audio": "exam-l5-l44-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "学年",
+          "pinyin": "xuénián",
+          "english": "school year",
+          "audio": "exam-l5-l44-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "学术",
+          "pinyin": "xuéshù",
+          "english": "academic; scholarship",
+          "audio": "exam-l5-l44-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "学者",
+          "pinyin": "xuézhě",
+          "english": "scholar",
+          "audio": "exam-l5-l44-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "训练",
+          "pinyin": "xùnliàn",
+          "english": "to train; training",
+          "audio": "exam-l5-l44-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "迅速",
+          "pinyin": "xùnsù",
+          "english": "rapid; swift",
+          "audio": "exam-l5-l44-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "询问",
+          "pinyin": "xúnwèn",
+          "english": "to inquire; ask about",
+          "audio": "exam-l5-l44-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "寻找",
+          "pinyin": "xúnzhǎo",
+          "english": "to look for; seek",
+          "audio": "exam-l5-l44-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "需求",
+          "pinyin": "xūqiú",
+          "english": "demand; requirement",
+          "audio": "exam-l5-l44-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "虚心",
+          "pinyin": "xūxīn",
+          "english": "open-minded; humble",
+          "audio": "exam-l5-l44-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "呀",
+          "pinyin": "yā",
+          "english": "ah; oh (interjection)",
+          "audio": "exam-l5-l44-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我很信任那位新人，也欣赏他的心态。",
+          "pinyin": "Wǒ hěn xìnrèn nà wèi xīnrén, yě xīnshǎng tā de xīntài.",
+          "english": "I trust that newcomer and admire his attitude.",
+          "audio": "exam-l5-l44-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这种新型产品信用好，系统的说明也很清楚。",
+          "pinyin": "Zhè zhǒng xīnxíng chǎnpǐn xìnyòng hǎo, xìtǒng de shuōmíng yě hěn qīngchu.",
+          "english": "This new type of product has good credit, and the system instructions are clear.",
+          "audio": "exam-l5-l44-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我们修改了方案，又修建了一座休闲小屋。",
+          "pinyin": "Wǒmen xiūgǎi le fāng'àn, yòu xiūjiàn le yí zuò xiūxián xiǎo wū.",
+          "english": "We revised the plan and built a small leisure hut.",
+          "audio": "exam-l5-l44-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他穿着西装去上课，只需要三学分。",
+          "pinyin": "Tā chuān zhe xīzhuāng qù shàngkè, zhǐ xū yào sān xuéfēn.",
+          "english": "He wears a suit to class and only needs three credits.",
+          "audio": "exam-l5-l44-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "老板宣布了新规定，选手们迅速询问细节。",
+          "pinyin": "Lǎobǎn xuānbù le xīn guīdìng, xuǎnshǒu men xùnsù xúnwèn xìjié.",
+          "english": "The boss announced the new rules, and the contestants quickly asked about the details.",
+          "audio": "exam-l5-l44-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这支雪糕很好吃，宣传也做得不错。",
+          "pinyin": "Zhè zhī xuěgāo hěn hǎochī, xuānchuán yě zuò de búcuò.",
+          "english": "This ice cream bar tastes good, and the advertising is not bad either.",
+          "audio": "exam-l5-l44-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "她选的学科很难，学历却不是最重要的。",
+          "pinyin": "Tā xuǎn de xuékē hěn nán, xuélì què bú shì zuì zhòngyào de.",
+          "english": "The subject she chose is hard, but academic credentials are not the most important thing.",
+          "audio": "exam-l5-l44-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这个学年，学者们完成了学术报告。",
+          "pinyin": "Zhège xuénián, xuézhě men wánchéng le xuéshù bàogào.",
+          "english": "This academic year, the scholars completed their academic reports.",
+          "audio": "exam-l5-l44-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "训练之后，他寻找资料的态度更虚心了。",
+          "pinyin": "Xùnliàn zhīhòu, tā xúnzhǎo zīliào de tàidù gèng xūxīn le.",
+          "english": "After training, his attitude toward looking for materials became more open-minded.",
+          "audio": "exam-l5-l44-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "需求增加了，公司吸收了很多新员工。",
+          "pinyin": "Xūqiú zēngjiā le, gōngsī xīshōu le hěn duō xīn yuángōng.",
+          "english": "Demand increased, and the company took on many new employees.",
+          "audio": "exam-l5-l44-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "呀，我把学分证落在宿舍了。",
+          "pinyin": "Yā, wǒ bǎ xuéfēnzhèng là zài sùshè le.",
+          "english": "Oh, I left my credit certificate in the dorm.",
+          "audio": "exam-l5-l44-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "那位选手的西装很合身，笑容也很自然。",
+          "pinyin": "Nà wèi xuǎnshǒu de xīzhuāng hěn héshēn, xiàoróng yě hěn zìrán.",
+          "english": "That contestant's suit fits well and his smile looks natural.",
+          "audio": "exam-l5-l44-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l45",
+      "title": "Along the River at Night",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "yáchǐ are teeth, and yājīn is a deposit. yán means along, a word you hear often in directions.",
+          "say": "yah-chih are teeth, and yah-jin is a deposit. yen means along, a word you hear often in directions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l45-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "押金交了，阳台也能看见。",
+          "pinyin": "Yājīn jiāo le, yángtái yě néng kànjiàn.",
+          "translation": "The deposit is paid, and the balcony is visible too.",
+          "audio": "exam-l5-l45-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "yáncháng is to extend time or length, and yánfā is research and development. yàngshì is the style or pattern of a product.",
+          "say": "yen-chahng is to extend time or length, and yen-fah is research and development. yang-shih is the style or pattern of a product.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l45-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "沿着河走，延长了散步的时间。",
+          "pinyin": "Yán zhe hé zǒu, yáncháng le sànbù de shíjiān.",
+          "translation": "Walking along the river extended the time of the stroll.",
+          "audio": "exam-l5-l45-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "A speech is yǎnjiǎng, and tears are yǎnlèi. When a tone is yánsù, it means serious or solemn.",
+          "say": "A speech is yen-jyang, and tears are yen-lay. When a tone is yen-soo, it means serious or solemn.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l45-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "研发的新样式在夜间展出了。",
+          "pinyin": "Yánfā de xīn yàngshì zài yèjiān zhǎnchū le.",
+          "translation": "The newly developed style was displayed at night.",
+          "audio": "exam-l5-l45-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "To shake is yáo, to bite is yǎo, and the yāo is the waist. A yāzi is the duck that waddles by.",
+          "say": "To shake is yow, to bite is yow, and the yow is the waist. A yah-dz is the duck that waddles by.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l45-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他严肃的演讲让我流下眼泪。",
+          "pinyin": "Tā yánsù de yǎnjiǎng ràng wǒ liú xià yǎnlèi.",
+          "translation": "His serious speech brought tears to my eyes.",
+          "audio": "exam-l5-l45-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "yàobù(rán) means otherwise, and yàobúshì means if it were not for. They look similar but do different jobs in a sentence.",
+          "say": "yow-boo(rahn) means otherwise, and yow-boo-shih means if it were not for. They look similar but do different jobs in a sentence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l45-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "药厂研制药品，药物很便宜。",
+          "pinyin": "Yàochǎng yánzhì yàopǐn, yàowù hěn piányi.",
+          "translation": "The drug company developed medicines, and the drugs are cheap.",
+          "audio": "exam-l5-l45-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "yèjiān is nighttime, yèshì is a night market, and yèwù is business or professional work. yèyú describes spare time.",
+          "say": "yeh-jyen is nighttime, yeh-shih is a night market, and yeh-woo is business or professional work. yeh-yoo describes spare time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l45-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "鸭子摇了摇腰，咬着一次性餐盒走了。",
+          "pinyin": "Yāzi yáo le yáo yāo, yǎo zhe yícìxìng cānhé zǒu le.",
+          "translation": "The duck swayed its body and walked off biting a disposable food box.",
+          "audio": "exam-l5-l45-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "牙齿",
+          "pinyin": "yáchǐ",
+          "english": "tooth; teeth",
+          "audio": "exam-l5-l45-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "押金",
+          "pinyin": "yājīn",
+          "english": "deposit money",
+          "audio": "exam-l5-l45-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "沿",
+          "pinyin": "yán",
+          "english": "along; to follow",
+          "audio": "exam-l5-l45-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "眼",
+          "pinyin": "yǎn",
+          "english": "eye; a glance",
+          "audio": "exam-l5-l45-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "延长",
+          "pinyin": "yáncháng",
+          "english": "to extend; lengthen",
+          "audio": "exam-l5-l45-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "研发",
+          "pinyin": "yánfā",
+          "english": "research and development",
+          "audio": "exam-l5-l45-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "样式",
+          "pinyin": "yàngshì",
+          "english": "style; pattern",
+          "audio": "exam-l5-l45-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "阳台",
+          "pinyin": "yángtái",
+          "english": "balcony",
+          "audio": "exam-l5-l45-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "演讲",
+          "pinyin": "yǎnjiǎng",
+          "english": "speech; to give a talk",
+          "audio": "exam-l5-l45-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "眼泪",
+          "pinyin": "yǎnlèi",
+          "english": "tears",
+          "audio": "exam-l5-l45-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "严肃",
+          "pinyin": "yánsù",
+          "english": "serious; solemn",
+          "audio": "exam-l5-l45-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "研制",
+          "pinyin": "yánzhì",
+          "english": "to develop; manufacture",
+          "audio": "exam-l5-l45-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "摇",
+          "pinyin": "yáo",
+          "english": "to shake; sway",
+          "audio": "exam-l5-l45-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "咬",
+          "pinyin": "yǎo",
+          "english": "to bite",
+          "audio": "exam-l5-l45-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "腰",
+          "pinyin": "yāo",
+          "english": "waist; lower back",
+          "audio": "exam-l5-l45-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "要不（然）",
+          "pinyin": "yàobù(rán)",
+          "english": "otherwise; or else",
+          "audio": "exam-l5-l45-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "要不是",
+          "pinyin": "yàobúshì",
+          "english": "if it were not for",
+          "audio": "exam-l5-l45-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "药品",
+          "pinyin": "yàopǐn",
+          "english": "medicines; pharmaceuticals",
+          "audio": "exam-l5-l45-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "药物",
+          "pinyin": "yàowù",
+          "english": "medicine; drug",
+          "audio": "exam-l5-l45-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "压岁钱",
+          "pinyin": "yāsuìqián",
+          "english": "New Year money for children",
+          "audio": "exam-l5-l45-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "鸭子",
+          "pinyin": "yāzi",
+          "english": "duck",
+          "audio": "exam-l5-l45-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "夜间",
+          "pinyin": "yèjiān",
+          "english": "at night; nighttime",
+          "audio": "exam-l5-l45-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "夜市",
+          "pinyin": "yèshì",
+          "english": "night market",
+          "audio": "exam-l5-l45-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "业务",
+          "pinyin": "yèwù",
+          "english": "business; professional work",
+          "audio": "exam-l5-l45-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "业余",
+          "pinyin": "yèyú",
+          "english": "spare time; amateur",
+          "audio": "exam-l5-l45-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "移",
+          "pinyin": "yí",
+          "english": "to move; shift",
+          "audio": "exam-l5-l45-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "亿",
+          "pinyin": "yì",
+          "english": "one hundred million",
+          "audio": "exam-l5-l45-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "乙",
+          "pinyin": "yǐ",
+          "english": "second; letter B",
+          "audio": "exam-l5-l45-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "以",
+          "pinyin": "yǐ",
+          "english": "with; by; in order to",
+          "audio": "exam-l5-l45-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "一次性",
+          "pinyin": "yícìxìng",
+          "english": "disposable; one-time",
+          "audio": "exam-l5-l45-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "刷牙时别太用力，牙齿会受伤。",
+          "pinyin": "Shuā yá shí bié tài yònglì, yáchǐ huì shòushāng.",
+          "english": "Do not brush too hard, or your teeth may get hurt.",
+          "audio": "exam-l5-l45-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "租房子要先交押金，还要看看阳台。",
+          "pinyin": "Zū fángzi yào xiān jiāo yājīn, hái yào kànkan yángtái.",
+          "english": "To rent a place you first pay a deposit and also look at the balcony.",
+          "audio": "exam-l5-l45-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "沿着河边走，眼前的景色很美。",
+          "pinyin": "Yán zhe hébiān zǒu, yǎnqián de jǐngsè hěn měi.",
+          "english": "Walking along the river, the view before your eyes is beautiful.",
+          "audio": "exam-l5-l45-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "公司延长了工期，研发新样式需要时间。",
+          "pinyin": "Gōngsī yáncháng le gōngqī, yánfā xīn yàngshì xūyào shíjiān.",
+          "english": "The company extended the schedule; developing a new style takes time.",
+          "audio": "exam-l5-l45-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他的演讲很严肃，大家都感动得流眼泪。",
+          "pinyin": "Tā de yǎnjiǎng hěn yánsù, dàjiā dōu gǎndòng de liú yǎnlèi.",
+          "english": "His speech was solemn, and everyone was moved to tears.",
+          "audio": "exam-l5-l45-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "药厂研制新药品，药物价格却没变。",
+          "pinyin": "Yàochǎng yánzhì xīn yàopǐn, yàowù jiàgé què méi biàn.",
+          "english": "The drug company developed new medicines, but drug prices did not change.",
+          "audio": "exam-l5-l45-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "小鸭子摇摇摆摆地走，还咬了我的裤脚。",
+          "pinyin": "Xiǎo yāzi yáoyáobǎibǎi de zǒu, hái yǎo le wǒ de kùjiǎo.",
+          "english": "The little duck waddled along and even bit my trouser leg.",
+          "audio": "exam-l5-l45-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "腰有点酸，站起来走一走吧。",
+          "pinyin": "Yāo yǒudiǎn suān, zhàn qǐlái zǒuyizǒu ba.",
+          "english": "My lower back is a bit sore; stand up and walk around a little.",
+          "audio": "exam-l5-l45-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "要不（然）夜间去夜市，用一次性餐盒装压岁钱买的点心。",
+          "pinyin": "Yàobù(rán) yèjiān qù yèshì, yòng yícìxìng cānhé zhuāng yāsuìqián mǎi de diǎnxin.",
+          "english": "Otherwise let us go to the night market after dark and put snacks bought with New Year money into a disposable box.",
+          "audio": "exam-l5-l45-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "要不是他帮忙，我的业务不会在三年里做到一亿。",
+          "pinyin": "Yàobúshì tā bāngmáng, wǒ de yèwù bú huì zài sān nián li zuò dào yí yì.",
+          "english": "If he had not helped, my business would not have reached a hundred million in three years.",
+          "audio": "exam-l5-l45-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "业余时间我以爱心相助，移走了那块写着“乙”的牌子。",
+          "pinyin": "Yèyú shíjiān wǒ yǐ àixīn xiāngzhù, yí zǒu le nà kuài xiě zhe “yǐ” de páizi.",
+          "english": "In my spare time I helped with kindness and moved away the sign marked B.",
+          "audio": "exam-l5-l45-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他拿着红包笑了，眼睛里全是温柔。",
+          "pinyin": "Tā ná zhe hóngbāo xiào le, yǎnjing li quán shì wēnróu.",
+          "english": "He held the red envelope and smiled, his eyes full of tenderness.",
+          "audio": "exam-l5-l45-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

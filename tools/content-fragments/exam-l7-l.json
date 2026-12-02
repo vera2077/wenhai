@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l56",
+      "title": "Settling In: Rescue, Readiness and Quick Wits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The 就 (jiù) family clusters around settling into a place or role. 就绪 (jiùxù) means all is ready, 就任 (jiùrèn) is taking office, and 就座 (jiùzuò) is being seated. Note 就地 (jiùdì) for on the spot and 就近 (jiùjìn) for nearby.",
+          "say": "t huh 就 (jyo) fah mee l y c loo s ter s a roh n d suh t t lying in toh a p lah tsuh o r roh luh. 就绪 (jyo xù) muh an s a l l i s ruh a d y, 就任 (jyo rèn) i s tah kying o f fee tsuh, an d 就座 (jyo dzooò) i s bay n g suh a tuh d. noh tuh 就地 (jyo dì) foh r o n t huh s poh t an d 就近 (jyo jìn) foh r nuh a r b y.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l56-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "会议一切就绪，请大家就座。",
+          "pinyin": "Huìyí yíqiè jiùxù, qǐng dàjiā jiùzuò.",
+          "translation": "Everything is ready for the meeting; please take your seats.",
+          "audio": "exam-l7-l56-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "For rescue work, Chinese distinguishes 救济 (jiùjì), giving aid, from 救治 (jiùzhì), treating and saving lives. The idiom 救死扶伤 (jiùsǐ-fúshāng) praises medical workers who heal the wounded.",
+          "say": "foh r ruh s tsoo e woh r k, chyin e suh dee s tying ui shuh s 救济 (jyo jì), gee v ing ai d, f roh m 救治 (jyo z hì), t ruh a tying an d sah v ing lee ve s. t huh i dee o m 救死扶伤 (jyo sǐ-foo s hān g) p reye suh s muh dee tsah l woh r ker s w hoh huh a l t huh woh n duh d.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l56-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "救援队连夜救济灾民，全力救治伤员。",
+          "pinyin": "Jiùyuán duì liányè jiùjì zāimín, quánlì jiùzhì shāngyuán.",
+          "translation": "The rescue team gave relief to victims overnight and spared no effort in treating the wounded.",
+          "audio": "exam-l7-l56-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Greeting formulas are formal and warm: 久仰 (jiǔyǎng) says I have long admired you, while 久违 (jiǔwéi) is long time no see. Use the polite 您 (nín) with either.",
+          "say": "g ruh e tying foh r moo lah s a ruh foh r mah l an d wah r m: 久仰 (jyo yǎn g) sah y s i hah ve lohng a d mee ruh d yoh, w hee luh 久违 (jyo wéi) i s lohng tee muh noh suh e. u suh t huh poh lee tuh 您 (nyin) wee t h ei t her.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l56-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "久违了！我久仰您的大名，今天终于见面。",
+          "pinyin": "Jiǔwéi le! Wǒ jiǔyǎng nín de dà míng, jīntiān zhōngyú jiànmiàn.",
+          "translation": "Long time no see! I have long admired your reputation; today we finally meet.",
+          "audio": "exam-l7-l56-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "For medical visits, 就医 (jiùyī) is general seek-care, while 就诊 (jiùzhěn) is being seen at a clinic. 及早 (jízǎo) means early, and 急性 (jíxìng) describes an acute condition.",
+          "say": "foh r muh dee tsah l v i see t s, 就医 (jyo yī) i s gun er a l suh e k-tsah ruh, w hee luh 就诊 (jyo z hěn) i s bay n g suh en a t a c lyin i c. 及早 (jee zǎo) muh an s e a r l y, an d 急性 (jee xìn g) duh s c ree buh s an a tsoo tuh tsoh n dee tee o n.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l56-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他急性发作，及早就医，在医院就诊。",
+          "pinyin": "Tā jíxìng fāzuò, jízǎo jiùyī, zài yīyuàn jiùzhěn.",
+          "translation": "He had an acute attack, sought care early, and was seen at the hospital.",
+          "audio": "exam-l7-l56-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Words built on 急 and 积: 急于求成 (jíyú-qiúchéng) is rushing for quick success, 急中生智 (jízhōng-shēngzhì) is finding wit in a crisis, and 积攒 (jīzǎn) is saving bit by bit.",
+          "say": "woh r d s bway l t o n 急 an d 积: 急于求成 (jee yú-chyo c hén g) i s roo shying foh r chway c k soo c tsuh s s, 急中生智 (jee z hōn g-shung z hì) i s fyin dying wee t in a c ree see s, an d 积攒 (jee zǎn) i s sah v ing bee t b y bee t.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l56-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "别急于求成，积攒经验，危急时才能急中生智。",
+          "pinyin": "Bié jíyú-qiúchéng, jīzǎn jīngyàn, wēijí shí cáinéng jízhōng-shēngzhì.",
+          "translation": "Do not rush for quick success; build experience, and in a crisis you will find a clever idea.",
+          "audio": "exam-l7-l56-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For work and numbers: 绩效 (jìxiào) is performance, 纪要 (jìyào) is meeting minutes, 基准 (jīzhǔn) a benchmark, 激增 (jīzēng) a sharp surge, and 集装箱 (jízhuāngxiāng) a shipping container.",
+          "say": "foh r woh r k an d noo m ber s: 绩效 (jee sheeào) i s per foh r mahn tsuh, 纪要 (jee yào) i s muh e tying myin u tuh s, 基准 (jee z hǔn) a bun c h mah r k, 激增 (jee zēn g) a shah r p soo r guh, an d 集装箱 (jee jooān g shyang) a shee p pying tsoh n teye ner.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l56-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "纪要显示绩效激增，我们以去年为基准。",
+          "pinyin": "Jìyào xiǎnshì jìxiào jīzēng, wǒmen yǐ qùnián wéi jīzhǔn.",
+          "translation": "The minutes show performance surged; we use last year as the benchmark.",
+          "audio": "exam-l7-l56-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "就此",
+          "pinyin": "jiùcǐ",
+          "english": "then and there; accordingly",
+          "audio": "exam-l7-l56-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "就地",
+          "pinyin": "jiùdì",
+          "english": "on the spot; right where one is",
+          "audio": "exam-l7-l56-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "救济",
+          "pinyin": "jiùjì",
+          "english": "to provide relief; aid",
+          "audio": "exam-l7-l56-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "就近",
+          "pinyin": "jiùjìn",
+          "english": "nearby; at the closest place",
+          "audio": "exam-l7-l56-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "酒楼",
+          "pinyin": "jiǔlóu",
+          "english": "a large restaurant; banquet hall",
+          "audio": "exam-l7-l56-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "就任",
+          "pinyin": "jiùrèn",
+          "english": "to take up a post",
+          "audio": "exam-l7-l56-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "救死扶伤",
+          "pinyin": "jiùsǐ-fúshāng",
+          "english": "to heal the wounded and rescue the dying",
+          "audio": "exam-l7-l56-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "久违",
+          "pinyin": "jiǔwéi",
+          "english": "long time no see",
+          "audio": "exam-l7-l56-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "就绪",
+          "pinyin": "jiùxù",
+          "english": "ready; all set",
+          "audio": "exam-l7-l56-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "久仰",
+          "pinyin": "jiǔyǎng",
+          "english": "have long admired someone",
+          "audio": "exam-l7-l56-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "就医",
+          "pinyin": "jiùyī",
+          "english": "to see a doctor; seek medical care",
+          "audio": "exam-l7-l56-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "就诊",
+          "pinyin": "jiùzhěn",
+          "english": "to visit a clinic",
+          "audio": "exam-l7-l56-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "就职",
+          "pinyin": "jiùzhí",
+          "english": "to assume office",
+          "audio": "exam-l7-l56-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "救治",
+          "pinyin": "jiùzhì",
+          "english": "to treat and save a patient",
+          "audio": "exam-l7-l56-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "就座",
+          "pinyin": "jiùzuò",
+          "english": "to take one's seat",
+          "audio": "exam-l7-l56-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "极限",
+          "pinyin": "jíxiàn",
+          "english": "limit; extreme",
+          "audio": "exam-l7-l56-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "迹象",
+          "pinyin": "jìxiàng",
+          "english": "sign; indication",
+          "audio": "exam-l7-l56-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "吉祥物",
+          "pinyin": "jíxiángwù",
+          "english": "mascot; lucky symbol",
+          "audio": "exam-l7-l56-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "绩效",
+          "pinyin": "jìxiào",
+          "english": "performance; results",
+          "audio": "exam-l7-l56-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "讥笑",
+          "pinyin": "jīxiào",
+          "english": "to ridicule; sneer at",
+          "audio": "exam-l7-l56-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "急性",
+          "pinyin": "jíxìng",
+          "english": "acute illness; impatient",
+          "audio": "exam-l7-l56-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "记性",
+          "pinyin": "jìxing",
+          "english": "memory; ability to remember",
+          "audio": "exam-l7-l56-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "畸形",
+          "pinyin": "jīxíng",
+          "english": "deformed; abnormal",
+          "audio": "exam-l7-l56-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "积蓄",
+          "pinyin": "jīxù",
+          "english": "to accumulate; savings",
+          "audio": "exam-l7-l56-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "挤压",
+          "pinyin": "jǐyā",
+          "english": "to squeeze; press together",
+          "audio": "exam-l7-l56-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "纪要",
+          "pinyin": "jìyào",
+          "english": "minutes of a meeting",
+          "audio": "exam-l7-l56-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "记忆犹新",
+          "pinyin": "jìyì-yóuxīn",
+          "english": "still fresh in one's memory",
+          "audio": "exam-l7-l56-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "急于",
+          "pinyin": "jíyú",
+          "english": "eager to; anxious to",
+          "audio": "exam-l7-l56-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "基于",
+          "pinyin": "jīyú",
+          "english": "based on; on the basis of",
+          "audio": "exam-l7-l56-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "急于求成",
+          "pinyin": "jíyú-qiúchéng",
+          "english": "eager for quick success",
+          "audio": "exam-l7-l56-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "积攒",
+          "pinyin": "jīzǎn",
+          "english": "to save up little by little",
+          "audio": "exam-l7-l56-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "急躁",
+          "pinyin": "jízào",
+          "english": "impatient; rash",
+          "audio": "exam-l7-l56-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "及早",
+          "pinyin": "jízǎo",
+          "english": "as early as possible",
+          "audio": "exam-l7-l56-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "激增",
+          "pinyin": "jīzēng",
+          "english": "to surge; increase sharply",
+          "audio": "exam-l7-l56-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "机智",
+          "pinyin": "jīzhì",
+          "english": "witty; quick-witted",
+          "audio": "exam-l7-l56-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "急中生智",
+          "pinyin": "jízhōng-shēngzhì",
+          "english": "to think of a clever idea in an emergency",
+          "audio": "exam-l7-l56-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "集装箱",
+          "pinyin": "jízhuāngxiāng",
+          "english": "shipping container",
+          "audio": "exam-l7-l56-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "基准",
+          "pinyin": "jīzhǔn",
+          "english": "benchmark; baseline",
+          "audio": "exam-l7-l56-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "集资",
+          "pinyin": "jízī",
+          "english": "to raise funds",
+          "audio": "exam-l7-l56-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "圈",
+          "pinyin": "juàn",
+          "english": "pen; enclosure for animals",
+          "audio": "exam-l7-l56-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "会议一切就绪，他就座后宣布开始。",
+          "pinyin": "Huìyí yíqiè jiùxù, tā jiùzuò hòu xuānbù kāishǐ.",
+          "english": "Everything is ready; he announced the start after taking his seat.",
+          "audio": "exam-l7-l56-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他就任后就地就近在酒楼安排了欢迎宴。",
+          "pinyin": "Tā jiùrèn hòu jiùdì jiùjìn zài jiǔlóu ānpái le huānyíng yàn.",
+          "english": "After taking office he arranged a welcome banquet at a nearby restaurant on the spot.",
+          "audio": "exam-l7-l56-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "灾区急需救济，救援队连夜救治伤员。",
+          "pinyin": "Zāiqū jíxū jiùjì, jiùyuán duì liányè jiùzhì shāngyuán.",
+          "english": "The disaster area urgently needed relief, and the rescue team treated the wounded overnight.",
+          "audio": "exam-l7-l56-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "久违了，老朋友！我早就久仰您的大名。",
+          "pinyin": "Jiǔwéi le, lǎo péngyou! Wǒ zǎo jiù jiǔyǎng nín de dà míng.",
+          "english": "Long time no see, old friend! I have long admired your reputation.",
+          "audio": "exam-l7-l56-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他去医院就诊，医生建议他及早就医。",
+          "pinyin": "Tā qù yīyuàn jiùzhěn, yīshēng jiànyì tā jízǎo jiùyī.",
+          "english": "He went to the clinic, and the doctor advised him to seek care early.",
+          "audio": "exam-l7-l56-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "有迹象表明，集资计划基于可靠的基准。",
+          "pinyin": "Yǒu jìxiàng biǎomíng, jízī jìhuà jīyú kěkào de jīzhǔn.",
+          "english": "There are signs the fundraising plan is based on a reliable benchmark.",
+          "audio": "exam-l7-l56-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "那只熊猫是运动会的吉祥物。",
+          "pinyin": "Nà zhī xióngmāo shì yùndònghuì de jíxiángwù.",
+          "english": "That panda is the games' mascot.",
+          "audio": "exam-l7-l56-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "新经理就职后，公司对员工的绩效作了详细纪要。",
+          "pinyin": "Xīn jīnglǐ jiùzhí hòu, gōngsī duì yuángōng de jìxiào zuò le xiángxì jìyào.",
+          "english": "After the new manager took office, the company made detailed minutes on staff performance.",
+          "audio": "exam-l7-l56-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他记性好，对那次经历记忆犹新。",
+          "pinyin": "Tā jìxing hǎo, duì nà cì jīnglì jìyì-yóuxīn.",
+          "english": "He has a good memory and that experience is still fresh in his mind.",
+          "audio": "exam-l7-l56-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "别讥笑他急躁，他只是急于求成。",
+          "pinyin": "Bié jīxiào tā jízào, tā zhǐshì jíyú-qiúchéng.",
+          "english": "Don't ridicule his impatience; he just wants quick success.",
+          "audio": "exam-l7-l56-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "沉重的集装箱挤压着甲板，工人们积攒经验。",
+          "pinyin": "Chénzhòng de jízhuāngxiāng jǐyā zhe jiǎbǎn, gōngrénmen jīzǎn jīngyàn.",
+          "english": "Heavy containers pressed on the deck as the workers built up experience.",
+          "audio": "exam-l7-l56-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "面对急性病人，他机智应变、急中生智，还把积蓄捐出扩建动物圈。",
+          "pinyin": "Miàn duì jíxìng bìngrén, tā jīzhì yìngbiàn, jízhōng-shēngzhì, hái bǎ jīxù juān chū kuòjiàn dòngwù juàn.",
+          "english": "Faced with an acute case, he reacted wittily, found a clever idea in the crisis, and donated savings to expand the animal pen.",
+          "audio": "exam-l7-l56-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l57",
+      "title": "Standing Firm: Choice, Change and Balance",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The verb 圈 has two lives here: juàn is a noun for an animal pen, while juān is the verb to enclose. 卷入 (juǎnrù) means to be drawn into an affair.",
+          "say": "t huh ve r b 圈 hah s t woh lee ve s her e: jwan i s a noh n foh r an an i mah l pun, w hee luh jwan i s t huh ve r b toh en c loh suh. 卷入 (jwan rù) muh an s toh buh d rah w n in toh an a f feye r.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l57-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他把地圈起来，结果卷入了纠纷。",
+          "pinyin": "Tā bǎ dì juān qǐlái, jiéguǒ juǎnrù le jiūfēn.",
+          "translation": "He fenced off the land and ended up drawn into a dispute.",
+          "audio": "exam-l7-l57-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "For giving and reporting: 捐献 (juānxiàn) is to donate, 举报 (jǔbào) is to report wrongdoing, and 巨额 (jù'é) describes a huge sum of money.",
+          "say": "foh r gee v ing an d ruh poh r tying: 捐献 (jwan sheeàn) i s toh doh nah tuh, 举报 (joo bào) i s toh ruh poh r t w rohng doh ing, an d 巨额 (joo e) duh s c ree buh s a hoo guh soo m o f moh nuh y.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l57-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他捐献巨额资金，警方则根据举报拘留了嫌疑人。",
+          "pinyin": "Tā juānxiàn jù'é zījīn, jǐngfāng zé gēnjù jǔbào jūliú le xiányírén.",
+          "translation": "He donated a huge sum; police, acting on a tip, detained the suspect.",
+          "audio": "exam-l7-l57-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The root 绝 can mean to cut off or absolutely: 绝迹 (juéjì) is to vanish, 绝技 (juéjì) a matchless skill, and 绝缘 (juéyuán) to be cut off or insulated.",
+          "say": "t huh roh o t 绝 tsahn muh an toh tsoo t o f f o r a b soh loo tuh l y: 绝迹 (joo e jì) i s toh van i s h, 绝技 (joo e jì) a mah t c h luh s s s kee l l, an d 绝缘 (joo e yooán) toh buh tsoo t o f f o r in soo lah tuh d.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l57-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这门绝技几乎绝迹，他和外界几乎绝缘。",
+          "pinyin": "Zhè mén juéjì jīhū juéjì, tā hé wàijiè jīhū juéyuán.",
+          "translation": "This unique skill has nearly vanished; he is almost cut off from the outside world.",
+          "audio": "exam-l7-l57-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Decision words: 抉择 (juézé) is a serious choice, 决议 (juéyì) a formal resolution, and 举棋不定 (jǔqí-búdìng) describes hesitation.",
+          "say": "duh tsee see o n woh r d s: 抉择 (joo e zé) i s a ser i ou s choh i tsuh, 决议 (joo e yì) a foh r mah l ruh soh loo tee o n, an d 举棋不定 (joo qí-boo dìn g) duh s c ree buh s huh see tah tee o n.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l57-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "别举棋不定，早作抉择，会议已有决议。",
+          "pinyin": "Bié jǔqí-búdìng, zǎo zuò juézé, huìyì yǐyǒu juéyì.",
+          "translation": "Do not hesitate; make a choice early, for the meeting has passed a resolution.",
+          "audio": "exam-l7-l57-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Military and balance terms: 军事 (jūnshì) affairs, 军官 (jūnguān) officers, 军舰 (jūnjiàn) warships, and 均衡 (jūnhéng) balance. 竣工 (jùngōng) means construction is complete.",
+          "say": "mee lee tah r y an d bah lahn tsuh ter m s: 军事 (jwun s hì) a f feye r s, 军官 (jwun gooān) o f fee tser s, 军舰 (jwun jeeàn) wah r shee p s, an d 均衡 (jwun hén g) bah lahn tsuh. 竣工 (jwun gōn g) muh an s tsoh n s t roo c tee o n i s tsoh m p luh tuh.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l57-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "军官指挥军舰，工程竣工，布局均衡。",
+          "pinyin": "Jūnguān zhǐhuī jūnjiàn, gōngchéng jùngōng, bùjú jūnhéng.",
+          "translation": "The officer commands the warship; the project is complete and the layout is balanced.",
+          "audio": "exam-l7-l57-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For focus and change: 聚焦 (jùjiāo) means to focus, 剧变 (jùbiàn) a drastic change, and 居高不下 (jūgāo bú xià) says prices stay high. 咀嚼 (jǔjué) is literally to chew, figuratively to ponder.",
+          "say": "foh r foh tsoo s an d chahng e: 聚焦 (joo jeeāo) muh an s toh foh tsoo s, 剧变 (joo beeàn) a d rah s tee c chahng e, an d 居高不下 (joo gāo boo shya) sah y s p ree tsuh s s tah y hee g h. 咀嚼 (joo jooé) i s lee ter a l l y toh chuh w, fee goo rah tee ve l y toh poh n der.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l57-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "媒体聚焦剧变，物价居高不下，值得咀嚼。",
+          "pinyin": "Méitǐ jùjiāo jùbiàn, wùjià jūgāo bú xià, zhídé jǔjué.",
+          "translation": "The media focuses on the drastic change; prices stay high, which is worth pondering.",
+          "audio": "exam-l7-l57-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "圈",
+          "pinyin": "juān",
+          "english": "to enclose; to draw a circle around",
+          "audio": "exam-l7-l57-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "卷入",
+          "pinyin": "juǎnrù",
+          "english": "to be drawn into; involved in",
+          "audio": "exam-l7-l57-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "居安思危",
+          "pinyin": "jū'ān-sīwēi",
+          "english": "to think of danger in times of safety",
+          "audio": "exam-l7-l57-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "捐献",
+          "pinyin": "juānxiàn",
+          "english": "to donate; contribute",
+          "audio": "exam-l7-l57-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "举报",
+          "pinyin": "jǔbào",
+          "english": "to report a crime; tip off",
+          "audio": "exam-l7-l57-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "剧变",
+          "pinyin": "jùbiàn",
+          "english": "a drastic change; upheaval",
+          "audio": "exam-l7-l57-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "局部",
+          "pinyin": "júbù",
+          "english": "partial; local",
+          "audio": "exam-l7-l57-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "举措",
+          "pinyin": "jǔcuò",
+          "english": "measure; step taken",
+          "audio": "exam-l7-l57-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "绝",
+          "pinyin": "jué",
+          "english": "absolutely; to cut off; peerless",
+          "audio": "exam-l7-l57-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "倔",
+          "pinyin": "juè",
+          "english": "stubborn; obstinate",
+          "audio": "exam-l7-l57-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "巨额",
+          "pinyin": "jù'é",
+          "english": "huge amount of money",
+          "audio": "exam-l7-l57-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "绝技",
+          "pinyin": "juéjì",
+          "english": "unique skill; stunt",
+          "audio": "exam-l7-l57-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "绝迹",
+          "pinyin": "juéjì",
+          "english": "to disappear; become extinct",
+          "audio": "exam-l7-l57-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "倔强",
+          "pinyin": "juéjiàng",
+          "english": "stubborn; unyielding",
+          "audio": "exam-l7-l57-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "崛起",
+          "pinyin": "juéqǐ",
+          "english": "to rise; emerge suddenly",
+          "audio": "exam-l7-l57-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "诀窍",
+          "pinyin": "juéqiào",
+          "english": "knack; secret of success",
+          "audio": "exam-l7-l57-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "觉悟",
+          "pinyin": "juéwù",
+          "english": "to realize; awareness",
+          "audio": "exam-l7-l57-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "觉醒",
+          "pinyin": "juéxǐng",
+          "english": "to awaken; become conscious",
+          "audio": "exam-l7-l57-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "决议",
+          "pinyin": "juéyì",
+          "english": "resolution; decision",
+          "audio": "exam-l7-l57-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "绝缘",
+          "pinyin": "juéyuán",
+          "english": "to be cut off; insulated",
+          "audio": "exam-l7-l57-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "抉择",
+          "pinyin": "juézé",
+          "english": "to choose; a choice",
+          "audio": "exam-l7-l57-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "角逐",
+          "pinyin": "juézhú",
+          "english": "to compete; contest",
+          "audio": "exam-l7-l57-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "居高不下",
+          "pinyin": "jūgāo bú xià",
+          "english": "to remain high; stay high",
+          "audio": "exam-l7-l57-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "鞠躬",
+          "pinyin": "jūgōng",
+          "english": "to bow",
+          "audio": "exam-l7-l57-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "聚焦",
+          "pinyin": "jùjiāo",
+          "english": "to focus; spotlight",
+          "audio": "exam-l7-l57-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "聚精会神",
+          "pinyin": "jùjīng-huìshén",
+          "english": "to concentrate fully",
+          "audio": "exam-l7-l57-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "咀嚼",
+          "pinyin": "jǔjué",
+          "english": "to chew; ponder",
+          "audio": "exam-l7-l57-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "拘留",
+          "pinyin": "jūliú",
+          "english": "to detain; custody",
+          "audio": "exam-l7-l57-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "剧目",
+          "pinyin": "jùmù",
+          "english": "a play; theatrical work",
+          "audio": "exam-l7-l57-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "俊",
+          "pinyin": "jùn",
+          "english": "handsome; talented",
+          "audio": "exam-l7-l57-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "均",
+          "pinyin": "jūn",
+          "english": "even; equal; all",
+          "audio": "exam-l7-l57-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "竣工",
+          "pinyin": "jùngōng",
+          "english": "to be completed",
+          "audio": "exam-l7-l57-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "军官",
+          "pinyin": "jūnguān",
+          "english": "army officer",
+          "audio": "exam-l7-l57-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "均衡",
+          "pinyin": "jūnhéng",
+          "english": "balanced; equilibrium",
+          "audio": "exam-l7-l57-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "军舰",
+          "pinyin": "jūnjiàn",
+          "english": "warship; naval vessel",
+          "audio": "exam-l7-l57-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "骏马",
+          "pinyin": "jùnmǎ",
+          "english": "a fine horse; steed",
+          "audio": "exam-l7-l57-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "俊俏",
+          "pinyin": "jùnqiào",
+          "english": "pretty; handsome",
+          "audio": "exam-l7-l57-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "军事",
+          "pinyin": "jūnshì",
+          "english": "military affairs",
+          "audio": "exam-l7-l57-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "君子",
+          "pinyin": "jūnzǐ",
+          "english": "gentleman; virtuous person",
+          "audio": "exam-l7-l57-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "举棋不定",
+          "pinyin": "jǔqí-búdìng",
+          "english": "to hesitate; be undecided",
+          "audio": "exam-l7-l57-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他把地圈起来，防止羊群走失。",
+          "pinyin": "Tā bǎ dì juān qǐlái, fángzhǐ yángqún zǒushī.",
+          "english": "He fenced off the land to stop the sheep from straying.",
+          "audio": "exam-l7-l57-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他无意中卷入了那场纠纷。",
+          "pinyin": "Tā wúyì zhōng juǎnrù le nà chǎng jiūfēn.",
+          "english": "He was unintentionally drawn into that dispute.",
+          "audio": "exam-l7-l57-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "居安思危，公司提前采取了举措。",
+          "pinyin": "Jū'ān-sīwēi, gōngsī tíqián cǎiqǔ le jǔcuò.",
+          "english": "Thinking of danger in safety, the company took measures early.",
+          "audio": "exam-l7-l57-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他捐献巨额资金，帮助灾民。",
+          "pinyin": "Tā juānxiàn le jù'é zījīn, bāngzhù zāimín.",
+          "english": "He donated a huge sum to help the disaster victims.",
+          "audio": "exam-l7-l57-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "有人举报那起案件，警方拘留了嫌疑人。",
+          "pinyin": "Yǒu rén jǔbào nà qǐ ànjiàn, jǐngfāng jūliú le xiányírén.",
+          "english": "Someone reported the case, and police detained the suspect.",
+          "audio": "exam-l7-l57-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "局势剧变，但局部地区仍然稳定。",
+          "pinyin": "Júshì jùbiàn, dàn júbù dìqū réngrán wěndìng.",
+          "english": "The situation changed drastically, but local areas stayed stable.",
+          "audio": "exam-l7-l57-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这位君子性格倔强，从不轻易鞠躬低头。",
+          "pinyin": "Zhè wèi jūnzǐ xìnggé juéjiàng, cóng bù qīngyì jūgōng dītóu.",
+          "english": "This gentleman is unyielding and never bows his head easily.",
+          "audio": "exam-l7-l57-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "老艺人身怀绝技，可惜技艺几乎绝迹。",
+          "pinyin": "Lǎo yìrén shēnhuái juéjì, kěxī jìyì jīhū juéjì.",
+          "english": "The old artist has a unique skill, but sadly it has nearly vanished.",
+          "audio": "exam-l7-l57-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "城市迅速崛起，竣工的剧院上演传统剧目。",
+          "pinyin": "Chéngshì xùnsù juéqǐ, jùngōng de jùyuàn shàngyǎn chuántǒng jùmù.",
+          "english": "The city rose rapidly and the completed theatre staged traditional plays.",
+          "audio": "exam-l7-l57-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他的诀窍是聚精会神地咀嚼每个问题。",
+          "pinyin": "Tā de juéqiào shì jùjīng-huìshén de jǔjué měi gè wèntí.",
+          "english": "His knack is to concentrate fully and chew over every problem.",
+          "audio": "exam-l7-l57-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "觉悟和觉醒之后，他不再举棋不定，终于作出抉择。",
+          "pinyin": "Juéwù hé juéxǐng zhīhòu, tā bù zài jǔqí-búdìng, zhōngyú zuòchū juézé.",
+          "english": "After realizing and awakening, he stopped hesitating and finally made a choice.",
+          "audio": "exam-l7-l57-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "大家聚焦那场角逐，军事专家频频点头，新决议使物价居高不下。",
+          "pinyin": "Dàjiā jùjiāo nà chǎng juézhú, jūnshì zhuānjiā pínpín diǎntóu, xīn juéyì shǐ wùjià jūgāo bú xià.",
+          "english": "Everyone focused on the contest; military experts kept nodding, and a new resolution kept prices high.",
+          "audio": "exam-l7-l57-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l58",
+      "title": "Opening Up: Business, the Stage and the Page",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Many words here begin with 开, to open: 开办 (kāibàn) to establish, 开工 (kāigōng) to start work, 开张 (kāizhāng) to open a shop, and 开庭 (kāitíng) to hold court.",
+          "say": "mahn y woh r d s her e buh gyin wee t h 开, toh o pun: 开办 (keye bàn) toh e s tah b lee s h, 开工 (keye gōn g) toh s tah r t woh r k, 开张 (keye z hān g) toh o pun a shoh p, an d 开庭 (keye tín g) toh hoh l d tsoh r t.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l58-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "新店开张，工厂开工，法院也要开庭了。",
+          "pinyin": "Xīn diàn kāizhāng, gōngchǎng kāigōng, fǎyuàn yě yào kāitíng le.",
+          "translation": "The new shop opens, the factory starts work, and the court is about to convene.",
+          "audio": "exam-l7-l58-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "For character: 开朗 (kāilǎng) is cheerful, 开明 (kāimíng) is open-minded, 开阔 (kāikuò) is broad, and 楷模 (kǎimó) is a role model worth following.",
+          "say": "foh r chah rah c ter: 开朗 (keye lǎn g) i s chuh er foo l, 开明 (keye mín g) i s o pun-myin duh d, 开阔 (keye kooò) i s b roh a d, an d 楷模 (keye mó) i s a roh luh moh duh l woh r t h foh l loh wying.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l58-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他性格开朗，思想开明，是大家的楷模。",
+          "pinyin": "Tā xìnggé kāilǎng, sīxiǎng kāimíng, shì dàjiā de kǎimó.",
+          "translation": "He is cheerful and open-minded, a model for everyone.",
+          "audio": "exam-l7-l58-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The 举 family: 举止 (jǔzhǐ) is bearing, 举重 (jǔzhòng) is weightlifting, 举一反三 (jǔyī-fǎnsān) is inferring from one case, and 举足轻重 (jǔzú-qīngzhòng) means being pivotal.",
+          "say": "t huh 举 fah mee l y: 举止 (joo z hǐ) i s buh a rying, 举重 (joo z hòn g) i s way g h t lee f tying, 举一反三 (joo yī-fahn sān) i s in fer rying f roh m o nuh tsah suh, an d 举足轻重 (joo zú-chying z hòn g) muh an s bay n g pee v o tah l.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l58-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他举止大方，练举重，又能举一反三。",
+          "pinyin": "Tā jǔzhǐ dàfāng, liàn jǔzhòng, yòu néng jǔyī-fǎnsān.",
+          "translation": "He has a poised bearing, practices weightlifting, and infers the rest from one example.",
+          "audio": "exam-l7-l58-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Spending words: 开销 (kāixiāo) and 开支 (kāizhī) both mean expenses, though 开销 sounds more casual. 开发商 (kāifāshāng) is a developer and 开发区 (kāifāqū) a development zone.",
+          "say": "s pun dying woh r d s: 开销 (keye sheeāo) an d 开支 (keye z hī) boh t h muh an e x pun suh s, t hoh g h 开销 soh n d s moh ruh tsah swa l. 开发商 (keye fāshahng) i s a duh ve loh per an d 开发区 (keye fāchoo) a duh ve loh p mun t dzoh nuh.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l58-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "开发商在开发区创业，开销和开支都不算多。",
+          "pinyin": "Kāifāshāng zài kāifāqū chuàngyè, kāixiāo hé kāizhī dōu bú suàn duō.",
+          "translation": "The developer starts a business in the zone, and expenses are not high.",
+          "audio": "exam-l7-l58-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The land and resource cluster: 开采 (kāicǎi) is to extract, 开垦 (kāikěn) to reclaim land, 砍伐 (kǎnfá) to fell trees, and 开拓 (kāituò) to pioneer new ground.",
+          "say": "t huh lahn d an d ruh soh r tsuh c loo s ter: 开采 (keye cǎi) i s toh e x t rah c t, 开垦 (keye kěn) toh ruh c leye m lahn d, 砍伐 (kahn fá) toh fuh l l t ruh e s, an d 开拓 (keye tooò) toh pee o nuh er nuh w g roh n d.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l58-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他们开采矿山、开垦荒地，也砍伐树木、开拓市场。",
+          "pinyin": "Tāmen kāicǎi kuàngshān, kāikěn huāngdì, yě kǎnfá shùmù, kāituò shìchǎng.",
+          "translation": "They mine ore, reclaim wasteland, fell trees, and open up markets.",
+          "audio": "exam-l7-l58-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For media and the page: 刊登 (kāndēng) is to publish, 剧情 (jùqíng) is a plot, 据悉 (jùxī) introduces reported information, and 举世瞩目 (jǔshì-zhǔmù) means attracting worldwide attention.",
+          "say": "foh r muh dya an d t huh pah guh: 刊登 (kahn dēn g) i s toh poo b lee s h, 剧情 (joo qín g) i s a p loh t, 据悉 (joo xī) in t roh doo tsuh s ruh poh r tuh d in foh r mah tee o n, an d 举世瞩目 (joo s hì-joo mù) muh an s a t t rah c tying woh r l d wee duh a t tun tee o n.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l58-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "据悉，那部举世瞩目的剧剧情感人，报纸已经刊登。",
+          "pinyin": "Jùxī, nà bù jǔshì-zhǔmù de jù jùqíng gǎnrén, bàozhǐ yǐjīng kāndēng.",
+          "translation": "It is reported that the world-renowned drama has a moving plot, and newspapers have carried the story.",
+          "audio": "exam-l7-l58-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "剧情",
+          "pinyin": "jùqíng",
+          "english": "plot; storyline",
+          "audio": "exam-l7-l58-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "巨人",
+          "pinyin": "jùrén",
+          "english": "giant; a very tall person",
+          "audio": "exam-l7-l58-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "沮丧",
+          "pinyin": "jǔsàng",
+          "english": "dejected; discouraged",
+          "audio": "exam-l7-l58-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "局势",
+          "pinyin": "júshì",
+          "english": "situation; circumstances",
+          "audio": "exam-l7-l58-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "举世瞩目",
+          "pinyin": "jǔshì-zhǔmù",
+          "english": "attracting worldwide attention",
+          "audio": "exam-l7-l58-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "拘束",
+          "pinyin": "jūshù",
+          "english": "constrained; ill at ease",
+          "audio": "exam-l7-l58-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "巨头",
+          "pinyin": "jùtóu",
+          "english": "a giant company; magnate",
+          "audio": "exam-l7-l58-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "据悉",
+          "pinyin": "jùxī",
+          "english": "according to reports",
+          "audio": "exam-l7-l58-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "举一反三",
+          "pinyin": "jǔyī-fǎnsān",
+          "english": "to infer the rest from one example",
+          "audio": "exam-l7-l58-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "居于",
+          "pinyin": "jūyú",
+          "english": "to be in a position; occupy",
+          "audio": "exam-l7-l58-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "举止",
+          "pinyin": "jǔzhǐ",
+          "english": "bearing; behavior",
+          "audio": "exam-l7-l58-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "举重",
+          "pinyin": "jǔzhòng",
+          "english": "weightlifting",
+          "audio": "exam-l7-l58-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "举足轻重",
+          "pinyin": "jǔzú-qīngzhòng",
+          "english": "to be of decisive importance",
+          "audio": "exam-l7-l58-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "卡车",
+          "pinyin": "kǎchē",
+          "english": "truck; lorry",
+          "audio": "exam-l7-l58-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "开办",
+          "pinyin": "kāibàn",
+          "english": "to establish; start a business",
+          "audio": "exam-l7-l58-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "开采",
+          "pinyin": "kāicǎi",
+          "english": "to mine; extract",
+          "audio": "exam-l7-l58-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "开场",
+          "pinyin": "kāichǎng",
+          "english": "to begin; opening of a show",
+          "audio": "exam-l7-l58-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "开场白",
+          "pinyin": "kāichǎngbái",
+          "english": "opening remarks",
+          "audio": "exam-l7-l58-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "开除",
+          "pinyin": "kāichú",
+          "english": "to expel; dismiss",
+          "audio": "exam-l7-l58-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "开动",
+          "pinyin": "kāidòng",
+          "english": "to start; set in motion",
+          "audio": "exam-l7-l58-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "开发区",
+          "pinyin": "kāifāqū",
+          "english": "development zone",
+          "audio": "exam-l7-l58-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "开发商",
+          "pinyin": "kāifāshāng",
+          "english": "property developer",
+          "audio": "exam-l7-l58-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "开工",
+          "pinyin": "kāigōng",
+          "english": "to start work; begin construction",
+          "audio": "exam-l7-l58-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "开垦",
+          "pinyin": "kāikěn",
+          "english": "to reclaim; cultivate land",
+          "audio": "exam-l7-l58-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "开阔",
+          "pinyin": "kāikuò",
+          "english": "open; broad; to widen",
+          "audio": "exam-l7-l58-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "开朗",
+          "pinyin": "kāilǎng",
+          "english": "cheerful; outgoing",
+          "audio": "exam-l7-l58-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "开明",
+          "pinyin": "kāimíng",
+          "english": "enlightened; open-minded",
+          "audio": "exam-l7-l58-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "楷模",
+          "pinyin": "kǎimó",
+          "english": "a model; paragon",
+          "audio": "exam-l7-l58-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "开辟",
+          "pinyin": "kāipì",
+          "english": "to open up; pioneer",
+          "audio": "exam-l7-l58-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "开天辟地",
+          "pinyin": "kāitiān-pìdì",
+          "english": "the beginning of time; unprecedented",
+          "audio": "exam-l7-l58-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "开庭",
+          "pinyin": "kāitíng",
+          "english": "to hold a court session",
+          "audio": "exam-l7-l58-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "开拓",
+          "pinyin": "kāituò",
+          "english": "to expand; blaze a trail",
+          "audio": "exam-l7-l58-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "开销",
+          "pinyin": "kāixiāo",
+          "english": "expenses; to spend",
+          "audio": "exam-l7-l58-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "凯旋",
+          "pinyin": "kǎixuán",
+          "english": "to return in triumph",
+          "audio": "exam-l7-l58-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "开张",
+          "pinyin": "kāizhāng",
+          "english": "to open for business",
+          "audio": "exam-l7-l58-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "开支",
+          "pinyin": "kāizhī",
+          "english": "expenditure; outlay",
+          "audio": "exam-l7-l58-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "堪称",
+          "pinyin": "kānchēng",
+          "english": "can be called; may be regarded as",
+          "audio": "exam-l7-l58-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "刊登",
+          "pinyin": "kāndēng",
+          "english": "to publish; carry in print",
+          "audio": "exam-l7-l58-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "砍伐",
+          "pinyin": "kǎnfá",
+          "english": "to fell; cut down trees",
+          "audio": "exam-l7-l58-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "扛",
+          "pinyin": "káng",
+          "english": "to carry on the shoulder",
+          "audio": "exam-l7-l58-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这部剧的剧情紧凑，演员举止自然。",
+          "pinyin": "Zhè bù jù de jùqíng jǐncòu, yǎnyuán jǔzhǐ zìrán.",
+          "english": "The drama's plot is tight and the actors' bearing is natural.",
+          "audio": "exam-l7-l58-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "巨人般的开发商在开发区开办了工厂。",
+          "pinyin": "Jùrén bān de kāifāshāng zài kāifāqū kāibàn le gōngchǎng.",
+          "english": "The giant developer established a factory in the development zone.",
+          "audio": "exam-l7-l58-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "据悉，局势已趋于稳定，大家不再沮丧。",
+          "pinyin": "Jùxī, júshì yǐ qūyú wěndìng, dàjiā bù zài jǔsàng.",
+          "english": "According to reports the situation has stabilized, and people are no longer dejected.",
+          "audio": "exam-l7-l58-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他性格开朗，待人热情，从不拘束。",
+          "pinyin": "Tā xìnggé kāilǎng, dài rén rèqíng, cóng bù jūshù.",
+          "english": "He is cheerful and warm to others, never constrained.",
+          "audio": "exam-l7-l58-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这家举世瞩目的公司是行业巨头，举足轻重。",
+          "pinyin": "Zhè jiā jǔshì-zhǔmù de gōngsī shì hángyè jùtóu, jǔzú-qīngzhòng.",
+          "english": "This world-renowned company is an industry giant of decisive importance.",
+          "audio": "exam-l7-l58-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他举一反三，很快掌握了举重的要领。",
+          "pinyin": "Tā jǔyī-fǎnsān, hěn kuài zhǎngwò le jǔzhòng de yàolǐng.",
+          "english": "He inferred the rest from one example and soon grasped the essentials of weightlifting.",
+          "audio": "exam-l7-l58-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "会议开场时，他的一句话堪称经典。",
+          "pinyin": "Huìyì kāichǎng shí, tā de yí jù huà kānchēng jīngdiǎn.",
+          "english": "At the opening of the meeting, one of his remarks could be called a classic.",
+          "audio": "exam-l7-l58-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "新店开张，开销和开支都在预算内。",
+          "pinyin": "Xīn diàn kāizhāng, kāixiāo hé kāizhī dōu zài yùsuàn nèi.",
+          "english": "The new shop opened, with expenses and outlay within budget.",
+          "audio": "exam-l7-l58-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "工人们开采矿山，开垦荒地，开拓市场。",
+          "pinyin": "Gōngrénmen kāicǎi kuàngshān, kāikěn huāngdì, kāituò shìchǎng.",
+          "english": "The workers mined ore, reclaimed wasteland, and opened up markets.",
+          "audio": "exam-l7-l58-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "卡车开动前，他扛起了最后的箱子。",
+          "pinyin": "Kǎchē kāidòng qián, tā káng qǐ le zuìhòu de xiāngzi.",
+          "english": "Before the truck started, he shouldered the last box.",
+          "audio": "exam-l7-l58-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "法院开庭审理了那起开除员工的案子。",
+          "pinyin": "Fǎyuàn kāitíng shěnlǐ le nà qǐ kāichú yuángōng de ànzi.",
+          "english": "The court held a session to hear the case of the dismissed employee.",
+          "audio": "exam-l7-l58-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "报纸刊登了砍伐森林的消息，开阔的视野令人深思。",
+          "pinyin": "Bàozhǐ kāndēng le kǎnfá sēnlín de xiāoxi, kāikuò de shìyě lìng rén shēnsī.",
+          "english": "The paper carried news of felling forests; the broad view gives pause.",
+          "audio": "exam-l7-l58-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l59",
+      "title": "Holding Ground: Protest, Care and Small Actions",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The 抗 cluster means resistance: 抗议 (kàngyì) to protest, 抗争 (kàngzhēng) to struggle, 抗拒 (kàngjù) to defy, and 抗衡 (kànghéng) to be a match for. 抗生素 (kàngshēngsù) is an antibiotic.",
+          "say": "t huh 抗 c loo s ter muh an s ruh see s tahn tsuh: 抗议 (kahng yì) toh p roh tuh s t, 抗争 (kahng z hēn g) toh s t roo g g luh, 抗拒 (kahng jù) toh duh f y, an d 抗衡 (kahng hén g) toh buh a mah t c h foh r. 抗生素 (kahng s hēn g soo) i s an an tee bee o tee c.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l59-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他们抗议不公，奋力抗争，终于能与对手抗衡。",
+          "pinyin": "Tāmen kàngyì bùgōng, fènlì kàngzhēng, zhōngyú néng yǔ duìshǒu kànghéng.",
+          "translation": "They protested injustice, fought hard, and at last could match their rivals.",
+          "audio": "exam-l7-l59-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "看 is a busy character: 看护 (kānhù) to nurse, 看守 (kānshǒu) to guard, 看管 (kānguǎn) to look after, and 看台 (kàntái) a grandstand. Note the readings kān and kàn.",
+          "say": "看 i s a boo s y chah rah c ter: 看护 (kahn hù) toh noo r suh, 看守 (kahn s hǒu) toh gwa r d, 看管 (kahng uǎn) toh loh o k a f ter, an d 看台 (kahn tái) a g rahn d s tahn d. noh tuh t huh ruh a dying s kahn an d kahn.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l59-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "护士看护病人，保安看守并看管仓库。",
+          "pinyin": "Hùshi kānhù bìngrén, bǎo'ān kānshǒu bìng kānguǎn cāngkù.",
+          "translation": "The nurse cares for patients; the guard watches and manages the warehouse.",
+          "audio": "exam-l7-l59-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For speech and study: 侃侃而谈 (kǎnkǎn’értán) is to speak fluently, 坎坷 (kǎnkě) describes a rough road or life, 考查 (kǎochá) is to examine, and 考量 (kǎoliáng) is to weigh carefully.",
+          "say": "foh r s puh e c h an d s too d y: 侃侃而谈 (kahn kǎner tán) i s toh s puh a k f loo en t l y, 坎坷 (kahn kě) duh s c ree buh s a roh g h roh a d o r lee fuh, 考查 (kow c há) i s toh e shah myin e, an d 考量 (kow leeán g) i s toh way g h tsah ruh foo l l y.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l59-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他侃侃而谈，讲述坎坷人生，值得考量。",
+          "pinyin": "Tā kǎnkǎn’értán, jiǎngshù kǎnkě rénshēng, zhídé kǎoliáng.",
+          "translation": "He speaks fluently about a rough life, which is worth pondering.",
+          "audio": "exam-l7-l59-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Guest and travel words: 客房 (kèfáng) guest room, 客机 (kèjī) airliner, 客流 (kèliú) passenger flow. 苛刻 (kēkè) is harsh, while 刻不容缓 (kèbùrónghuǎn) means the matter is urgent.",
+          "say": "goo e s t an d t rah ve l woh r d s: 客房 (kuh fán g) goo e s t roh o m, 客机 (kuh jī) ai r lyin er, 客流 (kuh leeú) pah s sung er f loh w. 苛刻 (kuh kè) i s hah r s h, w hee luh 刻不容缓 (kuh bùrohng hooǎn) muh an s t huh mah t ter i s u r gun t.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l59-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "客房已满，客机晚点，客流拥挤，情况刻不容缓。",
+          "pinyin": "Kèfáng yǐ mǎn, kèjī wǎndiǎn, kèliú yōngjǐ, qíngkuàng kèbùrónghuǎn.",
+          "translation": "Guest rooms are full, the flight is delayed, the crowd is dense, and the situation is urgent.",
+          "audio": "exam-l7-l59-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The 可 prefix builds adjectives: 可悲 (kěbēi) sad, 可耻 (kěchǐ) shameful, 可贵 (kěguì) praiseworthy, 可观 (kěguān) considerable. 可不是 (kěbúshi) is a colloquial exact match.",
+          "say": "t huh 可 p ruh fee x bway l d s a d juh c tee ve s: 可悲 (kuh bēi) sah d, 可耻 (kuh c hǐ) shah muh foo l, 可贵 (kuh gooì) p reye suh woh r t h y, 可观 (kuh gooān) tsoh n see der a b luh. 可不是 (kuh búshee) i s a tsoh l loh chway a l e shah c t mah t c h.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l59-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这种做法可耻又可悲，可不是好榜样。",
+          "pinyin": "Zhè zhǒng zuòfǎ kěchǐ yòu kěbēi, kěbúshi shì hǎo bǎngyàng.",
+          "translation": "This practice is shameful and sad, hardly a good example.",
+          "audio": "exam-l7-l59-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Small actions: 啃 (kěn) is to gnaw, 磕 (kē) to knock, 坑 (kēng) a pit, 壳 (ké) a shell. 克隆 (kèlóng) is to clone, 颗粒 (kēlì) a grain, 卡通 (kǎtōng) a cartoon, and 靠拢 (kàolǒng) is to draw close.",
+          "say": "s mah l l a c tee o n s: 啃 (kun) i s toh g nah w, 磕 (kuh) toh k noh c k, 坑 (kung) a pee t, 壳 (kuh) a shuh l l. 克隆 (kuh lón g) i s toh c loh nuh, 颗粒 (kuh lì) a g reye n, 卡通 (kah tōn g) a tsah r toh o n, an d 靠拢 (kow lǒn g) i s toh d rah w c loh suh.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l59-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "孩子啃着苹果，磕到桌角，卡通书掉进坑里。",
+          "pinyin": "Háizi kěn zhe píngguǒ, kē dào zhuōjiǎo, kǎtōng shū diào jìn kēng lǐ.",
+          "translation": "The child gnaws an apple, bumps the table corner, and a cartoon book falls into the pit.",
+          "audio": "exam-l7-l59-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "抗衡",
+          "pinyin": "kànghéng",
+          "english": "to contend; be a match for",
+          "audio": "exam-l7-l59-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "抗拒",
+          "pinyin": "kàngjù",
+          "english": "to resist; defy",
+          "audio": "exam-l7-l59-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "慷慨",
+          "pinyin": "kāngkǎi",
+          "english": "generous; impassioned",
+          "audio": "exam-l7-l59-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "抗生素",
+          "pinyin": "kàngshēngsù",
+          "english": "antibiotic",
+          "audio": "exam-l7-l59-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "看管",
+          "pinyin": "kānguǎn",
+          "english": "to look after; guard",
+          "audio": "exam-l7-l59-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "抗议",
+          "pinyin": "kàngyì",
+          "english": "to protest",
+          "audio": "exam-l7-l59-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "抗争",
+          "pinyin": "kàngzhēng",
+          "english": "to struggle; resist",
+          "audio": "exam-l7-l59-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "看护",
+          "pinyin": "kānhù",
+          "english": "to care for; nurse",
+          "audio": "exam-l7-l59-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "侃侃而谈",
+          "pinyin": "kǎnkǎn’értán",
+          "english": "to speak confidently and fluently",
+          "audio": "exam-l7-l59-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "坎坷",
+          "pinyin": "kǎnkě",
+          "english": "rough; bumpy",
+          "audio": "exam-l7-l59-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "看守",
+          "pinyin": "kānshǒu",
+          "english": "to guard; watch over",
+          "audio": "exam-l7-l59-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "看台",
+          "pinyin": "kàntái",
+          "english": "grandstand; viewing platform",
+          "audio": "exam-l7-l59-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "勘探",
+          "pinyin": "kāntàn",
+          "english": "to explore; survey for resources",
+          "audio": "exam-l7-l59-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "刊物",
+          "pinyin": "kānwù",
+          "english": "publication; periodical",
+          "audio": "exam-l7-l59-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "考查",
+          "pinyin": "kǎochá",
+          "english": "to examine; test",
+          "audio": "exam-l7-l59-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "考量",
+          "pinyin": "kǎoliáng",
+          "english": "to consider; weigh",
+          "audio": "exam-l7-l59-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "靠拢",
+          "pinyin": "kàolǒng",
+          "english": "to draw close; align with",
+          "audio": "exam-l7-l59-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "卡通",
+          "pinyin": "kǎtōng",
+          "english": "cartoon; animated",
+          "audio": "exam-l7-l59-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "壳",
+          "pinyin": "ké",
+          "english": "shell; casing",
+          "audio": "exam-l7-l59-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "磕",
+          "pinyin": "kē",
+          "english": "to knock; bump",
+          "audio": "exam-l7-l59-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "可悲",
+          "pinyin": "kěbēi",
+          "english": "sad; lamentable",
+          "audio": "exam-l7-l59-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "刻不容缓",
+          "pinyin": "kèbùrónghuǎn",
+          "english": "urgent; brooking no delay",
+          "audio": "exam-l7-l59-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "可不是",
+          "pinyin": "kěbúshi",
+          "english": "exactly; that's right",
+          "audio": "exam-l7-l59-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "可乘之机",
+          "pinyin": "kěchéngzhījī",
+          "english": "an opening; chance to take advantage",
+          "audio": "exam-l7-l59-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "可耻",
+          "pinyin": "kěchǐ",
+          "english": "shameful; disgraceful",
+          "audio": "exam-l7-l59-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "客房",
+          "pinyin": "kèfáng",
+          "english": "guest room",
+          "audio": "exam-l7-l59-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "可观",
+          "pinyin": "kěguān",
+          "english": "considerable; impressive",
+          "audio": "exam-l7-l59-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "可贵",
+          "pinyin": "kěguì",
+          "english": "valuable; praiseworthy",
+          "audio": "exam-l7-l59-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "刻画",
+          "pinyin": "kèhuà",
+          "english": "to portray; depict",
+          "audio": "exam-l7-l59-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "客机",
+          "pinyin": "kèjī",
+          "english": "passenger plane; airliner",
+          "audio": "exam-l7-l59-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "苛刻",
+          "pinyin": "kēkè",
+          "english": "harsh; exacting",
+          "audio": "exam-l7-l59-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "刻苦",
+          "pinyin": "kèkǔ",
+          "english": "hardworking; assiduous",
+          "audio": "exam-l7-l59-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "颗粒",
+          "pinyin": "kēlì",
+          "english": "grain; particle",
+          "audio": "exam-l7-l59-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "客流",
+          "pinyin": "kèliú",
+          "english": "passenger flow; customer traffic",
+          "audio": "exam-l7-l59-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "克隆",
+          "pinyin": "kèlóng",
+          "english": "to clone",
+          "audio": "exam-l7-l59-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "啃",
+          "pinyin": "kěn",
+          "english": "to gnaw; bite into",
+          "audio": "exam-l7-l59-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "坑",
+          "pinyin": "kēng",
+          "english": "pit; hole; to cheat",
+          "audio": "exam-l7-l59-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "恳切",
+          "pinyin": "kěnqiè",
+          "english": "earnest; sincere",
+          "audio": "exam-l7-l59-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "恳求",
+          "pinyin": "kěnqiú",
+          "english": "to implore; earnestly request",
+          "audio": "exam-l7-l59-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "可谓",
+          "pinyin": "kěwèi",
+          "english": "can be said to be; truly",
+          "audio": "exam-l7-l59-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "两个队实力相当，足以抗衡。",
+          "pinyin": "Liǎng gè duì shílì xiāngdāng, zúyǐ kànghéng.",
+          "english": "The two teams are well matched and can contend evenly.",
+          "audio": "exam-l7-l59-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他不肯抗拒医生的劝告，按时服药。",
+          "pinyin": "Tā bù kěn kàngjù yīshēng de quàngào, ànshí fúyào.",
+          "english": "He would not defy the doctor's advice and took medicine on time.",
+          "audio": "exam-l7-l59-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "大家抗议苛刻的规定，为公平抗争。",
+          "pinyin": "Dàjiā kàngyì kēkè de guīdìng, wèi gōngpíng kàngzhēng.",
+          "english": "Everyone protested the harsh rules and struggled for fairness.",
+          "audio": "exam-l7-l59-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他慷慨地捐钱，还亲自看护病人。",
+          "pinyin": "Tā kāngkǎi de juān qián, hái qīnzì kānhù bìngrén.",
+          "english": "He donated generously and even nursed patients himself.",
+          "audio": "exam-l7-l59-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "抗生素救了许多人，功绩可观，也很可贵。",
+          "pinyin": "Kàngshēngsù jiù le xǔduō rén, gōngjì kěguān, yě hěn kěguì.",
+          "english": "Antibiotics saved many lives; the achievement is considerable and praiseworthy.",
+          "audio": "exam-l7-l59-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "保安看守仓库，并看管好设备。",
+          "pinyin": "Bǎo'ān kānshǒu cāngkù, bìng kānguǎn hǎo shèbèi.",
+          "english": "The guard watches the warehouse and looks after the equipment.",
+          "audio": "exam-l7-l59-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他从看台上侃侃而谈，谈起坎坷的经历。",
+          "pinyin": "Tā cóng kàntái shàng kǎnkǎn’értán, tán qǐ kǎnkě de jīnglì.",
+          "english": "From the grandstand he spoke fluently about his rough experiences.",
+          "audio": "exam-l7-l59-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "勘探队发现了颗粒状的矿藏，刊物作了报道。",
+          "pinyin": "Kāntàn duì fāxiàn le kēlì zhuàng de kuàngcáng, kānwù zuò le bàodào.",
+          "english": "The survey team found granular ore and a periodical reported it.",
+          "audio": "exam-l7-l59-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "老师考查学生的理解，并考量他们的努力。",
+          "pinyin": "Lǎoshī kǎochá xuésheng de lǐjiě, bìng kǎoliáng tāmen de nǔlì.",
+          "english": "The teacher tested the students' understanding and weighed their efforts.",
+          "audio": "exam-l7-l59-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他刻苦钻研，终于克隆出那颗细胞。",
+          "pinyin": "Tā kèkǔ zuānyán, zhōngyú kèlóng chū nà kē xìbāo.",
+          "english": "He studied assiduously and finally cloned that cell.",
+          "audio": "exam-l7-l59-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他啃着面包，把蛋壳磕在坑边，可不是故意的。",
+          "pinyin": "Tā kěn zhe miànbāo, bǎ dànké kē zài kēng biān, kěbúshi shì gùyì de.",
+          "english": "He gnawed bread and knocked the shell by the pit; it wasn't on purpose.",
+          "audio": "exam-l7-l59-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他恳切地恳求帮助，刻画困境，可谓可悲；救援刻不容缓。",
+          "pinyin": "Tā kěnqiè de kěnqiú bāngzhù, kèhuà kùnjìng, kěwèi kěbēi; jiùyuán kèbùrónghuǎn.",
+          "english": "He earnestly implored help and depicted his plight, which is truly sad; rescue brooks no delay.",
+          "audio": "exam-l7-l59-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l60",
+      "title": "Space and Speech: Gaps, Grip and a Gripping Tale",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The 空 character: 空荡荡 (kōngdàngdàng) is empty, 空洞 (kōngdòng) hollow or vacuous, 空想 (kōngxiǎng) a vain dream, 空虚 (kōngxū) emptiness, while 空隙 (kòngxì) is a gap and 空白 (kòngbái) a blank.",
+          "say": "t huh 空 chah rah c ter: 空荡荡 (kohng dàn g dahng) i s e m p t y, 空洞 (kohng dòn g) hoh l loh w o r v a tswoh u s, 空想 (kohng sheeǎn g) a v ai n d ruh a m, 空虚 (kohng xū) e m p tyin e s s, w hee luh 空隙 (kohng xì) i s a gah p an d 空白 (kohng bái) a b lahn k.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l60-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "房间空荡荡，心里很空虚，计划只是空想。",
+          "pinyin": "Fángjiān kōngdàngdàng, xīnlǐ hěn kōngxū, jìhuà zhǐshì kōngxiǎng.",
+          "translation": "The room is empty, the heart feels hollow, and the plan is just a fantasy.",
+          "audio": "exam-l7-l60-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "More 空 words tied to sky and fear: 空间站 (kōngjiānzhàn) space station, 空军 (kōngjūn) air force, 空难 (kōngnàn) air disaster, 恐怖 (kǒngbù) terror, and 恐慌 (kǒnghuāng) panic.",
+          "say": "moh ruh 空 woh r d s tyeh d toh s k y an d fuh a r: 空间站 (kohng jeeān jahn) s pah tsuh s tah tee o n, 空军 (kohng jūn) ai r foh r tsuh, 空难 (kohng nàn) ai r dee sah s ter, 恐怖 (kohng bù) ter roh r, an d 恐慌 (kohng hooān g) pahn i c.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l60-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "空难消息让空军基地陷入恐慌。",
+          "pinyin": "Kōngnàn xiāoxi ràng kōngjūn jīdì xiànrù kǒnghuāng.",
+          "translation": "News of the air disaster plunged the air force base into panic.",
+          "audio": "exam-l7-l60-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The 扣 family: 扣除 (kòuchú) to deduct, 扣留 (kòuliú) to detain, 扣押 (kòuyā) to impound, and the vivid idiom 扣人心弦 (kòurénxīnxián) gripping.",
+          "say": "t huh 扣 fah mee l y: 扣除 (koh c hú) toh duh doo c t, 扣留 (koh leeú) toh duh teye n, 扣押 (koh yā) toh i m poh n d, an d t huh v i v i d i dee o m 扣人心弦 (koh rén shyin sheeán) g ree p pying.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l60-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "海关扣押货物，警方扣留嫌疑人，剧情扣人心弦。",
+          "pinyin": "Hǎiguān kòuyā huòwù, jǐngfāng kòuliú xiányírén, jùqíng kòurénxīnxián.",
+          "translation": "Customs impounded the goods, police detained the suspect, and the plot is gripping.",
+          "audio": "exam-l7-l60-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Mouth words: 口才 (kǒucái) eloquence, 口吃 (kǒuchī) stuttering, 口碑 (kǒubēi) reputation, 口气 (kǒuqì) tone, 口令 (kǒulìng) password, and 口径 (kǒujìng) wording or line.",
+          "say": "moh t h woh r d s: 口才 (koh cái) e loh choo en tsuh, 口吃 (koh c hī) s too t ter ing, 口碑 (koh bēi) ruh poo tah tee o n, 口气 (koh qì) toh nuh, 口令 (koh lìn g) pah s s woh r d, an d 口径 (koh jìn g) woh r dying o r lyin e.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l60-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他口才好，口气随和，口令说得清楚。",
+          "pinyin": "Tā kǒucái hǎo, kǒuqì suíhé, kǒulìng shuō de qīngchu.",
+          "translation": "He is eloquent, gentle in tone, and states the password clearly.",
+          "audio": "exam-l7-l60-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Everyday mouth items: 口香糖 (kǒuxiāngtáng) chewing gum, 口哨儿 (kǒushàor) a whistle, 口水 (kǒushuǐ) saliva, 口头禅 (kǒutóuchán) a pet phrase, and 抠 (kōu) to pick or be stingy.",
+          "say": "e ve r y dah y moh t h i tuh m s: 口香糖 (koh sheeān g tahng) chuh wying goo m, 口哨儿 (koh s hào r) a w hee s t luh, 口水 (koh shooǐ) sah lee v a, 口头禅 (koh tóu chahn) a puh t p h rah suh, an d 抠 (koh) toh pee c k o r buh s tying y.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l60-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他嚼着口香糖吹口哨儿，口水直流。",
+          "pinyin": "Tā jiáo zhe kǒuxiāngtáng chuī kǒushàor, kǒushuǐ zhí liú.",
+          "translation": "He chews gum and whistles, drooling.",
+          "audio": "exam-l7-l60-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Judgment words: 可恶 (kěwù) hateful, 可笑 (kěxiào) ridiculous, 可疑 (kěyí) suspicious, 克制 (kèzhì) to restrain, 刻意 (kèyì) deliberately, 可想而知 (kěxiǎng’érzhī) one can well imagine, and 空前 (kōngqián) unprecedented. 刻舟求剑 (kèzhōu-qiújiàn) mocks rigid thinking.",
+          "say": "joo d g mun t woh r d s: 可恶 (kuh wù) hah tuh foo l, 可笑 (kuh sheeào) ree dee tsoo loh s, 可疑 (kuh yí) soo s pee tsee ou s, 克制 (kuh z hì) toh ruh s t reye n, 刻意 (kuh yì) duh lee ber a tuh l y, 可想而知 (kuh sheeǎn ger z hī) o nuh tsahn wuh l l i mah gyin e, an d 空前 (kohng cheeán) un p ruh tsuh dun tuh d. 刻舟求剑 (kuh z hōu-chyo jeeàn) moh c k s ree gee d t hyin kying.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l60-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他刻意掩饰可疑行为，实在可恶又可笑。",
+          "pinyin": "Tā kèyì yǎnshì kěyí xíngwéi, shízài kěwù yòu kěxiào.",
+          "translation": "He deliberately hides suspicious behavior, truly hateful and ridiculous.",
+          "audio": "exam-l7-l60-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "可恶",
+          "pinyin": "kěwù",
+          "english": "hateful; detestable",
+          "audio": "exam-l7-l60-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "可想而知",
+          "pinyin": "kěxiǎng’érzhī",
+          "english": "one can well imagine",
+          "audio": "exam-l7-l60-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "可笑",
+          "pinyin": "kěxiào",
+          "english": "ridiculous; laughable",
+          "audio": "exam-l7-l60-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "刻意",
+          "pinyin": "kèyì",
+          "english": "deliberately; painstakingly",
+          "audio": "exam-l7-l60-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "可疑",
+          "pinyin": "kěyí",
+          "english": "suspicious; doubtful",
+          "audio": "exam-l7-l60-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "客运",
+          "pinyin": "kèyùn",
+          "english": "passenger transport",
+          "audio": "exam-l7-l60-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "克制",
+          "pinyin": "kèzhì",
+          "english": "to restrain; exercise self-control",
+          "audio": "exam-l7-l60-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "刻舟求剑",
+          "pinyin": "kèzhōu-qiújiàn",
+          "english": "carving the boat to find the sword; rigid",
+          "audio": "exam-l7-l60-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "孔",
+          "pinyin": "kǒng",
+          "english": "hole; opening",
+          "audio": "exam-l7-l60-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "空白",
+          "pinyin": "kòngbái",
+          "english": "blank; empty space",
+          "audio": "exam-l7-l60-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "恐怖",
+          "pinyin": "kǒngbù",
+          "english": "terrible; terror",
+          "audio": "exam-l7-l60-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "空荡荡",
+          "pinyin": "kōngdàngdàng",
+          "english": "empty; deserted",
+          "audio": "exam-l7-l60-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "空洞",
+          "pinyin": "kōngdòng",
+          "english": "hollow; vacuous",
+          "audio": "exam-l7-l60-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "控告",
+          "pinyin": "kònggào",
+          "english": "to accuse; charge",
+          "audio": "exam-l7-l60-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "恐吓",
+          "pinyin": "kǒnghè",
+          "english": "to threaten; intimidate",
+          "audio": "exam-l7-l60-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "恐慌",
+          "pinyin": "kǒnghuāng",
+          "english": "panic; alarm",
+          "audio": "exam-l7-l60-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "空间站",
+          "pinyin": "kōngjiānzhàn",
+          "english": "space station",
+          "audio": "exam-l7-l60-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "空军",
+          "pinyin": "kōngjūn",
+          "english": "air force",
+          "audio": "exam-l7-l60-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "恐龙",
+          "pinyin": "kǒnglóng",
+          "english": "dinosaur",
+          "audio": "exam-l7-l60-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "空难",
+          "pinyin": "kōngnàn",
+          "english": "air crash; aviation disaster",
+          "audio": "exam-l7-l60-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "空前",
+          "pinyin": "kōngqián",
+          "english": "unprecedented",
+          "audio": "exam-l7-l60-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "空隙",
+          "pinyin": "kòngxì",
+          "english": "gap; interval",
+          "audio": "exam-l7-l60-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "空想",
+          "pinyin": "kōngxiǎng",
+          "english": "fantasy; vain dream",
+          "audio": "exam-l7-l60-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "空虚",
+          "pinyin": "kōngxū",
+          "english": "empty; hollow",
+          "audio": "exam-l7-l60-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "抠",
+          "pinyin": "kōu",
+          "english": "to dig; pick; stingy",
+          "audio": "exam-l7-l60-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "口岸",
+          "pinyin": "kǒu'àn",
+          "english": "port; checkpoint",
+          "audio": "exam-l7-l60-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "口碑",
+          "pinyin": "kǒubēi",
+          "english": "word of mouth; reputation",
+          "audio": "exam-l7-l60-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "口才",
+          "pinyin": "kǒucái",
+          "english": "eloquence; speaking ability",
+          "audio": "exam-l7-l60-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "口吃",
+          "pinyin": "kǒuchī",
+          "english": "stuttering",
+          "audio": "exam-l7-l60-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "扣除",
+          "pinyin": "kòuchú",
+          "english": "to deduct; subtract",
+          "audio": "exam-l7-l60-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "口径",
+          "pinyin": "kǒujìng",
+          "english": "caliber; wording; line",
+          "audio": "exam-l7-l60-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "口令",
+          "pinyin": "kǒulìng",
+          "english": "password; oral command",
+          "audio": "exam-l7-l60-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "扣留",
+          "pinyin": "kòuliú",
+          "english": "to detain; withhold",
+          "audio": "exam-l7-l60-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "口气",
+          "pinyin": "kǒuqì",
+          "english": "tone; manner of speaking",
+          "audio": "exam-l7-l60-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "扣人心弦",
+          "pinyin": "kòurénxīnxián",
+          "english": "gripping; thrilling",
+          "audio": "exam-l7-l60-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "口哨儿",
+          "pinyin": "kǒushàor",
+          "english": "whistling; a whistle",
+          "audio": "exam-l7-l60-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "口水",
+          "pinyin": "kǒushuǐ",
+          "english": "saliva",
+          "audio": "exam-l7-l60-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "口头禅",
+          "pinyin": "kǒutóuchán",
+          "english": "pet phrase; verbal tic",
+          "audio": "exam-l7-l60-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "口香糖",
+          "pinyin": "kǒuxiāngtáng",
+          "english": "chewing gum",
+          "audio": "exam-l7-l60-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "扣押",
+          "pinyin": "kòuyā",
+          "english": "to seize; impound; detain",
+          "audio": "exam-l7-l60-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "那伙人很可恶，竟然恐吓孩子。",
+          "pinyin": "Nà huǒ rén hěn kěwù, jìng'àn kǒnghè háizi.",
+          "english": "Those people are hateful, even threatening children.",
+          "audio": "exam-l7-l60-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他的借口可笑又可疑，可想而知没人相信。",
+          "pinyin": "Tā de jièkǒu kěxiào yòu kěyí, kěxiǎng’érzhī méi rén xiāngxìn.",
+          "english": "His excuse is ridiculous and suspicious; one can well imagine nobody believed it.",
+          "audio": "exam-l7-l60-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "别刻意模仿，否则会像刻舟求剑一样可笑。",
+          "pinyin": "Bié kèyì mófǎng, fǒuzé huì xiàng kèzhōu-qiújiàn yíyàng kěxiào.",
+          "english": "Do not imitate deliberately, or you will look as ridiculous as carving the boat for the sword.",
+          "audio": "exam-l7-l60-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他克制住恐慌，没有随口乱说。",
+          "pinyin": "Tā kèzhì zhù kǒnghuāng, méiyǒu suíkǒu luàn shuō.",
+          "english": "He restrained his panic and did not blurt things out.",
+          "audio": "exam-l7-l60-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "客运站空荡荡的，墙上的孔和空隙里透着风。",
+          "pinyin": "Kèyùn zhàn kōngdàngdàng de, qiáng shàng de kǒng hé kòngxì lǐ tòu zhe fēng.",
+          "english": "The bus station was deserted, wind coming through holes and gaps in the wall.",
+          "audio": "exam-l7-l60-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "那篇讲话空洞又空虚，只是空想。",
+          "pinyin": "Nà piān jiǎnghuà kōngdòng yòu kōngxū, zhǐshì kōngxiǎng.",
+          "english": "That speech was hollow and empty, mere fantasy.",
+          "audio": "exam-l7-l60-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "警方按统一口径控告他扣押并扣留乘客，扣除押金。",
+          "pinyin": "Jǐngfāng àn tǒngyī kǒujìng kònggào tā kòuyā bìng kòuliú chéngkè, kòuchú yājīn.",
+          "english": "Police, using a uniform line, accused him of impounding and detaining passengers and deducted the deposit.",
+          "audio": "exam-l7-l60-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "空难之后，空军封锁了口岸。",
+          "pinyin": "Kōngnàn zhīhòu, kōngjūn fēngsuǒ le kǒu'àn.",
+          "english": "After the air crash, the air force blockaded the port.",
+          "audio": "exam-l7-l60-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "空间站里，宇航员在研究恐龙化石。",
+          "pinyin": "Kōngjiānzhàn lǐ, yǔhángyuán zài yánjiū kǒnglóng huàshí.",
+          "english": "On the space station, astronauts are studying dinosaur fossils.",
+          "audio": "exam-l7-l60-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这是一场空前的演出，情节扣人心弦。",
+          "pinyin": "Zhè shì yì chǎng kōngqián de yǎnchū, qíngjié kòurénxīnxián.",
+          "english": "This was an unprecedented performance, with a gripping plot.",
+          "audio": "exam-l7-l60-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他口才好，虽然有点口吃，口碑却很好。",
+          "pinyin": "Tā kǒucái hǎo, suīrán yǒudiǎn kǒuchī, kǒubēi què hěn hǎo.",
+          "english": "He is eloquent; despite a slight stutter, his reputation is good.",
+          "audio": "exam-l7-l60-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他说出口令才拿到口香糖，吹起口哨儿，口水差点滴下来。",
+          "pinyin": "Tā shuō chū kǒulìng cái ná dào kǒuxiāngtáng, chuī qǐ kǒushàor, kǒushuǐ chàdiǎn dī xiàlái.",
+          "english": "He said the password before getting the gum, then whistled, nearly drooling.",
+          "audio": "exam-l7-l60-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

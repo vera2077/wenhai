@@ -1,0 +1,135 @@
+<Window
+    x:Class="ChineseLearningApp.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:views="using:ChineseLearningApp.Views"
+    Title="Wenhai — Chinese Learning">
+
+    <Grid x:Name="Root">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Border
+            x:Name="SidebarPanel"
+            Grid.Column="0"
+            Width="180"
+            Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+            BorderThickness="0,0,1,0">
+            <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <StackPanel Padding="20,24" Spacing="6">
+                <TextBlock Text="文海" FontFamily="{StaticResource AppFontFamily}" FontSize="22" FontWeight="SemiBold" />
+                <TextBlock Text="Wenhai" FontFamily="{StaticResource AppFontFamily}" FontSize="13" Opacity="0.7" Margin="0,0,0,22" />
+                <Grid>
+                    <Button
+                        Content="Path"
+                        Command="{Binding NavigatePathCommand}"
+                        HorizontalAlignment="Stretch" />
+                    <Border
+                        Style="{StaticResource NavActiveTintStyle}"
+                        Visibility="{Binding IsPathSectionActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border
+                        Style="{StaticResource NavActiveBarStyle}"
+                        Visibility="{Binding IsPathSectionActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <Grid>
+                    <Button Content="Review" Command="{Binding NavigateReviewCommand}" HorizontalAlignment="Stretch" />
+                    <Border
+                        Style="{StaticResource NavActiveTintStyle}"
+                        Visibility="{Binding IsReviewActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border
+                        Style="{StaticResource NavActiveBarStyle}"
+                        Visibility="{Binding IsReviewActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <Grid>
+                    <Button Content="Progress" Command="{Binding NavigateProgressCommand}" HorizontalAlignment="Stretch" />
+                    <Border
+                        Style="{StaticResource NavActiveTintStyle}"
+                        Visibility="{Binding IsProgressActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border
+                        Style="{StaticResource NavActiveBarStyle}"
+                        Visibility="{Binding IsProgressActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <Grid>
+                    <Button Content="Dictionary" Command="{Binding NavigateDictionaryCommand}" HorizontalAlignment="Stretch" />
+                    <Border
+                        Style="{StaticResource NavActiveTintStyle}"
+                        Visibility="{Binding IsDictionaryActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border
+                        Style="{StaticResource NavActiveBarStyle}"
+                        Visibility="{Binding IsDictionaryActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <Grid>
+                    <Button Content="Word list" Command="{Binding NavigateWordListCommand}" HorizontalAlignment="Stretch" />
+                    <Border Style="{StaticResource NavActiveTintStyle}" Visibility="{Binding IsWordListActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border Style="{StaticResource NavActiveBarStyle}" Visibility="{Binding IsWordListActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <Grid>
+                    <Button Content="Saved words" Command="{Binding NavigateSavedWordsCommand}" HorizontalAlignment="Stretch" />
+                    <Border Style="{StaticResource NavActiveTintStyle}" Visibility="{Binding IsSavedWordsActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border Style="{StaticResource NavActiveBarStyle}" Visibility="{Binding IsSavedWordsActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <Grid>
+                    <Button Content="Settings" Command="{Binding NavigateSettingsCommand}" HorizontalAlignment="Stretch" />
+                    <Border Style="{StaticResource NavActiveTintStyle}" Visibility="{Binding IsSettingsActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border Style="{StaticResource NavActiveBarStyle}" Visibility="{Binding IsSettingsActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <Grid>
+                    <Button Content="About" Command="{Binding NavigateAboutCommand}" HorizontalAlignment="Stretch" />
+                    <Border Style="{StaticResource NavActiveTintStyle}" Visibility="{Binding IsAboutActive, Converter={StaticResource BoolToVisibility}}" />
+                    <Border Style="{StaticResource NavActiveBarStyle}" Visibility="{Binding IsAboutActive, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
+                <TextBlock
+                    Text="No streaks. Learn at your own pace."
+                    FontFamily="{StaticResource AppFontFamily}"
+                    TextWrapping="Wrap"
+                    FontSize="12"
+                    Opacity="0.65"
+                    Margin="0,28,0,0" />
+                <TextBlock
+                    Text="{Binding StatusText}"
+                    FontFamily="{StaticResource AppFontFamily}"
+                    TextWrapping="Wrap"
+                    FontSize="12"
+                    Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                    Margin="0,8,0,0" />
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+
+        <Grid Grid.Column="1">
+            <views:PathPage
+                DataContext="{Binding Path}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowPath, Converter={StaticResource BoolToVisibility}}" />
+            <views:LecturePage
+                DataContext="{Binding Lecture}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowLecture, Converter={StaticResource BoolToVisibility}}" />
+            <views:PracticePage
+                DataContext="{Binding Practice}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowPractice, Converter={StaticResource BoolToVisibility}}" />
+            <views:ReviewPage
+                DataContext="{Binding ReviewPage}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowReview, Converter={StaticResource BoolToVisibility}}" />
+            <views:ProgressPage
+                DataContext="{Binding ProgressPage}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowProgress, Converter={StaticResource BoolToVisibility}}" />
+            <views:DictionaryPage
+                DataContext="{Binding DictionaryPage}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowDictionary, Converter={StaticResource BoolToVisibility}}" />
+            <views:WordListPage
+                DataContext="{Binding WordListPage}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowWordList, Converter={StaticResource BoolToVisibility}}" />
+            <views:SavedWordsPage
+                DataContext="{Binding SavedWordsPage}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowSavedWords, Converter={StaticResource BoolToVisibility}}" />
+            <views:SettingsPage
+                DataContext="{Binding SettingsPage}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowSettings, Converter={StaticResource BoolToVisibility}}" />
+            <views:AboutPage
+                DataContext="{Binding AboutPage}"
+                Visibility="{Binding ElementName=Root, Path=DataContext.ShowAbout, Converter={StaticResource BoolToVisibility}}" />
+        </Grid>
+    </Grid>
+</Window>

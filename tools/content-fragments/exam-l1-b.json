@@ -1,0 +1,726 @@
+{
+  "level": 1,
+  "unitId": "hsk1-u1",
+  "lessons": [
+    {
+      "id": "exam-l1-l06",
+      "title": "Seeing, classes and small errands",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson you will meet kànjiàn, to catch sight of, and kè, a class. You will also count with liǎng, líng and liù.",
+          "say": "In this lesson you will meet kahn-jyen, to catch sight of, and keh, a class. You will also count with lyahng, ling and lyoh.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l06-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我看见老师了。",
+          "pinyin": "wǒ kànjiàn lǎoshī le",
+          "translation": "I saw the teacher.",
+          "audio": "exam-l1-l06-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Kànjiàn means to catch sight of something. Lǎoshī is a teacher, and the small word le shows that something has already happened.",
+          "say": "Kahn-jyen means to catch sight of something. Lahw-shr is a teacher, and the small word leh shows that something has already happened.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l06-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "老师，今天有两节课吗？",
+          "pinyin": "lǎoshī, jīntiān yǒu liǎng jié kè ma",
+          "translation": "Teacher, are there two classes today?",
+          "audio": "exam-l1-l06-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Liǎng means two, and jié kè counts classes. Ma turns a statement into a question while the word order stays the same.",
+          "say": "Lyahng means two, and jyeh keh counts classes. Mah turns a statement into a question while the word order stays the same.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l06-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "你可以进来。",
+          "pinyin": "nǐ kěyǐ jìn lái",
+          "translation": "You may come in.",
+          "audio": "exam-l1-l06-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Kěyǐ means that something is all right or permitted. Lái means to come, and jìn lái means to come in.",
+          "say": "Keh-yee means that something is all right or permitted. Lie means to come, and jin lie means to come in.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l06-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "外面很冷，猫在门口。",
+          "pinyin": "wàimiàn hěn lěng, māo zài ménkǒu",
+          "translation": "It is cold outside, and the cat is by the door.",
+          "audio": "exam-l1-l06-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Lěng means cold and māo is a cat. Ménkǒu is a doorway; kǒu is an opening or a mouth.",
+          "say": "Leng means cold and mao is a cat. Men-koh is a doorway; koh is an opening or a mouth.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l06-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我买六块面包，你卖吗？",
+          "pinyin": "wǒ mǎi liù kuài miànbāo, nǐ mài ma",
+          "translation": "I will buy six pieces of bread; do you sell them?",
+          "audio": "exam-l1-l06-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Mǎi is to buy and mài is to sell. Kuài counts pieces. Liù is six, and líng is zero when you need to say it.",
+          "say": "My is to buy and my is to sell. Kwy counts pieces. Lyoh is six, and ling is zero when you need to say it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l06-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "没关系，妈妈很忙，我来帮你。",
+          "pinyin": "méi guānxi, māma hěn máng, wǒ lái bāng nǐ",
+          "translation": "No problem, Mom is busy, so I will help you.",
+          "audio": "exam-l1-l06-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "看见", "pinyin": "kànjiàn", "english": "to catch sight of", "audio": "exam-l1-l06-v1.mp3" },
+        { "id": "v2", "hanzi": "课", "pinyin": "kè", "english": "a class; a lesson", "audio": "exam-l1-l06-v2.mp3" },
+        { "id": "v3", "hanzi": "可以", "pinyin": "kěyǐ", "english": "may; all right", "audio": "exam-l1-l06-v3.mp3" },
+        { "id": "v4", "hanzi": "口", "pinyin": "kǒu", "english": "mouth; an opening", "audio": "exam-l1-l06-v4.mp3" },
+        { "id": "v5", "hanzi": "块", "pinyin": "kuài", "english": "piece; lump, a count word", "audio": "exam-l1-l06-v5.mp3" },
+        { "id": "v6", "hanzi": "来", "pinyin": "lái", "english": "to come", "audio": "exam-l1-l06-v6.mp3" },
+        { "id": "v7", "hanzi": "老师", "pinyin": "lǎoshī", "english": "teacher", "audio": "exam-l1-l06-v7.mp3" },
+        { "id": "v8", "hanzi": "了", "pinyin": "le", "english": "already; change of state", "audio": "exam-l1-l06-v8.mp3" },
+        { "id": "v9", "hanzi": "冷", "pinyin": "lěng", "english": "cold", "audio": "exam-l1-l06-v9.mp3" },
+        { "id": "v10", "hanzi": "里", "pinyin": "lǐ", "english": "inside", "audio": "exam-l1-l06-v10.mp3" },
+        { "id": "v11", "hanzi": "两", "pinyin": "liǎng", "english": "two", "audio": "exam-l1-l06-v11.mp3" },
+        { "id": "v12", "hanzi": "零", "pinyin": "líng", "english": "zero", "audio": "exam-l1-l06-v12.mp3" },
+        { "id": "v13", "hanzi": "六", "pinyin": "liù", "english": "six", "audio": "exam-l1-l06-v13.mp3" },
+        { "id": "v14", "hanzi": "吗", "pinyin": "ma", "english": "yes-no question marker", "audio": "exam-l1-l06-v14.mp3" },
+        { "id": "v15", "hanzi": "卖", "pinyin": "mài", "english": "to sell", "audio": "exam-l1-l06-v15.mp3" },
+        { "id": "v16", "hanzi": "买", "pinyin": "mǎi", "english": "to buy", "audio": "exam-l1-l06-v16.mp3" },
+        { "id": "v17", "hanzi": "妈妈", "pinyin": "māma", "english": "mother", "audio": "exam-l1-l06-v17.mp3" },
+        { "id": "v18", "hanzi": "忙", "pinyin": "máng", "english": "busy", "audio": "exam-l1-l06-v18.mp3" },
+        { "id": "v19", "hanzi": "猫", "pinyin": "māo", "english": "cat", "audio": "exam-l1-l06-v19.mp3" },
+        { "id": "v20", "hanzi": "没关系", "pinyin": "méi guānxi", "english": "no problem; never mind", "audio": "exam-l1-l06-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我看见一只猫。", "pinyin": "wǒ kànjiàn yì zhī māo", "english": "I caught sight of a cat.", "audio": "exam-l1-l06-s1.mp3" },
+        { "id": "s2", "hanzi": "今天有两节课。", "pinyin": "jīntiān yǒu liǎng jié kè", "english": "There are two classes today.", "audio": "exam-l1-l06-s2.mp3" },
+        { "id": "s3", "hanzi": "你可以进来。", "pinyin": "nǐ kěyǐ jìn lái", "english": "You may come in.", "audio": "exam-l1-l06-s3.mp3" },
+        { "id": "s4", "hanzi": "我在门口等你。", "pinyin": "wǒ zài ménkǒu děng nǐ", "english": "I will wait for you at the doorway.", "audio": "exam-l1-l06-s4.mp3" },
+        { "id": "s5", "hanzi": "老师在教室里。", "pinyin": "lǎoshī zài jiàoshì lǐ", "english": "The teacher is in the classroom.", "audio": "exam-l1-l06-s5.mp3" },
+        { "id": "s6", "hanzi": "外面很冷。", "pinyin": "wàimiàn hěn lěng", "english": "It is cold outside.", "audio": "exam-l1-l06-s6.mp3" },
+        { "id": "s7", "hanzi": "六点来我家。", "pinyin": "liù diǎn lái wǒ jiā", "english": "Come to my home at six.", "audio": "exam-l1-l06-s7.mp3" },
+        { "id": "s8", "hanzi": "零下五度也很冷。", "pinyin": "líng xià wǔ dù yě hěn lěng", "english": "It is cold even at minus five degrees.", "audio": "exam-l1-l06-s8.mp3" },
+        { "id": "s9", "hanzi": "这块可以买吗？", "pinyin": "zhè kuài kěyǐ mǎi ma", "english": "May I buy this piece?", "audio": "exam-l1-l06-s9.mp3" },
+        { "id": "s10", "hanzi": "这家店卖面包。", "pinyin": "zhè jiā diàn mài miànbāo", "english": "This shop sells bread.", "audio": "exam-l1-l06-s10.mp3" },
+        { "id": "s11", "hanzi": "妈妈很忙，我买菜了。", "pinyin": "māma hěn máng, wǒ mǎi cài le", "english": "Mom was busy, so I bought the groceries.", "audio": "exam-l1-l06-s11.mp3" },
+        { "id": "s12", "hanzi": "没关系，我来帮你。", "pinyin": "méi guānxi, wǒ lái bāng nǐ", "english": "No problem, I will help you.", "audio": "exam-l1-l06-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l07",
+      "title": "Family, food and finding places",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson, mèimei is a younger sister and méishì says that nothing is wrong. Nán means male, and nánpéngyou means boyfriend.",
+          "say": "In this lesson, may-may is a younger sister and may-shih says that nothing is wrong. Nahn means male, and nahn-peng-yo means boyfriend.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l07-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我妹妹没事，她在吃面包。",
+          "pinyin": "wǒ mèimei méishì, tā zài chī miànbāo",
+          "translation": "My younger sister is fine; she is eating bread.",
+          "audio": "exam-l1-l07-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Méi(yǒu) means to have none. Miànbāo is bread, and miàntiáor is a dish of noodles.",
+          "say": "May(yo) means to have none. Myen-bao is bread, and myen-tyao-er is a dish of noodles.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l07-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我们没有米饭，只有面条儿。",
+          "pinyin": "wǒmen méiyǒu mǐfàn, zhǐyǒu miàntiáor",
+          "translation": "We have no rice, only noodles.",
+          "audio": "exam-l1-l07-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Men makes a pronoun plural, so wǒmen means we. Mǐfàn is cooked rice.",
+          "say": "Men makes a pronoun plural, so woh-men means we. Mee-fahn is cooked rice.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l07-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "你叫什么名字？",
+          "pinyin": "nǐ jiào shénme míngzi",
+          "translation": "What is your name?",
+          "audio": "exam-l1-l07-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Míngzi means a name. Míngtiān is tomorrow and míngnián is next year.",
+          "say": "Ming-z means a name. Ming-tyen is tomorrow and ming-nyen is next year.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l07-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "明天我在那边等你。",
+          "pinyin": "míngtiān wǒ zài nàbiān děng nǐ",
+          "translation": "Tomorrow I will wait for you over there.",
+          "audio": "exam-l1-l07-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Nà means that and nàbiān means over there. Nàlǐ and nàr both point to a place away from the speaker.",
+          "say": "Nah means that and nah-byen means over there. Nah-lee and nah-er both point to a place away from the speaker.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l07-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "你在哪里？哪个人是你男朋友？",
+          "pinyin": "nǐ zài nǎlǐ? nǎge rén shì nǐ nánpéngyou?",
+          "translation": "Where are you? Which person is your boyfriend?",
+          "audio": "exam-l1-l07-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Nǎ asks which or where. Nǎlǐ is where, and nǎge is which one. Nánpéngyou means boyfriend.",
+          "say": "Nah asks which or where. Nah-lee is where, and nah-geh is which one. Nahn-peng-yo means boyfriend.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l07-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "那边很安静，我们去那儿吧。",
+          "pinyin": "nàbiān hěn ānjìng, wǒmen qù nàr ba",
+          "translation": "It is quiet over there; let us go there.",
+          "audio": "exam-l1-l07-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "妹妹", "pinyin": "mèimei", "english": "younger sister", "audio": "exam-l1-l07-v1.mp3" },
+        { "id": "v2", "hanzi": "没事", "pinyin": "méishì", "english": "it is nothing; no issue", "audio": "exam-l1-l07-v2.mp3" },
+        { "id": "v3", "hanzi": "没（有）", "pinyin": "méi(yǒu)", "english": "not to have; there is no", "audio": "exam-l1-l07-v3.mp3" },
+        { "id": "v4", "hanzi": "们", "pinyin": "men", "english": "plural marker for people", "audio": "exam-l1-l07-v4.mp3" },
+        { "id": "v5", "hanzi": "面包", "pinyin": "miànbāo", "english": "bread", "audio": "exam-l1-l07-v5.mp3" },
+        { "id": "v6", "hanzi": "面条儿", "pinyin": "miàntiáor", "english": "noodles", "audio": "exam-l1-l07-v6.mp3" },
+        { "id": "v7", "hanzi": "米饭", "pinyin": "mǐfàn", "english": "cooked rice", "audio": "exam-l1-l07-v7.mp3" },
+        { "id": "v8", "hanzi": "明年", "pinyin": "míngnián", "english": "next year", "audio": "exam-l1-l07-v8.mp3" },
+        { "id": "v9", "hanzi": "明天", "pinyin": "míngtiān", "english": "tomorrow", "audio": "exam-l1-l07-v9.mp3" },
+        { "id": "v10", "hanzi": "名字", "pinyin": "míngzi", "english": "name", "audio": "exam-l1-l07-v10.mp3" },
+        { "id": "v11", "hanzi": "那", "pinyin": "nà", "english": "that", "audio": "exam-l1-l07-v11.mp3" },
+        { "id": "v12", "hanzi": "哪", "pinyin": "nǎ", "english": "which", "audio": "exam-l1-l07-v12.mp3" },
+        { "id": "v13", "hanzi": "那边", "pinyin": "nàbiān", "english": "over there", "audio": "exam-l1-l07-v13.mp3" },
+        { "id": "v14", "hanzi": "那个", "pinyin": "nàge", "english": "that one", "audio": "exam-l1-l07-v14.mp3" },
+        { "id": "v15", "hanzi": "哪个", "pinyin": "nǎge", "english": "which one", "audio": "exam-l1-l07-v15.mp3" },
+        { "id": "v16", "hanzi": "那里", "pinyin": "nàlǐ", "english": "there", "audio": "exam-l1-l07-v16.mp3" },
+        { "id": "v17", "hanzi": "哪里", "pinyin": "nǎlǐ", "english": "where", "audio": "exam-l1-l07-v17.mp3" },
+        { "id": "v18", "hanzi": "男", "pinyin": "nán", "english": "male", "audio": "exam-l1-l07-v18.mp3" },
+        { "id": "v19", "hanzi": "男朋友", "pinyin": "nánpéngyou", "english": "boyfriend", "audio": "exam-l1-l07-v19.mp3" },
+        { "id": "v20", "hanzi": "那儿", "pinyin": "nàr", "english": "there, in speech", "audio": "exam-l1-l07-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我妹妹没事。", "pinyin": "wǒ mèimei méishì", "english": "My younger sister is fine.", "audio": "exam-l1-l07-s1.mp3" },
+        { "id": "s2", "hanzi": "我没有面包。", "pinyin": "wǒ méiyǒu miànbāo", "english": "I have no bread.", "audio": "exam-l1-l07-s2.mp3" },
+        { "id": "s3", "hanzi": "我们吃米饭。", "pinyin": "wǒmen chī mǐfàn", "english": "We eat rice.", "audio": "exam-l1-l07-s3.mp3" },
+        { "id": "s4", "hanzi": "哪个男的是你男朋友？", "pinyin": "nǎge nán de shì nǐ nánpéngyou", "english": "Which man is your boyfriend?", "audio": "exam-l1-l07-s4.mp3" },
+        { "id": "s5", "hanzi": "你要面条儿吗？", "pinyin": "nǐ yào miàntiáor ma", "english": "Do you want noodles?", "audio": "exam-l1-l07-s5.mp3" },
+        { "id": "s6", "hanzi": "明年我们去那里。", "pinyin": "míngnián wǒmen qù nàlǐ", "english": "Next year we will go there.", "audio": "exam-l1-l07-s6.mp3" },
+        { "id": "s7", "hanzi": "明天是我的生日。", "pinyin": "míngtiān shì wǒ de shēngrì", "english": "Tomorrow is my birthday.", "audio": "exam-l1-l07-s7.mp3" },
+        { "id": "s8", "hanzi": "你叫什么名字？", "pinyin": "nǐ jiào shénme míngzi", "english": "What is your name?", "audio": "exam-l1-l07-s8.mp3" },
+        { "id": "s9", "hanzi": "你找哪个人？", "pinyin": "nǐ zhǎo nǎ ge rén", "english": "Which person are you looking for?", "audio": "exam-l1-l07-s9.mp3" },
+        { "id": "s10", "hanzi": "你在哪里？", "pinyin": "nǐ zài nǎlǐ", "english": "Where are you?", "audio": "exam-l1-l07-s10.mp3" },
+        { "id": "s11", "hanzi": "那边很安静，我们去那儿吧。", "pinyin": "nàbiān hěn ānjìng, wǒmen qù nàr ba", "english": "It is quiet over there; let us go there.", "audio": "exam-l1-l07-s11.mp3" },
+        { "id": "s12", "hanzi": "那个是我的，那是你的。", "pinyin": "nàge shì wǒ de, nà shì nǐ de", "english": "That one is mine, and that is yours.", "audio": "exam-l1-l07-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l08",
+      "title": "Greetings, people and little questions",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Nǐ hǎo is the common greeting. Nǐ means you, while nín is a polite form of you.",
+          "say": "Knee how is the common greeting. Knee means you, while neen is a polite form of you.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l08-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "您好，您是新来的老师吗？",
+          "pinyin": "nín hǎo, nín shì xīn lái de lǎoshī ma",
+          "translation": "Hello, are you the new teacher?",
+          "audio": "exam-l1-l08-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Nǐmen is the plural you. Nǚ means female, and nǚ'ér means daughter.",
+          "say": "Knee-men is the plural you. Nyu means female, and nyu-er means daughter.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l08-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我女儿今年七岁，她是女的。",
+          "pinyin": "wǒ nǚ'ér jīnnián qī suì, tā shì nǚ de",
+          "translation": "My daughter is seven this year; she is female.",
+          "audio": "exam-l1-l08-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Niúnǎi is milk and píngguǒ is an apple. Qī means seven.",
+          "say": "Nyoo-nye is milk and ping-gwoh is an apple. Chee means seven.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l08-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "那些苹果很便宜，你想买哪些？",
+          "pinyin": "nàxiē píngguǒ hěn piányi, nǐ xiǎng mǎi nǎxiē",
+          "translation": "Those apples are cheap; which ones would you like to buy?",
+          "audio": "exam-l1-l08-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Nàxiē means those, and nǎxiē asks which ones. Piányi means inexpensive.",
+          "say": "Nah-syeh means those, and nah-syeh asks which ones. P-yen-yee means inexpensive.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l08-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "你能给我一杯牛奶吗？",
+          "pinyin": "nǐ néng gěi wǒ yì bēi niúnǎi ma",
+          "translation": "Can you give me a glass of milk?",
+          "audio": "exam-l1-l08-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Néng means to be able. Nàr means over there, much like nàlǐ. Ne at the end asks what about someone.",
+          "say": "Neng means to be able. Nah-er means over there, much like nah-lee. Neh at the end asks what about someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l08-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这是我公司里的朋友，她是女士。",
+          "pinyin": "zhè shì wǒ gōngsī lǐ de péngyou, tā shì nǚshì",
+          "translation": "This is a friend from my company; she is a lady.",
+          "audio": "exam-l1-l08-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Péngyou is a friend and nǚpéngyou is a girlfriend. Nǚshì is a respectful way to address a woman.",
+          "say": "Peng-yo is a friend and nyu-peng-yo is a girlfriend. Nyu-shih is a respectful way to address a woman.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l08-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "你好，你呢？你也在找朋友吗？",
+          "pinyin": "nǐ hǎo, nǐ ne? nǐ yě zài zhǎo péngyou ma",
+          "translation": "Hello, and you? Are you also looking for friends?",
+          "audio": "exam-l1-l08-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "哪儿", "pinyin": "nǎr", "english": "where, in speech", "audio": "exam-l1-l08-v1.mp3" },
+        { "id": "v2", "hanzi": "那些", "pinyin": "nàxiē", "english": "those, plural", "audio": "exam-l1-l08-v2.mp3" },
+        { "id": "v3", "hanzi": "哪些", "pinyin": "nǎxiē", "english": "which ones", "audio": "exam-l1-l08-v3.mp3" },
+        { "id": "v4", "hanzi": "呢", "pinyin": "ne", "english": "question particle; what about", "audio": "exam-l1-l08-v4.mp3" },
+        { "id": "v5", "hanzi": "能", "pinyin": "néng", "english": "can; to be able", "audio": "exam-l1-l08-v5.mp3" },
+        { "id": "v6", "hanzi": "你", "pinyin": "nǐ", "english": "you", "audio": "exam-l1-l08-v6.mp3" },
+        { "id": "v7", "hanzi": "你好", "pinyin": "nǐ hǎo", "english": "hello", "audio": "exam-l1-l08-v7.mp3" },
+        { "id": "v8", "hanzi": "年", "pinyin": "nián", "english": "year", "audio": "exam-l1-l08-v8.mp3" },
+        { "id": "v9", "hanzi": "你们", "pinyin": "nǐmen", "english": "you, plural", "audio": "exam-l1-l08-v9.mp3" },
+        { "id": "v10", "hanzi": "您", "pinyin": "nín", "english": "you, polite", "audio": "exam-l1-l08-v10.mp3" },
+        { "id": "v11", "hanzi": "牛奶", "pinyin": "niúnǎi", "english": "milk", "audio": "exam-l1-l08-v11.mp3" },
+        { "id": "v12", "hanzi": "女", "pinyin": "nǚ", "english": "female", "audio": "exam-l1-l08-v12.mp3" },
+        { "id": "v13", "hanzi": "女儿", "pinyin": "nǚ'ér", "english": "daughter", "audio": "exam-l1-l08-v13.mp3" },
+        { "id": "v14", "hanzi": "女朋友", "pinyin": "nǚpéngyou", "english": "girlfriend", "audio": "exam-l1-l08-v14.mp3" },
+        { "id": "v15", "hanzi": "女士", "pinyin": "nǚshì", "english": "Ms.; lady", "audio": "exam-l1-l08-v15.mp3" },
+        { "id": "v16", "hanzi": "朋友", "pinyin": "péngyou", "english": "friend", "audio": "exam-l1-l08-v16.mp3" },
+        { "id": "v17", "hanzi": "便宜", "pinyin": "piányi", "english": "cheap; inexpensive", "audio": "exam-l1-l08-v17.mp3" },
+        { "id": "v18", "hanzi": "漂亮", "pinyin": "piàoliang", "english": "pretty", "audio": "exam-l1-l08-v18.mp3" },
+        { "id": "v19", "hanzi": "苹果", "pinyin": "píngguǒ", "english": "apple", "audio": "exam-l1-l08-v19.mp3" },
+        { "id": "v20", "hanzi": "七", "pinyin": "qī", "english": "seven", "audio": "exam-l1-l08-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "你好，你呢？", "pinyin": "nǐ hǎo, nǐ ne", "english": "Hello, and you?", "audio": "exam-l1-l08-s1.mp3" },
+        { "id": "s2", "hanzi": "你们要买哪些苹果？", "pinyin": "nǐmen yào mǎi nǎxiē píngguǒ", "english": "Which apples do you want to buy?", "audio": "exam-l1-l08-s2.mp3" },
+        { "id": "s3", "hanzi": "那些苹果很便宜。", "pinyin": "nàxiē píngguǒ hěn piányi", "english": "Those apples are cheap.", "audio": "exam-l1-l08-s3.mp3" },
+        { "id": "s4", "hanzi": "您能帮我吗？", "pinyin": "nín néng bāng wǒ ma", "english": "Could you help me?", "audio": "exam-l1-l08-s4.mp3" },
+        { "id": "s5", "hanzi": "我女儿七岁。", "pinyin": "wǒ nǚ'ér qī suì", "english": "My daughter is seven years old.", "audio": "exam-l1-l08-s5.mp3" },
+        { "id": "s6", "hanzi": "她是我的女朋友。", "pinyin": "tā shì wǒ de nǚpéngyou", "english": "She is my girlfriend.", "audio": "exam-l1-l08-s6.mp3" },
+        { "id": "s7", "hanzi": "那位女士是我朋友。", "pinyin": "nà wèi nǚshì shì wǒ péngyou", "english": "That lady is my friend.", "audio": "exam-l1-l08-s7.mp3" },
+        { "id": "s8", "hanzi": "她是女的。", "pinyin": "tā shì nǚ de", "english": "She is female.", "audio": "exam-l1-l08-s8.mp3" },
+        { "id": "s9", "hanzi": "我喝牛奶。", "pinyin": "wǒ hē niúnǎi", "english": "I drink milk.", "audio": "exam-l1-l08-s9.mp3" },
+        { "id": "s10", "hanzi": "一年有十二个月。", "pinyin": "yì nián yǒu shí'èr ge yuè", "english": "A year has twelve months.", "audio": "exam-l1-l08-s10.mp3" },
+        { "id": "s11", "hanzi": "这件衣服很漂亮。", "pinyin": "zhè jiàn yīfu hěn piàoliang", "english": "This piece of clothing is pretty.", "audio": "exam-l1-l08-s11.mp3" },
+        { "id": "s12", "hanzi": "你去哪儿？", "pinyin": "nǐ qù nǎr", "english": "Where are you going?", "audio": "exam-l1-l08-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l09",
+      "title": "Time, work and getting around",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Qián can mean money or the front. Qiān means a thousand, and rì means a day.",
+          "say": "Chyen can mean money or the front. Ch-yen means a thousand, and ree means a day.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l09-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "请问，商店在前边吗？",
+          "pinyin": "qǐngwèn, shāngdiàn zài qiánbiān ma",
+          "translation": "Excuse me, is the shop up ahead?",
+          "audio": "exam-l1-l09-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Qǐng means please and qǐngwèn is a polite way to ask a question. Shāngdiàn means shop.",
+          "say": "Ching means please and ching-wen is a polite way to ask a question. Shang-dyen means shop.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l09-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我上午去商店，买三块钱的东西。",
+          "pinyin": "wǒ shàngwǔ qù shāngdiàn, mǎi sān kuài qián de dōngxi",
+          "translation": "I go to the shop in the morning to buy three yuan of things.",
+          "audio": "exam-l1-l09-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shàngwǔ is the morning. Qù means to go, and sān kuài qián is three yuan.",
+          "say": "Shang-woo is the morning. Choo means to go, and sahn kwy chyen is three yuan.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l09-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我六点起床，然后去上班。",
+          "pinyin": "wǒ liù diǎn qǐchuáng, ránhòu qù shàngbān",
+          "translation": "I get up at six, and then go to work.",
+          "audio": "exam-l1-l09-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Qǐchuáng means to get up and shàngbān means to go to work. Rè means hot.",
+          "say": "Chee-chwang means to get up and shang-ban means to go to work. Reh means hot.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l09-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "去年很热，今年人很少。",
+          "pinyin": "qùnián hěn rè, jīnnián rén hěn shǎo",
+          "translation": "Last year was hot; this year there are few people.",
+          "audio": "exam-l1-l09-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Qùnián means last year and rén means person. Shǎo means few, and rènshi means to know someone.",
+          "say": "Choo-nyen means last year and ren means person. Shao means few, and ren-shih means to know someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l09-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我认识那个人，他在山上。",
+          "pinyin": "wǒ rènshi nà ge rén, tā zài shān shàng",
+          "translation": "I know that person; he is on the mountain.",
+          "audio": "exam-l1-l09-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Shàng means on or up. Rì means day. Shàngkè is to attend class and shàngxué is to go to school.",
+          "say": "Shang means on or up. Ree means day. Shang-keh is to attend class and shang-shweh is to go to school.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l09-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "上课的人很少，我们上学去吧。",
+          "pinyin": "shàngkè de rén hěn shǎo, wǒmen shàngxué qù ba",
+          "translation": "Few people are in class; let us go to school.",
+          "audio": "exam-l1-l09-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "前", "pinyin": "qián", "english": "front; before", "audio": "exam-l1-l09-v1.mp3" },
+        { "id": "v2", "hanzi": "钱", "pinyin": "qián", "english": "money", "audio": "exam-l1-l09-v2.mp3" },
+        { "id": "v3", "hanzi": "千", "pinyin": "qiān", "english": "thousand", "audio": "exam-l1-l09-v3.mp3" },
+        { "id": "v4", "hanzi": "起床", "pinyin": "qǐchuáng", "english": "to get up", "audio": "exam-l1-l09-v4.mp3" },
+        { "id": "v5", "hanzi": "请", "pinyin": "qǐng", "english": "please; to invite", "audio": "exam-l1-l09-v5.mp3" },
+        { "id": "v6", "hanzi": "请问", "pinyin": "qǐngwèn", "english": "excuse me; may I ask", "audio": "exam-l1-l09-v6.mp3" },
+        { "id": "v7", "hanzi": "去", "pinyin": "qù", "english": "to go", "audio": "exam-l1-l09-v7.mp3" },
+        { "id": "v8", "hanzi": "去年", "pinyin": "qùnián", "english": "last year", "audio": "exam-l1-l09-v8.mp3" },
+        { "id": "v9", "hanzi": "热", "pinyin": "rè", "english": "hot", "audio": "exam-l1-l09-v9.mp3" },
+        { "id": "v10", "hanzi": "人", "pinyin": "rén", "english": "person", "audio": "exam-l1-l09-v10.mp3" },
+        { "id": "v11", "hanzi": "认识", "pinyin": "rènshi", "english": "to know; to recognize", "audio": "exam-l1-l09-v11.mp3" },
+        { "id": "v12", "hanzi": "日", "pinyin": "rì", "english": "day; sun", "audio": "exam-l1-l09-v12.mp3" },
+        { "id": "v13", "hanzi": "三", "pinyin": "sān", "english": "three", "audio": "exam-l1-l09-v13.mp3" },
+        { "id": "v14", "hanzi": "上", "pinyin": "shàng", "english": "up; on; to go", "audio": "exam-l1-l09-v14.mp3" },
+        { "id": "v15", "hanzi": "上班", "pinyin": "shàngbān", "english": "to go to work", "audio": "exam-l1-l09-v15.mp3" },
+        { "id": "v16", "hanzi": "商店", "pinyin": "shāngdiàn", "english": "shop; store", "audio": "exam-l1-l09-v16.mp3" },
+        { "id": "v17", "hanzi": "上课", "pinyin": "shàngkè", "english": "to attend class", "audio": "exam-l1-l09-v17.mp3" },
+        { "id": "v18", "hanzi": "上午", "pinyin": "shàngwǔ", "english": "morning", "audio": "exam-l1-l09-v18.mp3" },
+        { "id": "v19", "hanzi": "上学", "pinyin": "shàngxué", "english": "to go to school", "audio": "exam-l1-l09-v19.mp3" },
+        { "id": "v20", "hanzi": "少", "pinyin": "shǎo", "english": "few; little", "audio": "exam-l1-l09-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我早上六点起床。", "pinyin": "wǒ zǎoshang liù diǎn qǐchuáng", "english": "I get up at six in the morning.", "audio": "exam-l1-l09-s1.mp3" },
+        { "id": "s2", "hanzi": "请问，商店在哪里？", "pinyin": "qǐngwèn, shāngdiàn zài nǎlǐ", "english": "Excuse me, where is the shop?", "audio": "exam-l1-l09-s2.mp3" },
+        { "id": "s3", "hanzi": "我想去商店。", "pinyin": "wǒ xiǎng qù shāngdiàn", "english": "I want to go to the shop.", "audio": "exam-l1-l09-s3.mp3" },
+        { "id": "s4", "hanzi": "他上班去了。", "pinyin": "tā shàngbān qù le", "english": "He has gone to work.", "audio": "exam-l1-l09-s4.mp3" },
+        { "id": "s5", "hanzi": "上午有三节课。", "pinyin": "shàngwǔ yǒu sān jié kè", "english": "There are three classes in the morning.", "audio": "exam-l1-l09-s5.mp3" },
+        { "id": "s6", "hanzi": "我认识那个人。", "pinyin": "wǒ rènshi nà ge rén", "english": "I know that person.", "audio": "exam-l1-l09-s6.mp3" },
+        { "id": "s7", "hanzi": "去年很热。", "pinyin": "qùnián hěn rè", "english": "Last year was very hot.", "audio": "exam-l1-l09-s7.mp3" },
+        { "id": "s8", "hanzi": "前面有一个人，山上很热。", "pinyin": "qiánmiàn yǒu yí ge rén, shān shàng hěn rè", "english": "There is someone in front; it is hot on the mountain.", "audio": "exam-l1-l09-s8.mp3" },
+        { "id": "s9", "hanzi": "请给我三千块钱。", "pinyin": "qǐng gěi wǒ sān qiān kuài qián", "english": "Please give me three thousand yuan.", "audio": "exam-l1-l09-s9.mp3" },
+        { "id": "s10", "hanzi": "我在那个商店工作了一日。", "pinyin": "wǒ zài nà ge shāngdiàn gōngzuò le yí rì", "english": "I worked at that shop for one day.", "audio": "exam-l1-l09-s10.mp3" },
+        { "id": "s11", "hanzi": "今天上课的人很少。", "pinyin": "jīntiān shàngkè de rén hěn shǎo", "english": "Few people are in class today.", "audio": "exam-l1-l09-s11.mp3" },
+        { "id": "s12", "hanzi": "我去上学。", "pinyin": "wǒ qù shàngxué", "english": "I go to school.", "audio": "exam-l1-l09-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l10",
+      "title": "Questions, books and daily moments",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Shéi asks who, and shénme asks what. Tā means he.",
+          "say": "Shay asks who, and shen-meh asks what. Tah means he.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l10-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他是谁？他在说话。",
+          "pinyin": "tā shì shéi? tā zài shuōhuà",
+          "translation": "Who is he? He is talking.",
+          "audio": "exam-l1-l10-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Shì means to be, and shuōhuà means to talk. Shuō by itself means to say.",
+          "say": "Shih means to be, and shwoh-hwah means to talk. Shwoh by itself means to say.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l10-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这是什么？是我的书。",
+          "pinyin": "zhè shì shénme? shì wǒ de shū",
+          "translation": "What is this? It is my book.",
+          "audio": "exam-l1-l10-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shū means book and shūdiàn means bookstore. Shí means ten, and sì means four.",
+          "say": "Shoo means book and shoo-dyen means bookstore. Shih means ten, and see means four.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l10-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "书店里有十本书，我买了四本。",
+          "pinyin": "shūdiàn lǐ yǒu shí běn shū, wǒ mǎi le sì běn",
+          "translation": "There are ten books in the bookstore; I bought four.",
+          "audio": "exam-l1-l10-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Shíjiān means time in general, while shíhou means a particular moment. Suì counts years of age.",
+          "say": "Shih-jyen means time in general, while shih-ho means a particular moment. Swee counts years of age.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l10-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "你什么时候有时间？",
+          "pinyin": "nǐ shénme shíhou yǒu shíjiān",
+          "translation": "When do you have time?",
+          "audio": "exam-l1-l10-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Shuǐ means water and shuǐguǒ means fruit. Shǒujī means a mobile phone.",
+          "say": "Shway means water and shway-gwoh means fruit. Sho-jee means a mobile phone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l10-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我喝水，吃水果，然后看手机。",
+          "pinyin": "wǒ hē shuǐ, chī shuǐguǒ, ránhòu kàn shǒujī",
+          "translation": "I drink water, eat fruit, and then check my phone.",
+          "audio": "exam-l1-l10-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Shēngbìng means to fall ill, and shuìjiào means to go to sleep. Shuì on its own also means to sleep.",
+          "say": "Sheng-bing means to fall ill, and shway-jyao means to go to sleep. Shway on its own also means to sleep.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l10-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他生病了，要睡觉，没有时间说话。",
+          "pinyin": "tā shēngbìng le, yào shuìjiào, méiyǒu shíjiān shuōhuà",
+          "translation": "He is ill and wants to sleep; he has no time to talk.",
+          "audio": "exam-l1-l10-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "谁", "pinyin": "shéi/shuí", "english": "who", "audio": "exam-l1-l10-v1.mp3" },
+        { "id": "v2", "hanzi": "生病", "pinyin": "shēngbìng", "english": "to fall ill", "audio": "exam-l1-l10-v2.mp3" },
+        { "id": "v3", "hanzi": "什么", "pinyin": "shénme", "english": "what", "audio": "exam-l1-l10-v3.mp3" },
+        { "id": "v4", "hanzi": "十", "pinyin": "shí", "english": "ten", "audio": "exam-l1-l10-v4.mp3" },
+        { "id": "v5", "hanzi": "事", "pinyin": "shì", "english": "thing; matter", "audio": "exam-l1-l10-v5.mp3" },
+        { "id": "v6", "hanzi": "是", "pinyin": "shì", "english": "to be", "audio": "exam-l1-l10-v6.mp3" },
+        { "id": "v7", "hanzi": "时候", "pinyin": "shíhou", "english": "time; moment", "audio": "exam-l1-l10-v7.mp3" },
+        { "id": "v8", "hanzi": "时间", "pinyin": "shíjiān", "english": "time, an amount", "audio": "exam-l1-l10-v8.mp3" },
+        { "id": "v9", "hanzi": "手机", "pinyin": "shǒujī", "english": "mobile phone", "audio": "exam-l1-l10-v9.mp3" },
+        { "id": "v10", "hanzi": "书", "pinyin": "shū", "english": "book", "audio": "exam-l1-l10-v10.mp3" },
+        { "id": "v11", "hanzi": "书店", "pinyin": "shūdiàn", "english": "bookstore", "audio": "exam-l1-l10-v11.mp3" },
+        { "id": "v12", "hanzi": "睡", "pinyin": "shuì", "english": "to sleep", "audio": "exam-l1-l10-v12.mp3" },
+        { "id": "v13", "hanzi": "水", "pinyin": "shuǐ", "english": "water", "audio": "exam-l1-l10-v13.mp3" },
+        { "id": "v14", "hanzi": "水果", "pinyin": "shuǐguǒ", "english": "fruit", "audio": "exam-l1-l10-v14.mp3" },
+        { "id": "v15", "hanzi": "睡觉", "pinyin": "shuìjiào", "english": "to go to sleep", "audio": "exam-l1-l10-v15.mp3" },
+        { "id": "v16", "hanzi": "说", "pinyin": "shuō", "english": "to say", "audio": "exam-l1-l10-v16.mp3" },
+        { "id": "v17", "hanzi": "说话", "pinyin": "shuōhuà", "english": "to speak; to talk", "audio": "exam-l1-l10-v17.mp3" },
+        { "id": "v18", "hanzi": "四", "pinyin": "sì", "english": "four", "audio": "exam-l1-l10-v18.mp3" },
+        { "id": "v19", "hanzi": "岁", "pinyin": "suì", "english": "years old", "audio": "exam-l1-l10-v19.mp3" },
+        { "id": "v20", "hanzi": "他", "pinyin": "tā", "english": "he", "audio": "exam-l1-l10-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "他是谁？", "pinyin": "tā shì shéi", "english": "Who is he?", "audio": "exam-l1-l10-s1.mp3" },
+        { "id": "s2", "hanzi": "这是什么？", "pinyin": "zhè shì shénme", "english": "What is this?", "audio": "exam-l1-l10-s2.mp3" },
+        { "id": "s3", "hanzi": "我有十本书。", "pinyin": "wǒ yǒu shí běn shū", "english": "I have ten books.", "audio": "exam-l1-l10-s3.mp3" },
+        { "id": "s4", "hanzi": "他去书店买书。", "pinyin": "tā qù shūdiàn mǎi shū", "english": "He goes to the bookstore to buy books.", "audio": "exam-l1-l10-s4.mp3" },
+        { "id": "s5", "hanzi": "我生病了。", "pinyin": "wǒ shēngbìng le", "english": "I have fallen ill.", "audio": "exam-l1-l10-s5.mp3" },
+        { "id": "s6", "hanzi": "四岁的小孩在睡觉。", "pinyin": "sì suì de xiǎohái zài shuìjiào", "english": "The four-year-old child is sleeping.", "audio": "exam-l1-l10-s6.mp3" },
+        { "id": "s7", "hanzi": "我喝一杯水，吃水果，然后看手机。", "pinyin": "wǒ hē yì bēi shuǐ, chī shuǐguǒ, ránhòu kàn shǒujī", "english": "I drink a glass of water, eat fruit, and then look at my phone.", "audio": "exam-l1-l10-s7.mp3" },
+        { "id": "s8", "hanzi": "你什么时候有空？", "pinyin": "nǐ shénme shíhou yǒu kòng", "english": "When do you have time?", "audio": "exam-l1-l10-s8.mp3" },
+        { "id": "s9", "hanzi": "我没有时间说话。", "pinyin": "wǒ méiyǒu shíjiān shuōhuà", "english": "I do not have time to talk.", "audio": "exam-l1-l10-s9.mp3" },
+        { "id": "s10", "hanzi": "他在说话。", "pinyin": "tā zài shuōhuà", "english": "He is speaking.", "audio": "exam-l1-l10-s10.mp3" },
+        { "id": "s11", "hanzi": "有什么事？", "pinyin": "yǒu shénme shì", "english": "What is the matter?", "audio": "exam-l1-l10-s11.mp3" },
+        { "id": "s12", "hanzi": "他说他困了，要睡。", "pinyin": "tā shuō tā kùn le, yào shuì", "english": "He says he is sleepy and wants to sleep.", "audio": "exam-l1-l10-s12.mp3" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l86",
+      "title": "People, Patience and Public Life",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Several words in this lesson begin with rén, the 'person' element. réncì counts attendances or visits, rénqì is popularity, and rénshǒu means available helpers. Notice that none of them translates simply as 'person'; the second character decides the meaning.",
+          "say": "Several words in this lesson begin with ren, the 'person' element. ren-tsee counts attendances or visits, ren-chee is popularity, and ren-shoh means available helpers. Notice that none of them translates simply as 'person'; the second character decides the meaning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l86-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这家店的招牌菜很热销，每天人次很多。",
+          "pinyin": "Zhè jiā diàn de zhāopái cài hěn rèxiāo, měitiān réncì hěn duō.",
+          "translation": "This restaurant's signature dish sells well, with many visits every day.",
+          "audio": "exam-l7-l86-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The rèn family splits into two groups. rènzhèng means to certify something, while rènzhí is to take up a post. In writing, rènzhèng is common on forms and ID checks, and rènzhí appears in résumés and job notices.",
+          "say": "The ren family splits into two groups. ren-jeng means to certify something, while ren-jer is to take up a post. In writing, ren-jeng is common on forms and ID checks, and ren-jer appears in résumés and job notices.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l86-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "她的容貌没变，还是那么容光焕发。",
+          "pinyin": "Tā de róngmào méi biàn, háishì nàme róngguāng-huànfā.",
+          "translation": "Her looks haven't changed; she is still radiant.",
+          "audio": "exam-l7-l86-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The rì root marks time. rìchéng is a schedule, and rìfùyírì describes something repeated day after day. In conversation you often hear people say the rìchéng is full, meaning the day is tightly planned.",
+          "say": "The ree root marks time. ree-cheng is a schedule, and ree-foo-yee-ree describes something repeated day after day. In conversation you often hear people say the ree-cheng is full, meaning the day is tightly planned.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l86-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这座城市日趋繁忙，日程也排得满满的。",
+          "pinyin": "Zhè zuò chéngshì rìqū fánmáng, rìchéng yě pái de mǎnmǎn de.",
+          "translation": "The city is increasingly busy, and the schedule is packed.",
+          "audio": "exam-l7-l86-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Róng words carry a sense of holding or containing. róngnà is to accommodate, and róngmào refers to a person's appearance. Register note: róngmào is neutral and a little formal; in casual chat people prefer a simpler word for looks.",
+          "say": "Róng words carry a sense of holding or containing. rong-nah is to accommodate, and rong-mao refers to a person's appearance. Register note: rong-mao is neutral and a little formal; in casual chat people prefer a simpler word for looks.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l86-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他任重道远，但我们相信他的韧性。",
+          "pinyin": "Tā rènzhòng-dàoyuǎn, dàn wǒmen xiāngxìn tā de rènxìng.",
+          "translation": "He has a heavy burden ahead, but we trust his resilience.",
+          "audio": "exam-l7-l86-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Three words here share the idea of bearing or putting up with something. rěnnài is patient endurance, rěnxīn is to have the heart to do something, and rènxìng describes a willful personality. The last one is usually critical.",
+          "say": "Three words here share the idea of bearing or putting up with something. ren-nai is patient endurance, ren-sheen is to have the heart to do something, and ren-shing describes a willful personality. The last one is usually critical.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l86-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这份文件冗长，身份认证却又马虎不得。",
+          "pinyin": "Zhè fèn wénjiàn rǒngcháng, shēnfèn rènzhèng què yòu mǎhu bùdé.",
+          "translation": "This document is lengthy, yet identity verification cannot be sloppy.",
+          "audio": "exam-l7-l86-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "These are descriptive words for writing. rǒngcháng criticizes a speech or essay as long and dull, while róngguāng-huànfā praises someone's glowing health, and rónghuò says they won an award. All three suit formal or literary prose.",
+          "say": "These are descriptive words for writing. rong-chahng criticizes a speech or essay as long and dull, while rong-gwang-hwan-fah praises someone's glowing health, and rong-hwoh says they won an award. All three suit formal or literary prose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l86-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别忍心拒绝，帮帮忙吧。",
+          "pinyin": "Bié rěnxīn jùjué, bāngbangmáng ba.",
+          "translation": "Don't have the heart to refuse; give us a hand.",
+          "audio": "exam-l7-l86-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "人次",
+          "pinyin": "réncì",
+          "english": "person-time; a count of individual visits or participants",
+          "audio": "exam-l7-l86-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "人道",
+          "pinyin": "réndào",
+          "english": "humanitarian; humane",
+          "audio": "exam-l7-l86-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "人格",
+          "pinyin": "réngé",
+          "english": "personality; character",
+          "audio": "exam-l7-l86-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "人间",
+          "pinyin": "rénjiān",
+          "english": "the human world; on earth",
+          "audio": "exam-l7-l86-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "任命",
+          "pinyin": "rènmìng",
+          "english": "to appoint; appointment",
+          "audio": "exam-l7-l86-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "忍耐",
+          "pinyin": "rěnnài",
+          "english": "to endure; to be patient",
+          "audio": "exam-l7-l86-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "人品",
+          "pinyin": "rénpǐn",
+          "english": "a person's moral character",
+          "audio": "exam-l7-l86-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "人气",
+          "pinyin": "rénqì",
+          "english": "popularity; public appeal",
+          "audio": "exam-l7-l86-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "任期",
+          "pinyin": "rènqī",
+          "english": "term of office",
+          "audio": "exam-l7-l86-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "人情",
+          "pinyin": "rénqíng",
+          "english": "human feelings; a favor; social courtesy",
+          "audio": "exam-l7-l86-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "人权",
+          "pinyin": "rénquán",
+          "english": "human rights",
+          "audio": "exam-l7-l86-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "人身",
+          "pinyin": "rénshēn",
+          "english": "the human body; personal, as in personal safety",
+          "audio": "exam-l7-l86-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "人手",
+          "pinyin": "rénshǒu",
+          "english": "manpower; helping hands",
+          "audio": "exam-l7-l86-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "人文",
+          "pinyin": "rénwén",
+          "english": "the humanities; humanistic studies",
+          "audio": "exam-l7-l86-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "忍心",
+          "pinyin": "rěnxīn",
+          "english": "to have the heart to; to bear to do something",
+          "audio": "exam-l7-l86-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "人性",
+          "pinyin": "rénxìng",
+          "english": "human nature",
+          "audio": "exam-l7-l86-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "任性",
+          "pinyin": "rénxìng",
+          "english": "willful; self-indulgent",
+          "audio": "exam-l7-l86-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "韧性",
+          "pinyin": "rènxìng",
+          "english": "resilience; toughness",
+          "audio": "exam-l7-l86-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "人选",
+          "pinyin": "rénxuǎn",
+          "english": "candidate; chosen person",
+          "audio": "exam-l7-l86-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "任意",
+          "pinyin": "rènyì",
+          "english": "arbitrary; at will",
+          "audio": "exam-l7-l86-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "人缘儿",
+          "pinyin": "rényuánr",
+          "english": "likability; being popular with people",
+          "audio": "exam-l7-l86-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "人造",
+          "pinyin": "rénzào",
+          "english": "artificial; man-made",
+          "audio": "exam-l7-l86-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "认证",
+          "pinyin": "rènzhèng",
+          "english": "to certify; certification",
+          "audio": "exam-l7-l86-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "人质",
+          "pinyin": "rénzhì",
+          "english": "hostage",
+          "audio": "exam-l7-l86-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "任职",
+          "pinyin": "rènzhí",
+          "english": "to hold a post; to take up a position",
+          "audio": "exam-l7-l86-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "任重道远",
+          "pinyin": "rènzhòng-dàoyuǎn",
+          "english": "a heavy burden and a long road; great responsibility",
+          "audio": "exam-l7-l86-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "热腾腾",
+          "pinyin": "rèténgténg",
+          "english": "steaming hot; piping hot",
+          "audio": "exam-l7-l86-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "热销",
+          "pinyin": "rèxiāo",
+          "english": "to sell well; hot-selling",
+          "audio": "exam-l7-l86-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "热衷",
+          "pinyin": "rèzhōng",
+          "english": "to be keen on; to take a strong interest in",
+          "audio": "exam-l7-l86-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "日程",
+          "pinyin": "rìchéng",
+          "english": "schedule; daily agenda",
+          "audio": "exam-l7-l86-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "日复一日",
+          "pinyin": "rìfùyírì",
+          "english": "day after day",
+          "audio": "exam-l7-l86-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "日趋",
+          "pinyin": "rìqū",
+          "english": "to tend toward; increasingly",
+          "audio": "exam-l7-l86-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "日新月异",
+          "pinyin": "rìxīn-yuèyì",
+          "english": "changing with each passing day",
+          "audio": "exam-l7-l86-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "融",
+          "pinyin": "róng",
+          "english": "to melt; to blend; to fuse",
+          "audio": "exam-l7-l86-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "冗长",
+          "pinyin": "rǒngcháng",
+          "english": "lengthy and tedious; drawn out",
+          "audio": "exam-l7-l86-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "容光焕发",
+          "pinyin": "róngguāng-huànfā",
+          "english": "radiant; glowing with health",
+          "audio": "exam-l7-l86-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "荣获",
+          "pinyin": "rónghuò",
+          "english": "to win; to be awarded",
+          "audio": "exam-l7-l86-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "溶解",
+          "pinyin": "róngjiě",
+          "english": "to dissolve",
+          "audio": "exam-l7-l86-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "容貌",
+          "pinyin": "róngmào",
+          "english": "appearance; looks",
+          "audio": "exam-l7-l86-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "容纳",
+          "pinyin": "róngnà",
+          "english": "to accommodate; to hold",
+          "audio": "exam-l7-l86-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这家医院每天接待上千人次。",
+          "pinyin": "Zhè jiā yīyuàn měitiān jiēdài shàngqiān réncì.",
+          "english": "This hospital receives over a thousand patient visits a day.",
+          "audio": "exam-l7-l86-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "救援队连夜展开了人道救援。",
+          "pinyin": "Jiùyuánduì liányè zhǎnkāi le réndào jiùyuán.",
+          "english": "The rescue team launched a humanitarian relief effort overnight.",
+          "audio": "exam-l7-l86-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他的人格魅力吸引了很多人。",
+          "pinyin": "Tā de réngé mèilì xīyǐn le hěn duō rén.",
+          "english": "His personal charisma drew many people.",
+          "audio": "exam-l7-l86-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这款新手机的人气很高。",
+          "pinyin": "Zhè kuǎn xīn shǒujī de rénqì hěn gāo.",
+          "english": "This new phone model is very popular.",
+          "audio": "exam-l7-l86-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "董事会正式任命她为总经理。",
+          "pinyin": "Dǒngshìhuì zhèngshì rènmìng tā wéi zǒngjīnglǐ.",
+          "english": "The board officially appointed her general manager.",
+          "audio": "exam-l7-l86-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "面对误解，他选择了忍耐。",
+          "pinyin": "Miànduì wùjiě, tā xuǎnzé le rěnnài.",
+          "english": "Faced with misunderstanding, he chose to endure.",
+          "audio": "exam-l7-l86-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "任期结束后，他回到了学校。",
+          "pinyin": "Rènqī jiéshù hòu, tā huídào le xuéxiào.",
+          "english": "After his term ended, he returned to the school.",
+          "audio": "exam-l7-l86-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "节日里的人情味特别浓。",
+          "pinyin": "Jiérì lǐ de rénqíngwèi tèbié nóng.",
+          "english": "The festive atmosphere feels especially warm during the holidays.",
+          "audio": "exam-l7-l86-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我们要尊重每个人的人权。",
+          "pinyin": "Wǒmen yào zūnzhòng měi gè rén de rénquán.",
+          "english": "We must respect every person's human rights.",
+          "audio": "exam-l7-l86-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这个计划缺少人手，需要志愿者。",
+          "pinyin": "Zhège jìhuà quēshǎo rénshǒu, xūyào zhìyuànzhě.",
+          "english": "This plan is short of manpower and needs volunteers.",
+          "audio": "exam-l7-l86-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他学习人文知识，也喜欢艺术。",
+          "pinyin": "Tā xuéxí rénwén zhīshì, yě xǐhuan yìshù.",
+          "english": "He studies the humanities and also loves art.",
+          "audio": "exam-l7-l86-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "她待人任性，常常不考虑别人。",
+          "pinyin": "Tā dàirèn rènxìng, chángcháng bù kǎolǜ biérén.",
+          "english": "She behaves willfully and often ignores others.",
+          "audio": "exam-l7-l86-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l87",
+      "title": "Containers, Conditions and Contests",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The róng root here means to hold or be at ease. róngqì is a container, róngqià describes harmonious relations, and róngxìng means feeling honored. Collocation: a róngqì holds things, people live in róngqià, and you feel róngxìng at an event.",
+          "say": "The rong root here means to hold or be at ease. rong-chee is a container, rong-chyah describes harmonious relations, and rong-shing means feeling honored. Collocation: a rong-chee holds things, people live in rong-chyah, and you feel rong-shing at an event.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l87-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这个容器很轻，适合装乳制品。",
+          "pinyin": "Zhège róngqì hěn qīng, shìhé zhuāng rǔzhìpǐn.",
+          "translation": "This container is light and suitable for dairy products.",
+          "audio": "exam-l7-l87-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Words beginning with rù often suggest entering. rùchǎng is admission to a venue, rùchǎngquàn is the ticket for it, and rùqīn is an invasion. The last one is strongly negative and belongs to news reporting.",
+          "say": "Words beginning with roo often suggest entering. roo-chahng is admission to a venue, roo-chahng-chwen is the ticket for it, and roo-cheen is an invasion. The last one is strongly negative and belongs to news reporting.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l87-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "大家相处得很融洽，谁也不想入侵别人的空间。",
+          "pinyin": "Dàjiā xiāngchǔ de hěn róngqià, shuí yě bù xiǎng rùqīn biérén de kōngjiān.",
+          "translation": "Everyone gets along harmoniously; no one wants to intrude on others' space.",
+          "audio": "exam-l7-l87-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The ruò family covers conditionals and weakness. ruò is if, ruògān means several, and ruòshì is another way to say if. In speech, ruòshì sounds a little softer than the plain ruò.",
+          "say": "The roh family covers conditionals and weakness. roh is if, roh-gan means several, and roh-sher is another way to say if. In speech, roh-sher sounds a little softer than the plain roh.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l87-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "若是下雨，入场券还能退吗？",
+          "pinyin": "Ruò shì xiàyǔ, rùchǎngquàn hái néng tuì ma?",
+          "translation": "If it rains, can the admission ticket still be refunded?",
+          "audio": "exam-l7-l87-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "These words describe softness. róu is to rub or knead, róuhé is gentle or mild, and ruǎnruò is weak in character or body. Use róuhé for a voice, a color, or a manner; avoid it for heavy physical force.",
+          "say": "These words describe softness. roh is to rub or knead, roh-huh is gentle or mild, and rwen-roh is weak in character or body. Use roh-huh for a voice, a color, or a manner; avoid it for heavy physical force.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l87-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "她的手法很柔和，揉得面团软软的。",
+          "pinyin": "Tā de shǒufǎ hěn róuhé, róu de miàntuán ruǎnruǎn de.",
+          "translation": "Her touch is gentle, kneading the dough until it is soft.",
+          "audio": "exam-l7-l87-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Rú and rù are easy to confuse in reading. rúqī means on schedule, rúshí means truthfully, and rùshǒu means to get started. The first two take rú, meaning 'as' or 'according to'; the last takes rù, meaning 'enter'.",
+          "say": "Rú and roo are easy to confuse in reading. roo-chee means on schedule, roo-sher means truthfully, and roo-shoh means to get started. The first two take roo, meaning 'as' or 'according to'; the last takes roo, meaning 'enter'.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l87-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "主人公如愿以偿，结局皆大欢喜。",
+          "pinyin": "Zhǔréngōng rúyuàn-yǐcháng, jiéjú jiēdàhuānxǐ.",
+          "translation": "The hero got his wish, and the ending made everyone happy.",
+          "audio": "exam-l7-l87-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The sà root covers scattering and contests. sāhuǎng is to tell a lie, sànbù is to spread or scatter, and sàipǎo is a footrace. A common note: sāhuǎng is informal; a formal report prefers a different verb for lying.",
+          "say": "The sah root covers scattering and contests. sah-hwang is to tell a lie, san-boo is to spread or scatter, and sai-pow is a footrace. A common note: sah-hwang is informal; a formal report prefers a different verb for lying.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l87-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他三番五次撒谎，大家不再相信他。",
+          "pinyin": "Tā sānfān-wǔcì sāhuǎng, dàjiā bù zài xiāngxìn tā.",
+          "translation": "He lied repeatedly, so people no longer trust him.",
+          "audio": "exam-l7-l87-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "容器",
+          "pinyin": "róngqì",
+          "english": "container; vessel",
+          "audio": "exam-l7-l87-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "融洽",
+          "pinyin": "róngqià",
+          "english": "harmonious; on good terms",
+          "audio": "exam-l7-l87-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "容忍",
+          "pinyin": "róngrěn",
+          "english": "to tolerate; to put up with",
+          "audio": "exam-l7-l87-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "荣幸",
+          "pinyin": "róngxìng",
+          "english": "honored; privileged",
+          "audio": "exam-l7-l87-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "容许",
+          "pinyin": "róngxǔ",
+          "english": "to allow; to permit",
+          "audio": "exam-l7-l87-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "容颜",
+          "pinyin": "róngyán",
+          "english": "facial appearance; looks, in a literary style",
+          "audio": "exam-l7-l87-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "荣耀",
+          "pinyin": "róngyào",
+          "english": "glory; honor",
+          "audio": "exam-l7-l87-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "融资",
+          "pinyin": "róngzī",
+          "english": "to raise capital; financing",
+          "audio": "exam-l7-l87-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "揉",
+          "pinyin": "róu",
+          "english": "to rub; to knead; to massage",
+          "audio": "exam-l7-l87-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "柔和",
+          "pinyin": "róuhé",
+          "english": "soft; gentle; mild",
+          "audio": "exam-l7-l87-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "软弱",
+          "pinyin": "ruǎnruò",
+          "english": "weak; feeble",
+          "audio": "exam-l7-l87-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "软实力",
+          "pinyin": "ruǎnshílì",
+          "english": "soft power",
+          "audio": "exam-l7-l87-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "入场",
+          "pinyin": "rùchǎng",
+          "english": "to enter a venue; admission",
+          "audio": "exam-l7-l87-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "入场券",
+          "pinyin": "rùchǎngquàn",
+          "english": "admission ticket",
+          "audio": "exam-l7-l87-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "如痴如醉",
+          "pinyin": "rúchī-rúzuì",
+          "english": "as if enchanted; completely captivated",
+          "audio": "exam-l7-l87-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "瑞雪",
+          "pinyin": "ruìxuě",
+          "english": "auspicious snow; timely snow",
+          "audio": "exam-l7-l87-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "润",
+          "pinyin": "rùn",
+          "english": "to moisten; to enrich; smooth",
+          "audio": "exam-l7-l87-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "若",
+          "pinyin": "ruò",
+          "english": "if; as if",
+          "audio": "exam-l7-l87-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "若干",
+          "pinyin": "ruògān",
+          "english": "a number of; several; some",
+          "audio": "exam-l7-l87-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "若是",
+          "pinyin": "ruòshì",
+          "english": "if; in case",
+          "audio": "exam-l7-l87-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "弱势",
+          "pinyin": "ruòshì",
+          "english": "disadvantaged; weak, of a group",
+          "audio": "exam-l7-l87-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "弱项",
+          "pinyin": "ruòxiàng",
+          "english": "weak point; weak event",
+          "audio": "exam-l7-l87-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "如期",
+          "pinyin": "rúqī",
+          "english": "as scheduled; on schedule",
+          "audio": "exam-l7-l87-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "入侵",
+          "pinyin": "rùqīn",
+          "english": "to invade; intrusion",
+          "audio": "exam-l7-l87-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "如实",
+          "pinyin": "rúshí",
+          "english": "as a matter of fact; truthfully",
+          "audio": "exam-l7-l87-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "入手",
+          "pinyin": "rùshǒu",
+          "english": "to start; to begin; entry point",
+          "audio": "exam-l7-l87-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "如意",
+          "pinyin": "rúyì",
+          "english": "as one wishes; satisfactory",
+          "audio": "exam-l7-l87-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "如一",
+          "pinyin": "rúyī",
+          "english": "consistent; uniform; as one",
+          "audio": "exam-l7-l87-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "如愿以偿",
+          "pinyin": "rúyuànyǐcháng",
+          "english": "to have one's wish fulfilled",
+          "audio": "exam-l7-l87-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "乳制品",
+          "pinyin": "rǔzhìpǐn",
+          "english": "dairy products",
+          "audio": "exam-l7-l87-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "撒",
+          "pinyin": "sā",
+          "english": "to scatter; to let go; to strew",
+          "audio": "exam-l7-l87-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "撒谎",
+          "pinyin": "sāhuǎng",
+          "english": "to tell a lie",
+          "audio": "exam-l7-l87-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "赛",
+          "pinyin": "sài",
+          "english": "to compete; a match",
+          "audio": "exam-l7-l87-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "赛车",
+          "pinyin": "sàichē",
+          "english": "racing; race car",
+          "audio": "exam-l7-l87-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "赛季",
+          "pinyin": "sàijì",
+          "english": "season, in sports",
+          "audio": "exam-l7-l87-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "赛跑",
+          "pinyin": "sàipǎo",
+          "english": "a race; to race",
+          "audio": "exam-l7-l87-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "散布",
+          "pinyin": "sànbù",
+          "english": "to scatter; to spread",
+          "audio": "exam-l7-l87-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "三番五次",
+          "pinyin": "sānfān-wǔcì",
+          "english": "again and again; repeatedly",
+          "audio": "exam-l7-l87-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "桑拿",
+          "pinyin": "sāngná",
+          "english": "sauna",
+          "audio": "exam-l7-l87-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "丧生",
+          "pinyin": "sàngshēng",
+          "english": "to lose one's life; to perish",
+          "audio": "exam-l7-l87-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "请把这些文件放进容器里。",
+          "pinyin": "Qǐng bǎ zhèxiē wénjiàn fàngjìn róngqì lǐ.",
+          "english": "Please put these documents into the container.",
+          "audio": "exam-l7-l87-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "两家人相处得很融洽。",
+          "pinyin": "Liǎng jiā rén xiāngchǔ de hěn róngqià.",
+          "english": "The two families get along very harmoniously.",
+          "audio": "exam-l7-l87-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他容忍了同事的迟到。",
+          "pinyin": "Tā róngrěn le tóngshì de chídào.",
+          "english": "He tolerated his colleague's lateness.",
+          "audio": "exam-l7-l87-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我很荣幸能参加这次会议。",
+          "pinyin": "Wǒ hěn róngxìng néng cānjiā zhè cì huìyì.",
+          "english": "I feel honored to attend this meeting.",
+          "audio": "exam-l7-l87-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这款软件柔和的配色很受欢迎。",
+          "pinyin": "Zhè kuǎn ruǎnjiàn róuhé de pèisè hěn shòu huānyíng.",
+          "english": "The soft color scheme of this software is popular.",
+          "audio": "exam-l7-l87-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "展会入场需要门票。",
+          "pinyin": "Zhǎnhuì rùchǎng xūyào ménpiào.",
+          "english": "Entering the exhibition requires a ticket.",
+          "audio": "exam-l7-l87-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "音乐一响，观众如痴如醉。",
+          "pinyin": "Yīnyuè yī xiǎng, guānzhòng rúchī-rúzuì.",
+          "english": "When the music started, the audience was completely captivated.",
+          "audio": "exam-l7-l87-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "若是下雨，比赛就改期。",
+          "pinyin": "Ruò shì xiàyǔ, bǐsài jiù gǎiqī.",
+          "english": "If it rains, the match will be rescheduled.",
+          "audio": "exam-l7-l87-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "她的弱项是长跑。",
+          "pinyin": "Tā de ruòxiàng shì chángpǎo.",
+          "english": "Her weak event is long-distance running.",
+          "audio": "exam-l7-l87-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "请把情况如实告诉我们。",
+          "pinyin": "Qǐng bǎ qíngkuàng rúshí gàosu wǒmen.",
+          "english": "Please tell us the situation truthfully.",
+          "audio": "exam-l7-l87-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "新项目从本月开始入手。",
+          "pinyin": "Xīn xiàngmù cóng běn yuè kāishǐ rùshǒu.",
+          "english": "We will start on the new project this month.",
+          "audio": "exam-l7-l87-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他的努力终于如愿以偿。",
+          "pinyin": "Tā de nǔlì zhōngyú rúyuàn-yǐcháng.",
+          "english": "His efforts finally paid off as he had wished.",
+          "audio": "exam-l7-l87-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l88",
+      "title": "Voices, Brooms and the First Half",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The sān root appears in concrete shapes. sǎngyīn is the quality of a voice, sānjiǎo is a triangle, and sānwéi means three-dimensional. Note that sǎngyīn has a nasal final, while sānjiǎo and sānwéi begin the same but diverge quickly.",
+          "say": "The san root appears in concrete shapes. sahng-yin is the quality of a voice, san-jyao is a triangle, and san-way means three-dimensional. Note that sahng-yin has a nasal final, while san-jyao and san-way begin the same but diverge quickly.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l88-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "她的嗓音有点沙哑，但还是唱完了。",
+          "pinyin": "Tā de sǎngyīn yǒudiǎn shāyǎ, dàn háishì chàng wán le.",
+          "translation": "Her voice was a bit hoarse, but she finished the song.",
+          "audio": "exam-l7-l88-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Sao words mix cleaning and trouble. sǎochú is to sweep away, sàozhou is a broom, and sāoluàn is a riot. The first two are household vocabulary; the last is formal and appears in news headlines.",
+          "say": "Sao words mix cleaning and trouble. sao-choo is to sweep away, sao-joh is a broom, and sao-lwan is a riot. The first two are household vocabulary; the last is formal and appears in news headlines.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l88-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "扫帚放在门口，先把落叶扫除吧。",
+          "pinyin": "Sàozhou fàng zài ménkǒu, xiān bǎ luòyè sǎochú ba.",
+          "translation": "The broom is by the door; sweep away the fallen leaves first.",
+          "audio": "exam-l7-l88-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shā and shāng are different syllables. shālóng is a salon, shā is sand or yarn depending on context, and shāngfàn is a small vendor. Register note: shāngfàn is neutral and everyday, while more literary writing uses another word for merchants.",
+          "say": "Shā and shahng are different syllables. sha-long is a salon, sha is sand or yarn depending on context, and shahng-fan is a small vendor. Register note: shahng-fan is neutral and everyday, while more literary writing uses another word for merchants.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l88-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "书房里是三维地图，不是三角尺。",
+          "pinyin": "Shūfáng lǐ shì sānwéi dìtú, bù shì sānjiǎo chǐ.",
+          "translation": "In the study is a 3D map, not a triangular ruler.",
+          "audio": "exam-l7-l88-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The shàng root means going up or onto. shàngbànchǎng is the first half of a match, shàngchǎng is to enter the field, and shànggǎng is to report for duty. All three describe moving into a designated place or phase.",
+          "say": "The shahng root means going up or onto. shahng-ban-chahng is the first half of a match, shahng-chahng is to enter the field, and shahng-gahng is to report for duty. All three describe moving into a designated place or phase.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l88-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "上半场他们领先，下半场却伤痕累累。",
+          "pinyin": "Shàngbànchǎng tāmen lǐngxiān, xiàbànchǎng què shānghén lěilěi.",
+          "translation": "They led in the first half, but in the second they were covered in wounds.",
+          "audio": "exam-l7-l88-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Business and feeling mix here. shāngjī is a business opportunity, shǎngshí is to appreciate someone's talent, and shānggǎn is a touch of melancholy. A typical pattern pairs shāngjī with verbs meaning to seize or miss.",
+          "say": "Business and feeling mix here. shahng-jee is a business opportunity, shahng-sher is to appreciate someone's talent, and shahng-gan is a touch of melancholy. A typical pattern pairs shahng-jee with verbs meaning to seize or miss.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l88-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "商贩们上岗后，商机慢慢多了起来。",
+          "pinyin": "Shāngfànmen shànggǎng hòu, shāngjī mànmàn duō le qǐlái.",
+          "translation": "After the vendors took up their posts, business opportunities slowly increased.",
+          "audio": "exam-l7-l88-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The shàn root is broad and mostly positive. shàn means good or skillful, shāndòng means to incite and is negative, and shāhài means to kill. Context does the work: the same sound can praise a person or describe a crime.",
+          "say": "The shahn root is broad and mostly positive. shahn means good or skillful, shahn-dong means to incite and is negative, and sha-hai means to kill. Context does the work: the same sound can praise a person or describe a crime.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l88-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别煽动大家，事情没那么简单。",
+          "pinyin": "Bié shāndòng dàjiā, shìqing méi nàme jiǎndān.",
+          "translation": "Don't stir everyone up; things aren't that simple.",
+          "audio": "exam-l7-l88-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "嗓音",
+          "pinyin": "sǎngyīn",
+          "english": "voice; vocal quality",
+          "audio": "exam-l7-l88-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "三角",
+          "pinyin": "sānjiǎo",
+          "english": "triangle; triangular",
+          "audio": "exam-l7-l88-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "散落",
+          "pinyin": "sànluò",
+          "english": "to scatter and fall; strewn",
+          "audio": "exam-l7-l88-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "三维",
+          "pinyin": "sānwéi",
+          "english": "three-dimensional; 3D",
+          "audio": "exam-l7-l88-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "扫除",
+          "pinyin": "sǎochú",
+          "english": "to clean up; to sweep away",
+          "audio": "exam-l7-l88-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "骚乱",
+          "pinyin": "sāoluàn",
+          "english": "riot; disturbance",
+          "audio": "exam-l7-l88-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "扫墓",
+          "pinyin": "sǎomù",
+          "english": "to visit a grave; tomb sweeping",
+          "audio": "exam-l7-l88-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "骚扰",
+          "pinyin": "sāorǎo",
+          "english": "to harass; to disturb",
+          "audio": "exam-l7-l88-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "扫兴",
+          "pinyin": "sǎoxìng",
+          "english": "to dampen enthusiasm; to spoil the fun",
+          "audio": "exam-l7-l88-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "扫帚",
+          "pinyin": "sàozhou",
+          "english": "broom",
+          "audio": "exam-l7-l88-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "嫂子",
+          "pinyin": "sǎozi",
+          "english": "older brother's wife; sister-in-law",
+          "audio": "exam-l7-l88-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "僧人",
+          "pinyin": "sēngrén",
+          "english": "monk; Buddhist monk",
+          "audio": "exam-l7-l88-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "纱",
+          "pinyin": "shā",
+          "english": "yarn; gauze; sheer fabric",
+          "audio": "exam-l7-l88-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "杀毒",
+          "pinyin": "shādú",
+          "english": "to kill viruses; antivirus",
+          "audio": "exam-l7-l88-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "傻瓜",
+          "pinyin": "shǎguā",
+          "english": "fool; silly person",
+          "audio": "exam-l7-l88-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "杀害",
+          "pinyin": "shāhài",
+          "english": "to kill; to murder",
+          "audio": "exam-l7-l88-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "筛",
+          "pinyin": "shāi",
+          "english": "to sieve; to sift; to screen",
+          "audio": "exam-l7-l88-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "筛查",
+          "pinyin": "shāichá",
+          "english": "to screen; to sift through in testing",
+          "audio": "exam-l7-l88-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "沙龙",
+          "pinyin": "shālóng",
+          "english": "salon; a social gathering",
+          "audio": "exam-l7-l88-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "善",
+          "pinyin": "shàn",
+          "english": "good; kind; skillful",
+          "audio": "exam-l7-l88-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "山川",
+          "pinyin": "shānchuān",
+          "english": "mountains and rivers; landscape",
+          "audio": "exam-l7-l88-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "煽动",
+          "pinyin": "shāndòng",
+          "english": "to incite; to stir up",
+          "audio": "exam-l7-l88-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "尚",
+          "pinyin": "shàng",
+          "english": "still; yet; to value",
+          "audio": "exam-l7-l88-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "伤脑筋",
+          "pinyin": "shāng nǎojīn",
+          "english": "troublesome; a headache; to rack one's brains",
+          "audio": "exam-l7-l88-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "上半场",
+          "pinyin": "shàngbànchǎng",
+          "english": "first half of a game",
+          "audio": "exam-l7-l88-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "上报",
+          "pinyin": "shàngbào",
+          "english": "to report upward; to appear in the newspaper",
+          "audio": "exam-l7-l88-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "伤残",
+          "pinyin": "shāngcán",
+          "english": "injured and disabled; disability",
+          "audio": "exam-l7-l88-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "上层",
+          "pinyin": "shàngcéng",
+          "english": "upper level; upper class",
+          "audio": "exam-l7-l88-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "上场",
+          "pinyin": "shàngchǎng",
+          "english": "to go on the field; to come on stage",
+          "audio": "exam-l7-l88-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "商贩",
+          "pinyin": "shāngfàn",
+          "english": "vendor; small trader",
+          "audio": "exam-l7-l88-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "伤感",
+          "pinyin": "shānggǎn",
+          "english": "sentimental; melancholy",
+          "audio": "exam-l7-l88-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "上岗",
+          "pinyin": "shànggǎng",
+          "english": "to go on duty; to take up a post",
+          "audio": "exam-l7-l88-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "商贾",
+          "pinyin": "shānggǔ",
+          "english": "merchants; traders, in a literary style",
+          "audio": "exam-l7-l88-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "伤痕",
+          "pinyin": "shānghén",
+          "english": "scar; wound mark",
+          "audio": "exam-l7-l88-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "上火",
+          "pinyin": "shànghuǒ",
+          "english": "to suffer from internal heat; to get inflamed",
+          "audio": "exam-l7-l88-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "商机",
+          "pinyin": "shāngjī",
+          "english": "business opportunity",
+          "audio": "exam-l7-l88-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "上空",
+          "pinyin": "shàngkōng",
+          "english": "overhead; the sky above",
+          "audio": "exam-l7-l88-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "尚且",
+          "pinyin": "shàngqiě",
+          "english": "even; still more, in rhetorical questions",
+          "audio": "exam-l7-l88-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "上任",
+          "pinyin": "shàngrèn",
+          "english": "to take office; to assume a post",
+          "audio": "exam-l7-l88-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "赏识",
+          "pinyin": "shǎngshí",
+          "english": "to appreciate; to admire someone's talent",
+          "audio": "exam-l7-l88-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "她的嗓音清亮，适合唱歌。",
+          "pinyin": "Tā de sǎngyīn qīngliàng, shìhé chànggē.",
+          "english": "Her voice is clear and bright, suited to singing.",
+          "audio": "exam-l7-l88-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这块三角铁发出清脆的声音。",
+          "pinyin": "Zhè kuài sānjiǎo tiě fāchū qīngcuì de shēngyīn.",
+          "english": "This triangle produces a crisp sound.",
+          "audio": "exam-l7-l88-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "花瓣散落在小路上。",
+          "pinyin": "Huābàn sànluò zài xiǎo lù shàng.",
+          "english": "Petals were scattered along the path.",
+          "audio": "exam-l7-l88-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这部电影用了三维技术。",
+          "pinyin": "Zhè bù diànyǐng yòng le sānwéi jìshù.",
+          "english": "This film used 3D technology.",
+          "audio": "exam-l7-l88-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他用扫帚扫除了落叶。",
+          "pinyin": "Tā yòng sàozhou sǎochú le luòyè.",
+          "english": "He swept away the fallen leaves with a broom.",
+          "audio": "exam-l7-l88-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "节日里人们去扫墓祭祖。",
+          "pinyin": "Jiérì lǐ rénmen qù sǎomù jìzǔ.",
+          "english": "During the festival people visit graves to honor ancestors.",
+          "audio": "exam-l7-l88-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这个推销电话一再骚扰我。",
+          "pinyin": "Zhège tuīxiāo diànhuà yīzài sāorǎo wǒ.",
+          "english": "This sales call keeps harassing me.",
+          "audio": "exam-l7-l88-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他的话很扫兴。",
+          "pinyin": "Tā de huà hěn sǎoxìng.",
+          "english": "His remarks really spoiled the mood.",
+          "audio": "exam-l7-l88-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "嫂子做了一桌好菜。",
+          "pinyin": "Sǎozi zuò le yī zhuō hǎo cài.",
+          "english": "My sister-in-law cooked a feast.",
+          "audio": "exam-l7-l88-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "沙龙上大家聊得很开心。",
+          "pinyin": "Shālóng shàng dàjiā liáo de hěn kāixīn.",
+          "english": "Everyone enjoyed the salon conversation.",
+          "audio": "exam-l7-l88-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "老板很赏识他的才华。",
+          "pinyin": "Lǎobǎn hěn shǎngshí tā de cáihuá.",
+          "english": "The boss greatly appreciates his talent.",
+          "audio": "exam-l7-l88-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "商机就在这些细节里。",
+          "pinyin": "Shāngjī jiù zài zhèxiē xìjié lǐ.",
+          "english": "Business opportunities lie in these details.",
+          "audio": "exam-l7-l88-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l89",
+      "title": "Work, Wounds and New Settings",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "These words describe wounds and feelings. shāngshì is the condition of an injury, shānghén is a scar, and shānggǎn is sentimentality. In medical writing, shāngshì is neutral; in essays, shānggǎn sets a reflective tone.",
+          "say": "These words describe wounds and feelings. shahng-sher is the condition of an injury, shahng-hen is a scar, and shahng-gan is sentimentality. In medical writing, shahng-sher is neutral; in essays, shahng-gan sets a reflective tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l89-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他的伤势稳定，伤痕也在慢慢消退。",
+          "pinyin": "Tā de shāngshì wěndìng, shānghén yě zài mànmàn xiāotuì.",
+          "translation": "His injury is stable and the scars are fading.",
+          "audio": "exam-l7-l89-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Talk at work often uses these. shàngsù is to appeal a court decision, shāngtǎo is to discuss, and shāngyì is to consult. The two discussion words are close, but shāngtǎo suggests a more detailed exchange.",
+          "say": "Talk at work often uses these. shahng-soo is to appeal a court decision, shahng-tow is to discuss, and shahng-yee is to consult. The two discussion words are close, but shahng-tow suggests a more detailed exchange.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l89-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "上司让大家商讨新方案，尚未定下来。",
+          "pinyin": "Shàngsī ràng dàjiā shāngtǎo xīn fāng'àn, shàngwèi dìng xiàlái.",
+          "translation": "The boss asked everyone to discuss the new plan; it isn't settled yet.",
+          "audio": "exam-l7-l89-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The shàng root combines with performance words. shàngyǎn is to stage a play, shàngyìng is to release a film, and shàngxíng describes an upward trend. Note the objects: plays are shàngyǎn, films are shàngyìng.",
+          "say": "The shahng root combines with performance words. shahng-yen is to stage a play, shahng-ying is to release a film, and shahng-shing describes an upward trend. Note the objects: plays are shahng-yen, films are shahng-ying.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l89-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这部电影明天上映，海报已经贴出。",
+          "pinyin": "Zhè bù diànyǐng míngtiān shàngyìng, hǎibào yǐjīng tiē chū.",
+          "translation": "This film is released tomorrow; the posters are already up.",
+          "audio": "exam-l7-l89-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Care and intention appear together. shànyǎng is to support parents, shànyì is goodwill, and shànzì means acting without permission. The first two are warm words; the last is a formal warning in notices.",
+          "say": "Care and intention appear together. shahn-yahng is to support parents, shahn-yee is goodwill, and shahn-dzuh means acting without permission. The first two are warm words; the last is a formal warning in notices.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l89-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他赡养父母，出于善意，不求回报。",
+          "pinyin": "Tā shànyǎng fùmǔ, chūyú shànyì, bù qiú huíbào.",
+          "translation": "He supports his parents out of goodwill, asking nothing in return.",
+          "audio": "exam-l7-l89-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Design and effort words cluster here. shēchǐ is extravagant, shèfǎ is to find a way, and shèdìng is to set or configure. Usage note: shèdìng is common with software, while shèfǎ is used with people and plans.",
+          "say": "Design and effort words cluster here. shuh-cher is extravagant, shuh-fah is to find a way, and shuh-ding is to set or configure. Usage note: shuh-ding is common with software, while shuh-fah is used with people and plans.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l89-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "别擅自改设定，先设法联系设计师。",
+          "pinyin": "Bié shànzì gǎi shèdìng, xiān shèfǎ liánxì shèjìshī.",
+          "translation": "Don't change the settings without authorization; first try to contact the designer.",
+          "audio": "exam-l7-l89-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The shè root can mean society or to dabble. shèjiāo is socializing, shèliè is to browse a subject, and shèhuì is society. The last one is a noun and is very common in news and academic prose.",
+          "say": "The shuh root can mean society or to dabble. shuh-jyao is socializing, shuh-lyeh is to browse a subject, and shuh-hway is society. The last one is a noun and is very common in news and academic prose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l89-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "社交之后再涉猎别的领域，也不迟。",
+          "pinyin": "Shèjiāo zhīhòu zài shèliè bié de lǐngyù, yě bù chí.",
+          "translation": "It is not too late to explore other fields after socializing.",
+          "audio": "exam-l7-l89-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "伤势",
+          "pinyin": "shāngshì",
+          "english": "condition of an injury; seriousness of wounds",
+          "audio": "exam-l7-l89-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "上司",
+          "pinyin": "shàngsi",
+          "english": "boss; superior",
+          "audio": "exam-l7-l89-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "上诉",
+          "pinyin": "shàngsù",
+          "english": "to appeal a legal case",
+          "audio": "exam-l7-l89-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "商讨",
+          "pinyin": "shāngtǎo",
+          "english": "to discuss; to deliberate",
+          "audio": "exam-l7-l89-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "上调",
+          "pinyin": "shàngtiáo",
+          "english": "to raise a price or level; to transfer upward",
+          "audio": "exam-l7-l89-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "山谷",
+          "pinyin": "shāngǔ",
+          "english": "mountain valley",
+          "audio": "exam-l7-l89-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "尚未",
+          "pinyin": "shàngwèi",
+          "english": "not yet; still not",
+          "audio": "exam-l7-l89-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "上限",
+          "pinyin": "shàngxiàn",
+          "english": "upper limit; ceiling",
+          "audio": "exam-l7-l89-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "上行",
+          "pinyin": "shàngxíng",
+          "english": "upward; going up, of a trend",
+          "audio": "exam-l7-l89-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "上演",
+          "pinyin": "shàngyǎn",
+          "english": "to put on a performance; to be staged",
+          "audio": "exam-l7-l89-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "商议",
+          "pinyin": "shāngyì",
+          "english": "to consult; to discuss",
+          "audio": "exam-l7-l89-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "上瘾",
+          "pinyin": "shàngyǐn",
+          "english": "to get addicted",
+          "audio": "exam-l7-l89-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "上映",
+          "pinyin": "shàngyìng",
+          "english": "to be released, of a film; to show",
+          "audio": "exam-l7-l89-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "商用",
+          "pinyin": "shāngyòng",
+          "english": "commercial use; for business",
+          "audio": "exam-l7-l89-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "上游",
+          "pinyin": "shàngyóu",
+          "english": "upper reaches of a river; upstream",
+          "audio": "exam-l7-l89-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "山岭",
+          "pinyin": "shānlǐng",
+          "english": "mountain ridge",
+          "audio": "exam-l7-l89-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "山脉",
+          "pinyin": "shānmài",
+          "english": "mountain range",
+          "audio": "exam-l7-l89-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "膳食",
+          "pinyin": "shànshí",
+          "english": "diet; meals",
+          "audio": "exam-l7-l89-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "闪烁",
+          "pinyin": "shǎnshuò",
+          "english": "to flicker; to sparkle; to evade",
+          "audio": "exam-l7-l89-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "赡养",
+          "pinyin": "shànyǎng",
+          "english": "to support parents; to provide for",
+          "audio": "exam-l7-l89-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "善意",
+          "pinyin": "shànyì",
+          "english": "goodwill; kind intention",
+          "audio": "exam-l7-l89-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "山寨",
+          "pinyin": "shānzhài",
+          "english": "mountain stronghold; a copycat product",
+          "audio": "exam-l7-l89-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "擅自",
+          "pinyin": "shànzì",
+          "english": "without authorization; arbitrarily",
+          "audio": "exam-l7-l89-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "哨",
+          "pinyin": "shào",
+          "english": "whistle; sentry post",
+          "audio": "exam-l7-l89-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "捎",
+          "pinyin": "shāo",
+          "english": "to take along; to bring along a message or item",
+          "audio": "exam-l7-l89-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "少不了",
+          "pinyin": "shǎobuliǎo",
+          "english": "cannot do without; indispensable",
+          "audio": "exam-l7-l89-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "稍后",
+          "pinyin": "shāohòu",
+          "english": "a little later; shortly",
+          "audio": "exam-l7-l89-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "烧毁",
+          "pinyin": "shāohuǐ",
+          "english": "to burn down; to destroy by fire",
+          "audio": "exam-l7-l89-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "少女",
+          "pinyin": "shàonǚ",
+          "english": "young girl; maiden",
+          "audio": "exam-l7-l89-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "稍稍",
+          "pinyin": "shāoshāo",
+          "english": "slightly; a little",
+          "audio": "exam-l7-l89-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "杀手",
+          "pinyin": "shāshǒu",
+          "english": "killer; assassin",
+          "audio": "exam-l7-l89-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "沙滩",
+          "pinyin": "shātān",
+          "english": "sandy beach",
+          "audio": "exam-l7-l89-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "折",
+          "pinyin": "shé",
+          "english": "to break; to snap; to lose capital",
+          "audio": "exam-l7-l89-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "设",
+          "pinyin": "shè",
+          "english": "to set up; to establish; to suppose",
+          "audio": "exam-l7-l89-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "奢侈",
+          "pinyin": "shēchǐ",
+          "english": "luxurious; extravagant",
+          "audio": "exam-l7-l89-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "设定",
+          "pinyin": "shèdìng",
+          "english": "to set; to configure; a setting",
+          "audio": "exam-l7-l89-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "设法",
+          "pinyin": "shèfǎ",
+          "english": "to try; to find a way",
+          "audio": "exam-l7-l89-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "社会主义",
+          "pinyin": "shèhuì zhǔyì",
+          "english": "socialism",
+          "audio": "exam-l7-l89-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "社交",
+          "pinyin": "shèjiāo",
+          "english": "social interaction; socializing",
+          "audio": "exam-l7-l89-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "涉猎",
+          "pinyin": "shèliè",
+          "english": "to browse; to dabble in; to read widely",
+          "audio": "exam-l7-l89-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "医生说他伤势不重。",
+          "pinyin": "Yīshēng shuō tā shāngshì bù zhòng.",
+          "english": "The doctor said his injuries were not serious.",
+          "audio": "exam-l7-l89-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他的上司很严格。",
+          "pinyin": "Tā de shàngsī hěn yángé.",
+          "english": "His boss is very strict.",
+          "audio": "exam-l7-l89-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "律师决定上诉。",
+          "pinyin": "Lǜshī juédìng shàngsù.",
+          "english": "The lawyer decided to appeal.",
+          "audio": "exam-l7-l89-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "双方还在商讨合同条款。",
+          "pinyin": "Shuāngfāng hái zài shāngtǎo hétóng tiáokuǎn.",
+          "english": "Both sides are still discussing the contract terms.",
+          "audio": "exam-l7-l89-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他沿着山谷往上走。",
+          "pinyin": "Tā yánzhe shāngǔ wǎng shàng zǒu.",
+          "english": "He walked up along the mountain valley.",
+          "audio": "exam-l7-l89-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "公司尚未做出决定。",
+          "pinyin": "Gōngsī shàngwèi zuòchū juédìng.",
+          "english": "The company has not yet made a decision.",
+          "audio": "exam-l7-l89-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这部剧明天正式上演。",
+          "pinyin": "Zhè bù jù míngtiān zhèngshì shàngyǎn.",
+          "english": "This play will be officially staged tomorrow.",
+          "audio": "exam-l7-l89-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他对游戏上瘾了。",
+          "pinyin": "Tā duì yóuxì shàngyǐn le.",
+          "english": "He has become addicted to games.",
+          "audio": "exam-l7-l89-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这条河的上游风景很美。",
+          "pinyin": "Zhè tiáo hé de shàngyóu fēngjǐng hěn měi.",
+          "english": "The upper reaches of this river are beautiful.",
+          "audio": "exam-l7-l89-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他赡养父母很多年。",
+          "pinyin": "Tā shànyǎng fùmǔ hěn duō nián.",
+          "english": "He has supported his parents for many years.",
+          "audio": "exam-l7-l89-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "她把沙滩上的贝壳收起来。",
+          "pinyin": "Tā bǎ shātān shàng de bèiké shōuqǐlái.",
+          "english": "She collected the seashells on the beach.",
+          "audio": "exam-l7-l89-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "设定好参数再开始。",
+          "pinyin": "Shèdìng hǎo cānshù zài kāishǐ.",
+          "english": "Set the parameters before starting.",
+          "audio": "exam-l7-l89-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l90",
+      "title": "Review, Growth and What Takes Effect",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The shen sounds are dense in this lesson. shèn is the kidney, shēnbào is to file a report, and shěndìng is to finalize a decision. The first is a body part; the others are official procedures.",
+          "say": "The shen sounds are dense in this lesson. shen is the kidney, shen-bow is to file a report, and shen-ding is to finalize a decision. The first is a body part; the others are official procedures.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l90-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "医生审查了报告，说他的肾没问题。",
+          "pinyin": "Yīshēng shěnchá le bàogào, shuō tā de shèn méi wèntí.",
+          "translation": "The doctor reviewed the report and said his kidney was fine.",
+          "audio": "exam-l7-l90-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Review vocabulary matters in paperwork. shěnchá is to examine, shěndìng is to approve after review, and shěn is the simple verb to review. In official writing, shěnchá sounds more careful than plain shěn.",
+          "say": "Review vocabulary matters in paperwork. shen-chah is to examine, shen-ding is to approve after review, and shen is the simple verb to review. In official writing, shen-chah sounds more careful than plain shen.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l90-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他申报的材料深奥，审定还要等几天。",
+          "pinyin": "Tā shēnbào de cáiliào shēn'ào, shěndìng hái yào děng jǐ tiān.",
+          "translation": "The material he filed is profound; final approval will take a few more days.",
+          "audio": "exam-l7-l90-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Production and speech share a sound. shèngchǎn is to produce abundantly, shēngchǎnxiàn is a production line, and shēngchēng is to claim. Watch the tones: shèng and shēng differ in the first syllable only.",
+          "say": "Production and speech share a sound. sheng-chan is to produce abundantly, sheng-chan-shyen is a production line, and sheng-cheng is to claim. Watch the tones: sheng and sheng differ in the first syllable only.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l90-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "盛产水果的地方，生产线也很忙。",
+          "pinyin": "Shèngchǎn shuǐguǒ de dìfāng, shēngchǎnxiàn yě hěn máng.",
+          "translation": "Where fruit is abundant, the production lines are busy too.",
+          "audio": "exam-l7-l90-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Grandeur words are common in event writing. shèngdà is grand, shènghuì is a grand gathering, and shèngqíng is warm hospitality. Pair shèngqíng with words like invitation or reception for natural phrasing.",
+          "say": "Grandeur words are common in event writing. sheng-dah is grand, sheng-hway is a grand gathering, and sheng-ching is warm hospitality. Pair sheng-ching with words like invitation or reception for natural phrasing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l90-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "盛会那天，盛大的表演让全场沸腾。",
+          "pinyin": "Shènghuì nà tiān, shèngdà de biǎoyǎn ràng quánchǎng fèiténg.",
+          "translation": "On the day of the gala, the grand performance brought the whole crowd to life.",
+          "audio": "exam-l7-l90-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Life and rules meet here. shēngmìngxiàn is a lifeline, shēngxiào is to take effect, and shèngxíng is to be prevalent. A new rule shēngxiào, then an older habit gradually stops being shèngxíng.",
+          "say": "Life and rules meet here. sheng-ming-shyen is a lifeline, sheng-shyao is to take effect, and sheng-shing is to be prevalent. A new rule sheng-shyao, then an older habit gradually stops being sheng-shing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l90-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "新法生效后，盛行多年的做法要改了。",
+          "pinyin": "Xīn fǎ shēngxiào hòu, shèngxíng duō nián de zuòfǎ yào gǎi le.",
+          "translation": "After the new law takes effect, long-prevalent practices will change.",
+          "audio": "exam-l7-l90-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "These two describe very different impressions. shèngqì-língrén is arrogant and overbearing, while shèngwàng is prestige and shēn'ào is profound. The first is clearly critical; the other two can be neutral or complimentary.",
+          "say": "These two describe very different impressions. sheng-chee-lin-ren is arrogant and overbearing, while sheng-wahng is prestige and shen-ow is profound. The first is clearly critical; the other two can be neutral or complimentary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l90-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他盛气凌人，声望自然越来越低。",
+          "pinyin": "Tā shèngqì-língrén, shēngwàng zìrán yuèlái yuè dī.",
+          "translation": "He is arrogant and overbearing, so his prestige naturally keeps falling.",
+          "audio": "exam-l7-l90-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "肾",
+          "pinyin": "shèn",
+          "english": "kidney",
+          "audio": "exam-l7-l90-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "渗",
+          "pinyin": "shèn",
+          "english": "to seep; to permeate",
+          "audio": "exam-l7-l90-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "审",
+          "pinyin": "shěn",
+          "english": "to examine; to review; to try a case",
+          "audio": "exam-l7-l90-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "深奥",
+          "pinyin": "shēn'ào",
+          "english": "profound; abstruse; deep",
+          "audio": "exam-l7-l90-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "申办",
+          "pinyin": "shēnbàn",
+          "english": "to apply to host; to bid for",
+          "audio": "exam-l7-l90-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "申报",
+          "pinyin": "shēnbào",
+          "english": "to declare; to report; to file",
+          "audio": "exam-l7-l90-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "身不由己",
+          "pinyin": "shēnbùyóujǐ",
+          "english": "involuntarily; unable to act freely",
+          "audio": "exam-l7-l90-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "审查",
+          "pinyin": "shěnchá",
+          "english": "to examine; to review; to vet",
+          "audio": "exam-l7-l90-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "深沉",
+          "pinyin": "shēnchén",
+          "english": "deep; profound; reserved",
+          "audio": "exam-l7-l90-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "审定",
+          "pinyin": "shěndìng",
+          "english": "to examine and decide; to finalize",
+          "audio": "exam-l7-l90-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "盛产",
+          "pinyin": "shèngchǎn",
+          "english": "to produce abundantly; to be rich in",
+          "audio": "exam-l7-l90-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "生产线",
+          "pinyin": "shēngchǎnxiàn",
+          "english": "production line; assembly line",
+          "audio": "exam-l7-l90-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "声称",
+          "pinyin": "shēngchēng",
+          "english": "to claim; to allege",
+          "audio": "exam-l7-l90-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "胜出",
+          "pinyin": "shèngchū",
+          "english": "to come out on top; to win through",
+          "audio": "exam-l7-l90-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "牲畜",
+          "pinyin": "shēngchù",
+          "english": "livestock; farm animals",
+          "audio": "exam-l7-l90-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "盛大",
+          "pinyin": "shèngdà",
+          "english": "grand; magnificent; large scale",
+          "audio": "exam-l7-l90-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "胜负",
+          "pinyin": "shèngfù",
+          "english": "victory or defeat; outcome",
+          "audio": "exam-l7-l90-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "升华",
+          "pinyin": "shēnghuá",
+          "english": "to sublime; to elevate; to rise",
+          "audio": "exam-l7-l90-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "盛会",
+          "pinyin": "shènghuì",
+          "english": "grand gathering; gala",
+          "audio": "exam-l7-l90-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "生机",
+          "pinyin": "shēngjī",
+          "english": "vitality; life; opportunity",
+          "audio": "exam-l7-l90-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "盛开",
+          "pinyin": "shèngkāi",
+          "english": "to bloom profusely; in full bloom",
+          "audio": "exam-l7-l90-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "生理",
+          "pinyin": "shēnglǐ",
+          "english": "physiology; physical",
+          "audio": "exam-l7-l90-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "省略",
+          "pinyin": "shěnglüè",
+          "english": "to omit; to leave out; an abbreviation",
+          "audio": "exam-l7-l90-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "声明",
+          "pinyin": "shēngmíng",
+          "english": "to state; to declare; a statement",
+          "audio": "exam-l7-l90-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "生命线",
+          "pinyin": "shēngmìngxiàn",
+          "english": "lifeline",
+          "audio": "exam-l7-l90-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "生怕",
+          "pinyin": "shēngpà",
+          "english": "to fear; to be afraid that",
+          "audio": "exam-l7-l90-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "生平",
+          "pinyin": "shēngpíng",
+          "english": "one's whole life; a life story",
+          "audio": "exam-l7-l90-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "生前",
+          "pinyin": "shēngqián",
+          "english": "before death; during one's lifetime",
+          "audio": "exam-l7-l90-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "盛气凌人",
+          "pinyin": "shèngqì-língrén",
+          "english": "arrogant and overbearing",
+          "audio": "exam-l7-l90-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "盛情",
+          "pinyin": "shèngqíng",
+          "english": "great kindness; warm hospitality",
+          "audio": "exam-l7-l90-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "胜任",
+          "pinyin": "shèngrèn",
+          "english": "to be competent; to be equal to a task",
+          "audio": "exam-l7-l90-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "省事",
+          "pinyin": "shěngshì",
+          "english": "to save trouble; convenient",
+          "audio": "exam-l7-l90-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "声势",
+          "pinyin": "shēngshì",
+          "english": "momentum; force; imposing manner",
+          "audio": "exam-l7-l90-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "生疏",
+          "pinyin": "shēngshū",
+          "english": "rusty; unfamiliar; out of practice",
+          "audio": "exam-l7-l90-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "生死",
+          "pinyin": "shēngsǐ",
+          "english": "life and death",
+          "audio": "exam-l7-l90-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "声望",
+          "pinyin": "shēngwàng",
+          "english": "prestige; reputation",
+          "audio": "exam-l7-l90-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "盛夏",
+          "pinyin": "shèngxià",
+          "english": "midsummer; height of summer",
+          "audio": "exam-l7-l90-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "圣贤",
+          "pinyin": "shèngxián",
+          "english": "sages; wise and virtuous people",
+          "audio": "exam-l7-l90-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "生效",
+          "pinyin": "shēngxiào",
+          "english": "to take effect; to become valid",
+          "audio": "exam-l7-l90-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "盛行",
+          "pinyin": "shèngxíng",
+          "english": "to be prevalent; to be in vogue",
+          "audio": "exam-l7-l90-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "医生检查了他的肾。",
+          "pinyin": "Yīshēng jiǎnchá le tā de shèn.",
+          "english": "The doctor examined his kidney.",
+          "audio": "exam-l7-l90-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "雨水从墙缝里渗出来。",
+          "pinyin": "Yǔshuǐ cóng qiáng fèng lǐ shèn chūlái.",
+          "english": "Rainwater seeped out through the crack in the wall.",
+          "audio": "exam-l7-l90-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这份报告还需要审查。",
+          "pinyin": "Zhè fèn bàogào hái xūyào shěnchá.",
+          "english": "This report still needs review.",
+          "audio": "exam-l7-l90-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这篇文章内容深奥。",
+          "pinyin": "Zhè piān wénzhāng nèiróng shēn'ào.",
+          "english": "The content of this article is profound.",
+          "audio": "exam-l7-l90-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他们申办了国际会议。",
+          "pinyin": "Tāmen shēnbàn le guójì huìyì.",
+          "english": "They bid to host the international conference.",
+          "audio": "exam-l7-l90-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "公司向政府申报了数据。",
+          "pinyin": "Gōngsī xiàng zhèngfǔ shēnbào le shùjù.",
+          "english": "The company filed the data with the government.",
+          "audio": "exam-l7-l90-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这条生产线效率很高。",
+          "pinyin": "Zhè tiáo shēngchǎnxiàn xiàolǜ hěn gāo.",
+          "english": "This production line is very efficient.",
+          "audio": "exam-l7-l90-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他声称自己没问题。",
+          "pinyin": "Tā shēngchēng zìjǐ méi wèntí.",
+          "english": "He claimed there was nothing wrong with him.",
+          "audio": "exam-l7-l90-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "花园里盛开着鲜花。",
+          "pinyin": "Huāyuán lǐ shèngkāi zhe xiānhuā.",
+          "english": "Fresh flowers are blooming in the garden.",
+          "audio": "exam-l7-l90-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "新规定下月生效。",
+          "pinyin": "Xīn guīdìng xià yuè shēngxiào.",
+          "english": "The new regulation takes effect next month.",
+          "audio": "exam-l7-l90-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这种发型在年轻人中很盛行。",
+          "pinyin": "Zhè zhǒng fàxíng zài niánqīngrén zhōng hěn shèngxíng.",
+          "english": "This hairstyle is very popular among young people.",
+          "audio": "exam-l7-l90-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "她的声望越来越高。",
+          "pinyin": "Tā de shēngwàng yuèlái yuè gāo.",
+          "english": "Her prestige keeps growing.",
+          "audio": "exam-l7-l90-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

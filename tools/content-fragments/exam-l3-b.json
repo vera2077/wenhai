@@ -1,0 +1,1686 @@
+{
+  "level": 3,
+  "unitId": "hsk3-u1",
+  "lessons": [
+    {
+      "id": "exam-l3-l06",
+      "title": "Directions, Seasons and Small Comforts",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson we look at how to talk about where things are and what makes daily life easy. The word dōngnán means the southeast, and fāngxiàng is the direction something points.",
+          "say": "In this lesson we look at how to talk about where things are and what makes daily life easy. The word dong nan means the southeast, and fang hsiang is the direction something points.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l06-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "东南方向有一片树林。",
+          "pinyin": "Dōngnán fāngxiàng yǒu yí piàn shùlín.",
+          "translation": "There is a grove of trees to the southeast.",
+          "audio": "exam-l3-l06-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Seasons come up often in small talk. Dōngtiān is the cold season, and people say they feel è when they need food.",
+          "say": "Seasons come up often in small talk. Dong tyen is the cold season, and people say they feel uh when they need food.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l06-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "冬天很冷，我常常觉得饿。",
+          "pinyin": "Dōngtiān hěn lěng, wǒ chángcháng juéde è.",
+          "translation": "Winter is cold, and I often feel hungry.",
+          "audio": "exam-l3-l06-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For family outings, dòngwùyuán is the place to see dòngwù of every kind. A duàn of the path can be short, which is duǎn.",
+          "say": "For family outings, dong wu ywen is the place to see dong wu of every kind. A dwahn of the path can be short, which is dwahn.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l06-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "动物园那段路很短，走一会儿就到。",
+          "pinyin": "Dòngwùyuán nà duàn lù hěn duǎn, zǒu yíhuìr jiù dào.",
+          "translation": "That stretch of road in the zoo is short; you reach the end after a little walk.",
+          "audio": "exam-l3-l06-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "To keep fit, people duànliàn, often in duǎnkù. When you want to talk, a duìhuà is the word for a spoken exchange.",
+          "say": "To keep fit, people dwahn lyen, often in dwahn koo. When you want to talk, a dway hwa is the word for a spoken exchange.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l06-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他穿短裤锻炼，我们一边走一边对话。",
+          "pinyin": "Tā chuān duǎnkù duànliàn, wǒmen yìbiān zǒu yìbiān duìhuà.",
+          "translation": "He exercises in shorts while we talk as we walk.",
+          "audio": "exam-l3-l06-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Sound matters too. Your ěrduo hears, ěrjī carry the sound, and érqiě lets you add another point.",
+          "say": "Sound matters too. Your ur dwuo hears, ur ji carry the sound, and ur chye lets you add another point.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l06-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "耳朵上戴着耳机，而且听得清楚。",
+          "pinyin": "Ěrduo shàng dài zhe ěrjī, érqiě tīng de qīngchu.",
+          "translation": "Headphones sit on the ears, and the sound comes through clearly.",
+          "audio": "exam-l3-l06-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Small conveniences add up. Fāngbiàn means easy, fāngbiànmiàn is a quick meal, fāngfǎ is a way to do things, fàngjià is time off, and fàng means to put something down.",
+          "say": "Small conveniences add up. Fang byen means easy, fang byen myen is a quick meal, fang fa is a way to do things, fang jya is time off, and fang means to put something down.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l06-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "放假时我发个方法给你，方便面放在包里。",
+          "pinyin": "Fàngjià shí wǒ fā ge fāngfǎ gěi nǐ, fāngbiànmiàn fàng zài bāo lǐ.",
+          "translation": "During the break I will send you a method; the instant noodles are in the bag.",
+          "audio": "exam-l3-l06-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "东南",
+          "pinyin": "dōngnán",
+          "english": "the southeast; the direction between east and south",
+          "audio": "exam-l3-l06-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "冬天",
+          "pinyin": "dōngtiān",
+          "english": "the cold season of the year; winter",
+          "audio": "exam-l3-l06-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "动物",
+          "pinyin": "dòngwù",
+          "english": "a living creature that is not a plant; an animal",
+          "audio": "exam-l3-l06-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "动物园",
+          "pinyin": "dòngwùyuán",
+          "english": "a place that keeps animals for people to visit; a zoo",
+          "audio": "exam-l3-l06-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "段",
+          "pinyin": "duàn",
+          "english": "a stretch or section of a road, text, or time",
+          "audio": "exam-l3-l06-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "english": "small in length; not long",
+          "audio": "exam-l3-l06-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "短裤",
+          "pinyin": "duǎnkù",
+          "english": "trousers that end above the knee; shorts",
+          "audio": "exam-l3-l06-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "锻炼",
+          "pinyin": "duànliàn",
+          "english": "to move your body regularly to keep fit",
+          "audio": "exam-l3-l06-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "对话",
+          "pinyin": "duìhuà",
+          "english": "a spoken exchange between people; a conversation",
+          "audio": "exam-l3-l06-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "饿",
+          "pinyin": "è",
+          "english": "feeling that you need to eat; hungry",
+          "audio": "exam-l3-l06-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "耳朵",
+          "pinyin": "ěrduo",
+          "english": "the part of the body used for hearing; an ear",
+          "audio": "exam-l3-l06-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "耳机",
+          "pinyin": "ěrjī",
+          "english": "devices worn on or in the ears to listen to sound",
+          "audio": "exam-l3-l06-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "而且",
+          "pinyin": "érqiě",
+          "english": "and besides; used to add a further point",
+          "audio": "exam-l3-l06-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "发",
+          "pinyin": "fā",
+          "english": "to send out, give off, or pass along",
+          "audio": "exam-l3-l06-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "english": "to put or place something somewhere",
+          "audio": "exam-l3-l06-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "方便",
+          "pinyin": "fāngbiàn",
+          "english": "easy to do or use; convenient",
+          "audio": "exam-l3-l06-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "方便面",
+          "pinyin": "fāngbiànmiàn",
+          "english": "noodles that cook quickly in hot water; instant noodles",
+          "audio": "exam-l3-l06-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "方法",
+          "pinyin": "fāngfǎ",
+          "english": "a way of doing something; a method",
+          "audio": "exam-l3-l06-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "放假",
+          "pinyin": "fàngjià",
+          "english": "to have a break from work or school",
+          "audio": "exam-l3-l06-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "方向",
+          "pinyin": "fāngxiàng",
+          "english": "the way something faces or points; a direction",
+          "audio": "exam-l3-l06-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "冬天动物园里人不多。",
+          "pinyin": "Dōngtiān dòngwùyuán lǐ rén bù duō.",
+          "english": "There are not many people at the zoo in winter.",
+          "audio": "exam-l3-l06-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "东南方向有一片树林。",
+          "pinyin": "Dōngnán fāngxiàng yǒu yí piàn shùlín.",
+          "english": "There is a grove of trees to the southeast.",
+          "audio": "exam-l3-l06-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这段路很短。",
+          "pinyin": "Zhè duàn lù hěn duǎn.",
+          "english": "This stretch of road is short.",
+          "audio": "exam-l3-l06-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他穿着短裤去锻炼。",
+          "pinyin": "Tā chuān zhe duǎnkù qù duànliàn.",
+          "english": "He goes to exercise wearing shorts.",
+          "audio": "exam-l3-l06-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我们练习一段对话。",
+          "pinyin": "Wǒmen liànxí yí duàn duìhuà.",
+          "english": "We practise a short conversation.",
+          "audio": "exam-l3-l06-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我饿了，想吃方便面。",
+          "pinyin": "Wǒ è le, xiǎng chī fāngbiànmiàn.",
+          "english": "I am hungry and want to eat instant noodles.",
+          "audio": "exam-l3-l06-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他的耳朵不舒服。",
+          "pinyin": "Tā de ěrduo bù shūfu.",
+          "english": "His ears are uncomfortable.",
+          "audio": "exam-l3-l06-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "戴上耳机听对话。",
+          "pinyin": "Dài shàng ěrjī tīng duìhuà.",
+          "english": "Put on the headphones and listen to the conversation.",
+          "audio": "exam-l3-l06-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这里很方便，而且很安静。",
+          "pinyin": "Zhèlǐ hěn fāngbiàn, érqiě hěn ānjìng.",
+          "english": "This place is convenient, and quiet as well.",
+          "audio": "exam-l3-l06-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "请发给我那个方法。",
+          "pinyin": "Qǐng fā gěi wǒ nàge fāngfǎ.",
+          "english": "Please send me that method.",
+          "audio": "exam-l3-l06-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "把书放在桌子上。",
+          "pinyin": "Bǎ shū fàng zài zhuōzi shàng.",
+          "english": "Put the book on the table.",
+          "audio": "exam-l3-l06-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "放假的时候我们带孩子去动物园看动物。",
+          "pinyin": "Fàngjià de shíhou wǒmen dài háizi qù dòngwùyuán kàn dòngwù.",
+          "english": "When we have time off, we take the children to the zoo to see animals.",
+          "audio": "exam-l3-l06-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l07",
+      "title": "Settling In: Home, News and Fresh Starts",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "A home is more than a fángzi; it is where people feel fàngxīn after a day of fàngxué.",
+          "say": "A home is more than a fang dzi; it is where people feel fang hsin after a day of fang sywe.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l07-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "放学回家，看到房子就放心了。",
+          "pinyin": "Fàngxué huí jiā, kàn dào fángzi jiù fàngxīn le.",
+          "translation": "Coming home from school, seeing the house puts everyone at ease.",
+          "audio": "exam-l3-l07-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "When someone has a fever, we say tā fāshāo. Things that fāshēng surprise us, and what we fāxiàn can change our plans.",
+          "say": "When someone has a fever, we say tah fah shao. Things that fah sheng surprise us, and what we fah shen can change our plans.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l07-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他发烧了，我发现事情发生得很快。",
+          "pinyin": "Tā fāshāo le, wǒ fāxiàn shìqing fāshēng de hěn kuài.",
+          "translation": "He has a fever, and I noticed things happened quickly.",
+          "audio": "exam-l3-l07-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Cities fāzhǎn over time. A strong fēng can blow a fēng letter away, so people often seal it carefully.",
+          "say": "Cities fah jan over time. A strong feng can blow a feng letter away, so people often seal it carefully.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l07-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "风把那封信吹走了。",
+          "pinyin": "Fēng bǎ nà fēng xìn chuī zǒu le.",
+          "translation": "The wind blew that letter away.",
+          "audio": "exam-l3-l07-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Couples, or fūqī, may fēnkāi for the day and meet again nearby. Good fúwù makes a small place feel welcoming.",
+          "say": "Couples, or foo chi, may fen kai for the day and meet again nearby. Good foo wu makes a small place feel welcoming.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l07-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "夫妻分开工作，附近的服务很好。",
+          "pinyin": "Fūqī fēnkāi gōngzuò, fùjìn de fúwù hěn hǎo.",
+          "translation": "The husband and wife work apart, and the service nearby is good.",
+          "audio": "exam-l3-l07-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "To prepare for a test, you fùxí your notes. You gāi start early, and gàn the work step by step.",
+          "say": "To prepare for a test, you foo see your notes. You guy start early, and gahn the work step by step.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l07-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "该复习了，我们分开干吧。",
+          "pinyin": "Gāi fùxí le, wǒmen fēnkāi gàn ba.",
+          "translation": "It is time to review; let us work on it separately.",
+          "audio": "exam-l3-l07-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "If you are gǎn xìngqù in something, you naturally gǎndào curious. Gāng means just now, while gāngcái points a little further back.",
+          "say": "If you are gahn hsing chyoo in something, you naturally gahn dow curious. Gang means just now, while gang tsai points a little further back.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l07-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "刚才我很感兴趣，现在还是感到新鲜。",
+          "pinyin": "Gāngcái wǒ hěn gǎn xìngqù, xiànzài háishì gǎndào xīnxiān.",
+          "translation": "I was interested a moment ago and still find it fresh now.",
+          "audio": "exam-l3-l07-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "放心",
+          "pinyin": "fàngxīn",
+          "english": "to stop worrying; to feel at ease",
+          "audio": "exam-l3-l07-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "放学",
+          "pinyin": "fàngxué",
+          "english": "the end of the school day; to finish classes",
+          "audio": "exam-l3-l07-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "房子",
+          "pinyin": "fángzi",
+          "english": "a building where people live; a house",
+          "audio": "exam-l3-l07-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "发烧",
+          "pinyin": "fāshāo",
+          "english": "to run a fever; to have a raised body temperature",
+          "audio": "exam-l3-l07-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "发生",
+          "pinyin": "fāshēng",
+          "english": "to happen; to take place",
+          "audio": "exam-l3-l07-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "发现",
+          "pinyin": "fāxiàn",
+          "english": "to notice or find something",
+          "audio": "exam-l3-l07-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "发展",
+          "pinyin": "fāzhǎn",
+          "english": "to grow and become more developed",
+          "audio": "exam-l3-l07-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "english": "air that moves; a breeze or gust",
+          "audio": "exam-l3-l07-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "封",
+          "pinyin": "fēng",
+          "english": "a counter for letters; to seal something closed",
+          "audio": "exam-l3-l07-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "分开",
+          "pinyin": "fēnkāi",
+          "english": "to separate; to go in different directions",
+          "audio": "exam-l3-l07-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "附近",
+          "pinyin": "fùjìn",
+          "english": "the area close by; nearby",
+          "audio": "exam-l3-l07-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "夫妻",
+          "pinyin": "fūqī",
+          "english": "a husband and wife considered together; a couple",
+          "audio": "exam-l3-l07-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "服务",
+          "pinyin": "fúwù",
+          "english": "to serve customers; helpful attention given to people",
+          "audio": "exam-l3-l07-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "复习",
+          "pinyin": "fùxí",
+          "english": "to go over material again in order to learn it",
+          "audio": "exam-l3-l07-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "该",
+          "pinyin": "gāi",
+          "english": "should; ought to",
+          "audio": "exam-l3-l07-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "干",
+          "pinyin": "gàn",
+          "english": "to do or carry out a task; to work",
+          "audio": "exam-l3-l07-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "感兴趣",
+          "pinyin": "gǎn xìngqù",
+          "english": "to feel interested in something; to want to know more",
+          "audio": "exam-l3-l07-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "感到",
+          "pinyin": "gǎndào",
+          "english": "to feel or sense a condition",
+          "audio": "exam-l3-l07-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "刚",
+          "pinyin": "gāng",
+          "english": "just now; only a moment ago",
+          "audio": "exam-l3-l07-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "刚才",
+          "pinyin": "gāngcái",
+          "english": "a moment ago; a short time before now",
+          "audio": "exam-l3-l07-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "孩子放学回家，妈妈就放心了。",
+          "pinyin": "Háizi fàngxué huí jiā, māma jiù fàngxīn le.",
+          "english": "Once the child came home from school, mother felt at ease.",
+          "audio": "exam-l3-l07-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我们的房子在附近。",
+          "pinyin": "Wǒmen de fángzi zài fùjìn.",
+          "english": "Our house is nearby.",
+          "audio": "exam-l3-l07-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他发烧了，该去看医生。",
+          "pinyin": "Tā fāshāo le, gāi qù kàn yīshēng.",
+          "english": "He has a fever and ought to see a doctor.",
+          "audio": "exam-l3-l07-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "昨天发生了一件奇怪的事。",
+          "pinyin": "Zuótiān fāshēng le yí jiàn qíguài de shì.",
+          "english": "Something strange happened yesterday.",
+          "audio": "exam-l3-l07-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我发现附近新开了一家店。",
+          "pinyin": "Wǒ fāxiàn fùjìn xīn kāi le yì jiā diàn.",
+          "english": "I noticed a new shop nearby.",
+          "audio": "exam-l3-l07-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这座城市发展得很快。",
+          "pinyin": "Zhè zuò chéngshì fāzhǎn de hěn kuài.",
+          "english": "This city is developing quickly.",
+          "audio": "exam-l3-l07-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "风很大，把门关上吧。",
+          "pinyin": "Fēng hěn dà, bǎ mén guān shàng ba.",
+          "english": "The wind is strong; close the door.",
+          "audio": "exam-l3-l07-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这封信是夫妻俩一起写的。",
+          "pinyin": "Zhè fēng xìn shì fūqī liǎ yìqǐ xiě de.",
+          "english": "This letter was written by the husband and wife together.",
+          "audio": "exam-l3-l07-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我们分开复习，晚上再聊。",
+          "pinyin": "Wǒmen fēnkāi fùxí, wǎnshàng zài liáo.",
+          "english": "We will review separately and talk again in the evening.",
+          "audio": "exam-l3-l07-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这里的服务很好，伙计很能干。",
+          "pinyin": "Zhèlǐ de fúwù hěn hǎo, huǒji hěn nénggàn.",
+          "english": "The service here is good and the staff are capable.",
+          "audio": "exam-l3-l07-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我对这个项目很感兴趣。",
+          "pinyin": "Wǒ duì zhège xiàngmù hěn gǎn xìngqù.",
+          "english": "I am quite interested in this project.",
+          "audio": "exam-l3-l07-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "刚才他感到有点冷，现在好了。",
+          "pinyin": "Gāngcái tā gǎndào yǒudiǎn lěng, xiànzài hǎo le.",
+          "english": "He felt a little cold a moment ago, but now he is fine.",
+          "audio": "exam-l3-l07-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l08",
+      "title": "Clean Rooms, Fast Trains and Daily Habits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "A clean room starts with small habits. Gānggāng means only a moment ago, and gānjìng describes a place with no dirt.",
+          "say": "A clean room starts with small habits. Gang gang means only a moment ago, and gan jing describes a place with no dirt.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l08-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我刚刚擦了桌子，现在很干净。",
+          "pinyin": "Wǒ gānggāng cā le zhuōzi, xiànzài hěn gānjìng.",
+          "translation": "I wiped the table a moment ago; it is clean now.",
+          "audio": "exam-l3-l08-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "If you catch a gǎnmào, rest and drink water. A gāotiě train can take you far, and the trip feels gèng smooth by rail.",
+          "say": "If you catch a gan mao, rest and drink water. A gao tyee train can take you far, and the trip feels geng smooth by rail.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l08-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "感冒那天，我坐高铁觉得更舒服。",
+          "pinyin": "Gǎnmào nà tiān, wǒ zuò gāotiě juéde gèng shūfu.",
+          "translation": "On the day I had a cold, the high-speed train felt more comfortable.",
+          "audio": "exam-l3-l08-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Gēnjù means according to, and a plan may call for three gōngjīn of supplies. On a gōngzuòrì the city is busy.",
+          "say": "Gen joo means according to, and a plan may call for three gong jin of supplies. On a gong zoo ree the city is busy.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l08-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "根据计划，工作日买三公斤水果。",
+          "pinyin": "Gēnjù jìhuà, gōngzuòrì mǎi sān gōngjīn shuǐguǒ.",
+          "translation": "According to the plan, buy three kilos of fruit on a weekday.",
+          "audio": "exam-l3-l08-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Weather verbs matter here: guā describes the wind, and guān means to shut a window. Before sleep, guānjī turns the screen off.",
+          "say": "Weather verbs matter here: gwa describes the wind, and gwan means to shut a window. Before sleep, gwan ji turns the screen off.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l08-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "外面刮风，关窗以后关机。",
+          "pinyin": "Wàimiàn guā fēng, guān chuāng yǐhòu guānjī.",
+          "translation": "It is windy outside, so close the window and switch off the device.",
+          "audio": "exam-l3-l08-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Guānxì is the tie between people; guānxīn is the care you show. Guānyú introduces a topic, and guānzhù means to follow it closely.",
+          "say": "Gwan see is the tie between people; gwan hsin is the care you show. Gwan yoo introduces a topic, and gwan joo means to follow it closely.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l08-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "关心关系好的朋友，关于新闻多关注。",
+          "pinyin": "Guānxīn guānxì hǎo de péngyou, guānyú xīnwén duō guānzhù.",
+          "translation": "Care for close friends and pay close attention to the news.",
+          "audio": "exam-l3-l08-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "One guójiā holds many stories. To guòjié is to mark a festival, and guòqù names the time already behind us.",
+          "say": "One gwo jya holds many stories. To gwo jye is to mark a festival, and gwo chyoo names the time already behind us.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l08-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "过节时，国家过去的故事最动人。",
+          "pinyin": "Guòjié shí, guójiā guòqù de gùshi zuì dòngrén.",
+          "translation": "At festival time, stories of the country's past move people most.",
+          "audio": "exam-l3-l08-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "刚刚",
+          "pinyin": "gānggāng",
+          "english": "only a moment ago; just now",
+          "audio": "exam-l3-l08-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "干净",
+          "pinyin": "gānjìng",
+          "english": "free from dirt; tidy and clean",
+          "audio": "exam-l3-l08-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "感冒",
+          "pinyin": "gǎnmào",
+          "english": "a mild illness with a runny nose; to catch a cold",
+          "audio": "exam-l3-l08-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "高铁",
+          "pinyin": "gāotiě",
+          "english": "rail service that runs at very high speed",
+          "audio": "exam-l3-l08-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "更",
+          "pinyin": "gèng",
+          "english": "even more; to a greater degree",
+          "audio": "exam-l3-l08-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "根据",
+          "pinyin": "gēnjù",
+          "english": "based on; according to",
+          "audio": "exam-l3-l08-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "english": "a unit for weighing things; a kilogram",
+          "audio": "exam-l3-l08-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "公园",
+          "pinyin": "gōngyuán",
+          "english": "an open public place for walks and play",
+          "audio": "exam-l3-l08-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "工作日",
+          "pinyin": "gōngzuòrì",
+          "english": "a day set aside for work rather than rest",
+          "audio": "exam-l3-l08-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "刮",
+          "pinyin": "guā",
+          "english": "for wind to blow; to scrape a surface",
+          "audio": "exam-l3-l08-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "关",
+          "pinyin": "guān",
+          "english": "to close or shut something",
+          "audio": "exam-l3-l08-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "关机",
+          "pinyin": "guānjī",
+          "english": "to switch off a machine or device",
+          "audio": "exam-l3-l08-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "关系",
+          "pinyin": "guānxì",
+          "english": "the connection between people or things",
+          "audio": "exam-l3-l08-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "关心",
+          "pinyin": "guānxīn",
+          "english": "to care about someone or something",
+          "audio": "exam-l3-l08-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "关于",
+          "pinyin": "guānyú",
+          "english": "about; concerning a particular topic",
+          "audio": "exam-l3-l08-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "关注",
+          "pinyin": "guānzhù",
+          "english": "to pay attention to something over time",
+          "audio": "exam-l3-l08-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "国家",
+          "pinyin": "guójiā",
+          "english": "a nation and the land it occupies",
+          "audio": "exam-l3-l08-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "过节",
+          "pinyin": "guòjié",
+          "english": "to celebrate a festival or holiday",
+          "audio": "exam-l3-l08-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "过去",
+          "pinyin": "guòqù",
+          "english": "time that has already gone by; the past",
+          "audio": "exam-l3-l08-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "故事",
+          "pinyin": "gùshi",
+          "english": "an account of events; a tale",
+          "audio": "exam-l3-l08-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我刚刚打扫完，房间很干净。",
+          "pinyin": "Wǒ gānggāng dǎsǎo wán, fángjiān hěn gānjìng.",
+          "english": "I finished cleaning just now; the room is tidy.",
+          "audio": "exam-l3-l08-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他感冒了，我想关心他。",
+          "pinyin": "Tā gǎnmào le, wǒ xiǎng guānxīn tā.",
+          "english": "He has a cold and I want to look after him.",
+          "audio": "exam-l3-l08-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我们坐高铁去公园。",
+          "pinyin": "Wǒmen zuò gāotiě qù gōngyuán.",
+          "english": "We take the high-speed train to the park.",
+          "audio": "exam-l3-l08-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "今天比昨天更冷。",
+          "pinyin": "Jīntiān bǐ zuótiān gèng lěng.",
+          "english": "Today is colder than yesterday.",
+          "audio": "exam-l3-l08-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "根据地图，公园在附近。",
+          "pinyin": "Gēnjù dìtú, gōngyuán zài fùjìn.",
+          "english": "According to the map, the park is nearby.",
+          "audio": "exam-l3-l08-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这袋苹果重三公斤。",
+          "pinyin": "Zhè dài píngguǒ zhòng sān gōngjīn.",
+          "english": "This bag of apples weighs three kilos.",
+          "audio": "exam-l3-l08-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "工作日我很少去公园。",
+          "pinyin": "Gōngzuòrì wǒ hěn shǎo qù gōngyuán.",
+          "english": "On weekdays I rarely go to the park.",
+          "audio": "exam-l3-l08-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "外面刮风，把窗户关上。",
+          "pinyin": "Wàimiàn guā fēng, bǎ chuānghu guān shàng.",
+          "english": "It is windy outside; close the window.",
+          "audio": "exam-l3-l08-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "睡觉前请关机。",
+          "pinyin": "Shuìjiào qián qǐng guānjī.",
+          "english": "Please switch off the device before going to bed.",
+          "audio": "exam-l3-l08-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他们关系很好，常一起过节。",
+          "pinyin": "Tāmen guānxì hěn hǎo, cháng yìqǐ guòjié.",
+          "english": "They get along well and often celebrate festivals together.",
+          "audio": "exam-l3-l08-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这本书是关于国家过去的故事。",
+          "pinyin": "Zhè běn shū shì guānyú guójiā guòqù de gùshi.",
+          "english": "This book tells a story about a country's past.",
+          "audio": "exam-l3-l08-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "大家都很关注那条新闻。",
+          "pinyin": "Dàjiā dōu hěn guānzhù nà tiáo xīnwén.",
+          "english": "Everyone is following that news closely.",
+          "audio": "exam-l3-l08-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l09",
+      "title": "By Water and Color: Describing Places",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Places shape how we feel. A hǎi stretches much further than a hé, and a huāyuán can sit right beside either one.",
+          "say": "Places shape how we feel. A hyen stretches much further than a huh, and a hwa ywen can sit right beside either one.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l09-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "花园旁边有河，远处是海。",
+          "pinyin": "Huāyuán pángbiān yǒu hé, yuǎnchù shì hǎi.",
+          "translation": "There is a river beside the garden and the sea in the distance.",
+          "audio": "exam-l3-l09-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A child may be hàipà of deep water. After hǎojiǔ away, you might notice hǎoduō new corners in the same town.",
+          "say": "A child may be hah pah of deep water. After hao jyoo away, you might notice hao doh new corners in the same town.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l09-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "好久没来，海边有好多新变化。",
+          "pinyin": "Hǎojiǔ méi lái, hǎibiān yǒu hǎoduō xīn biànhuà.",
+          "translation": "It has been a long time; there are many new changes by the sea.",
+          "audio": "exam-l3-l09-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Leave a hàomǎ so friends can call. If a shape hǎoxiàng a line, it may be a river drawn on the hēibǎn map.",
+          "say": "Leave a hao ma so friends can call. If a shape hao hsiang a line, it may be a river drawn on the hay ban map.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l09-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "写下号码，在黑板上画一条河。",
+          "pinyin": "Xiě xià hàomǎ, zài hēibǎn shàng huà yì tiáo hé.",
+          "translation": "Write down the number and draw a river on the board.",
+          "audio": "exam-l3-l09-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Héshì means a good fit. At hóng-lǜdēng you wait, and hòulái the road opens again.",
+          "say": "Huh shih means a good fit. At hong loo deng you wait, and ho lai the road opens again.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l09-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这件衣服合适，过红绿灯要小心。",
+          "pinyin": "Zhè jiàn yīfu héshì, guò hóng-lǜdēng yào xiǎoxīn.",
+          "translation": "These clothes fit well; be careful at the traffic lights.",
+          "audio": "exam-l3-l09-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Time words stack neatly: hòutiān is the day after tomorrow, and hòunián is the year after next.",
+          "say": "Time words stack neatly: ho tyen is the day after tomorrow, and ho nyen is the year after next.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l09-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "后天先去，后年再去一次。",
+          "pinyin": "Hòutiān xiān qù, hòunián zài qù yí cì.",
+          "translation": "Go first the day after tomorrow, then once more the year after next.",
+          "audio": "exam-l3-l09-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "A huàjiā often reaches for huángsè. A good huánjìng helps the work, and we huānyíng a guest who wants to huán a book.",
+          "say": "A hwa jya often reaches for hwang se. A good hwan jing helps the work, and we hwan ying a guest who wants to hwan a book.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l09-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "画家爱黄色，也喜欢这里的环境。",
+          "pinyin": "Huàjiā ài huángsè, yě xǐhuan zhèlǐ de huánjìng.",
+          "translation": "The painter loves yellow and likes the surroundings here.",
+          "audio": "exam-l3-l09-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "海",
+          "pinyin": "hǎi",
+          "english": "a very large body of salt water; the sea",
+          "audio": "exam-l3-l09-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "害怕",
+          "pinyin": "hàipà",
+          "english": "to be frightened; to feel afraid",
+          "audio": "exam-l3-l09-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "好多",
+          "pinyin": "hǎoduō",
+          "english": "a great many; quite a lot of something",
+          "audio": "exam-l3-l09-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "好久",
+          "pinyin": "hǎojiǔ",
+          "english": "a long stretch of time",
+          "audio": "exam-l3-l09-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "号码",
+          "pinyin": "hàomǎ",
+          "english": "a series of digits used to identify a line or account",
+          "audio": "exam-l3-l09-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "好像",
+          "pinyin": "hǎoxiàng",
+          "english": "to look like; to seem to be",
+          "audio": "exam-l3-l09-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "河",
+          "pinyin": "hé",
+          "english": "a long natural stream of water; a river",
+          "audio": "exam-l3-l09-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "黑板",
+          "pinyin": "hēibǎn",
+          "english": "a dark board used for writing in class",
+          "audio": "exam-l3-l09-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "合适",
+          "pinyin": "héshì",
+          "english": "right for the purpose; suitable",
+          "audio": "exam-l3-l09-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "红绿灯",
+          "pinyin": "hóng-lǜdēng",
+          "english": "the colored signals that control traffic",
+          "audio": "exam-l3-l09-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "后来",
+          "pinyin": "hòulái",
+          "english": "at a later time; afterwards",
+          "audio": "exam-l3-l09-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "后年",
+          "pinyin": "hòunián",
+          "english": "the year after next",
+          "audio": "exam-l3-l09-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "后天",
+          "pinyin": "hòutiān",
+          "english": "the day after tomorrow",
+          "audio": "exam-l3-l09-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "画家",
+          "pinyin": "huàjiā",
+          "english": "a person who paints pictures as a craft or art",
+          "audio": "exam-l3-l09-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "还",
+          "pinyin": "huán",
+          "english": "to give something back to its owner",
+          "audio": "exam-l3-l09-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "换",
+          "pinyin": "huàn",
+          "english": "to trade one thing for another; to change",
+          "audio": "exam-l3-l09-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "黄色",
+          "pinyin": "huángsè",
+          "english": "the color of lemons and sunlight",
+          "audio": "exam-l3-l09-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "环境",
+          "pinyin": "huánjìng",
+          "english": "the place and conditions around someone",
+          "audio": "exam-l3-l09-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "english": "to greet someone gladly; to welcome",
+          "audio": "exam-l3-l09-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "花园",
+          "pinyin": "huāyuán",
+          "english": "a piece of land planted with flowers",
+          "audio": "exam-l3-l09-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "海边有好多贝壳。",
+          "pinyin": "Hǎibiān yǒu hǎoduō bèiké.",
+          "english": "There are lots of shells by the sea.",
+          "audio": "exam-l3-l09-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "孩子害怕黑，所以开灯。",
+          "pinyin": "Háizi hàipà hēi, suǒyǐ kāi dēng.",
+          "english": "The child is afraid of the dark, so we turn on the light.",
+          "audio": "exam-l3-l09-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "好久没见到你了。",
+          "pinyin": "Hǎojiǔ méi jiàn dào nǐ le.",
+          "english": "It has been a long time since I last saw you.",
+          "audio": "exam-l3-l09-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "请告诉我你的号码。",
+          "pinyin": "Qǐng gàosu wǒ nǐ de hàomǎ.",
+          "english": "Please tell me your number.",
+          "audio": "exam-l3-l09-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这里好像一条河。",
+          "pinyin": "Zhèlǐ hǎoxiàng yì tiáo hé.",
+          "english": "This place looks like a river.",
+          "audio": "exam-l3-l09-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "老师在黑板上写了一个字。",
+          "pinyin": "Lǎoshī zài hēibǎn shàng xiě le yí ge zì.",
+          "english": "The teacher wrote a character on the board.",
+          "audio": "exam-l3-l09-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这件衣服很合适。",
+          "pinyin": "Zhè jiàn yīfu hěn héshì.",
+          "english": "This piece of clothing is just right.",
+          "audio": "exam-l3-l09-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "过红绿灯要小心。",
+          "pinyin": "Guò hóng-lǜdēng yào xiǎoxīn.",
+          "english": "Be careful when crossing at the traffic lights.",
+          "audio": "exam-l3-l09-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "后来我们搬到了花园附近。",
+          "pinyin": "Hòulái wǒmen bān dào le huāyuán fùjìn.",
+          "english": "Later on we moved near a garden.",
+          "audio": "exam-l3-l09-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "后年他想去看海，后天先准备。",
+          "pinyin": "Hòunián tā xiǎng qù kàn hǎi, hòutiān xiān zhǔnbèi.",
+          "english": "He wants to see the sea the year after next, so he will prepare the day after tomorrow.",
+          "audio": "exam-l3-l09-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "那位画家喜欢黄色，也关心环境。",
+          "pinyin": "Nà wèi huàjiā xǐhuan huángsè, yě guānxīn huánjìng.",
+          "english": "That painter likes yellow and also cares about the environment.",
+          "audio": "exam-l3-l09-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "欢迎你把书还我，我们再换一本。",
+          "pinyin": "Huānyíng nǐ bǎ shū huán wǒ, wǒmen zài huàn yì běn.",
+          "english": "You are welcome to return the book to me and exchange it for another.",
+          "audio": "exam-l3-l09-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l10",
+      "title": "Meetings, Choices and Simple Plans",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In a huì, people share a huìyì agenda and wait for your huídá. A short gathering can still matter.",
+          "say": "In a hway, people share a hway yee agenda and wait for your hway dah. A short gathering can still matter.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l10-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "会上回答了问题，会议很简单。",
+          "pinyin": "Huì shàng huídá le wèntí, huìyì hěn jiǎndān.",
+          "translation": "Questions were answered at the gathering; the meeting was simple.",
+          "audio": "exam-l3-l10-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Choices are easy to state: tea huò coffee, or you can say huòzhě. Bring your hùzhào when you travel.",
+          "say": "Choices are easy to state: tea hwoh coffee, or you can say hwoh juh. Bring your hoo jao when you travel.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l10-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "茶或咖啡都行，或者喝水，别忘护照。",
+          "pinyin": "Chá huò kāfēi dōu xíng, huòzhě hē shuǐ, bié wàng hùzhào.",
+          "translation": "Tea or coffee are both fine, or drink water; do not forget the passport.",
+          "audio": "exam-l3-l10-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Some days feel jí, and a view can be jí beautiful. Write it down so that you jì the moment.",
+          "say": "Some days feel jee, and a view can be jee beautiful. Write it down so that you jee the moment.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l10-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他很急，风景极美，我记下来。",
+          "pinyin": "Tā hěn jí, fēngjǐng jí měi, wǒ jì xiàlái.",
+          "translation": "He is in a hurry; the view is lovely, so I write it down.",
+          "audio": "exam-l3-l10-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "A season, jì, brings change. Keep a jī and jiā a little grain each day; then jiǎnchá the coop.",
+          "say": "A season, jee, brings change. Keep a jee and jya a little grain each day; then jen cha the coop.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l10-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "每个季加一次米，检查鸡窝。",
+          "pinyin": "Měi ge jì jiā yí cì mǐ, jiǎnchá jī wō.",
+          "translation": "Each season add grain once and check the chicken coop.",
+          "audio": "exam-l3-l10-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "If you jiānchí a plan, a jiǎndān method works. When you jiǎng about jiànkāng, other people listen.",
+          "say": "If you jen chih a plan, a jen dan method works. When you jyang about jyen kang, other people listen.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l10-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "方法简单，坚持讲健康。",
+          "pinyin": "Fāngfǎ jiǎndān, jiānchí jiǎng jiànkāng.",
+          "translation": "The method is simple: keep talking about health.",
+          "audio": "exam-l3-l10-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "To jiànmiàn a friend, you first jiǎnpiào at the gate and may spend a jiǎo on a snack.",
+          "say": "To jen myen a friend, you first jen pyow at the gate and may spend a jyow on a snack.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l10-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "检票后见面，花两角买点吃的。",
+          "pinyin": "Jiǎnpiào hòu jiànmiàn, huā liǎng jiǎo mǎi diǎn chī de.",
+          "translation": "After checking tickets we met and spent two jiao on a snack.",
+          "audio": "exam-l3-l10-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "会",
+          "pinyin": "huì",
+          "english": "a gathering of people for a purpose; a meeting",
+          "audio": "exam-l3-l10-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "english": "to say something back in response; to answer",
+          "audio": "exam-l3-l10-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "会议",
+          "pinyin": "huìyì",
+          "english": "a planned formal gathering to discuss matters",
+          "audio": "exam-l3-l10-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "或",
+          "pinyin": "huò",
+          "english": "or; used to join two alternatives",
+          "audio": "exam-l3-l10-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "或者",
+          "pinyin": "huòzhě",
+          "english": "or; used to offer a choice between options",
+          "audio": "exam-l3-l10-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "护照",
+          "pinyin": "hùzhào",
+          "english": "an official document that lets you travel abroad",
+          "audio": "exam-l3-l10-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "极",
+          "pinyin": "jí",
+          "english": "to the highest degree; extremely",
+          "audio": "exam-l3-l10-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "急",
+          "pinyin": "jí",
+          "english": "needing to act at once; in a hurry",
+          "audio": "exam-l3-l10-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "记",
+          "pinyin": "jì",
+          "english": "to remember; to write something down",
+          "audio": "exam-l3-l10-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "季",
+          "pinyin": "jì",
+          "english": "one of the four periods of the year; a season",
+          "audio": "exam-l3-l10-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "鸡",
+          "pinyin": "jī",
+          "english": "a domesticated bird kept for eggs or meat",
+          "audio": "exam-l3-l10-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "加",
+          "pinyin": "jiā",
+          "english": "to add more of something; to increase",
+          "audio": "exam-l3-l10-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "检查",
+          "pinyin": "jiǎnchá",
+          "english": "to look over something carefully for problems",
+          "audio": "exam-l3-l10-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "坚持",
+          "pinyin": "jiānchí",
+          "english": "to continue doing something despite difficulty",
+          "audio": "exam-l3-l10-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "简单",
+          "pinyin": "jiǎndān",
+          "english": "easy to understand or do; not complicated",
+          "audio": "exam-l3-l10-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "讲",
+          "pinyin": "jiǎng",
+          "english": "to talk about a subject; to explain",
+          "audio": "exam-l3-l10-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "健康",
+          "pinyin": "jiànkāng",
+          "english": "the state of being well in body and mind",
+          "audio": "exam-l3-l10-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "见面",
+          "pinyin": "jiànmiàn",
+          "english": "to meet another person face to face",
+          "audio": "exam-l3-l10-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "检票",
+          "pinyin": "jiǎnpiào",
+          "english": "to check a ticket before allowing entry",
+          "audio": "exam-l3-l10-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "角",
+          "pinyin": "jiǎo",
+          "english": "a small money unit; one tenth of a yuan",
+          "audio": "exam-l3-l10-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "下午有个会，请准时来。",
+          "pinyin": "Xiàwǔ yǒu ge huì, qǐng zhǔnshí lái.",
+          "english": "There is a meeting this afternoon; please come on time.",
+          "audio": "exam-l3-l10-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "请回答我的问题。",
+          "pinyin": "Qǐng huídá wǒ de wèntí.",
+          "english": "Please answer my question.",
+          "audio": "exam-l3-l10-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "会议很短，大家都满意。",
+          "pinyin": "Huìyì hěn duǎn, dàjiā dōu mǎnyì.",
+          "english": "The meeting was short and everyone was satisfied.",
+          "audio": "exam-l3-l10-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "你要茶或咖啡？",
+          "pinyin": "Nǐ yào chá huò kāfēi?",
+          "english": "Would you like tea or coffee?",
+          "audio": "exam-l3-l10-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "周末或者去看电影。",
+          "pinyin": "Zhōumò huòzhě qù kàn diànyǐng.",
+          "english": "On the weekend we might go and see a film.",
+          "audio": "exam-l3-l10-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "出门别忘了带护照。",
+          "pinyin": "Chūmén bié wàng le dài hùzhào.",
+          "english": "Do not forget to take your passport when you go out.",
+          "audio": "exam-l3-l10-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他急得说话很快。",
+          "pinyin": "Tā jí de shuōhuà hěn kuài.",
+          "english": "He was in such a hurry that he spoke quickly.",
+          "audio": "exam-l3-l10-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "风景极美，我们记下来。",
+          "pinyin": "Fēngjǐng jí měi, wǒmen jì xiàlái.",
+          "english": "The view is extremely beautiful, so let us write it down.",
+          "audio": "exam-l3-l10-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "每个季都有不同的花。",
+          "pinyin": "Měi ge jì dōu yǒu bùtóng de huā.",
+          "english": "Each season has its own different flowers.",
+          "audio": "exam-l3-l10-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我养鸡每天加一把米，花了两角钱。",
+          "pinyin": "Wǒ yǎng jī měitiān jiā yì bǎ mǐ, huā le liǎng jiǎo qián.",
+          "english": "I keep a chicken, add a handful of grain each day, and spent two jiao.",
+          "audio": "exam-l3-l10-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "检票以后，我们检查行李。",
+          "pinyin": "Jiǎnpiào yǐhòu, wǒmen jiǎnchá xíngli.",
+          "english": "After the ticket check, we inspect our luggage.",
+          "audio": "exam-l3-l10-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "方法很简单：坚持讲健康，见面多聊聊。",
+          "pinyin": "Fāngfǎ hěn jiǎndān: jiānchí jiǎng jiànkāng, jiànmiàn duō liáoliao.",
+          "english": "The method is simple: keep talking about health and meet often for a chat.",
+          "audio": "exam-l3-l10-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

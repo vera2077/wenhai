@@ -1,0 +1,726 @@
+{
+  "level": 2,
+  "unitId": "hsk2-u1",
+  "lessons": [
+    {
+      "id": "exam-l2-l06",
+      "title": "At the Doorway: Everyday Places and Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson we look at words for places and everyday things. The word ménkǒu means 'doorway' and nǚháir means 'girl'.",
+          "say": "In this lesson we look at words for places and everyday things. The word men koh means 'doorway' and new hire means 'girl'.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l06-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "门口有鸟，旁边有女孩儿。",
+          "pinyin": "Ménkǒu yǒu niǎo, pángbiān yǒu nǚháir.",
+          "translation": "There is a bird at the doorway and a girl beside it.",
+          "audio": "exam-l2-l06-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To pick something up, use ná, which means 'to take.' Add qǐlái and you get 'to pick up.'",
+          "say": "To pick something up, use nah, which means 'to take.' Add chee lie and you get 'to pick up.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l06-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "请拿门票。",
+          "pinyin": "Qǐng ná ménpiào.",
+          "translation": "Please take the admission ticket.",
+          "audio": "exam-l2-l06-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "When the sky is clear we say qíng. On a qíng day people go outside and run.",
+          "say": "When the sky is clear we say ching. On a ching day people go outside and run.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l06-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "今天晴，我们去跑步。",
+          "pinyin": "Jīntiān qíng, wǒmen qù pǎobù.",
+          "translation": "It is clear today; let's go jogging.",
+          "audio": "exam-l2-l06-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The word nàme means 'like that,' and nàyàng is similar. Both describe the way something is done.",
+          "say": "The word nah meh means 'like that,' and nah yang is similar. Both describe the way something is done.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l06-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他跑得那么快，那样不好。",
+          "pinyin": "Tā pǎo de nàme kuài, nàyàng bù hǎo.",
+          "translation": "He runs so fast; that way is not good.",
+          "audio": "exam-l2-l06-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "A nǎinai is a grandmother, and nǎichá is a sweet milk drink. A nánháir is a boy.",
+          "say": "A nye nye is a grandmother, and nye cha is a sweet milk drink. A nan hire is a boy.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l06-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "奶奶喝奶茶，男孩儿吃面。",
+          "pinyin": "Nǎinai hē nǎichá, nánháir chī miàn.",
+          "translation": "Grandma drinks milk tea; the boy eats noodles.",
+          "audio": "exam-l2-l06-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "In front is qiánmiàn, and a ball is qiú. A ticket is piào, or ménpiào for entry.",
+          "say": "In front is chien mien, and a ball is cho. A ticket is pyow, or men pyow for entry.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l06-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "球在前面，票在门口。",
+          "pinyin": "Qiú zài qiánmiàn, piào zài ménkǒu.",
+          "translation": "The ball is in front; the ticket is at the doorway.",
+          "audio": "exam-l2-l06-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "门口", "pinyin": "ménkǒu", "english": "a doorway or entrance", "audio": "exam-l2-l06-v1.mp3" },
+        { "id": "v2", "hanzi": "门票", "pinyin": "ménpiào", "english": "an admission ticket", "audio": "exam-l2-l06-v2.mp3" },
+        { "id": "v3", "hanzi": "面", "pinyin": "miàn", "english": "face, surface, or noodle", "audio": "exam-l2-l06-v3.mp3" },
+        { "id": "v4", "hanzi": "名", "pinyin": "míng", "english": "a name", "audio": "exam-l2-l06-v4.mp3" },
+        { "id": "v5", "hanzi": "拿", "pinyin": "ná", "english": "to take or hold", "audio": "exam-l2-l06-v5.mp3" },
+        { "id": "v6", "hanzi": "奶茶", "pinyin": "nǎichá", "english": "a sweet milk tea", "audio": "exam-l2-l06-v6.mp3" },
+        { "id": "v7", "hanzi": "奶奶", "pinyin": "nǎinai", "english": "paternal grandmother", "audio": "exam-l2-l06-v7.mp3" },
+        { "id": "v8", "hanzi": "那么", "pinyin": "nàme", "english": "like that; then", "audio": "exam-l2-l06-v8.mp3" },
+        { "id": "v9", "hanzi": "男孩儿", "pinyin": "nánháir", "english": "a boy", "audio": "exam-l2-l06-v9.mp3" },
+        { "id": "v10", "hanzi": "那样", "pinyin": "nàyàng", "english": "in that way", "audio": "exam-l2-l06-v10.mp3" },
+        { "id": "v11", "hanzi": "鸟", "pinyin": "niǎo", "english": "a bird", "audio": "exam-l2-l06-v11.mp3" },
+        { "id": "v12", "hanzi": "女孩儿", "pinyin": "nǚháir", "english": "a girl", "audio": "exam-l2-l06-v12.mp3" },
+        { "id": "v13", "hanzi": "旁边", "pinyin": "pángbiān", "english": "beside or next to", "audio": "exam-l2-l06-v13.mp3" },
+        { "id": "v14", "hanzi": "跑", "pinyin": "pǎo", "english": "to run", "audio": "exam-l2-l06-v14.mp3" },
+        { "id": "v15", "hanzi": "跑步", "pinyin": "pǎobù", "english": "to jog; running", "audio": "exam-l2-l06-v15.mp3" },
+        { "id": "v16", "hanzi": "票", "pinyin": "piào", "english": "a ticket", "audio": "exam-l2-l06-v16.mp3" },
+        { "id": "v17", "hanzi": "前面", "pinyin": "qiánmiàn", "english": "the front; ahead", "audio": "exam-l2-l06-v17.mp3" },
+        { "id": "v18", "hanzi": "起来", "pinyin": "qǐlái", "english": "to get up; to rise", "audio": "exam-l2-l06-v18.mp3" },
+        { "id": "v19", "hanzi": "晴", "pinyin": "qíng", "english": "clear, of weather", "audio": "exam-l2-l06-v19.mp3" },
+        { "id": "v20", "hanzi": "球", "pinyin": "qiú", "english": "a ball", "audio": "exam-l2-l06-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "门口有一只鸟。", "pinyin": "Ménkǒu yǒu yì zhī niǎo.", "english": "There is a bird at the doorway.", "audio": "exam-l2-l06-s1.mp3" },
+        { "id": "s2", "hanzi": "我拿了门票就进去。", "pinyin": "Wǒ ná le ménpiào jiù jìnqù.", "english": "I took the ticket and went in.", "audio": "exam-l2-l06-s2.mp3" },
+        { "id": "s3", "hanzi": "奶奶做的面很好吃。", "pinyin": "Nǎinai zuò de miàn hěn hǎochī.", "english": "The noodles Grandma makes are delicious.", "audio": "exam-l2-l06-s3.mp3" },
+        { "id": "s4", "hanzi": "男孩儿在那儿跑步。", "pinyin": "Nánháir zài nàr pǎobù.", "english": "The boy is jogging over there.", "audio": "exam-l2-l06-s4.mp3" },
+        { "id": "s5", "hanzi": "女孩儿站在旁边。", "pinyin": "Nǚháir zhàn zài pángbiān.", "english": "The girl is standing beside me.", "audio": "exam-l2-l06-s5.mp3" },
+        { "id": "s6", "hanzi": "今天天气晴，我们起来去公园。", "pinyin": "Jīntiān tiānqì qíng, wǒmen qǐlái qù gōngyuán.", "english": "The weather is clear today, so let's get up and go to the park.", "audio": "exam-l2-l06-s6.mp3" },
+        { "id": "s7", "hanzi": "请把球拿起来。", "pinyin": "Qǐng bǎ qiú ná qǐlái.", "english": "Please pick the ball up.", "audio": "exam-l2-l06-s7.mp3" },
+        { "id": "s8", "hanzi": "票在你前面。", "pinyin": "Piào zài nǐ qiánmiàn.", "english": "The ticket is in front of you.", "audio": "exam-l2-l06-s8.mp3" },
+        { "id": "s9", "hanzi": "他跑得那么快。", "pinyin": "Tā pǎo de nàme kuài.", "english": "He runs that fast.", "audio": "exam-l2-l06-s9.mp3" },
+        { "id": "s10", "hanzi": "请问你叫什么名？", "pinyin": "Qǐngwèn nǐ jiào shénme míng?", "english": "May I ask what your name is?", "audio": "exam-l2-l06-s10.mp3" },
+        { "id": "s11", "hanzi": "你不该那样拿杯子。", "pinyin": "Nǐ bù gāi nàyàng ná bēizi.", "english": "You shouldn't hold the cup that way.", "audio": "exam-l2-l06-s11.mp3" },
+        { "id": "s12", "hanzi": "奶奶坐在门口看球。", "pinyin": "Nǎinai zuò zài ménkǒu kàn qiú.", "english": "Grandma sits at the doorway watching the game.", "audio": "exam-l2-l06-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l2-l07",
+      "title": "Family, Health and a Day Out",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about home, health and daily life. qīzi means 'wife' and shēntǐ means 'body' or 'health'.",
+          "say": "This lesson is about home, health and daily life. chee dz means 'wife' and shen tee means 'body' or 'health'.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l07-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我妻子身体很好。",
+          "pinyin": "Wǒ qīzi shēntǐ hěn hǎo.",
+          "translation": "My wife is in good health.",
+          "audio": "exam-l2-l07-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Use ràng when you let someone do something. ròu is 'meat' and shāngchǎng is a 'mall'.",
+          "say": "Use rahng when you let someone do something. row is 'meat' and shang chang is a 'mall'.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l07-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "妈妈让我在商场买肉。",
+          "pinyin": "Māma ràng wǒ zài shāngchǎng mǎi ròu.",
+          "translation": "Mom lets me buy meat at the mall.",
+          "audio": "exam-l2-l07-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "shànglái means 'come up,' shàngqù means 'go up,' and shàngmiàn is 'on top.'",
+          "say": "shang lie means 'come up,' shang chew means 'go up,' and shang mien is 'on top.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l07-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "你上来，我在上面等你。",
+          "pinyin": "Nǐ shànglái, wǒ zài shàngmiàn děng nǐ.",
+          "translation": "Come up; I'll wait for you up top.",
+          "audio": "exam-l2-l07-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "shàngwǎng means 'to go online,' and shēngrì means 'birthday.' A wish for a shēngrì is common.",
+          "say": "shang wang means 'to go online,' and sheng ree means 'birthday.' A wish for a sheng ree is common.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l07-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "生日那天我上网聊天。",
+          "pinyin": "Shēngrì nà tiān wǒ shàngwǎng liáotiān.",
+          "translation": "On my birthday I chat online.",
+          "audio": "exam-l2-l07-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Your shǒu is your 'hand.' A shǒubiǎo is a 'watch' and a shūbāo is a 'school bag.'",
+          "say": "Your show is your 'hand.' A show beow is a 'watch' and a shoe bow is a 'school bag.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l07-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我的手表放在书包里。",
+          "pinyin": "Wǒ de shǒubiǎo fàng zài shūbāo lǐ.",
+          "translation": "I put my watch in the school bag.",
+          "audio": "exam-l2-l07-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "shūfu means 'comfortable,' téng means 'hurt,' and sòng means 'to give.' suīrán and suǒyǐ link ideas.",
+          "say": "shoe foo means 'comfortable,' teng means 'hurt,' and song means 'to give.' sway ran and so yee link ideas.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l07-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "虽然手疼，我还是送他礼物。",
+          "pinyin": "Suīrán shǒu téng, wǒ háishì sòng tā lǐwù.",
+          "translation": "Although my hand hurts, I still give him a gift.",
+          "audio": "exam-l2-l07-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "妻子", "pinyin": "qīzi", "english": "a wife", "audio": "exam-l2-l07-v1.mp3" },
+        { "id": "v2", "hanzi": "让", "pinyin": "ràng", "english": "to let or allow", "audio": "exam-l2-l07-v2.mp3" },
+        { "id": "v3", "hanzi": "肉", "pinyin": "ròu", "english": "meat", "audio": "exam-l2-l07-v3.mp3" },
+        { "id": "v4", "hanzi": "商场", "pinyin": "shāngchǎng", "english": "a shopping mall", "audio": "exam-l2-l07-v4.mp3" },
+        { "id": "v5", "hanzi": "上来", "pinyin": "shànglái", "english": "to come up", "audio": "exam-l2-l07-v5.mp3" },
+        { "id": "v6", "hanzi": "上面", "pinyin": "shàngmiàn", "english": "on top; above", "audio": "exam-l2-l07-v6.mp3" },
+        { "id": "v7", "hanzi": "上去", "pinyin": "shàngqù", "english": "to go up", "audio": "exam-l2-l07-v7.mp3" },
+        { "id": "v8", "hanzi": "上网", "pinyin": "shàngwǎng", "english": "to go online", "audio": "exam-l2-l07-v8.mp3" },
+        { "id": "v9", "hanzi": "生日", "pinyin": "shēngrì", "english": "a birthday", "audio": "exam-l2-l07-v9.mp3" },
+        { "id": "v10", "hanzi": "身体", "pinyin": "shēntǐ", "english": "body or health", "audio": "exam-l2-l07-v10.mp3" },
+        { "id": "v11", "hanzi": "时", "pinyin": "shí", "english": "time or hour", "audio": "exam-l2-l07-v11.mp3" },
+        { "id": "v12", "hanzi": "事情", "pinyin": "shìqing", "english": "a matter or thing", "audio": "exam-l2-l07-v12.mp3" },
+        { "id": "v13", "hanzi": "手", "pinyin": "shǒu", "english": "a hand", "audio": "exam-l2-l07-v13.mp3" },
+        { "id": "v14", "hanzi": "手表", "pinyin": "shǒubiǎo", "english": "a wristwatch", "audio": "exam-l2-l07-v14.mp3" },
+        { "id": "v15", "hanzi": "书包", "pinyin": "shūbāo", "english": "a school bag", "audio": "exam-l2-l07-v15.mp3" },
+        { "id": "v16", "hanzi": "舒服", "pinyin": "shūfu", "english": "comfortable", "audio": "exam-l2-l07-v16.mp3" },
+        { "id": "v17", "hanzi": "送", "pinyin": "sòng", "english": "to give as a gift; to send", "audio": "exam-l2-l07-v17.mp3" },
+        { "id": "v18", "hanzi": "虽然", "pinyin": "suīrán", "english": "although", "audio": "exam-l2-l07-v18.mp3" },
+        { "id": "v19", "hanzi": "所以", "pinyin": "suǒyǐ", "english": "so; therefore", "audio": "exam-l2-l07-v19.mp3" },
+        { "id": "v20", "hanzi": "疼", "pinyin": "téng", "english": "to hurt; painful", "audio": "exam-l2-l07-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我的妻子在商场买肉。", "pinyin": "Wǒ de qīzi zài shāngchǎng mǎi ròu.", "english": "My wife buys meat at the mall.", "audio": "exam-l2-l07-s1.mp3" },
+        { "id": "s2", "hanzi": "请上来坐。", "pinyin": "Qǐng shànglái zuò.", "english": "Please come up and sit.", "audio": "exam-l2-l07-s2.mp3" },
+        { "id": "s3", "hanzi": "书在桌子上面。", "pinyin": "Shū zài zhuōzi shàngmiàn.", "english": "The book is on the table.", "audio": "exam-l2-l07-s3.mp3" },
+        { "id": "s4", "hanzi": "我们上去看。", "pinyin": "Wǒmen shàngqù kàn.", "english": "Let's go up and have a look.", "audio": "exam-l2-l07-s4.mp3" },
+        { "id": "s5", "hanzi": "他每天上网。", "pinyin": "Tā měitiān shàngwǎng.", "english": "He goes online every day.", "audio": "exam-l2-l07-s5.mp3" },
+        { "id": "s6", "hanzi": "今天是我生日。", "pinyin": "Jīntiān shì wǒ shēngrì.", "english": "Today is my birthday.", "audio": "exam-l2-l07-s6.mp3" },
+        { "id": "s7", "hanzi": "你身体好，我很高兴。", "pinyin": "Nǐ shēntǐ hǎo, wǒ hěn gāoxìng.", "english": "I'm glad that your health is good.", "audio": "exam-l2-l07-s7.mp3" },
+        { "id": "s8", "hanzi": "这件事让我想了很久。", "pinyin": "Zhè jiàn shìqing ràng wǒ xiǎng le hěn jiǔ.", "english": "This matter made me think for a long time.", "audio": "exam-l2-l07-s8.mp3" },
+        { "id": "s9", "hanzi": "我的手表在书包里。", "pinyin": "Wǒ de shǒubiǎo zài shūbāo lǐ.", "english": "My watch is inside the school bag.", "audio": "exam-l2-l07-s9.mp3" },
+        { "id": "s10", "hanzi": "我的手疼。", "pinyin": "Wǒ de shǒu téng.", "english": "My hand hurts.", "audio": "exam-l2-l07-s10.mp3" },
+        { "id": "s11", "hanzi": "虽然累，但是很舒服。", "pinyin": "Suīrán lèi, dànshì hěn shūfu.", "english": "Although I'm tired, it's very comfortable.", "audio": "exam-l2-l07-s11.mp3" },
+        { "id": "s12", "hanzi": "所以我送你手表。", "pinyin": "Suǒyǐ wǒ sòng nǐ shǒubiǎo.", "english": "So I'm giving you a watch.", "audio": "exam-l2-l07-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l2-l08",
+      "title": "Questions, Kicks and Little Surprises",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Let's learn action words. tī means 'to kick,' tiàowǔ means 'to dance,' and xǐ means 'to wash.'",
+          "say": "Let's learn action words. tee means 'to kick,' tea-ow woo means 'to dance,' and she means 'to wash.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l08-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "小孩儿踢球，姐姐跳舞。",
+          "pinyin": "Xiǎoháir tī qiú, jiějie tiàowǔ.",
+          "translation": "The child kicks a ball; the older sister dances.",
+          "audio": "exam-l2-l08-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A tí is a 'question.' xiǎoháir means 'child,' and xiǎoshíhou is 'childhood.'",
+          "say": "A tee is a 'question.' shaow hire means 'child,' and shaow shee how is 'childhood.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l08-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "小孩儿小时候爱问问题。",
+          "pinyin": "Xiǎoháir xiǎoshíhou ài wèn wèntí.",
+          "translation": "Children love asking questions when they are small.",
+          "audio": "exam-l2-l08-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Use tiáo for long, thin things. tóu is 'head' and wàn is 'ten thousand.'",
+          "say": "Use tea ow for long, thin things. toe is 'head' and wan is 'ten thousand.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l08-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "一条鱼，一万块。",
+          "pinyin": "Yì tiáo yú, yí wàn kuài.",
+          "translation": "One fish, ten thousand dollars.",
+          "audio": "exam-l2-l08-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "wàiguó means 'foreign country' and wàimiàn means 'outside.' wǎng means 'toward.'",
+          "say": "why gwoh means 'foreign country' and why mien means 'outside.' wang means 'toward.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l08-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "外国朋友在外面往这边走。",
+          "pinyin": "Wàiguó péngyou zài wàimiàn wǎng zhèbiān zǒu.",
+          "translation": "The foreign friend is walking toward here outside.",
+          "audio": "exam-l2-l08-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "wǎngshang is 'online,' and wèi is a polite measure word for people. wèi shénme asks 'why.'",
+          "say": "wang shang is 'online,' and way is a polite measure word for people. way shen meh asks 'why.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l08-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "三位老师在网上，为什么笑？",
+          "pinyin": "Sān wèi lǎoshī zài wǎngshang, wèi shénme xiào?",
+          "translation": "Three teachers are online; why are they laughing?",
+          "audio": "exam-l2-l08-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "xiàlái is 'come down' and xiàmiàn is 'below.' wán means 'finish' and wàng means 'forget.'",
+          "say": "sha lie is 'come down' and sha mien is 'below.' wan means 'finish' and wang means 'forget.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l08-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我下来洗完手就忘了。",
+          "pinyin": "Wǒ xiàlái xǐ wán shǒu jiù wàng le.",
+          "translation": "I came down, finished washing my hands, and then forgot.",
+          "audio": "exam-l2-l08-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "题", "pinyin": "tí", "english": "a question or problem", "audio": "exam-l2-l08-v1.mp3" },
+        { "id": "v2", "hanzi": "踢", "pinyin": "tī", "english": "to kick", "audio": "exam-l2-l08-v2.mp3" },
+        { "id": "v3", "hanzi": "条", "pinyin": "tiáo", "english": "a measure word for long, thin things", "audio": "exam-l2-l08-v3.mp3" },
+        { "id": "v4", "hanzi": "跳舞", "pinyin": "tiàowǔ", "english": "to dance", "audio": "exam-l2-l08-v4.mp3" },
+        { "id": "v5", "hanzi": "头", "pinyin": "tóu", "english": "a head", "audio": "exam-l2-l08-v5.mp3" },
+        { "id": "v6", "hanzi": "外国", "pinyin": "wàiguó", "english": "a foreign country", "audio": "exam-l2-l08-v6.mp3" },
+        { "id": "v7", "hanzi": "外面", "pinyin": "wàimiàn", "english": "outside", "audio": "exam-l2-l08-v7.mp3" },
+        { "id": "v8", "hanzi": "完", "pinyin": "wán", "english": "to finish or complete", "audio": "exam-l2-l08-v8.mp3" },
+        { "id": "v9", "hanzi": "万", "pinyin": "wàn", "english": "ten thousand", "audio": "exam-l2-l08-v9.mp3" },
+        { "id": "v10", "hanzi": "忘", "pinyin": "wàng", "english": "to forget", "audio": "exam-l2-l08-v10.mp3" },
+        { "id": "v11", "hanzi": "往", "pinyin": "wǎng", "english": "toward; to head for", "audio": "exam-l2-l08-v11.mp3" },
+        { "id": "v12", "hanzi": "网上", "pinyin": "wǎngshang", "english": "on the Internet", "audio": "exam-l2-l08-v12.mp3" },
+        { "id": "v13", "hanzi": "位", "pinyin": "wèi", "english": "a polite measure word for people", "audio": "exam-l2-l08-v13.mp3" },
+        { "id": "v14", "hanzi": "为什么", "pinyin": "wèi shénme", "english": "why", "audio": "exam-l2-l08-v14.mp3" },
+        { "id": "v15", "hanzi": "洗", "pinyin": "xǐ", "english": "to wash", "audio": "exam-l2-l08-v15.mp3" },
+        { "id": "v16", "hanzi": "下来", "pinyin": "xiàlái", "english": "to come down", "audio": "exam-l2-l08-v16.mp3" },
+        { "id": "v17", "hanzi": "下面", "pinyin": "xiàmiàn", "english": "below or downstairs", "audio": "exam-l2-l08-v17.mp3" },
+        { "id": "v18", "hanzi": "笑", "pinyin": "xiào", "english": "to laugh or smile", "audio": "exam-l2-l08-v18.mp3" },
+        { "id": "v19", "hanzi": "小孩儿", "pinyin": "xiǎoháir", "english": "a child", "audio": "exam-l2-l08-v19.mp3" },
+        { "id": "v20", "hanzi": "小时候", "pinyin": "xiǎoshíhou", "english": "childhood", "audio": "exam-l2-l08-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "这道题很难。", "pinyin": "Zhè dào tí hěn nán.", "english": "This question is hard.", "audio": "exam-l2-l08-s1.mp3" },
+        { "id": "s2", "hanzi": "小孩儿在踢球。", "pinyin": "Xiǎoháir zài tī qiú.", "english": "The child is kicking a ball.", "audio": "exam-l2-l08-s2.mp3" },
+        { "id": "s3", "hanzi": "一条鱼洗好了，放在下面。", "pinyin": "Yì tiáo yú xǐ hǎo le, fàng zài xiàmiàn.", "english": "A fish is washed and placed down below.", "audio": "exam-l2-l08-s3.mp3" },
+        { "id": "s4", "hanzi": "她喜欢跳舞。", "pinyin": "Tā xǐhuan tiàowǔ.", "english": "She likes to dance.", "audio": "exam-l2-l08-s4.mp3" },
+        { "id": "s5", "hanzi": "我的头有点疼。", "pinyin": "Wǒ de tóu yǒudiǎn téng.", "english": "My head hurts a little.", "audio": "exam-l2-l08-s5.mp3" },
+        { "id": "s6", "hanzi": "他去过外国。", "pinyin": "Tā qù guo wàiguó.", "english": "He has been to a foreign country.", "audio": "exam-l2-l08-s6.mp3" },
+        { "id": "s7", "hanzi": "外面下雨，我从楼上下来。", "pinyin": "Wàimiàn xià yǔ, wǒ cóng lóu shàng xiàlái.", "english": "It's raining outside, so I came down from upstairs.", "audio": "exam-l2-l08-s7.mp3" },
+        { "id": "s8", "hanzi": "我写完作业了。", "pinyin": "Wǒ xiě wán zuòyè le.", "english": "I've finished my homework.", "audio": "exam-l2-l08-s8.mp3" },
+        { "id": "s9", "hanzi": "他忘了一万块钱。", "pinyin": "Tā wàng le yí wàn kuài qián.", "english": "He forgot about the ten thousand dollars.", "audio": "exam-l2-l08-s9.mp3" },
+        { "id": "s10", "hanzi": "往那边走。", "pinyin": "Wǎng nàbiān zǒu.", "english": "Walk in that direction.", "audio": "exam-l2-l08-s10.mp3" },
+        { "id": "s11", "hanzi": "三位老师在网上聊天。", "pinyin": "Sān wèi lǎoshī zài wǎngshang liáotiān.", "english": "Three teachers are chatting online.", "audio": "exam-l2-l08-s11.mp3" },
+        { "id": "s12", "hanzi": "他小时候为什么爱笑？", "pinyin": "Tā xiǎoshíhou wèi shénme ài xiào?", "english": "Why did he laugh a lot as a child?", "audio": "exam-l2-l08-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l2-l09",
+      "title": "Names, Colors and a Walk to the Pharmacy",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "People and places: xìng is 'surname,' xìngmíng is 'full name,' and yéye is 'grandfather.'",
+          "say": "People and places: sing is 'surname,' sing ming is 'full name,' and yeh yeh is 'grandfather.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l09-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "爷爷的姓名是什么？",
+          "pinyin": "Yéye de xìngmíng shì shénme?",
+          "translation": "What is Grandpa's full name?",
+          "audio": "exam-l2-l09-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "xǐshǒujiān is the 'restroom.' yíhuìr means 'a little while' and yǐjīng means 'already.'",
+          "say": "she show jien is the 'restroom.' ee hwer means 'a little while' and ee jing means 'already.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l09-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "洗手间在哪儿？等一会儿。",
+          "pinyin": "Xǐshǒujiān zài nǎr? Děng yíhuìr.",
+          "translation": "Where is the restroom? Wait a moment.",
+          "audio": "exam-l2-l09-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "xīwàng means 'hope,' yǎnjing means 'eye,' and yánsè means 'color.'",
+          "say": "she wang means 'hope,' yen jing means 'eye,' and yen seh means 'color.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l09-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我希望她的眼睛好看。",
+          "pinyin": "Wǒ xīwàng tā de yǎnjing hǎokàn.",
+          "translation": "I hope her eyes look pretty.",
+          "audio": "exam-l2-l09-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "yào is 'medicine' and yàodiàn is a 'pharmacy.' xiàqù means 'to go down.'",
+          "say": "yao is 'medicine' and yao dian is a 'pharmacy.' sha chew means 'to go down.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l09-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "下去买药，药店在右边。",
+          "pinyin": "Xiàqù mǎi yào, yàodiàn zài yòubian.",
+          "translation": "Go down to buy medicine; the pharmacy is on the right.",
+          "audio": "exam-l2-l09-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "yīn is 'overcast,' yīnwèi means 'because,' and yìqǐ means 'together.'",
+          "say": "yin is 'overcast,' yin way means 'because,' and ee chee means 'together.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l09-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "因为天阴，我们一起等。",
+          "pinyin": "Yīnwèi tiān yīn, wǒmen yìqǐ děng.",
+          "translation": "Because the sky is overcast, we wait together.",
+          "audio": "exam-l2-l09-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "yìsi means 'meaning,' and yǒu yìsi means 'interesting.' yóu means 'to swim' and yòu means 'right.'",
+          "say": "ee see means 'meaning,' and yo ee see means 'interesting.' yo means 'to swim' and yoh means 'right.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l09-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这个词有意思，往右走再看。",
+          "pinyin": "Zhège cí yǒu yìsi, wǎng yòu zǒu zài kàn.",
+          "translation": "This word is interesting; walk to the right and take another look.",
+          "audio": "exam-l2-l09-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "下去", "pinyin": "xiàqù", "english": "to go down", "audio": "exam-l2-l09-v1.mp3" },
+        { "id": "v2", "hanzi": "姓", "pinyin": "xìng", "english": "a surname", "audio": "exam-l2-l09-v2.mp3" },
+        { "id": "v3", "hanzi": "姓名", "pinyin": "xìngmíng", "english": "a full name", "audio": "exam-l2-l09-v3.mp3" },
+        { "id": "v4", "hanzi": "洗手间", "pinyin": "xǐshǒujiān", "english": "a restroom", "audio": "exam-l2-l09-v4.mp3" },
+        { "id": "v5", "hanzi": "希望", "pinyin": "xīwàng", "english": "to hope or wish", "audio": "exam-l2-l09-v5.mp3" },
+        { "id": "v6", "hanzi": "眼睛", "pinyin": "yǎnjing", "english": "an eye", "audio": "exam-l2-l09-v6.mp3" },
+        { "id": "v7", "hanzi": "颜色", "pinyin": "yánsè", "english": "a color", "audio": "exam-l2-l09-v7.mp3" },
+        { "id": "v8", "hanzi": "药", "pinyin": "yào", "english": "medicine", "audio": "exam-l2-l09-v8.mp3" },
+        { "id": "v9", "hanzi": "药店", "pinyin": "yàodiàn", "english": "a pharmacy", "audio": "exam-l2-l09-v9.mp3" },
+        { "id": "v10", "hanzi": "爷爷", "pinyin": "yéye", "english": "paternal grandfather", "audio": "exam-l2-l09-v10.mp3" },
+        { "id": "v11", "hanzi": "一会儿", "pinyin": "yíhuìr", "english": "a little while", "audio": "exam-l2-l09-v11.mp3" },
+        { "id": "v12", "hanzi": "已经", "pinyin": "yǐjīng", "english": "already", "audio": "exam-l2-l09-v12.mp3" },
+        { "id": "v13", "hanzi": "阴", "pinyin": "yīn", "english": "overcast, of weather", "audio": "exam-l2-l09-v13.mp3" },
+        { "id": "v14", "hanzi": "因为", "pinyin": "yīnwèi", "english": "because", "audio": "exam-l2-l09-v14.mp3" },
+        { "id": "v15", "hanzi": "一起", "pinyin": "yìqǐ", "english": "together", "audio": "exam-l2-l09-v15.mp3" },
+        { "id": "v16", "hanzi": "意思", "pinyin": "yìsi", "english": "meaning", "audio": "exam-l2-l09-v16.mp3" },
+        { "id": "v17", "hanzi": "游", "pinyin": "yóu", "english": "to swim or tour", "audio": "exam-l2-l09-v17.mp3" },
+        { "id": "v18", "hanzi": "右", "pinyin": "yòu", "english": "right", "audio": "exam-l2-l09-v18.mp3" },
+        { "id": "v19", "hanzi": "有意思", "pinyin": "yǒu yìsi", "english": "interesting", "audio": "exam-l2-l09-v19.mp3" },
+        { "id": "v20", "hanzi": "右边", "pinyin": "yòubian", "english": "the right side", "audio": "exam-l2-l09-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "请下去买药。", "pinyin": "Qǐng xiàqù mǎi yào.", "english": "Please go down and buy some medicine.", "audio": "exam-l2-l09-s1.mp3" },
+        { "id": "s2", "hanzi": "您贵姓？", "pinyin": "Nín guì xìng?", "english": "May I ask your surname?", "audio": "exam-l2-l09-s2.mp3" },
+        { "id": "s3", "hanzi": "我的姓名写在纸上。", "pinyin": "Wǒ de xìngmíng xiě zài zhǐ shàng.", "english": "My full name is written on the paper.", "audio": "exam-l2-l09-s3.mp3" },
+        { "id": "s4", "hanzi": "往右走就是洗手间。", "pinyin": "Wǎng yòu zǒu jiù shì xǐshǒujiān.", "english": "Go to the right and you'll reach the restroom.", "audio": "exam-l2-l09-s4.mp3" },
+        { "id": "s5", "hanzi": "我希望爷爷身体健康。", "pinyin": "Wǒ xīwàng yéye shēntǐ jiānkāng.", "english": "I hope Grandpa stays healthy.", "audio": "exam-l2-l09-s5.mp3" },
+        { "id": "s6", "hanzi": "她的眼睛很亮。", "pinyin": "Tā de yǎnjing hěn liàng.", "english": "Her eyes are very bright.", "audio": "exam-l2-l09-s6.mp3" },
+        { "id": "s7", "hanzi": "这个颜色好看。", "pinyin": "Zhège yánsè hǎokàn.", "english": "This color looks nice.", "audio": "exam-l2-l09-s7.mp3" },
+        { "id": "s8", "hanzi": "右边有药店。", "pinyin": "Yòubian yǒu yàodiàn.", "english": "There is a pharmacy on the right.", "audio": "exam-l2-l09-s8.mp3" },
+        { "id": "s9", "hanzi": "等一会儿，我已经好了。", "pinyin": "Děng yíhuìr, wǒ yǐjīng hǎo le.", "english": "Wait a little while; I'm already ready.", "audio": "exam-l2-l09-s9.mp3" },
+        { "id": "s10", "hanzi": "因为天阴，我们一起去。", "pinyin": "Yīnwèi tiān yīn, wǒmen yìqǐ qù.", "english": "Because it is overcast, we are going together.", "audio": "exam-l2-l09-s10.mp3" },
+        { "id": "s11", "hanzi": "这个词是什么意思？", "pinyin": "Zhège cí shì shénme yìsi?", "english": "What does this word mean?", "audio": "exam-l2-l09-s11.mp3" },
+        { "id": "s12", "hanzi": "在水里游很有意思。", "pinyin": "Zài shuǐ lǐ yóu hěn yǒu yìsi.", "english": "Swimming in the water is a lot of fun.", "audio": "exam-l2-l09-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l2-l10",
+      "title": "Movement, Weekdays and the Left Side",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Sports and movement: yóuyǒng is 'swimming,' yùndòng is 'exercise,' and zúqiú is 'soccer.'",
+          "say": "Sports and movement: yo yong is 'swimming,' yun dong is 'exercise,' and zoo cho is 'soccer.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l10-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我有时游泳，也踢足球。",
+          "pinyin": "Wǒ yǒushí yóuyǒng, yě tī zúqiú.",
+          "translation": "I sometimes swim, and I also play soccer.",
+          "audio": "exam-l2-l10-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "yǒu shí hou means 'sometimes.' yú means 'fish' and yuǎn means 'far.'",
+          "say": "yo shee how means 'sometimes.' you means 'fish' and yew en means 'far.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l10-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "有时候鱼游得很远。",
+          "pinyin": "Yǒu shíhou yú yóu de hěn yuǎn.",
+          "translation": "Sometimes the fish swims quite far.",
+          "audio": "exam-l2-l10-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "zhàn means 'to stand,' zǒu means 'to walk,' and zǒulù is also 'to walk.'",
+          "say": "jan means 'to stand,' zoh means 'to walk,' and zoh loo is also 'to walk.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l10-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "站起来，往左走。",
+          "pinyin": "Zhàn qǐlái, wǎng zuǒ zǒu.",
+          "translation": "Stand up and walk to the left.",
+          "audio": "exam-l2-l10-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "zhàngfu means 'husband.' The particle zhe shows an action continuing, as in 'mén kāi zhe.'",
+          "say": "jang foo means 'husband.' The particle juh shows an action continuing, as in 'men kye juh.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l10-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我丈夫站在门口。",
+          "pinyin": "Wǒ zhàngfu zhàn zài ménkǒu.",
+          "translation": "My husband is standing at the doorway.",
+          "audio": "exam-l2-l10-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "zhème and zhèyàng both mean 'like this.' zhèng means 'exactly' or 'just.'",
+          "say": "jeh meh and jeh yang both mean 'like this.' jeng means 'exactly' or 'just.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l10-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "你这么走，这样正好。",
+          "pinyin": "Nǐ zhème zǒu, zhèyàng zhèng hǎo.",
+          "translation": "You walk like this; that way is just right.",
+          "audio": "exam-l2-l10-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "zhōu is 'week,' zhǔnbèi is 'prepare,' and zìjǐ means 'oneself.' zuì means 'most.'",
+          "say": "joe is 'week,' joon bay is 'prepare,' and dzee jee means 'oneself.' tsway means 'most.'",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l10-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我自己准备一周的运动。",
+          "pinyin": "Wǒ zìjǐ zhǔnbèi yì zhōu de yùndòng.",
+          "translation": "I prepare my own exercise for the week.",
+          "audio": "exam-l2-l10-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "有时（候）", "pinyin": "yǒushí(hou)", "english": "sometimes", "audio": "exam-l2-l10-v1.mp3" },
+        { "id": "v2", "hanzi": "游泳", "pinyin": "yóuyǒng", "english": "to swim", "audio": "exam-l2-l10-v2.mp3" },
+        { "id": "v3", "hanzi": "鱼", "pinyin": "yú", "english": "a fish", "audio": "exam-l2-l10-v3.mp3" },
+        { "id": "v4", "hanzi": "远", "pinyin": "yuǎn", "english": "far", "audio": "exam-l2-l10-v4.mp3" },
+        { "id": "v5", "hanzi": "运动", "pinyin": "yùndòng", "english": "exercise or sport", "audio": "exam-l2-l10-v5.mp3" },
+        { "id": "v6", "hanzi": "站", "pinyin": "zhàn", "english": "to stand", "audio": "exam-l2-l10-v6.mp3" },
+        { "id": "v7", "hanzi": "丈夫", "pinyin": "zhàngfu", "english": "a husband", "audio": "exam-l2-l10-v7.mp3" },
+        { "id": "v8", "hanzi": "着", "pinyin": "zhe", "english": "a particle showing an ongoing action", "audio": "exam-l2-l10-v8.mp3" },
+        { "id": "v9", "hanzi": "这么", "pinyin": "zhème", "english": "so; like this", "audio": "exam-l2-l10-v9.mp3" },
+        { "id": "v10", "hanzi": "正", "pinyin": "zhèng", "english": "exactly; just", "audio": "exam-l2-l10-v10.mp3" },
+        { "id": "v11", "hanzi": "这样", "pinyin": "zhèyàng", "english": "like this", "audio": "exam-l2-l10-v11.mp3" },
+        { "id": "v12", "hanzi": "周", "pinyin": "zhōu", "english": "a week", "audio": "exam-l2-l10-v12.mp3" },
+        { "id": "v13", "hanzi": "准备", "pinyin": "zhǔnbèi", "english": "to prepare", "audio": "exam-l2-l10-v13.mp3" },
+        { "id": "v14", "hanzi": "自己", "pinyin": "zìjǐ", "english": "oneself", "audio": "exam-l2-l10-v14.mp3" },
+        { "id": "v15", "hanzi": "走", "pinyin": "zǒu", "english": "to walk or go", "audio": "exam-l2-l10-v15.mp3" },
+        { "id": "v16", "hanzi": "走路", "pinyin": "zǒulù", "english": "to walk", "audio": "exam-l2-l10-v16.mp3" },
+        { "id": "v17", "hanzi": "最", "pinyin": "zuì", "english": "most", "audio": "exam-l2-l10-v17.mp3" },
+        { "id": "v18", "hanzi": "左", "pinyin": "zuǒ", "english": "left", "audio": "exam-l2-l10-v18.mp3" },
+        { "id": "v19", "hanzi": "左边", "pinyin": "zuǒbian", "english": "the left side", "audio": "exam-l2-l10-v19.mp3" },
+        { "id": "v20", "hanzi": "足球", "pinyin": "zúqiú", "english": "soccer", "audio": "exam-l2-l10-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我有时游泳。", "pinyin": "Wǒ yǒushí yóuyǒng.", "english": "I sometimes go swimming.", "audio": "exam-l2-l10-s1.mp3" },
+        { "id": "s2", "hanzi": "鱼在水里。", "pinyin": "Yú zài shuǐ lǐ.", "english": "The fish is in the water.", "audio": "exam-l2-l10-s2.mp3" },
+        { "id": "s3", "hanzi": "学校很远。", "pinyin": "Xuéxiào hěn yuǎn.", "english": "The school is very far.", "audio": "exam-l2-l10-s3.mp3" },
+        { "id": "s4", "hanzi": "我每天运动。", "pinyin": "Wǒ měitiān yùndòng.", "english": "I exercise every day.", "audio": "exam-l2-l10-s4.mp3" },
+        { "id": "s5", "hanzi": "请站在左边。", "pinyin": "Qǐng zhàn zài zuǒbian.", "english": "Please stand on the left.", "audio": "exam-l2-l10-s5.mp3" },
+        { "id": "s6", "hanzi": "我丈夫在做饭。", "pinyin": "Wǒ zhàngfu zài zuò fàn.", "english": "My husband is cooking.", "audio": "exam-l2-l10-s6.mp3" },
+        { "id": "s7", "hanzi": "门开着。", "pinyin": "Mén kāi zhe.", "english": "The door is open.", "audio": "exam-l2-l10-s7.mp3" },
+        { "id": "s8", "hanzi": "这么远，怎么走？", "pinyin": "Zhème yuǎn, zěnme zǒu?", "english": "It's so far; how should we walk there?", "audio": "exam-l2-l10-s8.mp3" },
+        { "id": "s9", "hanzi": "我正准备呢。", "pinyin": "Wǒ zhèng zhǔnbèi ne.", "english": "I'm just getting ready.", "audio": "exam-l2-l10-s9.mp3" },
+        { "id": "s10", "hanzi": "这样做最好。", "pinyin": "Zhèyàng zuò zuì hǎo.", "english": "Doing it this way is best.", "audio": "exam-l2-l10-s10.mp3" },
+        { "id": "s11", "hanzi": "我一周走路三次。", "pinyin": "Wǒ yì zhōu zǒulù sān cì.", "english": "I go for a walk three times a week.", "audio": "exam-l2-l10-s11.mp3" },
+        { "id": "s12", "hanzi": "往左走，自己去看足球。", "pinyin": "Wǎng zuǒ zǒu, zìjǐ qù kàn zúqiú.", "english": "Walk to the left and go watch the soccer game yourself.", "audio": "exam-l2-l10-s12.mp3" }
+      ]
+    }
+  ]
+}

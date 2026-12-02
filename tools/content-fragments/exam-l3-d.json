@@ -1,0 +1,1686 @@
+{
+  "level": 3,
+  "unitId": "hsk3-u1",
+  "lessons": [
+    {
+      "id": "exam-l3-l16",
+      "title": "Yesterday, travel and small plans",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson we talk about recent days, travel and making plans. You will meet time words such as qiantian, the day before yesterday, and useful verbs for asking for leave or treating a friend.",
+          "say": "In this lesson we talk about recent days, travel and making plans. You will meet time words such as chyen-tyen, the day before yesterday, and useful verbs for asking for leave or treating a friend.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l16-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "前天我请假，去了球场。",
+          "pinyin": "qiántiān wǒ qǐngjià, qù le qiúchǎng",
+          "translation": "The day before yesterday I took leave and went to the ball court.",
+          "audio": "exam-l3-l16-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Qiantian means the day before yesterday. Qingjia is to request leave from work or school, and qiuchang is a place for ball games.",
+          "say": "Chyen-tyen means the day before yesterday. Ching-jyah is to request leave from work or school, and chyo-chang is a place for ball games.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l16-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "汽车开得很快，我觉得很奇怪。",
+          "pinyin": "qìchē kāi de hěn kuài, wǒ juéde hěn qíguài",
+          "translation": "The car was going very fast and I thought that was strange.",
+          "audio": "exam-l3-l16-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Qiche means car. Qifei is used when a plane takes off, and qiguai describes something odd or surprising.",
+          "say": "Chee-chuh means car. Chee-fay is used when a plane takes off, and chee-gwai describes something odd or surprising.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l16-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "其实秋天很舒服，我请客吃晚饭。",
+          "pinyin": "qíshí qiūtiān hěn shūfu, wǒ qǐngkè chī wǎnfàn",
+          "translation": "Actually autumn is comfortable, so I am treating everyone to dinner.",
+          "audio": "exam-l3-l16-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Qishi means actually and often introduces a real reason. Qiutian is the season autumn, and qingke means to pay for a meal for others.",
+          "say": "Chee-shy means actually and often introduces a real reason. Chyo-tyen is the season autumn, and ching-kuh means to pay for a meal for others.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l16-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "她穿着裙子，拿着伞，然后走了。",
+          "pinyin": "tā chuānzhe qúnzi, ná zhe sǎn, ránhòu zǒu le",
+          "translation": "She was wearing a skirt, holding an umbrella, and then left.",
+          "audio": "exam-l3-l16-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Qunzi means skirt, san means umbrella, and ranhou means then. Put ranhou between two actions to show what happens next.",
+          "say": "Chun-dz means skirt, sahn means umbrella, and ran-ho means then. Put ran-ho between two actions to show what happens next.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l16-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我认得他，认为他做事认真。",
+          "pinyin": "wǒ rènde tā, rènwéi tā zuò shì rènzhēn",
+          "translation": "I recognize him and think that he does things earnestly.",
+          "audio": "exam-l3-l16-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Rende means to recognize someone you have met. Renwei means to hold an opinion and renzhen means serious or careful. All three begin with ren.",
+          "say": "Ren-duh means to recognize someone you have met. Ren-way means to hold an opinion and ren-jen means serious or careful. All three begin with ren.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l16-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "如果容易做到，我们就热情地帮忙。",
+          "pinyin": "rúguǒ róngyì zuò dào, wǒmen jiù rèqíng de bāngmáng",
+          "translation": "If it is easy to do, we will help warmly.",
+          "audio": "exam-l3-l16-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "前天",
+          "pinyin": "qiántiān",
+          "english": "the day before yesterday",
+          "audio": "exam-l3-l16-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "汽车",
+          "pinyin": "qìchē",
+          "english": "a car; motor vehicle",
+          "audio": "exam-l3-l16-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "起飞",
+          "pinyin": "qǐfēi",
+          "english": "to take off, of a plane",
+          "audio": "exam-l3-l16-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "奇怪",
+          "pinyin": "qíguài",
+          "english": "strange; odd",
+          "audio": "exam-l3-l16-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "清楚",
+          "pinyin": "qīngchu",
+          "english": "clear; clearly understood",
+          "audio": "exam-l3-l16-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "请假",
+          "pinyin": "qǐngjià",
+          "english": "to ask for time off",
+          "audio": "exam-l3-l16-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "请客",
+          "pinyin": "qǐngkè",
+          "english": "to treat someone to a meal",
+          "audio": "exam-l3-l16-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "其实",
+          "pinyin": "qíshí",
+          "english": "actually; in reality",
+          "audio": "exam-l3-l16-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "其他",
+          "pinyin": "qítā",
+          "english": "other; others",
+          "audio": "exam-l3-l16-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "球场",
+          "pinyin": "qiúchǎng",
+          "english": "a court or field for ball games",
+          "audio": "exam-l3-l16-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "秋天",
+          "pinyin": "qiūtiān",
+          "english": "the autumn season",
+          "audio": "exam-l3-l16-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "裙子",
+          "pinyin": "qúnzi",
+          "english": "a skirt",
+          "audio": "exam-l3-l16-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "然后",
+          "pinyin": "ránhòu",
+          "english": "then; after that",
+          "audio": "exam-l3-l16-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "认得",
+          "pinyin": "rènde",
+          "english": "to recognize, of people or places",
+          "audio": "exam-l3-l16-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "认为",
+          "pinyin": "rènwéi",
+          "english": "to think; to be of the opinion",
+          "audio": "exam-l3-l16-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "认真",
+          "pinyin": "rènzhēn",
+          "english": "serious; done with care",
+          "audio": "exam-l3-l16-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "热情",
+          "pinyin": "rèqíng",
+          "english": "warm; enthusiastic",
+          "audio": "exam-l3-l16-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "容易",
+          "pinyin": "róngyì",
+          "english": "easy; not hard to do",
+          "audio": "exam-l3-l16-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "如果",
+          "pinyin": "rúguǒ",
+          "english": "if",
+          "audio": "exam-l3-l16-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "伞",
+          "pinyin": "sǎn",
+          "english": "an umbrella",
+          "audio": "exam-l3-l16-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "前天我坐汽车去机场。",
+          "pinyin": "qiántiān wǒ zuò qìchē qù jīchǎng",
+          "english": "The day before yesterday I took a car to the airport.",
+          "audio": "exam-l3-l16-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "飞机很快就起飞了。",
+          "pinyin": "fēijī hěn kuài jiù qǐfēi le",
+          "english": "The plane took off very soon.",
+          "audio": "exam-l3-l16-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这件事很奇怪，我觉得不清楚。",
+          "pinyin": "zhè jiàn shì hěn qíguài, wǒ juéde bù qīngchu",
+          "english": "This matter is strange and I do not understand it clearly.",
+          "audio": "exam-l3-l16-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他今天请假了，因为身体不舒服。",
+          "pinyin": "tā jīntiān qǐngjià le, yīnwèi shēntǐ bù shūfu",
+          "english": "He asked for leave today because he was not feeling well.",
+          "audio": "exam-l3-l16-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "晚上我请客，我们一起去吃饭。",
+          "pinyin": "wǎnshang wǒ qǐngkè, wǒmen yìqǐ qù chīfàn",
+          "english": "I am treating everyone tonight, so let us go eat together.",
+          "audio": "exam-l3-l16-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "其实我很喜欢秋天。",
+          "pinyin": "qíshí wǒ hěn xǐhuan qiūtiān",
+          "english": "Actually I really like autumn.",
+          "audio": "exam-l3-l16-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "其他的球场上有人在打球。",
+          "pinyin": "qítā de qiúchǎng shang yǒu rén zài dǎqiú",
+          "english": "On the other ball court someone is playing.",
+          "audio": "exam-l3-l16-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "她穿着裙子，然后拿了伞出门。",
+          "pinyin": "tā chuānzhe qúnzi, ránhòu ná le sǎn chūmén",
+          "english": "She wore a skirt, then took an umbrella and went out.",
+          "audio": "exam-l3-l16-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我还认得那位热情的老师。",
+          "pinyin": "wǒ hái rènde nà wèi rèqíng de lǎoshī",
+          "english": "I still recognize that warm-hearted teacher.",
+          "audio": "exam-l3-l16-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我认为认真做容易成功。",
+          "pinyin": "wǒ rènwéi rènzhēn zuò róngyì chénggōng",
+          "english": "I think that doing a job carefully makes success easier.",
+          "audio": "exam-l3-l16-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "如果明天下雨，我们就留在室内。",
+          "pinyin": "rúguǒ míngtiān xiàyǔ, wǒmen jiù liú zài shìnèi",
+          "english": "If it rains tomorrow, we will stay indoors.",
+          "audio": "exam-l3-l16-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "前天他在球场认得一位新朋友。",
+          "pinyin": "qiántiān tā zài qiúchǎng rènde yí wèi xīn péngyou",
+          "english": "The day before yesterday he recognized a new friend at the court.",
+          "audio": "exam-l3-l16-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l17",
+      "title": "Around the home, the body and the city",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words about the home, the body and the city. Notice how sheng appears in sound words and how shi can mean a city, to try, or a room.",
+          "say": "This lesson gathers words about the home, the body and the city. Notice how suhng appears in sound words and how shih can mean a city, to try, or a room.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l17-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我扫地，把沙发擦干净。",
+          "pinyin": "wǒ sǎo dì, bǎ shāfā cā gānjìng",
+          "translation": "I sweep the floor and wipe the sofa clean.",
+          "audio": "exam-l3-l17-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Sao means to sweep and shafa is a sofa. Use ba before the object when you say what you did to it.",
+          "say": "Sow means to sweep and shah-fah is a sofa. Use bah before the object when you say what you did to it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l17-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我把上衣和勺子放在山边的包里。",
+          "pinyin": "wǒ bǎ shàngyī hé sháozi fàng zài shān biān de bāo li",
+          "translation": "I put the top and the spoon in a bag beside the mountain.",
+          "audio": "exam-l3-l17-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shangyi is clothing worn on the upper body, shaozi is a spoon, and shan means mountain. These are concrete nouns you can see.",
+          "say": "Shang-yee is clothing worn on the upper body, shah-dz is a spoon, and shahn means mountain. These are concrete nouns you can see.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l17-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "孩子身边很安静，只听到一点声音。",
+          "pinyin": "háizi shēnbiān hěn ānjìng, zhǐ tīngdào yìdiǎn shēngyīn",
+          "translation": "It is quiet beside the child and only a little sound can be heard.",
+          "audio": "exam-l3-l17-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Shenbian means at someone's side and shengyin means a sound you hear. The shorter sheng can mean a voice or a tone.",
+          "say": "Shen-byen means at someone's side and sheng-yin means a sound you hear. The shorter suhng can mean a voice or a tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l17-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他的身高一般，生活却很有意思。",
+          "pinyin": "tā de shēngāo yìbān, shēnghuó què hěn yǒu yìsi",
+          "translation": "His height is average, but his life is very interesting.",
+          "audio": "exam-l3-l17-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Shenggao means height, literally body tall. Shenghuo means life or the way a person lives.",
+          "say": "Suhng-gow means height, literally body tall. Suhng-hwo means life or the way a person lives.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l17-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "别生气，这个室里的人都不瘦。",
+          "pinyin": "bié shēngqì, zhège shì li de rén dōu bú shòu",
+          "translation": "Do not be angry; none of the people in this room are thin.",
+          "audio": "exam-l3-l17-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Shengqi means to get angry, shi means a room, and shou means thin. Each has a tone that changes the meaning completely.",
+          "say": "Suhng-chee means to get angry, shih means a room, and shoh means thin. Each has a tone that changes the meaning completely.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l17-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "收到信以后，他受到了朋友的邀请。",
+          "pinyin": "shōudào xìn yǐhòu, tā shòudào le péngyou de yāoqǐng",
+          "translation": "After receiving the letter, he got an invitation from a friend.",
+          "audio": "exam-l3-l17-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "扫",
+          "pinyin": "sǎo",
+          "english": "to sweep",
+          "audio": "exam-l3-l17-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "沙发",
+          "pinyin": "shāfā",
+          "english": "a sofa; couch",
+          "audio": "exam-l3-l17-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "山",
+          "pinyin": "shān",
+          "english": "a mountain; hill",
+          "audio": "exam-l3-l17-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "上衣",
+          "pinyin": "shàngyī",
+          "english": "an upper garment; top",
+          "audio": "exam-l3-l17-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "勺子",
+          "pinyin": "sháozi",
+          "english": "a spoon",
+          "audio": "exam-l3-l17-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "身边",
+          "pinyin": "shēnbiān",
+          "english": "at one's side; close by",
+          "audio": "exam-l3-l17-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "声",
+          "pinyin": "shēng",
+          "english": "a voice or sound",
+          "audio": "exam-l3-l17-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "身高",
+          "pinyin": "shēngāo",
+          "english": "a person's height",
+          "audio": "exam-l3-l17-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "生活",
+          "pinyin": "shēnghuó",
+          "english": "life; to live",
+          "audio": "exam-l3-l17-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "生气",
+          "pinyin": "shēngqì",
+          "english": "to be angry",
+          "audio": "exam-l3-l17-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "声音",
+          "pinyin": "shēngyīn",
+          "english": "a sound; noise",
+          "audio": "exam-l3-l17-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "市",
+          "pinyin": "shì",
+          "english": "a city; municipality",
+          "audio": "exam-l3-l17-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "试",
+          "pinyin": "shì",
+          "english": "to try; to test",
+          "audio": "exam-l3-l17-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "室",
+          "pinyin": "shì",
+          "english": "a room",
+          "audio": "exam-l3-l17-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "世界",
+          "pinyin": "shìjiè",
+          "english": "the world",
+          "audio": "exam-l3-l17-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "受",
+          "pinyin": "shòu",
+          "english": "to receive; to undergo",
+          "audio": "exam-l3-l17-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "瘦",
+          "pinyin": "shòu",
+          "english": "thin; lean",
+          "audio": "exam-l3-l17-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "收",
+          "pinyin": "shōu",
+          "english": "to collect; to take in",
+          "audio": "exam-l3-l17-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "受到",
+          "pinyin": "shòudào",
+          "english": "to receive; to be given",
+          "audio": "exam-l3-l17-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "收到",
+          "pinyin": "shōudào",
+          "english": "to get; to receive what was sent",
+          "audio": "exam-l3-l17-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我每天扫地，然后坐在沙发上。",
+          "pinyin": "wǒ měitiān sǎo dì, ránhòu zuò zài shāfā shang",
+          "english": "I sweep the floor every day and then sit on the sofa.",
+          "audio": "exam-l3-l17-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "那座山很高，看起来像一幅画。",
+          "pinyin": "nà zuò shān hěn gāo, kànqilai xiàng yì fú huà",
+          "english": "That mountain is very high and looks like a painting.",
+          "audio": "exam-l3-l17-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他穿着上衣，用勺子喝汤。",
+          "pinyin": "tā chuānzhe shàngyī, yòng sháozi hē tāng",
+          "english": "He is wearing a top and drinking soup with a spoon.",
+          "audio": "exam-l3-l17-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "孩子身边有小狗，声音很轻。",
+          "pinyin": "háizi shēnbiān yǒu xiǎo gǒu, shēngyīn hěn qīng",
+          "english": "There is a puppy beside the child and the sound is soft.",
+          "audio": "exam-l3-l17-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "她的身高在班里算高的。",
+          "pinyin": "tā de shēngāo zài bān li suàn gāo de",
+          "english": "Her height counts as tall within the class.",
+          "audio": "exam-l3-l17-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这样的生活让我很满意。",
+          "pinyin": "zhèyàng de shēnghuó ràng wǒ hěn mǎnyì",
+          "english": "This kind of life makes me very satisfied.",
+          "audio": "exam-l3-l17-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "别生气，我只是开个玩笑。",
+          "pinyin": "bié shēngqì, wǒ zhǐshì kāi ge wánxiào",
+          "english": "Do not be angry; I am only joking.",
+          "audio": "exam-l3-l17-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这是一间干净的室。",
+          "pinyin": "zhè shì yì jiān gānjìng de shì",
+          "english": "This is a clean room.",
+          "audio": "exam-l3-l17-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我想试试这个市的饭店。",
+          "pinyin": "wǒ xiǎng shìshi zhège shì de fàndiàn",
+          "english": "I want to try a restaurant in this city.",
+          "audio": "exam-l3-l17-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他受到表扬，也收到了礼物。",
+          "pinyin": "tā shòudào biǎoyáng, yě shōudào le lǐwù",
+          "english": "He received praise and also got a gift.",
+          "audio": "exam-l3-l17-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这个世界很大，我想去看看。",
+          "pinyin": "zhège shìjiè hěn dà, wǒ xiǎng qù kànkan",
+          "english": "The world is big and I want to go and see it.",
+          "audio": "exam-l3-l17-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "受了伤以后他瘦了，说话的声也小了。",
+          "pinyin": "shòu le shāng yǐhòu tā shòu le, shuōhuà de shēng yě xiǎo le",
+          "english": "After he was injured he grew thin and his voice became quiet too.",
+          "audio": "exam-l3-l17-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l18",
+      "title": "Numbers, sweets and sports",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about skills, sport and the people around you. Watch shu and shuang, which sound alike but mean tree and pair.",
+          "say": "This lesson is about skills, sport and the people around you. Watch shoo and shwang, which sound alike but mean tree and pair.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l18-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我在树下刷鞋，叔叔看见了。",
+          "pinyin": "wǒ zài shù xià shuā xié, shūshu kànjiàn le",
+          "translation": "I was brushing shoes under the tree when uncle saw me.",
+          "audio": "exam-l3-l18-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Shu means tree and shua means to brush. Shushu is the word for uncle and a shuang is a pair of things.",
+          "say": "Shoo means tree and shwah means to brush. Shoo-shoo is the word for uncle and a shwang is a pair of things.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l18-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "一双鞋在体育馆门口。",
+          "pinyin": "yì shuāng xié zài tǐyùguǎn ménkǒu",
+          "translation": "A pair of shoes is at the gym entrance.",
+          "audio": "exam-l3-l18-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Tiyuguan is a sports hall and tiyu means sports or physical education. Add shuang before a noun to count it in pairs.",
+          "say": "Tee-yoo-gwan is a sports hall and tee-yoo means sports or physical education. Add shwang before a noun to count it in pairs.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l18-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "司机叔叔的数学水平挺高。",
+          "pinyin": "sījī shūshu de shùxué shuǐpíng tǐng gāo",
+          "translation": "The driver uncle has a rather high level in mathematics.",
+          "audio": "exam-l3-l18-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Siji means driver, shuxue means mathematics and shuiping means a level or standard. Ting means quite and softens a description.",
+          "say": "Sih-jee means driver, shoo-shweh means mathematics and shway-ping means a level or standard. Ting means quite and softens a description.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l18-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "四季里太阳最亮，糖也特别甜。",
+          "pinyin": "sìjì li tàiyáng zuì liàng, táng yě tèbié tián",
+          "translation": "Among the four seasons the sun is brightest and candy is especially sweet.",
+          "audio": "exam-l3-l18-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Siji means the four seasons, taiyang is the sun and tang is sugar or candy. Tebie means special and tian means sweet.",
+          "say": "Sih-jee means the four seasons, ty-yang is the sun and tahng is sugar or candy. Tuh-byeh means special and tyen means sweet.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l18-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "听说同事同意提高水平。",
+          "pinyin": "tīngshuō tóngshì tóngyì tígāo shuǐpíng",
+          "translation": "I hear that the colleague agrees to raise the level.",
+          "audio": "exam-l3-l18-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Tingshuo means to hear something said, tongshi is a colleague and tongyi means to agree. Tigao means to raise or improve.",
+          "say": "Ting-shwo means to hear something said, tung-shih is a colleague and tung-yee means to agree. Tee-gow means to raise or improve.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l18-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "孩子们跳得高，大家都特别高兴。",
+          "pinyin": "háizimen tiào de gāo, dàjiā dōu tèbié gāoxìng",
+          "translation": "The children jump high and everyone is especially happy.",
+          "audio": "exam-l3-l18-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "树",
+          "pinyin": "shù",
+          "english": "a tree",
+          "audio": "exam-l3-l18-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "刷",
+          "pinyin": "shuā",
+          "english": "to brush; to scrub",
+          "audio": "exam-l3-l18-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "双",
+          "pinyin": "shuāng",
+          "english": "a pair; two together",
+          "audio": "exam-l3-l18-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "水平",
+          "pinyin": "shuǐpíng",
+          "english": "a standard; level of ability",
+          "audio": "exam-l3-l18-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "叔叔",
+          "pinyin": "shūshu",
+          "english": "uncle; a father's younger brother",
+          "audio": "exam-l3-l18-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "数学",
+          "pinyin": "shùxué",
+          "english": "mathematics",
+          "audio": "exam-l3-l18-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "四季",
+          "pinyin": "sìjì",
+          "english": "the four seasons",
+          "audio": "exam-l3-l18-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "司机",
+          "pinyin": "sījī",
+          "english": "a driver",
+          "audio": "exam-l3-l18-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "太阳",
+          "pinyin": "tàiyáng",
+          "english": "the sun",
+          "audio": "exam-l3-l18-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "糖",
+          "pinyin": "táng",
+          "english": "sugar; a sweet",
+          "audio": "exam-l3-l18-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "特别",
+          "pinyin": "tèbié",
+          "english": "special; especially",
+          "audio": "exam-l3-l18-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "甜",
+          "pinyin": "tián",
+          "english": "sweet in taste",
+          "audio": "exam-l3-l18-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "跳",
+          "pinyin": "tiào",
+          "english": "to jump",
+          "audio": "exam-l3-l18-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "提高",
+          "pinyin": "tígāo",
+          "english": "to improve; to raise",
+          "audio": "exam-l3-l18-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "挺",
+          "pinyin": "tǐng",
+          "english": "quite; rather",
+          "audio": "exam-l3-l18-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "听说",
+          "pinyin": "tīngshuō",
+          "english": "to hear it said; reportedly",
+          "audio": "exam-l3-l18-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "体育",
+          "pinyin": "tǐyù",
+          "english": "sports; physical education",
+          "audio": "exam-l3-l18-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "体育馆",
+          "pinyin": "tǐyùguǎn",
+          "english": "a gymnasium; sports hall",
+          "audio": "exam-l3-l18-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "同事",
+          "pinyin": "tóngshì",
+          "english": "a colleague; co-worker",
+          "audio": "exam-l3-l18-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "同意",
+          "pinyin": "tóngyì",
+          "english": "to agree; to approve",
+          "audio": "exam-l3-l18-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "树下有一双鞋。",
+          "pinyin": "shù xià yǒu yì shuāng xié",
+          "english": "There is a pair of shoes under the tree.",
+          "audio": "exam-l3-l18-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我每天早上刷牙。",
+          "pinyin": "wǒ měitiān zǎoshang shuā yá",
+          "english": "I brush my teeth every morning.",
+          "audio": "exam-l3-l18-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "叔叔是司机，开车很稳。",
+          "pinyin": "shūshu shì sījī, kāichē hěn wěn",
+          "english": "Uncle is a driver and he drives steadily.",
+          "audio": "exam-l3-l18-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他的数学水平挺高。",
+          "pinyin": "tā de shùxué shuǐpíng tǐng gāo",
+          "english": "His mathematics level is quite high.",
+          "audio": "exam-l3-l18-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "四季里我最喜欢秋天。",
+          "pinyin": "sìjì li wǒ zuì xǐhuan qiūtiān",
+          "english": "Of the four seasons I like autumn best.",
+          "audio": "exam-l3-l18-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "太阳出来以后，树影变短了。",
+          "pinyin": "tàiyáng chūlai yǐhòu, shù yǐng biàn duǎn le",
+          "english": "After the sun came out the tree shadow grew shorter.",
+          "audio": "exam-l3-l18-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这块糖特别甜。",
+          "pinyin": "zhè kuài táng tèbié tián",
+          "english": "This piece of candy is especially sweet.",
+          "audio": "exam-l3-l18-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "孩子们在体育馆跳来跳去。",
+          "pinyin": "háizimen zài tǐyùguǎn tiào lái tiào qù",
+          "english": "The children jump around in the gymnasium.",
+          "audio": "exam-l3-l18-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "听说体育老师今天不在。",
+          "pinyin": "tīngshuō tǐyù lǎoshī jīntiān bú zài",
+          "english": "I hear that the sports teacher is not here today.",
+          "audio": "exam-l3-l18-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我想提高打球的水平。",
+          "pinyin": "wǒ xiǎng tígāo dǎqiú de shuǐpíng",
+          "english": "I want to improve my level at ball games.",
+          "audio": "exam-l3-l18-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "同事都同意这个办法。",
+          "pinyin": "tóngshì dōu tóngyì zhège bànfǎ",
+          "english": "My colleagues all agree with this plan.",
+          "audio": "exam-l3-l18-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "刷完牙，他跳了两下就出门。",
+          "pinyin": "shuā wán yá, tā tiào le liǎng xià jiù chūmén",
+          "english": "After brushing his teeth he jumped twice and left.",
+          "audio": "exam-l3-l18-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l19",
+      "title": "Rooms, deliveries and the internet",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson moves from the body to daily places and the internet. Notice wai in waidi, waimai and waiyu, all pointing to something outside.",
+          "say": "This lesson moves from the body to daily places and the internet. Notice why in why-dee, why-my and why-yu, all pointing to something outside.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l19-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "突然刮风，头发乱了。",
+          "pinyin": "tūrán guā fēng, tóufa luàn le",
+          "translation": "Suddenly the wind blew and my hair became messy.",
+          "audio": "exam-l3-l19-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Turan means suddenly and toufa means hair on the head. Use turan when something happens without warning.",
+          "say": "Too-ran means suddenly and toh-fah means hair on the head. Use too-ran when something happens without warning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l19-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "腿疼，他去了卫生间。",
+          "pinyin": "tuǐ téng, tā qù le wèishēngjiān",
+          "translation": "His leg hurt so he went to the bathroom.",
+          "audio": "exam-l3-l19-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Tui means leg and weishengjian is a bathroom, literally a health room. This pair is useful in daily life.",
+          "say": "Tway means leg and way-sheng-jyen is a bathroom, literally a health room. This pair is useful in daily life.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l19-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "外地朋友爱吃外卖和甜点。",
+          "pinyin": "wàidì péngyou ài chī wàimài hé tiándiǎn",
+          "translation": "Friends from out of town like eating takeout and sweets.",
+          "audio": "exam-l3-l19-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Waidi means another place and waimai means food delivered to you. Waiyu means a foreign language.",
+          "say": "Why-dee means another place and why-my means food delivered to you. Why-yu means a foreign language.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l19-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "碗已经洗干净，作业也完成了。",
+          "pinyin": "wǎn yǐjīng xǐ gānjìng, zuòyè yě wánchéng le",
+          "translation": "The bowl is already washed clean and the homework is finished too.",
+          "audio": "exam-l3-l19-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Wan means bowl and wancheng means to finish something. Wan with a different tone can also mean late, as in wandian.",
+          "say": "Wahn means bowl and wahn-cheng means to finish something. Wahn with a different tone can also mean late, as in wahn-dyen.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l19-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "飞机晚点，忘记了网球比赛。",
+          "pinyin": "fēijī wǎndiǎn, wàngjì le wǎngqiú bǐsài",
+          "translation": "The plane was delayed and we forgot the tennis match.",
+          "audio": "exam-l3-l19-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Wandian means a delay and wangji means to forget. Wangqiu means tennis and wangzhan is a website.",
+          "say": "Wahn-dyen means a delay and wahng-jee means to forget. Wahng-chyo means tennis and wahng-jahn is a website.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l19-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "为了文化晚会，他在屋里看网站。",
+          "pinyin": "wèile wénhuà wǎnhuì, tā zài wū li kàn wǎngzhàn",
+          "translation": "For the culture evening party he looks at websites in the room.",
+          "audio": "exam-l3-l19-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "头发",
+          "pinyin": "tóufa",
+          "english": "hair on the head",
+          "audio": "exam-l3-l19-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "腿",
+          "pinyin": "tuǐ",
+          "english": "a leg",
+          "audio": "exam-l3-l19-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "突然",
+          "pinyin": "tūrán",
+          "english": "suddenly; all at once",
+          "audio": "exam-l3-l19-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn",
+          "english": "a library",
+          "audio": "exam-l3-l19-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "外地",
+          "pinyin": "wàidì",
+          "english": "another place; away from here",
+          "audio": "exam-l3-l19-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "外卖",
+          "pinyin": "wàimài",
+          "english": "takeout food; delivery",
+          "audio": "exam-l3-l19-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "外语",
+          "pinyin": "wàiyǔ",
+          "english": "a foreign language",
+          "audio": "exam-l3-l19-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "碗",
+          "pinyin": "wǎn",
+          "english": "a bowl",
+          "audio": "exam-l3-l19-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "完成",
+          "pinyin": "wánchéng",
+          "english": "to complete; to finish",
+          "audio": "exam-l3-l19-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "晚点",
+          "pinyin": "wǎndiǎn",
+          "english": "to run late; to be delayed",
+          "audio": "exam-l3-l19-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "忘记",
+          "pinyin": "wàngjì",
+          "english": "to forget",
+          "audio": "exam-l3-l19-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "网球",
+          "pinyin": "wǎngqiú",
+          "english": "tennis",
+          "audio": "exam-l3-l19-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "网站",
+          "pinyin": "wǎngzhàn",
+          "english": "a website",
+          "audio": "exam-l3-l19-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "晚会",
+          "pinyin": "wǎnhuì",
+          "english": "an evening party; a gala",
+          "audio": "exam-l3-l19-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "为",
+          "pinyin": "wèi",
+          "english": "for; because of",
+          "audio": "exam-l3-l19-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "为了",
+          "pinyin": "wèile",
+          "english": "in order to; for the sake of",
+          "audio": "exam-l3-l19-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "卫生间",
+          "pinyin": "wèishēngjiān",
+          "english": "a bathroom; restroom",
+          "audio": "exam-l3-l19-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "文化",
+          "pinyin": "wénhuà",
+          "english": "culture",
+          "audio": "exam-l3-l19-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "屋子",
+          "pinyin": "wūzi",
+          "english": "a room; a house",
+          "audio": "exam-l3-l19-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "西",
+          "pinyin": "xī",
+          "english": "west; the west",
+          "audio": "exam-l3-l19-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "她的头发很长，腿也酸了。",
+          "pinyin": "tā de tóufa hěn cháng, tuǐ yě suān le",
+          "english": "Her hair is long and her legs are sore.",
+          "audio": "exam-l3-l19-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "突然下雨了，我们跑进图书馆。",
+          "pinyin": "tūrán xiàyǔ le, wǒmen pǎo jìn túshūguǎn",
+          "english": "Suddenly it rained and we ran into the library.",
+          "audio": "exam-l3-l19-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "外地来的朋友喜欢吃外卖。",
+          "pinyin": "wàidì lái de péngyou xǐhuan chī wàimài",
+          "english": "Friends who come from out of town like eating takeout.",
+          "audio": "exam-l3-l19-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我在图书馆学外语。",
+          "pinyin": "wǒ zài túshūguǎn xué wàiyǔ",
+          "english": "I study a foreign language in the library.",
+          "audio": "exam-l3-l19-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "碗放在桌子上，别忘记。",
+          "pinyin": "wǎn fàng zài zhuōzi shang, bié wàngjì",
+          "english": "The bowl is on the table, so do not forget it.",
+          "audio": "exam-l3-l19-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "作业完成了，飞机却晚点。",
+          "pinyin": "zuòyè wánchéng le, fēijī què wǎndiǎn",
+          "english": "The homework is finished but the plane is delayed.",
+          "audio": "exam-l3-l19-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他在网上看网球比赛的网站。",
+          "pinyin": "tā zài wǎng shang kàn wǎngqiú bǐsài de wǎngzhàn",
+          "english": "He looks at the website for the tennis match online.",
+          "audio": "exam-l3-l19-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "晚会开始前，我们先收拾屋子。",
+          "pinyin": "wǎnhuì kāishǐ qián, wǒmen xiān shōushi wūzi",
+          "english": "Before the evening party starts we tidy the room first.",
+          "audio": "exam-l3-l19-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "为了学好文化，他去了西方。",
+          "pinyin": "wèile xué hǎo wénhuà, tā qù le xīfāng",
+          "english": "In order to learn the culture well he went to the West.",
+          "audio": "exam-l3-l19-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "卫生间在屋子的西边。",
+          "pinyin": "wèishēngjiān zài wūzi de xībian",
+          "english": "The bathroom is on the west side of the house.",
+          "audio": "exam-l3-l19-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "为朋友过生日，她准备了晚会。",
+          "pinyin": "wèi péngyou guò shēngrì, tā zhǔnbèi le wǎnhuì",
+          "english": "For a friend's birthday she prepared an evening party.",
+          "audio": "exam-l3-l19-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "突然忘记网站的密码，真着急。",
+          "pinyin": "tūrán wàngjì wǎngzhàn de mìmǎ, zhēn zháojí",
+          "english": "Suddenly forgetting a website password is really worrying.",
+          "audio": "exam-l3-l19-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l20",
+      "title": "Favourites, directions and habits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is full of xiang sounds. Xiangji is a camera, xiangjiao a banana, xiangxin to believe and xiangzi a box. Listen for the tones.",
+          "say": "This lesson is full of shyang sounds. Shyang-jee is a camera, shyang-jyow a banana, shyang-shin to believe and shyang-dz a box. Listen for the tones.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l20-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我喜爱香蕉，也喜爱西瓜。",
+          "pinyin": "wǒ xǐ'ài xiāngjiāo, yě xǐ'ài xīguā",
+          "translation": "I like bananas and I also like watermelon.",
+          "audio": "exam-l3-l20-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Xiai means to like something a lot, xiangjiao is a banana and xigua is a watermelon. These are all things people enjoy.",
+          "say": "Shee-eye means to like something a lot, shyang-jyow is a banana and shee-gwah is a watermelon. These are all things people enjoy.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l20-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "先向小区走，像平时一样。",
+          "pinyin": "xiān xiàng xiǎoqū zǒu, xiàng píngshí yíyàng",
+          "translation": "First walk toward the community, just like usual.",
+          "audio": "exam-l3-l20-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Xian means first, xiang means toward and xiang also means to resemble. Xiaoqu is a residential neighbourhood.",
+          "say": "Shen means first, shyang means toward and shyang also means to resemble. Shyow-chyu is a residential neighbourhood.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l20-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "校长用相机照校园。",
+          "pinyin": "xiàozhǎng yòng xiàngjī zhào xiàoyuán",
+          "translation": "The principal uses a camera to photograph the campus.",
+          "audio": "exam-l3-l20-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Xiaozhang is the school principal, xiangji is a camera and xiaoyuan means campus. Each word starts with xiao or xiang.",
+          "say": "Shyow-jang is the school principal, shyang-jee is a camera and shyow-yen means campus. Each word starts with shyow or shyang.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l20-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "夏天的西北很凉，鞋放在箱子旁。",
+          "pinyin": "xiàtiān de xīběi hěn liáng, xié fàng zài xiāngzi páng",
+          "translation": "The northwest is cool in summer and the shoes sit beside the box.",
+          "audio": "exam-l3-l20-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Xiatian means summer, xibei means northwest and xie means shoes. Xiangzi is a box that is useful when you travel.",
+          "say": "Shyah-tyen means summer, shee-bay means northwest and sheh means shoes. Shyang-dz is a box that is useful when you travel.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l20-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "小心拿箱子，里面有信。",
+          "pinyin": "xiǎoxīn ná xiāngzi, lǐmiàn yǒu xìn",
+          "translation": "Be careful carrying the box because there is a letter inside.",
+          "audio": "exam-l3-l20-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Xiaoxin means careful, xin means a letter and xiguan means a habit. Xifang means the West and xinan means southwest.",
+          "say": "Shyow-shin means careful, shin means a letter and shee-gwahn means a habit. Shee-fahng means the West and shee-nahn means southwest.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l20-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我相信习惯，西方和东方都一样。",
+          "pinyin": "wǒ xiāngxìn xíguàn, xīfāng hé dōngfāng dōu yíyàng",
+          "translation": "I believe in habits; the West and the East are the same.",
+          "audio": "exam-l3-l20-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "喜爱",
+          "pinyin": "xǐ'ài",
+          "english": "to like; to be fond of",
+          "audio": "exam-l3-l20-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "先",
+          "pinyin": "xiān",
+          "english": "first; before another action",
+          "audio": "exam-l3-l20-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "向",
+          "pinyin": "xiàng",
+          "english": "toward; in the direction of",
+          "audio": "exam-l3-l20-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "像",
+          "pinyin": "xiàng",
+          "english": "to resemble; to look like",
+          "audio": "exam-l3-l20-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "相机",
+          "pinyin": "xiàngjī",
+          "english": "a camera",
+          "audio": "exam-l3-l20-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "香蕉",
+          "pinyin": "xiāngjiāo",
+          "english": "a banana",
+          "audio": "exam-l3-l20-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "相信",
+          "pinyin": "xiāngxìn",
+          "english": "to believe; to trust",
+          "audio": "exam-l3-l20-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "箱子",
+          "pinyin": "xiāngzi",
+          "english": "a box; a suitcase",
+          "audio": "exam-l3-l20-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "小区",
+          "pinyin": "xiǎoqū",
+          "english": "a residential community",
+          "audio": "exam-l3-l20-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "小心",
+          "pinyin": "xiǎoxīn",
+          "english": "careful; cautious",
+          "audio": "exam-l3-l20-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "校园",
+          "pinyin": "xiàoyuán",
+          "english": "a school campus",
+          "audio": "exam-l3-l20-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "校长",
+          "pinyin": "xiàozhǎng",
+          "english": "a school principal",
+          "audio": "exam-l3-l20-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "夏天",
+          "pinyin": "xiàtiān",
+          "english": "the summer season",
+          "audio": "exam-l3-l20-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "西北",
+          "pinyin": "xīběi",
+          "english": "northwest",
+          "audio": "exam-l3-l20-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "鞋",
+          "pinyin": "xié",
+          "english": "shoes",
+          "audio": "exam-l3-l20-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "西方",
+          "pinyin": "xīfāng",
+          "english": "the West; western countries",
+          "audio": "exam-l3-l20-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "西瓜",
+          "pinyin": "xīguā",
+          "english": "a watermelon",
+          "audio": "exam-l3-l20-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "习惯",
+          "pinyin": "xíguàn",
+          "english": "a habit; to be used to",
+          "audio": "exam-l3-l20-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "信",
+          "pinyin": "xìn",
+          "english": "a letter; to believe",
+          "audio": "exam-l3-l20-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "西南",
+          "pinyin": "xīnán",
+          "english": "southwest",
+          "audio": "exam-l3-l20-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我很喜爱吃香蕉。",
+          "pinyin": "wǒ hěn xǐ'ài chī xiāngjiāo",
+          "english": "I really like eating bananas.",
+          "audio": "exam-l3-l20-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "先向东走，再向北。",
+          "pinyin": "xiān xiàng dōng zǒu, zài xiàng běi",
+          "english": "First walk east, then head north.",
+          "audio": "exam-l3-l20-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他长得像校长。",
+          "pinyin": "tā zhǎng de xiàng xiàozhǎng",
+          "english": "He looks like the principal.",
+          "audio": "exam-l3-l20-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我用相机拍小区的花。",
+          "pinyin": "wǒ yòng xiàngjī pāi xiǎoqū de huā",
+          "english": "I use my camera to photograph the flowers in the community.",
+          "audio": "exam-l3-l20-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "相信我，箱子里是西瓜。",
+          "pinyin": "xiāngxìn wǒ, xiāngzi li shì xīguā",
+          "english": "Believe me, there is a watermelon in the box.",
+          "audio": "exam-l3-l20-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "校园里夏天很热闹。",
+          "pinyin": "xiàoyuán li xiàtiān hěn rènao",
+          "english": "The campus is lively in summer.",
+          "audio": "exam-l3-l20-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "西北方向有一双鞋。",
+          "pinyin": "xīběi fāngxiàng yǒu yì shuāng xié",
+          "english": "There is a pair of shoes in the northwest direction.",
+          "audio": "exam-l3-l20-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "西方人也吃西瓜吗？",
+          "pinyin": "xīfāng rén yě chī xīguā ma?",
+          "english": "Do people in the West eat watermelon too?",
+          "audio": "exam-l3-l20-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "小心地拿箱子。",
+          "pinyin": "xiǎoxīn de ná xiāngzi",
+          "english": "Hold the box carefully.",
+          "audio": "exam-l3-l20-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我的习惯是先写信。",
+          "pinyin": "wǒ de xíguàn shì xiān xiě xìn",
+          "english": "My habit is to write a letter first.",
+          "audio": "exam-l3-l20-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "西南边有一个小公园。",
+          "pinyin": "xīnán biān yǒu yí gè xiǎogōngyuán",
+          "english": "There is a small park to the southwest.",
+          "audio": "exam-l3-l20-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我相信相机里的照片。",
+          "pinyin": "wǒ xiāngxìn xiàngjī li de zhàopiàn",
+          "english": "I trust the photographs in the camera.",
+          "audio": "exam-l3-l20-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

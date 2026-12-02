@@ -1,0 +1,2036 @@
+{
+  "level": 4,
+  "unitId": "hsk4-u1",
+  "lessons": [
+    {
+      "id": "exam-l4-l06",
+      "title": "Getting Around and Getting Things Done",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words for moving through a city and handling small plans: ordering tickets, calling a roll, and describing where things sit.",
+          "say": "This lesson gathers words for moving through a city and handling small plans: ordering tickets, calling a roll, and describing where things sit.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l06-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我订了动车票，地址在短信里。",
+          "pinyin": "Wǒ dìng le dòngchē piào, dìzhǐ zài duǎnxìn lǐ.",
+          "translation": "I booked a bullet-train ticket; the address is in the text message.",
+          "audio": "exam-l4-l06-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Both 订 (dìng) and 定 (dìng) sound alike, but 订 is for booking or ordering, while 定 is for setting or deciding.",
+          "say": "Both 'ding' and 'ding' sound alike, but 'ding' is for booking or ordering, while 'ding' is for setting or deciding.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l06-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "队排得很长，队长在点头。",
+          "pinyin": "Duì pái de hěn cháng, duìzhǎng zài diǎntóu.",
+          "translation": "The queue is long, and the team leader is nodding.",
+          "audio": "exam-l4-l06-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "对于 (duìyú) means 'regarding,' while 对面 (duìmiàn) means 'the opposite side.' They share 对 but do different jobs.",
+          "say": "'dway yoo' means regarding, while 'dway mee-en' means the opposite side. They share 'dway' but do different jobs.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l06-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "东部今天低温，温度低于零度。",
+          "pinyin": "Dōngbù jīntiān dīwēn, wēndù dīyú líng dù.",
+          "translation": "It is cold in the east today; the temperature is below zero.",
+          "audio": "exam-l4-l06-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "多么 (duōme) marks an exclamation like 'how...!', and 多样 (duōyàng) describes variety.",
+          "say": "'dwaw meh' marks an exclamation like how...!, and 'dwaw yahng' describes variety.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l06-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个电视剧动作多，多么好看！",
+          "pinyin": "Zhè ge diànshìjù dòngzuò duō, duōme hǎokàn!",
+          "translation": "This TV series has lots of action—how great it is!",
+          "audio": "exam-l4-l06-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "掉 (diào) is the act of falling or dropping, and 底下 (dǐxia) is the spot underneath something.",
+          "say": "'dyaow' is the act of falling or dropping, and 'dee shah' is the spot underneath something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l06-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我的手机掉到桌子底下了。",
+          "pinyin": "Wǒ de shǒujī diào dào zhuōzi dǐxia le.",
+          "translation": "My phone fell under the table.",
+          "audio": "exam-l4-l06-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "堵车 (dǔchē) is being stuck in traffic, 电动车 (diàndòngchē) is an e-bike, and 度假 (dùjià) is taking a holiday.",
+          "say": "'doo cheh' is being stuck in traffic, 'dyen dohng cheh' is an e-bike, and 'doo jyah' is taking a holiday.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l06-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我们去东部度假，吃了一顿饭。",
+          "pinyin": "Wǒmen qù dōngbù dùjià, chī le dùn fàn.",
+          "translation": "We went east for a holiday and had a meal.",
+          "audio": "exam-l4-l06-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "电动车",
+          "pinyin": "diàndòngchē",
+          "english": "electric scooter; e-bike",
+          "audio": "exam-l4-l06-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "点名",
+          "pinyin": "diǎnmíng",
+          "english": "to call the roll; take attendance",
+          "audio": "exam-l4-l06-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "电视剧",
+          "pinyin": "diànshìjù",
+          "english": "TV drama; TV series",
+          "audio": "exam-l4-l06-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "点头",
+          "pinyin": "diǎntóu",
+          "english": "to nod",
+          "audio": "exam-l4-l06-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "掉",
+          "pinyin": "diào",
+          "english": "to drop; to fall off",
+          "audio": "exam-l4-l06-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "调查",
+          "pinyin": "diàochá",
+          "english": "to investigate; to survey",
+          "audio": "exam-l4-l06-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "低价",
+          "pinyin": "dījià",
+          "english": "low price",
+          "audio": "exam-l4-l06-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "订",
+          "pinyin": "dìng",
+          "english": "to book; to reserve; to order",
+          "audio": "exam-l4-l06-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "定",
+          "pinyin": "dìng",
+          "english": "to decide; to set; to fix",
+          "audio": "exam-l4-l06-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "地球",
+          "pinyin": "dìqiú",
+          "english": "the Earth; the globe",
+          "audio": "exam-l4-l06-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "低温",
+          "pinyin": "dīwēn",
+          "english": "low temperature",
+          "audio": "exam-l4-l06-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "底下",
+          "pinyin": "dǐxia",
+          "english": "under; underneath",
+          "audio": "exam-l4-l06-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "低于",
+          "pinyin": "dīyú",
+          "english": "to be lower than; below",
+          "audio": "exam-l4-l06-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "地址",
+          "pinyin": "dìzhǐ",
+          "english": "address",
+          "audio": "exam-l4-l06-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "东部",
+          "pinyin": "dōngbù",
+          "english": "eastern part; the east",
+          "audio": "exam-l4-l06-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "动车",
+          "pinyin": "dòngchē",
+          "english": "bullet train (D-series)",
+          "audio": "exam-l4-l06-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "动作",
+          "pinyin": "dòngzuò",
+          "english": "action; movement",
+          "audio": "exam-l4-l06-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "短信",
+          "pinyin": "duǎnxìn",
+          "english": "text message; SMS",
+          "audio": "exam-l4-l06-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "堵车",
+          "pinyin": "dǔchē",
+          "english": "to be stuck in traffic",
+          "audio": "exam-l4-l06-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "队",
+          "pinyin": "duì",
+          "english": "line; queue; team",
+          "audio": "exam-l4-l06-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "对方",
+          "pinyin": "duìfāng",
+          "english": "the other party; the other side",
+          "audio": "exam-l4-l06-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "english": "opposite side; across from",
+          "audio": "exam-l4-l06-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "对于",
+          "pinyin": "duìyú",
+          "english": "regarding; with respect to",
+          "audio": "exam-l4-l06-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "队员",
+          "pinyin": "duìyuán",
+          "english": "team member",
+          "audio": "exam-l4-l06-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "队长",
+          "pinyin": "duìzhǎng",
+          "english": "team leader; captain",
+          "audio": "exam-l4-l06-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "度假",
+          "pinyin": "dùjià",
+          "english": "to go on vacation; to holiday",
+          "audio": "exam-l4-l06-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "顿",
+          "pinyin": "dùn",
+          "english": "meal (measure word); to pause",
+          "audio": "exam-l4-l06-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "多么",
+          "pinyin": "duōme",
+          "english": "how (in exclamations)",
+          "audio": "exam-l4-l06-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "多数",
+          "pinyin": "duōshù",
+          "english": "majority; most",
+          "audio": "exam-l4-l06-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "多样",
+          "pinyin": "duōyàng",
+          "english": "diverse; varied",
+          "audio": "exam-l4-l06-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我骑电动车去上班，路上不堵车。",
+          "pinyin": "Wǒ qí diàndòngchē qù shàngbān, lùshang bù dǔchē.",
+          "english": "I ride an e-bike to work, so I don't get stuck in traffic.",
+          "audio": "exam-l4-l06-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "老师点名的时候我点头回答。",
+          "pinyin": "Lǎoshī diǎnmíng de shíhou wǒ diǎntóu huídá.",
+          "english": "When the teacher called the roll, I nodded in reply.",
+          "audio": "exam-l4-l06-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这部电视剧的动作很多。",
+          "pinyin": "Zhè bù diànshìjù de dòngzuò hěn duō.",
+          "english": "This TV series has a lot of action.",
+          "audio": "exam-l4-l06-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我的手机掉到桌子底下了。",
+          "pinyin": "Wǒ de shǒujī diào dào zhuōzi dǐxia le.",
+          "english": "My phone fell under the table.",
+          "audio": "exam-l4-l06-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "警察在调查这起低价诈骗。",
+          "pinyin": "Jǐngchá zài diàochá zhè qǐ dījià zhàpiàn.",
+          "english": "The police are investigating this low-price scam.",
+          "audio": "exam-l4-l06-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我订了动车票，时间定在早上。",
+          "pinyin": "Wǒ dìng le dòngchē piào, shíjiān dìng zài zǎoshang.",
+          "english": "I booked a bullet-train ticket; the time is set for the morning.",
+          "audio": "exam-l4-l06-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "地球上的低温天气越来越少。",
+          "pinyin": "Dìqiú shang de dīwēn tiānqì yuèláiyuè shǎo.",
+          "english": "Low-temperature weather on Earth is becoming rarer.",
+          "audio": "exam-l4-l06-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "温度低于零度时要小心。",
+          "pinyin": "Wēndù dīyú líng dù shí yào xiǎoxīn.",
+          "english": "Be careful when the temperature drops below zero.",
+          "audio": "exam-l4-l06-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我把地址写在短信里发给你。",
+          "pinyin": "Wǒ bǎ dìzhǐ xiě zài duǎnxìn lǐ fā gěi nǐ.",
+          "english": "I wrote the address in a text message and sent it to you.",
+          "audio": "exam-l4-l06-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "队长和队员站在对面排队。",
+          "pinyin": "Duìzhǎng hé duìyuán zhàn zài duìmiàn páiduì.",
+          "english": "The captain and the team members stand opposite, lining up.",
+          "audio": "exam-l4-l06-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "对于度假的地点，多数人喜欢东部。",
+          "pinyin": "Duìyú dùjià de dìdiǎn, duōshù rén xǐhuan dōngbù.",
+          "english": "As for holiday spots, most people like the east.",
+          "audio": "exam-l4-l06-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "对方吃了顿饭，多么多样啊！",
+          "pinyin": "Duìfāng chī le dùn fàn, duōme duōyàng a!",
+          "english": "The other side had a meal—what a varied spread!",
+          "audio": "exam-l4-l06-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l07",
+      "title": "Readers, Rent, and Everyday Choices",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about readers, rent, and the small choices that fill a day at home and at school.",
+          "say": "This lesson is about readers, rent, and the small choices that fill a day at home and at school.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l07-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "房东说房租太高，我很烦。",
+          "pinyin": "Fángdōng shuō fángzū tài gāo, wǒ hěn fán.",
+          "translation": "The landlord says the rent is too high, and I am annoyed.",
+          "audio": "exam-l4-l07-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "烦 (fán) is an everyday annoyance, while 烦恼 (fánnǎo) is a heavier, lingering worry.",
+          "say": "'fan' is an everyday annoyance, while 'fan now' is a heavier, lingering worry.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l07-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "父母反对这个方式。",
+          "pinyin": "Fùmǔ fǎnduì zhège fāngshì.",
+          "translation": "My parents oppose this approach.",
+          "audio": "exam-l4-l07-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "法 (fǎ) can mean a method or law; 法律 (fǎlǜ) is the formal legal code.",
+          "say": "'fah' can mean a method or law; 'fah loo' is the formal legal code.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l07-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "儿童的分数分为两级。",
+          "pinyin": "Értóng de fēnshù fēnwéi liǎng jí.",
+          "translation": "Children's scores are divided into two levels.",
+          "audio": "exam-l4-l07-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "发出 (fāchū) is to send something out; 发送 (fāsòng) is to transmit a message or file.",
+          "say": "'fah choo' is to send something out; 'fah song' is to transmit a message or file.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l07-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我翻译并发送了这份文件。",
+          "pinyin": "Wǒ fānyì bìng fāsòng le zhè fèn wénjiàn.",
+          "translation": "I translated and sent this document.",
+          "audio": "exam-l4-l07-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "费 (fèi) is a single fee; 费用 (fèiyong) is the total cost or expenses.",
+          "say": "'fay' is a single fee; 'fay yong' is the total cost or expenses.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l07-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "费用太高，否则我就付了。",
+          "pinyin": "Fèiyong tài gāo, fǒuzé wǒ jiù fù le.",
+          "translation": "The cost was too high; otherwise I would have paid.",
+          "audio": "exam-l4-l07-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "幅 (fú) measures pictures, while 份 (fèn) measures copies or portions.",
+          "say": "'foo' measures pictures, while 'fen' measures copies or portions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l07-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这幅风景画很丰富，读者喜欢。",
+          "pinyin": "Zhè fú fēngjǐng huà hěn fēngfù, dúzhě xǐhuan.",
+          "translation": "This rich landscape painting is liked by readers.",
+          "audio": "exam-l4-l07-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "读者",
+          "pinyin": "dúzhě",
+          "english": "reader",
+          "audio": "exam-l4-l07-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "肚子",
+          "pinyin": "dùzi",
+          "english": "stomach; belly",
+          "audio": "exam-l4-l07-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "而",
+          "pinyin": "ér",
+          "english": "but; and (conjunction)",
+          "audio": "exam-l4-l07-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "儿童",
+          "pinyin": "értóng",
+          "english": "children",
+          "audio": "exam-l4-l07-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "法",
+          "pinyin": "fǎ",
+          "english": "law; method",
+          "audio": "exam-l4-l07-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "发出",
+          "pinyin": "fāchū",
+          "english": "to send out; to issue",
+          "audio": "exam-l4-l07-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "法律",
+          "pinyin": "fǎlǜ",
+          "english": "law; legal code",
+          "audio": "exam-l4-l07-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "烦",
+          "pinyin": "fán",
+          "english": "annoyed; bothered",
+          "audio": "exam-l4-l07-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "反对",
+          "pinyin": "fǎnduì",
+          "english": "to oppose",
+          "audio": "exam-l4-l07-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "房东",
+          "pinyin": "fángdōng",
+          "english": "landlord",
+          "audio": "exam-l4-l07-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "方面",
+          "pinyin": "fāngmiàn",
+          "english": "aspect; side",
+          "audio": "exam-l4-l07-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "放弃",
+          "pinyin": "fàngqì",
+          "english": "to give up",
+          "audio": "exam-l4-l07-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "方式",
+          "pinyin": "fāngshì",
+          "english": "way; manner",
+          "audio": "exam-l4-l07-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "放松",
+          "pinyin": "fàngsōng",
+          "english": "to relax",
+          "audio": "exam-l4-l07-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "房租",
+          "pinyin": "fángzū",
+          "english": "rent",
+          "audio": "exam-l4-l07-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "烦恼",
+          "pinyin": "fánnǎo",
+          "english": "worries; annoyance",
+          "audio": "exam-l4-l07-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "翻译",
+          "pinyin": "fānyì",
+          "english": "to translate; translation",
+          "audio": "exam-l4-l07-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "发送",
+          "pinyin": "fāsòng",
+          "english": "to send (a message or file)",
+          "audio": "exam-l4-l07-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "费",
+          "pinyin": "fèi",
+          "english": "fee; to spend",
+          "audio": "exam-l4-l07-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "费用",
+          "pinyin": "fèiyong",
+          "english": "expenses; cost",
+          "audio": "exam-l4-l07-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "份",
+          "pinyin": "fèn",
+          "english": "copy; portion (measure word)",
+          "audio": "exam-l4-l07-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "丰富",
+          "pinyin": "fēngfù",
+          "english": "rich; abundant",
+          "audio": "exam-l4-l07-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "风景",
+          "pinyin": "fēngjǐng",
+          "english": "scenery",
+          "audio": "exam-l4-l07-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "分数",
+          "pinyin": "fēnshù",
+          "english": "score; grade",
+          "audio": "exam-l4-l07-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "分为",
+          "pinyin": "fēnwéi",
+          "english": "to be divided into",
+          "audio": "exam-l4-l07-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "否则",
+          "pinyin": "fǒuzé",
+          "english": "otherwise",
+          "audio": "exam-l4-l07-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "幅",
+          "pinyin": "fú",
+          "english": "measure word for pictures",
+          "audio": "exam-l4-l07-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "付",
+          "pinyin": "fù",
+          "english": "to pay",
+          "audio": "exam-l4-l07-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "符合",
+          "pinyin": "fúhé",
+          "english": "to conform to; to meet",
+          "audio": "exam-l4-l07-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "父母",
+          "pinyin": "fùmǔ",
+          "english": "parents",
+          "audio": "exam-l4-l07-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这位读者说肚子疼。",
+          "pinyin": "Zhè wèi dúzhě shuō dùzi téng.",
+          "english": "This reader says his stomach hurts.",
+          "audio": "exam-l4-l07-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "儿童用新的方式学习法律。",
+          "pinyin": "Értóng yòng xīn de fāngshì xuéxí fǎlǜ.",
+          "english": "Children study law in a new way.",
+          "audio": "exam-l4-l07-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "而他的做法符合法律。",
+          "pinyin": "Ér tā de zuòfǎ fúhé fǎlǜ.",
+          "english": "And his approach conforms to the law.",
+          "audio": "exam-l4-l07-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他发出一份文件给房东。",
+          "pinyin": "Tā fāchū yí fèn wénjiàn gěi fángdōng.",
+          "english": "He sent a document to the landlord.",
+          "audio": "exam-l4-l07-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我很烦，因为房租太高。",
+          "pinyin": "Wǒ hěn fán, yīnwéi fángzū tài gāo.",
+          "english": "I am annoyed because the rent is too high.",
+          "audio": "exam-l4-l07-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "大家反对这个方面。",
+          "pinyin": "Dàjiā fǎnduì zhège fāngmiàn.",
+          "english": "Everyone opposes this aspect.",
+          "audio": "exam-l4-l07-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他放弃放松的机会。",
+          "pinyin": "Tā fàngqì fàngsōng de jīhuì.",
+          "english": "He gave up the chance to relax.",
+          "audio": "exam-l4-l07-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "烦恼时，父母会付钱买一幅画。",
+          "pinyin": "Fánnǎo shí, fùmǔ huì fù qián mǎi yì fú huà.",
+          "english": "When worried, the parents will pay for a painting.",
+          "audio": "exam-l4-l07-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请你翻译并发送这份文件。",
+          "pinyin": "Qǐng nǐ fānyì bìng fāsòng zhè fèn wénjiàn.",
+          "english": "Please translate and send this document.",
+          "audio": "exam-l4-l07-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "费用包括各种费，否则不够。",
+          "pinyin": "Fèiyong bāokuò gèzhǒng fèi, fǒuzé búgòu.",
+          "english": "The cost includes various fees; otherwise it would not be enough.",
+          "audio": "exam-l4-l07-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这里的风景很丰富。",
+          "pinyin": "Zhèlǐ de fēngjǐng hěn fēngfù.",
+          "english": "The scenery here is rich and varied.",
+          "audio": "exam-l4-l07-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "分数分为两级。",
+          "pinyin": "Fēnshù fēnwéi liǎng jí.",
+          "english": "The scores are divided into two levels.",
+          "audio": "exam-l4-l07-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l08",
+      "title": "Fathers, Feelings, and Getting There Fast",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson follows family ties, emotions, and the rush to get somewhere on time.",
+          "say": "This lesson follows family ties, emotions, and the rush to get somewhere on time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l08-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "父亲和女儿复印了复杂的文件。",
+          "pinyin": "Fùqīn hé nǚ'ér fùyìn le fùzá de wénjiàn.",
+          "translation": "The father and daughter photocopied the complex document.",
+          "audio": "exam-l4-l08-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "父女 means father and daughter, 父子 means father and son, and 父亲 is the word for father alone.",
+          "say": "'foo nyoo' means father and daughter, 'foo dz' means father and son, and 'foo chin' is the word for father alone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l08-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "负责人对复杂的工作负责。",
+          "pinyin": "Fùzérén duì fùzá de gōngzuò fùzé.",
+          "translation": "The person in charge is responsible for the complex work.",
+          "audio": "exam-l4-l08-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "改 is to correct or revise, while 改变 is a fuller transformation.",
+          "say": "'gai' is to correct or revise, while 'gai byen' is a fuller transformation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l08-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他改了计划，改变很大。",
+          "pinyin": "Tā gǎi le jìhuà, gǎibiàn hěn dà.",
+          "translation": "He revised the plan; the change was big.",
+          "audio": "exam-l4-l08-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "赶 means to rush, 敢 means to dare, 赶紧 and 赶快 both urge speed, and 赶上 is to catch up.",
+          "say": "'gan' means to rush, 'gan' means to dare, 'gan jin' and 'gan kuai' both urge speed, and 'gan shang' is to catch up.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l08-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "赶紧干活儿，赶快赶上火车。",
+          "pinyin": "Gǎnjǐn gànhuór, gǎnkuài gǎnshàng huǒchē.",
+          "translation": "Work quickly and hurry to catch the train.",
+          "audio": "exam-l4-l08-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The 感 family includes 感觉 (feeling), 感情 (affection), 感动 (moved), 感人 (touching), 感受 (experience) and 感谢 (thanks).",
+          "say": "The 'gan' family includes 'gan jyoo' (feeling), 'gan ching' (affection), 'gan dong' (moved), 'gan ren' (touching), 'gan shou' (experience) and 'gan sye' (thanks).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l08-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "弹钢琴的感觉很感人，我很感动。",
+          "pinyin": "Tán gāngqín de gǎnjué hěn gǎnrén, wǒ hěn gǎndòng.",
+          "translation": "Playing the piano feels touching; I am moved.",
+          "audio": "exam-l4-l08-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "高价 is a high price, 高温 is high temperature, 高于 means higher than, and 高考 is the college entrance exam.",
+          "say": "'gow jyah' is a high price, 'gow wen' is high temperature, 'gow yoo' means higher than, and 'gow kaw' is the college entrance exam.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l08-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "高温高于平时，高速路上车很多。",
+          "pinyin": "Gāowēn gāoyú píngshí, gāosù lù shang chē hěn duō.",
+          "translation": "The heat is above normal, and the highway is busy.",
+          "audio": "exam-l4-l08-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "父女",
+          "pinyin": "fùnǚ",
+          "english": "father and daughter",
+          "audio": "exam-l4-l08-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "父亲",
+          "pinyin": "fùqīn",
+          "english": "father",
+          "audio": "exam-l4-l08-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "复印",
+          "pinyin": "fùyìn",
+          "english": "to photocopy",
+          "audio": "exam-l4-l08-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "复杂",
+          "pinyin": "fùzá",
+          "english": "complex",
+          "audio": "exam-l4-l08-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "负责",
+          "pinyin": "fùzé",
+          "english": "to be responsible",
+          "audio": "exam-l4-l08-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "负责人",
+          "pinyin": "fùzérén",
+          "english": "person in charge",
+          "audio": "exam-l4-l08-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "父子",
+          "pinyin": "fùzǐ",
+          "english": "father and son",
+          "audio": "exam-l4-l08-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "改",
+          "pinyin": "gǎi",
+          "english": "to change; to correct",
+          "audio": "exam-l4-l08-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "改变",
+          "pinyin": "gǎibiàn",
+          "english": "to transform; change",
+          "audio": "exam-l4-l08-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "赶",
+          "pinyin": "gǎn",
+          "english": "to rush; to catch (a train)",
+          "audio": "exam-l4-l08-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "敢",
+          "pinyin": "gǎn",
+          "english": "to dare",
+          "audio": "exam-l4-l08-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "感",
+          "pinyin": "gǎn",
+          "english": "feeling (suffix); sense",
+          "audio": "exam-l4-l08-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "干",
+          "pinyin": "gān",
+          "english": "dry",
+          "audio": "exam-l4-l08-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "干杯",
+          "pinyin": "gānbēi",
+          "english": "to toast; cheers",
+          "audio": "exam-l4-l08-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "感动",
+          "pinyin": "gǎndòng",
+          "english": "moved (emotionally)",
+          "audio": "exam-l4-l08-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "钢琴",
+          "pinyin": "gāngqín",
+          "english": "piano",
+          "audio": "exam-l4-l08-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "干活儿",
+          "pinyin": "gànhuór",
+          "english": "to do manual work",
+          "audio": "exam-l4-l08-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "赶紧",
+          "pinyin": "gǎnjǐn",
+          "english": "hurriedly; quickly",
+          "audio": "exam-l4-l08-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "感觉",
+          "pinyin": "gǎnjué",
+          "english": "feeling; to feel",
+          "audio": "exam-l4-l08-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "赶快",
+          "pinyin": "gǎnkuài",
+          "english": "hurry up",
+          "audio": "exam-l4-l08-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "感情",
+          "pinyin": "gǎnqíng",
+          "english": "feeling; affection",
+          "audio": "exam-l4-l08-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "感人",
+          "pinyin": "gǎnrén",
+          "english": "touching; moving",
+          "audio": "exam-l4-l08-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "赶上",
+          "pinyin": "gǎnshàng",
+          "english": "to catch up with; to make it in time",
+          "audio": "exam-l4-l08-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "感受",
+          "pinyin": "gǎnshòu",
+          "english": "to experience; impression",
+          "audio": "exam-l4-l08-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "感谢",
+          "pinyin": "gǎnxiè",
+          "english": "to thank",
+          "audio": "exam-l4-l08-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "高价",
+          "pinyin": "gāojià",
+          "english": "high price",
+          "audio": "exam-l4-l08-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "高考",
+          "pinyin": "gāokǎo",
+          "english": "college entrance exam",
+          "audio": "exam-l4-l08-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "高速",
+          "pinyin": "gāosù",
+          "english": "high speed; highway",
+          "audio": "exam-l4-l08-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "高温",
+          "pinyin": "gāowēn",
+          "english": "high temperature",
+          "audio": "exam-l4-l08-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "高于",
+          "pinyin": "gāoyú",
+          "english": "higher than",
+          "audio": "exam-l4-l08-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "父亲和儿子是父子。",
+          "pinyin": "Fùqīn hé érzi shì fùzǐ.",
+          "english": "A father and his son are a father-son pair.",
+          "audio": "exam-l4-l08-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "父女俩在复印文件。",
+          "pinyin": "Fùnǚ liǎ zài fùyìn wénjiàn.",
+          "english": "The father and daughter are photocopying documents.",
+          "audio": "exam-l4-l08-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这件事很复杂。",
+          "pinyin": "Zhè jiàn shì hěn fùzá.",
+          "english": "This matter is complex.",
+          "audio": "exam-l4-l08-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "负责人对工作负责。",
+          "pinyin": "Fùzérén duì gōngzuò fùzé.",
+          "english": "The person in charge is responsible for the work.",
+          "audio": "exam-l4-l08-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他改了计划，改变很大。",
+          "pinyin": "Tā gǎi le jìhuà, gǎibiàn hěn dà.",
+          "english": "He revised the plan; the change was big.",
+          "audio": "exam-l4-l08-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他敢开高速，赶在高考前回来。",
+          "pinyin": "Tā gǎn kāi gāosù, gǎn zài gāokǎo qián huílái.",
+          "english": "He dares to drive on the highway and get back before the college entrance exam.",
+          "audio": "exam-l4-l08-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "天很干，喝点水。",
+          "pinyin": "Tiān hěn gān, hē diǎn shuǐ.",
+          "english": "The weather is dry; drink some water.",
+          "audio": "exam-l4-l08-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "大家干杯，我很感动。",
+          "pinyin": "Dàjiā gānbēi, wǒ hěn gǎndòng.",
+          "english": "Everyone toasted, and I was moved.",
+          "audio": "exam-l4-l08-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "她弹钢琴，大家感觉很好。",
+          "pinyin": "Tā tán gāngqín, dàjiā gǎnjué hěn hǎo.",
+          "english": "She played the piano; everyone felt good.",
+          "audio": "exam-l4-l08-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "赶紧干活儿，赶快赶上火车。",
+          "pinyin": "Gǎnjǐn gànhuór, gǎnkuài gǎnshàng huǒchē.",
+          "english": "Work quickly and hurry to catch the train.",
+          "audio": "exam-l4-l08-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这个故事感人，我感受很深，感谢你。",
+          "pinyin": "Zhège gùshi gǎnrén, wǒ gǎnshòu hěn shēn, gǎnxiè nǐ.",
+          "english": "This story is touching; I felt it deeply. Thank you.",
+          "audio": "exam-l4-l08-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "高温高于平时，水果卖高价。",
+          "pinyin": "Gāowēn gāoyú píngshí, shuǐguǒ mài gāojià.",
+          "english": "With the heat above normal, fruit sells at a high price.",
+          "audio": "exam-l4-l08-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l09",
+      "title": "Everyone, Everywhere, and the Workday",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Here the focus is on people and places: everyone, every region, and the everyday work that ties them together.",
+          "say": "Here the focus is on people and places: everyone, every region, and the everyday work that ties them together.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l09-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "各位工人辛苦了，工资够用。",
+          "pinyin": "Gèwèi gōngrén xīnkǔ le, gōngzī gòu yòng.",
+          "translation": "Everyone, the workers have worked hard; the wages are enough.",
+          "audio": "exam-l4-l09-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "各 combines with other words: 各个 means each and every, 各地 means every region, 各位 is a polite way to say everyone, and 各种 means all kinds.",
+          "say": "'guh' combines with other words: 'guh guh' means each and every, 'guh dee' means every region, 'guh way' is a polite way to say everyone, and 'guh jong' means all kinds.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l09-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "各地歌手歌声动听。",
+          "pinyin": "Gèdì gēshǒu gēshēng dòngtīng.",
+          "translation": "Singers everywhere have beautiful voices.",
+          "audio": "exam-l4-l09-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "共 means altogether, while 共同 means shared or joint; the two are close but not interchangeable.",
+          "say": "'gong' means altogether, while 'gong tong' means shared or joint; the two are close but not interchangeable.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l09-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "大家共同购物，共花了八百。",
+          "pinyin": "Dàjiā gòngtóng gòuwù, gòng huā le bā bǎi.",
+          "translation": "We shopped together and spent eight hundred altogether.",
+          "audio": "exam-l4-l09-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "功夫 is skill or time, 功课 is schoolwork, 工厂 is a factory, and 工人 is a worker.",
+          "say": "'gong foo' is skill or time, 'gong keh' is schoolwork, 'gong chang' is a factory, and 'gong ren' is a worker.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l09-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "工厂的工人功夫好。",
+          "pinyin": "Gōngchǎng de gōngrén gōngfu hǎo.",
+          "translation": "The factory workers have good skills.",
+          "audio": "exam-l4-l09-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "挂 is to hang, 逛 is to stroll, 管 is to manage or care, and 光 can mean light or only.",
+          "say": "'gwah' is to hang, 'gwahng' is to stroll, 'gwan' is to manage or care, and 'gwahng' can mean light or only.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l09-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他不管广告，出门逛一逛。",
+          "pinyin": "Tā bù guǎn guǎnggào, chūmén guàng yi guàng.",
+          "translation": "He ignores advertisements and goes out for a stroll.",
+          "audio": "exam-l4-l09-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "广播 is a broadcast, 广告 is an advertisement, 关键 means key or crucial, and 观看 is to watch.",
+          "say": "'gwahng boh' is a broadcast, 'gwahng gow' is an advertisement, 'gwan jyen' means key or crucial, and 'gwan kan' is to watch.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l09-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "关键是广播和广告都要看。",
+          "pinyin": "Guānjiàn shì guǎngbō hé guǎnggào dōu yào kàn.",
+          "translation": "The key is to pay attention to both broadcasts and advertisements.",
+          "audio": "exam-l4-l09-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "各",
+          "pinyin": "gè",
+          "english": "each; every",
+          "audio": "exam-l4-l09-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "胳膊",
+          "pinyin": "gēbo",
+          "english": "arm",
+          "audio": "exam-l4-l09-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "各地",
+          "pinyin": "gèdì",
+          "english": "all regions; everywhere",
+          "audio": "exam-l4-l09-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "各个",
+          "pinyin": "gègè",
+          "english": "each and every",
+          "audio": "exam-l4-l09-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "更加",
+          "pinyin": "gèngjiā",
+          "english": "even more",
+          "audio": "exam-l4-l09-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "歌声",
+          "pinyin": "gēshēng",
+          "english": "singing voice; song",
+          "audio": "exam-l4-l09-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "歌手",
+          "pinyin": "gēshǒu",
+          "english": "singer",
+          "audio": "exam-l4-l09-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "各位",
+          "pinyin": "gèwèi",
+          "english": "everyone (polite)",
+          "audio": "exam-l4-l09-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "各种",
+          "pinyin": "gèzhǒng",
+          "english": "all kinds of",
+          "audio": "exam-l4-l09-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "共",
+          "pinyin": "gòng",
+          "english": "altogether; total",
+          "audio": "exam-l4-l09-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "工厂",
+          "pinyin": "gōngchǎng",
+          "english": "factory",
+          "audio": "exam-l4-l09-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "功夫",
+          "pinyin": "gōngfu",
+          "english": "skill; kung fu; time",
+          "audio": "exam-l4-l09-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "公共",
+          "pinyin": "gōnggòng",
+          "english": "public",
+          "audio": "exam-l4-l09-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "功课",
+          "pinyin": "gōngkè",
+          "english": "homework; schoolwork",
+          "audio": "exam-l4-l09-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "公里",
+          "pinyin": "gōnglǐ",
+          "english": "kilometer",
+          "audio": "exam-l4-l09-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "公路",
+          "pinyin": "gōnglù",
+          "english": "road; highway",
+          "audio": "exam-l4-l09-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "工人",
+          "pinyin": "gōngrén",
+          "english": "worker",
+          "audio": "exam-l4-l09-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "共同",
+          "pinyin": "gòngtóng",
+          "english": "common; joint",
+          "audio": "exam-l4-l09-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "工资",
+          "pinyin": "gōngzī",
+          "english": "salary; wages",
+          "audio": "exam-l4-l09-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "够",
+          "pinyin": "gòu",
+          "english": "enough; to reach",
+          "audio": "exam-l4-l09-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "购买",
+          "pinyin": "gòumǎi",
+          "english": "to purchase",
+          "audio": "exam-l4-l09-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "购物",
+          "pinyin": "gòuwù",
+          "english": "to shop",
+          "audio": "exam-l4-l09-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "挂",
+          "pinyin": "guà",
+          "english": "to hang; to hang up",
+          "audio": "exam-l4-l09-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "管",
+          "pinyin": "guǎn",
+          "english": "to manage; to care about",
+          "audio": "exam-l4-l09-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "逛",
+          "pinyin": "guàng",
+          "english": "to stroll; to wander",
+          "audio": "exam-l4-l09-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "光",
+          "pinyin": "guāng",
+          "english": "light; only",
+          "audio": "exam-l4-l09-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "广播",
+          "pinyin": "guǎngbō",
+          "english": "broadcast; radio",
+          "audio": "exam-l4-l09-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "广告",
+          "pinyin": "guǎnggào",
+          "english": "advertisement",
+          "audio": "exam-l4-l09-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "关键",
+          "pinyin": "guānjiàn",
+          "english": "key; crucial",
+          "audio": "exam-l4-l09-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "观看",
+          "pinyin": "guānkàn",
+          "english": "to watch; to view",
+          "audio": "exam-l4-l09-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "各位请观看，歌声更加动听。",
+          "pinyin": "Gèwèi qǐng guānkàn, gēshēng gèngjiā dòngtīng.",
+          "english": "Everyone, please watch; the singing is even more beautiful.",
+          "audio": "exam-l4-l09-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "歌手在各地唱歌。",
+          "pinyin": "Gēshǒu zài gèdì chàng gē.",
+          "english": "The singer performs in many regions.",
+          "audio": "exam-l4-l09-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "各个工厂的工人坐公共汽车。",
+          "pinyin": "Gègè gōngchǎng de gōngrén zuò gōnggòng qìchē.",
+          "english": "Workers from each factory take the public bus.",
+          "audio": "exam-l4-l09-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他做功课很认真，功夫深。",
+          "pinyin": "Tā zuò gōngkè hěn rènzhēn, gōngfu shēn.",
+          "english": "He does his schoolwork seriously and has real skill.",
+          "audio": "exam-l4-l09-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "公路共五公里长。",
+          "pinyin": "Gōnglù gòng wǔ gōnglǐ cháng.",
+          "english": "The road is five kilometers long altogether.",
+          "audio": "exam-l4-l09-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "共同的工资够买东西。",
+          "pinyin": "Gòngtóng de gōngzī gòu mǎi dōngxi.",
+          "english": "Their shared salary is enough to buy things.",
+          "audio": "exam-l4-l09-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我去购物，购买各种衣服。",
+          "pinyin": "Wǒ qù gòuwù, gòumǎi gèzhǒng yīfu.",
+          "english": "I go shopping and buy all kinds of clothes.",
+          "audio": "exam-l4-l09-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我把外套挂在公共汽车上。",
+          "pinyin": "Wǒ bǎ wàitào guà zài gōnggòng qìchē shang.",
+          "english": "I hung my coat on the bus.",
+          "audio": "exam-l4-l09-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他不管广告，只听广播。",
+          "pinyin": "Tā bù guǎn guǎnggào, zhǐ tīng guǎngbō.",
+          "english": "He ignores ads and only listens to the radio.",
+          "audio": "exam-l4-l09-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我逛街时胳膊挎着包。",
+          "pinyin": "Wǒ guàng jiē shí gēbo kuà zhe bāo.",
+          "english": "While strolling I carried a bag on my arm.",
+          "audio": "exam-l4-l09-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "灯光很亮。",
+          "pinyin": "Dēngguāng hěn liàng.",
+          "english": "The light is bright.",
+          "audio": "exam-l4-l09-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "关键是每人各有一份。",
+          "pinyin": "Guānjiàn shì měi rén gè yǒu yí fèn.",
+          "english": "The key is that each person has one share.",
+          "audio": "exam-l4-l09-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l10",
+      "title": "Flights, Feelings, and Looking Back",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This closing lesson covers flights and holidays, how we describe people and plans, and the way we look back on choices.",
+          "say": "This closing lesson covers flights and holidays, how we describe people and plans, and the way we look back on choices.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l10-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "观众看话剧，姑娘喊好。",
+          "pinyin": "Guānzhòng kàn huàjù, gūniang hǎn hǎo.",
+          "translation": "The audience watches the play; the girl shouts 'good.'",
+          "audio": "exam-l4-l10-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "管理 is to manage, 规定 is a rule, and 估计 is to estimate; each deals with order in a different setting.",
+          "say": "'gwan lee' is to manage, 'gwei ding' is a rule, and 'goo ji' is to estimate; each deals with order in a different setting.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l10-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "航班寒假多，我估计很冷。",
+          "pinyin": "Hángbān hánjià duō, wǒ gūjì hěn lěng.",
+          "translation": "There are more flights during winter break; I estimate it will be cold.",
+          "audio": "exam-l4-l10-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "顾客 is a customer in a shop, while 观众 is a member of an audience.",
+          "say": "'goo keh' is a customer in a shop, while 'gwan jong' is a member of an audience.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l10-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "顾客怀疑果汁有问题。",
+          "pinyin": "Gùkè huáiyí guǒzhī yǒu wèntí.",
+          "translation": "The customer suspects there is a problem with the juice.",
+          "audio": "exam-l4-l10-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "国际 means international, 国籍 means nationality, and 故意 means on purpose.",
+          "say": "'gwo ji' means international, 'gwo ji' means nationality, and 'goo yee' means on purpose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l10-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "国际学生故意说好笑的话。",
+          "pinyin": "Guójì xuésheng gùyì shuō hǎoxiào de huà.",
+          "translation": "The international student deliberately says funny things.",
+          "audio": "exam-l4-l10-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "好处 is a benefit, 坏处 is a drawback, 后悔 is to regret, and 害羞 is to be shy.",
+          "say": "'how choo' is a benefit, 'wai choo' is a drawback, 'how hway' is to regret, and 'hai shoo' is to be shy.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l10-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "好处多，坏处也不少，别后悔。",
+          "pinyin": "Hǎochù duō, huàichù yě bù shǎo, bié hòuhuǐ.",
+          "translation": "Benefits are many, drawbacks not few; do not regret it.",
+          "audio": "exam-l4-l10-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "盒子 is a box, 红包 is a red envelope, 厚 means thick, and 合格 means qualified.",
+          "say": "'heh dz' is a box, 'hong bow' is a red envelope, 'ho' means thick, and 'heh geh' means qualified.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l10-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "盒子里的红包很厚，大家合格。",
+          "pinyin": "Hézi lǐ de hóngbāo hěn hòu, dàjiā hégé.",
+          "translation": "The red envelope in the box is thick; everyone passed.",
+          "audio": "exam-l4-l10-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "管理",
+          "pinyin": "guǎnlǐ",
+          "english": "to manage; management",
+          "audio": "exam-l4-l10-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "观众",
+          "pinyin": "guānzhòng",
+          "english": "audience; spectators",
+          "audio": "exam-l4-l10-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "规定",
+          "pinyin": "guīdìng",
+          "english": "rule; to stipulate",
+          "audio": "exam-l4-l10-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "估计",
+          "pinyin": "gūjì",
+          "english": "to estimate",
+          "audio": "exam-l4-l10-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "顾客",
+          "pinyin": "gùkè",
+          "english": "customer",
+          "audio": "exam-l4-l10-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "鼓励",
+          "pinyin": "gǔlì",
+          "english": "to encourage",
+          "audio": "exam-l4-l10-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "姑娘",
+          "pinyin": "gūniang",
+          "english": "young woman; girl",
+          "audio": "exam-l4-l10-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "过程",
+          "pinyin": "guòchéng",
+          "english": "process; course",
+          "audio": "exam-l4-l10-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "国籍",
+          "pinyin": "guójí",
+          "english": "nationality",
+          "audio": "exam-l4-l10-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "国际",
+          "pinyin": "guójì",
+          "english": "international",
+          "audio": "exam-l4-l10-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "果汁",
+          "pinyin": "guǒzhī",
+          "english": "fruit juice",
+          "audio": "exam-l4-l10-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "故意",
+          "pinyin": "gùyì",
+          "english": "deliberately; on purpose",
+          "audio": "exam-l4-l10-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "害羞",
+          "pinyin": "hàixiū",
+          "english": "shy; bashful",
+          "audio": "exam-l4-l10-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "海洋",
+          "pinyin": "hǎiyáng",
+          "english": "ocean; sea",
+          "audio": "exam-l4-l10-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "汗",
+          "pinyin": "hàn",
+          "english": "sweat",
+          "audio": "exam-l4-l10-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "喊",
+          "pinyin": "hǎn",
+          "english": "to shout; to call out",
+          "audio": "exam-l4-l10-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "航班",
+          "pinyin": "hángbān",
+          "english": "flight",
+          "audio": "exam-l4-l10-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "寒假",
+          "pinyin": "hánjià",
+          "english": "winter vacation",
+          "audio": "exam-l4-l10-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "寒冷",
+          "pinyin": "hánlěng",
+          "english": "cold; chilly",
+          "audio": "exam-l4-l10-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "好处",
+          "pinyin": "hǎochù",
+          "english": "benefit; advantage",
+          "audio": "exam-l4-l10-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "好好",
+          "pinyin": "hǎohǎo",
+          "english": "properly; well",
+          "audio": "exam-l4-l10-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "好笑",
+          "pinyin": "hǎoxiào",
+          "english": "funny; laughable",
+          "audio": "exam-l4-l10-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "合格",
+          "pinyin": "hégé",
+          "english": "qualified; up to standard",
+          "audio": "exam-l4-l10-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "盒子",
+          "pinyin": "hézi",
+          "english": "box; case",
+          "audio": "exam-l4-l10-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "红包",
+          "pinyin": "hóngbāo",
+          "english": "red envelope; gift money",
+          "audio": "exam-l4-l10-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "厚",
+          "pinyin": "hòu",
+          "english": "thick",
+          "audio": "exam-l4-l10-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "后悔",
+          "pinyin": "hòuhuǐ",
+          "english": "to regret",
+          "audio": "exam-l4-l10-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "坏处",
+          "pinyin": "huàichù",
+          "english": "drawback; disadvantage",
+          "audio": "exam-l4-l10-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "怀疑",
+          "pinyin": "huáiyí",
+          "english": "to doubt; to suspect",
+          "audio": "exam-l4-l10-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "话剧",
+          "pinyin": "huàjù",
+          "english": "stage play; drama",
+          "audio": "exam-l4-l10-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "观众在管理秩序。",
+          "pinyin": "Guānzhòng zài guǎnlǐ zhìxù.",
+          "english": "The audience is managing the order.",
+          "audio": "exam-l4-l10-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "规定说航班在寒假期间多。",
+          "pinyin": "Guīdìng shuō hángbān zài hánjià qījiān duō.",
+          "english": "The rule says there are more flights during winter vacation.",
+          "audio": "exam-l4-l10-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我估计顾客会喜欢果汁。",
+          "pinyin": "Wǒ gūjì gùkè huì xǐhuan guǒzhī.",
+          "english": "I estimate that customers will like the juice.",
+          "audio": "exam-l4-l10-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "姑娘害羞地喊了一声。",
+          "pinyin": "Gūniang hàixiū de hǎn le yì shēng.",
+          "english": "The girl shyly called out once.",
+          "audio": "exam-l4-l10-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "过程中的困难很多。",
+          "pinyin": "Guòchéng zhōng de kùnnán hěn duō.",
+          "english": "There are many difficulties along the way.",
+          "audio": "exam-l4-l10-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "国际学生的国籍不同。",
+          "pinyin": "Guójì xuésheng de guójí bù tóng.",
+          "english": "International students have different nationalities.",
+          "audio": "exam-l4-l10-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他故意出汗，想让大家怀疑。",
+          "pinyin": "Tā gùyì chū hàn, xiǎng ràng dàjiā huáiyí.",
+          "english": "He deliberately broke into a sweat, wanting everyone to suspect something.",
+          "audio": "exam-l4-l10-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "海洋旁边很寒冷。",
+          "pinyin": "Hǎiyáng pángbiān hěn hánlěng.",
+          "english": "It is chilly beside the ocean.",
+          "audio": "exam-l4-l10-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "好处多，坏处也有。",
+          "pinyin": "Hǎochù duō, huàichù yě yǒu.",
+          "english": "There are many benefits, but drawbacks too.",
+          "audio": "exam-l4-l10-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "你好好想想，别后悔。",
+          "pinyin": "Nǐ hǎohǎo xiǎngxiang, bié hòuhuǐ.",
+          "english": "Think it over carefully; don't regret it.",
+          "audio": "exam-l4-l10-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这出话剧好笑，盒子里的红包很厚。",
+          "pinyin": "Zhè chū huàjù hǎoxiào, hézi lǐ de hóngbāo hěn hòu.",
+          "english": "This play is funny; the red envelope in the box is thick.",
+          "audio": "exam-l4-l10-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他合格了，大家鼓励他。",
+          "pinyin": "Tā hégé le, dàjiā gǔlì tā.",
+          "english": "He qualified, and everyone encouraged him.",
+          "audio": "exam-l4-l10-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "level": 1,
+  "unitId": "hsk1-u1",
+  "lessons": [
+    {
+      "id": "exam-l1-l01",
+      "title": "First Words: Love, Family and Counting",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Welcome to your first set of everyday words. Start with ài, meaning to love, and bàba, father. Notice how affection and family sit side by side in daily Chinese.",
+          "say": "Welcome to your first set of everyday words. Start with eye, meaning to love, and bah bah, father. Notice how affection and family sit side by side in daily Chinese.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l01-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我爱你，爸爸。",
+          "pinyin": "wǒ ài nǐ bàba",
+          "translation": "I love you, Dad.",
+          "audio": "exam-l1-l01-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Numbers are everywhere. Bā is eight and bǎi is one hundred, while bàn means half. Put them together and you can count buns or money with ease.",
+          "say": "Numbers are everywhere. Bah is eight and bye is one hundred, while ban means half. Put them together and you can count buns or money with ease.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l01-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "八个包子，一百块钱。",
+          "pinyin": "bā ge bāozi yìbǎi kuài qián",
+          "translation": "Eight steamed buns, one hundred yuan.",
+          "audio": "exam-l1-l01-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The little particle ba softens a request into a friendly suggestion. Pair it with a verb like chàng, to sing, and your invitation sounds warm rather than bossy.",
+          "say": "The little particle bah softens a request into a friendly suggestion. Pair it with a verb like chang, to sing, and your invitation sounds warm rather than bossy.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l01-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我们一起唱歌吧。",
+          "pinyin": "wǒmen yìqǐ chàng gē ba",
+          "translation": "Let us sing a song together.",
+          "audio": "exam-l1-l01-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "At the table you will meet cài, a dish, and chá, tea. Add bēizi, the cup, and you are ready to enjoy a quiet meal.",
+          "say": "At the table you will meet tsai, a dish, and chah, tea. Add bay dzuh, the cup, and you are ready to enjoy a quiet meal.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l01-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "喝茶，吃菜，用杯子。",
+          "pinyin": "hē chá chī cài yòng bēizi",
+          "translation": "Drink tea, eat dishes, use a cup.",
+          "audio": "exam-l1-l01-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Health matters too. Bìng is an illness, and bù turns a statement into its opposite. Together they say that someone is not well.",
+          "say": "Health matters too. Bing is an illness, and boo turns a statement into its opposite. Together they say that someone is not well.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l01-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他病了，今天不来。",
+          "pinyin": "tā bìng le jīntiān bù lái",
+          "translation": "He is sick and is not coming today.",
+          "audio": "exam-l1-l01-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Good manners are simple. Bú kèqi means you are welcome, and búyào politely says do not. Keep both in your pocket for everyday exchanges.",
+          "say": "Good manners are simple. Boo keh chee means you are welcome, and boo yow politely says do not. Keep both in your pocket for everyday exchanges.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l01-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "不客气。不要紧，我在边上。",
+          "pinyin": "bú kèqi búyào jǐn wǒ zài biān shang",
+          "translation": "You are welcome. Never mind, I am right here at the side.",
+          "audio": "exam-l1-l01-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "爱", "pinyin": "ài", "english": "to love; affection", "audio": "exam-l1-l01-v1.mp3" },
+        { "id": "v2", "hanzi": "吧", "pinyin": "ba", "english": "particle for a soft request or suggestion", "audio": "exam-l1-l01-v2.mp3" },
+        { "id": "v3", "hanzi": "八", "pinyin": "bā", "english": "the number eight", "audio": "exam-l1-l01-v3.mp3" },
+        { "id": "v4", "hanzi": "爸爸", "pinyin": "bàba", "english": "father; dad", "audio": "exam-l1-l01-v4.mp3" },
+        { "id": "v5", "hanzi": "百", "pinyin": "bǎi", "english": "one hundred", "audio": "exam-l1-l01-v5.mp3" },
+        { "id": "v6", "hanzi": "白天", "pinyin": "báitiān", "english": "daytime; daylight hours", "audio": "exam-l1-l01-v6.mp3" },
+        { "id": "v7", "hanzi": "半", "pinyin": "bàn", "english": "half; halfway", "audio": "exam-l1-l01-v7.mp3" },
+        { "id": "v8", "hanzi": "包子", "pinyin": "bāozi", "english": "steamed filled bun", "audio": "exam-l1-l01-v8.mp3" },
+        { "id": "v9", "hanzi": "杯子", "pinyin": "bēizi", "english": "cup; glass", "audio": "exam-l1-l01-v9.mp3" },
+        { "id": "v10", "hanzi": "本", "pinyin": "běn", "english": "measure word for books", "audio": "exam-l1-l01-v10.mp3" },
+        { "id": "v11", "hanzi": "边", "pinyin": "biān", "english": "side; edge", "audio": "exam-l1-l01-v11.mp3" },
+        { "id": "v12", "hanzi": "病", "pinyin": "bìng", "english": "illness; to be sick", "audio": "exam-l1-l01-v12.mp3" },
+        { "id": "v13", "hanzi": "不", "pinyin": "bù", "english": "not; no", "audio": "exam-l1-l01-v13.mp3" },
+        { "id": "v14", "hanzi": "不客气", "pinyin": "bú kèqi", "english": "you are welcome", "audio": "exam-l1-l01-v14.mp3" },
+        { "id": "v15", "hanzi": "不要", "pinyin": "búyào", "english": "do not; do not want", "audio": "exam-l1-l01-v15.mp3" },
+        { "id": "v16", "hanzi": "菜", "pinyin": "cài", "english": "dish; vegetable", "audio": "exam-l1-l01-v16.mp3" },
+        { "id": "v17", "hanzi": "茶", "pinyin": "chá", "english": "tea", "audio": "exam-l1-l01-v17.mp3" },
+        { "id": "v18", "hanzi": "唱", "pinyin": "chàng", "english": "to sing", "audio": "exam-l1-l01-v18.mp3" },
+        { "id": "v19", "hanzi": "超市", "pinyin": "chāoshì", "english": "supermarket", "audio": "exam-l1-l01-v19.mp3" },
+        { "id": "v20", "hanzi": "车", "pinyin": "chē", "english": "vehicle; car", "audio": "exam-l1-l01-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我爱你。", "pinyin": "wǒ ài nǐ", "english": "I love you.", "audio": "exam-l1-l01-s1.mp3" },
+        { "id": "s2", "hanzi": "爸爸喝茶。", "pinyin": "bàba hē chá", "english": "Dad drinks tea.", "audio": "exam-l1-l01-s2.mp3" },
+        { "id": "s3", "hanzi": "这是八个包子。", "pinyin": "zhè shì bā ge bāozi", "english": "These are eight steamed buns.", "audio": "exam-l1-l01-s3.mp3" },
+        { "id": "s4", "hanzi": "一百块钱。", "pinyin": "yìbǎi kuài qián", "english": "One hundred yuan.", "audio": "exam-l1-l01-s4.mp3" },
+        { "id": "s5", "hanzi": "白天我去超市。", "pinyin": "báitiān wǒ qù chāoshì", "english": "During the day I go to the supermarket.", "audio": "exam-l1-l01-s5.mp3" },
+        { "id": "s6", "hanzi": "我要半杯茶。", "pinyin": "wǒ yào bàn bēi chá", "english": "I want half a cup of tea.", "audio": "exam-l1-l01-s6.mp3" },
+        { "id": "s7", "hanzi": "杯子在边上。", "pinyin": "bēizi zài biān shang", "english": "The cup is at the edge.", "audio": "exam-l1-l01-s7.mp3" },
+        { "id": "s8", "hanzi": "这本书是我的。", "pinyin": "zhè běn shū shì wǒ de", "english": "This book is mine.", "audio": "exam-l1-l01-s8.mp3" },
+        { "id": "s9", "hanzi": "他病了，不去上班。", "pinyin": "tā bìng le bú qù shàngbān", "english": "He is sick and is not going to work.", "audio": "exam-l1-l01-s9.mp3" },
+        { "id": "s10", "hanzi": "谢谢你！不客气。", "pinyin": "xièxie nǐ bú kèqi", "english": "Thank you! You are welcome.", "audio": "exam-l1-l01-s10.mp3" },
+        { "id": "s11", "hanzi": "不要唱歌。", "pinyin": "búyào chàng gē", "english": "Do not sing.", "audio": "exam-l1-l01-s11.mp3" },
+        { "id": "s12", "hanzi": "车里有菜和茶。", "pinyin": "chē lǐ yǒu cài hé chá", "english": "There are dishes and tea in the car.", "audio": "exam-l1-l01-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l02",
+      "title": "Getting Around and Daily Life",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Now let us get moving. Chī means to eat and chuān means to wear, the two things you do first each morning.",
+          "say": "Now let us get moving. Chee means to eat and chwen means to wear, the two things you do first each morning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l02-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我吃饭，他穿衣服。",
+          "pinyin": "wǒ chī fàn tā chuān yīfu",
+          "translation": "I eat a meal; he gets dressed.",
+          "audio": "exam-l1-l02-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "For getting around, a chūzūchē is a taxi and dào means to arrive. Ride one and you will reach the dàxué, the university.",
+          "say": "For getting around, a choo dzoo cheh is a taxi and dow means to arrive. Ride one and you will reach the dah sweh, the university.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l02-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "坐出租车到大学。",
+          "pinyin": "zuò chūzūchē dào dàxué",
+          "translation": "Take a taxi to the university.",
+          "audio": "exam-l1-l02-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Devices fill this lesson. Diànhuà is the phone, diànnǎo the computer, and diànshì television. A dàxuéshēng, a university student, may use all three.",
+          "say": "Devices fill this lesson. Dyen hwah is the phone, dyen now the computer, and dyen shih television. A dah sweh sheng, a university student, may use all three.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l02-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "大学生用电脑、电话和电视。",
+          "pinyin": "dàxuéshēng yòng diànnǎo diànhuà hé diànshì",
+          "translation": "The university student uses a computer, a phone, and TV.",
+          "audio": "exam-l1-l02-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The particle de links a thing to its owner, while dì turns a number into an ordinal, as in first.",
+          "say": "The particle duh links a thing to its owner, while dee turns a number into an ordinal, as in first.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l02-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我的电话，第一个店。",
+          "pinyin": "wǒ de diànhuà dì yī ge diàn",
+          "translation": "My phone, the first shop.",
+          "audio": "exam-l1-l02-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Time and fun pair nicely. Diǎn marks the hour, and a diànyǐng is a movie you can see at a diànyǐngyuàn, the cinema.",
+          "say": "Time and fun pair nicely. Dyen marks the hour, and a dyen ying is a movie you can see at a dyen ying ywen, the cinema.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l02-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "三点看电影。",
+          "pinyin": "sān diǎn kàn diànyǐng",
+          "translation": "Watch a movie at three o'clock.",
+          "audio": "exam-l1-l02-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "People and things round out the set. Dàjiā means everyone, dìdi is a younger brother, and dōngxi means things or stuff.",
+          "say": "People and things round out the set. Dah jya means everyone, dee dee is a younger brother, and dong see means things or stuff.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l02-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "大家好，弟弟买东西。",
+          "pinyin": "dàjiā hǎo dìdi mǎi dōngxi",
+          "translation": "Hello everyone, younger brother is shopping.",
+          "audio": "exam-l1-l02-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "吃", "pinyin": "chī", "english": "to eat", "audio": "exam-l1-l02-v1.mp3" },
+        { "id": "v2", "hanzi": "穿", "pinyin": "chuān", "english": "to wear; to put on", "audio": "exam-l1-l02-v2.mp3" },
+        { "id": "v3", "hanzi": "出租车", "pinyin": "chūzūchē", "english": "taxi; cab", "audio": "exam-l1-l02-v3.mp3" },
+        { "id": "v4", "hanzi": "大", "pinyin": "dà", "english": "big; large", "audio": "exam-l1-l02-v4.mp3" },
+        { "id": "v5", "hanzi": "打电话", "pinyin": "dǎ diànhuà", "english": "to make a phone call", "audio": "exam-l1-l02-v5.mp3" },
+        { "id": "v6", "hanzi": "大家", "pinyin": "dàjiā", "english": "everyone; everybody", "audio": "exam-l1-l02-v6.mp3" },
+        { "id": "v7", "hanzi": "到", "pinyin": "dào", "english": "to arrive; to reach", "audio": "exam-l1-l02-v7.mp3" },
+        { "id": "v8", "hanzi": "大学", "pinyin": "dàxué", "english": "university", "audio": "exam-l1-l02-v8.mp3" },
+        { "id": "v9", "hanzi": "大学生", "pinyin": "dàxuéshēng", "english": "university student", "audio": "exam-l1-l02-v9.mp3" },
+        { "id": "v10", "hanzi": "的", "pinyin": "de", "english": "possessive or linking particle", "audio": "exam-l1-l02-v10.mp3" },
+        { "id": "v11", "hanzi": "第", "pinyin": "dì", "english": "prefix for ordinal numbers", "audio": "exam-l1-l02-v11.mp3" },
+        { "id": "v12", "hanzi": "店", "pinyin": "diàn", "english": "shop; store", "audio": "exam-l1-l02-v12.mp3" },
+        { "id": "v13", "hanzi": "点", "pinyin": "diǎn", "english": "o'clock; a little; to order", "audio": "exam-l1-l02-v13.mp3" },
+        { "id": "v14", "hanzi": "电话", "pinyin": "diànhuà", "english": "telephone", "audio": "exam-l1-l02-v14.mp3" },
+        { "id": "v15", "hanzi": "电脑", "pinyin": "diànnǎo", "english": "computer", "audio": "exam-l1-l02-v15.mp3" },
+        { "id": "v16", "hanzi": "电视", "pinyin": "diànshì", "english": "television", "audio": "exam-l1-l02-v16.mp3" },
+        { "id": "v17", "hanzi": "电影", "pinyin": "diànyǐng", "english": "movie; film", "audio": "exam-l1-l02-v17.mp3" },
+        { "id": "v18", "hanzi": "电影院", "pinyin": "diànyǐngyuàn", "english": "cinema; movie theater", "audio": "exam-l1-l02-v18.mp3" },
+        { "id": "v19", "hanzi": "弟弟", "pinyin": "dìdi", "english": "younger brother", "audio": "exam-l1-l02-v19.mp3" },
+        { "id": "v20", "hanzi": "东西", "pinyin": "dōngxi", "english": "thing; stuff", "audio": "exam-l1-l02-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我吃包子。", "pinyin": "wǒ chī bāozi", "english": "I eat steamed buns.", "audio": "exam-l1-l02-s1.mp3" },
+        { "id": "s2", "hanzi": "他穿大衣服。", "pinyin": "tā chuān dà yīfu", "english": "He wears big clothes.", "audio": "exam-l1-l02-s2.mp3" },
+        { "id": "s3", "hanzi": "我坐出租车到大学。", "pinyin": "wǒ zuò chūzūchē dào dàxué", "english": "I take a taxi to the university.", "audio": "exam-l1-l02-s3.mp3" },
+        { "id": "s4", "hanzi": "大学生打电话。", "pinyin": "dàxuéshēng dǎ diànhuà", "english": "The university student makes a phone call.", "audio": "exam-l1-l02-s4.mp3" },
+        { "id": "s5", "hanzi": "大家好！", "pinyin": "dàjiā hǎo", "english": "Hello, everyone!", "audio": "exam-l1-l02-s5.mp3" },
+        { "id": "s6", "hanzi": "这是我的电脑。", "pinyin": "zhè shì wǒ de diànnǎo", "english": "This is my computer.", "audio": "exam-l1-l02-s6.mp3" },
+        { "id": "s7", "hanzi": "第一个店在边上。", "pinyin": "dì yī ge diàn zài biān shang", "english": "The first shop is at the side.", "audio": "exam-l1-l02-s7.mp3" },
+        { "id": "s8", "hanzi": "现在三点。", "pinyin": "xiànzài sān diǎn", "english": "It is three o'clock now.", "audio": "exam-l1-l02-s8.mp3" },
+        { "id": "s9", "hanzi": "我看电视和电影。", "pinyin": "wǒ kàn diànshì hé diànyǐng", "english": "I watch television and movies.", "audio": "exam-l1-l02-s9.mp3" },
+        { "id": "s10", "hanzi": "电影院里有很多人。", "pinyin": "diànyǐngyuàn lǐ yǒu hěn duō rén", "english": "There are many people in the cinema.", "audio": "exam-l1-l02-s10.mp3" },
+        { "id": "s11", "hanzi": "弟弟买东西。", "pinyin": "dìdi mǎi dōngxi", "english": "Younger brother buys things.", "audio": "exam-l1-l02-s11.mp3" },
+        { "id": "s12", "hanzi": "电话在店里。", "pinyin": "diànhuà zài diàn lǐ", "english": "The phone is in the shop.", "audio": "exam-l1-l02-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l03",
+      "title": "Family, Food and Time",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about people and shared moments. Dōu means all, and gēge is an older brother you might look up to.",
+          "say": "This lesson is about people and shared moments. Doh means all, and guh guh is an older brother you might look up to.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l03-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "哥哥和我都读书。",
+          "pinyin": "gēge hé wǒ dōu dúshū",
+          "translation": "My older brother and I both study.",
+          "audio": "exam-l1-l03-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Being polite is easy. Duì means right or correct, while duìbuqǐ is how you say sorry when you are wrong.",
+          "say": "Being polite is easy. Dway means right or correct, while dway boo chee is how you say sorry when you are wrong.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l03-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "对不起，你说得对。",
+          "pinyin": "duìbuqǐ nǐ shuō de duì",
+          "translation": "Sorry, you are right.",
+          "audio": "exam-l1-l03-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Ask about quantities with duō and duōshao. Add the measure word gè, and you can count brothers, rooms, or songs.",
+          "say": "Ask about quantities with dwoh and dwoh show. Add the measure word guh, and you can count brothers, rooms, or songs.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l03-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "多少个？两个哥哥。",
+          "pinyin": "duōshao ge liǎng ge gēge",
+          "translation": "How many? Two older brothers.",
+          "audio": "exam-l1-l03-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Home and travel come next. Fàn is a meal, fàndiàn a restaurant, and fángjiān a room you can rest in.",
+          "say": "Home and travel come next. Fahn is a meal, fahn dyen a restaurant, and fahng jyen a room you can rest in.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l03-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "饭店的房间非常好。",
+          "pinyin": "fàndiàn de fángjiān fēicháng hǎo",
+          "translation": "The restaurant's room is very good.",
+          "audio": "exam-l1-l03-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Time flies when you travel. Fēijī is an airplane, and a fēnzhōng is a minute, so a fēn is its smaller unit.",
+          "say": "Time flies when you travel. Fay jee is an airplane, and a fen jong is a minute, so a fen is its smaller unit.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l03-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "飞机二十分钟到。",
+          "pinyin": "fēijī èrshí fēnzhōng dào",
+          "translation": "The plane arrives in twenty minutes.",
+          "audio": "exam-l1-l03-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Good feelings finish the set. Gāoxìng means happy, gē is a song, and dúshū means to read or study books.",
+          "say": "Good feelings finish the set. Gow shing means happy, guh is a song, and doo shoo means to read or study books.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l03-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "哥哥高兴，唱歌读书。",
+          "pinyin": "gēge gāoxìng chàng gē dúshū",
+          "translation": "Older brother is happy, singing songs and reading books.",
+          "audio": "exam-l1-l03-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "都", "pinyin": "dōu", "english": "all; both", "audio": "exam-l1-l03-v1.mp3" },
+        { "id": "v2", "hanzi": "读", "pinyin": "dú", "english": "to read", "audio": "exam-l1-l03-v2.mp3" },
+        { "id": "v3", "hanzi": "对", "pinyin": "duì", "english": "correct; right; towards", "audio": "exam-l1-l03-v3.mp3" },
+        { "id": "v4", "hanzi": "对不起", "pinyin": "duìbuqǐ", "english": "sorry; excuse me", "audio": "exam-l1-l03-v4.mp3" },
+        { "id": "v5", "hanzi": "多", "pinyin": "duō", "english": "many; much; how many", "audio": "exam-l1-l03-v5.mp3" },
+        { "id": "v6", "hanzi": "多少", "pinyin": "duōshao", "english": "how much; how many", "audio": "exam-l1-l03-v6.mp3" },
+        { "id": "v7", "hanzi": "读书", "pinyin": "dúshū", "english": "to study; to read books", "audio": "exam-l1-l03-v7.mp3" },
+        { "id": "v8", "hanzi": "二", "pinyin": "èr", "english": "the number two", "audio": "exam-l1-l03-v8.mp3" },
+        { "id": "v9", "hanzi": "儿子", "pinyin": "érzi", "english": "son", "audio": "exam-l1-l03-v9.mp3" },
+        { "id": "v10", "hanzi": "饭", "pinyin": "fàn", "english": "meal; cooked rice", "audio": "exam-l1-l03-v10.mp3" },
+        { "id": "v11", "hanzi": "饭店", "pinyin": "fàndiàn", "english": "restaurant", "audio": "exam-l1-l03-v11.mp3" },
+        { "id": "v12", "hanzi": "房间", "pinyin": "fángjiān", "english": "room", "audio": "exam-l1-l03-v12.mp3" },
+        { "id": "v13", "hanzi": "非常", "pinyin": "fēicháng", "english": "very; extremely", "audio": "exam-l1-l03-v13.mp3" },
+        { "id": "v14", "hanzi": "飞机", "pinyin": "fēijī", "english": "airplane", "audio": "exam-l1-l03-v14.mp3" },
+        { "id": "v15", "hanzi": "分", "pinyin": "fēn", "english": "a minute; to divide; a cent", "audio": "exam-l1-l03-v15.mp3" },
+        { "id": "v16", "hanzi": "分钟", "pinyin": "fēnzhōng", "english": "minute", "audio": "exam-l1-l03-v16.mp3" },
+        { "id": "v17", "hanzi": "高兴", "pinyin": "gāoxìng", "english": "happy; glad", "audio": "exam-l1-l03-v17.mp3" },
+        { "id": "v18", "hanzi": "个", "pinyin": "gè", "english": "general measure word", "audio": "exam-l1-l03-v18.mp3" },
+        { "id": "v19", "hanzi": "歌", "pinyin": "gē", "english": "song", "audio": "exam-l1-l03-v19.mp3" },
+        { "id": "v20", "hanzi": "哥哥", "pinyin": "gēge", "english": "older brother", "audio": "exam-l1-l03-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "他们都读书。", "pinyin": "tāmen dōu dúshū", "english": "They all study.", "audio": "exam-l1-l03-s1.mp3" },
+        { "id": "s2", "hanzi": "你说得对。", "pinyin": "nǐ shuō de duì", "english": "You are right.", "audio": "exam-l1-l03-s2.mp3" },
+        { "id": "s3", "hanzi": "对不起，我来了。", "pinyin": "duìbuqǐ wǒ lái le", "english": "Sorry, I have arrived.", "audio": "exam-l1-l03-s3.mp3" },
+        { "id": "s4", "hanzi": "你有多少个哥哥？", "pinyin": "nǐ yǒu duōshao ge gēge", "english": "How many older brothers do you have?", "audio": "exam-l1-l03-s4.mp3" },
+        { "id": "s5", "hanzi": "我儿子今年二岁。", "pinyin": "wǒ érzi jīnnián èr suì", "english": "My son is two years old this year.", "audio": "exam-l1-l03-s5.mp3" },
+        { "id": "s6", "hanzi": "我们去饭店吃饭。", "pinyin": "wǒmen qù fàndiàn chī fàn", "english": "We go to the restaurant to eat a meal.", "audio": "exam-l1-l03-s6.mp3" },
+        { "id": "s7", "hanzi": "这个房间非常好。", "pinyin": "zhège fángjiān fēicháng hǎo", "english": "This room is very good.", "audio": "exam-l1-l03-s7.mp3" },
+        { "id": "s8", "hanzi": "飞机二十分钟到。", "pinyin": "fēijī èrshí fēnzhōng dào", "english": "The plane arrives in twenty minutes.", "audio": "exam-l1-l03-s8.mp3" },
+        { "id": "s9", "hanzi": "我唱一个歌。", "pinyin": "wǒ chàng yí ge gē", "english": "I sing a song.", "audio": "exam-l1-l03-s9.mp3" },
+        { "id": "s10", "hanzi": "哥哥很高兴。", "pinyin": "gēge hěn gāoxìng", "english": "Older brother is very happy.", "audio": "exam-l1-l03-s10.mp3" },
+        { "id": "s11", "hanzi": "五分钱。", "pinyin": "wǔ fēn qián", "english": "Five cents.", "audio": "exam-l1-l03-s11.mp3" },
+        { "id": "s12", "hanzi": "多喝茶，多吃饭。", "pinyin": "duō hē chá duō chī fàn", "english": "Drink more tea and eat more meals.", "audio": "exam-l1-l03-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l04",
+      "title": "Work, Language and Descriptions",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Work and family anchor this lesson. Gōngzuò means to work, and gōngsī is the company where many people work.",
+          "say": "Work and family anchor this lesson. Gong dwoh means to work, and gong suh is the company where many people work.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l04-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我在公司工作。",
+          "pinyin": "wǒ zài gōngsī gōngzuò",
+          "translation": "I work at a company.",
+          "audio": "exam-l1-l04-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "When you give a gift, use gěi. A háizi, a child, might give a gǒu, a dog, a friendly pat.",
+          "say": "When you give a gift, use gay. A hi dzuh, a child, might give a goh, a dog, a friendly pat.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l04-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我给孩子一只狗。",
+          "pinyin": "wǒ gěi háizi yì zhī gǒu",
+          "translation": "I give the child a dog.",
+          "audio": "exam-l1-l04-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Language is a treasure here. Hànyǔ is spoken Chinese and Hànzì are its characters, written stroke by stroke.",
+          "say": "Language is a treasure here. Hahn yoo is spoken Chinese and hahn dzuh are its characters, written stroke by stroke.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l04-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我学汉语，也写汉字。",
+          "pinyin": "wǒ xué Hànyǔ yě xiě Hànzì",
+          "translation": "I study Chinese and also write Chinese characters.",
+          "audio": "exam-l1-l04-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Descriptions make speech vivid. Hǎo is good, hěn is very, and guì means expensive, so something can be hěn guì.",
+          "say": "Descriptions make speech vivid. How is good, hen is very, and gway means expensive, so something can be hen gway.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l04-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个很贵，但是很好。",
+          "pinyin": "zhège hěn guì dànshì hěn hǎo",
+          "translation": "This is very expensive, but very good.",
+          "audio": "exam-l1-l04-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The hao family of words is delightful. Hǎochī is tasty, hǎokàn is good-looking, hǎotīng sounds pleasant, and hǎowánr means fun.",
+          "say": "The how family of words is delightful. How chee is tasty, how kahn is good-looking, how ting sounds pleasant, and how wahn er means fun.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l04-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "好吃、好看、好听、好玩儿。",
+          "pinyin": "hǎochī hǎokàn hǎotīng hǎowánr",
+          "translation": "Tasty, good-looking, pleasant-sounding, and fun.",
+          "audio": "exam-l1-l04-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Small connectors help. Hé means and, hái means still or also, and hē means to drink, so you can say you still drink tea.",
+          "say": "Small connectors help. Huh means and, hi means still or also, and huh means to drink, so you can say you still drink tea.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l04-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我和孩子还喝茶。",
+          "pinyin": "wǒ hé háizi hái hē chá",
+          "translation": "The child and I still drink tea.",
+          "audio": "exam-l1-l04-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "给", "pinyin": "gěi", "english": "to give", "audio": "exam-l1-l04-v1.mp3" },
+        { "id": "v2", "hanzi": "公司", "pinyin": "gōngsī", "english": "company", "audio": "exam-l1-l04-v2.mp3" },
+        { "id": "v3", "hanzi": "工作", "pinyin": "gōngzuò", "english": "to work; job", "audio": "exam-l1-l04-v3.mp3" },
+        { "id": "v4", "hanzi": "狗", "pinyin": "gǒu", "english": "dog", "audio": "exam-l1-l04-v4.mp3" },
+        { "id": "v5", "hanzi": "贵", "pinyin": "guì", "english": "expensive; noble", "audio": "exam-l1-l04-v5.mp3" },
+        { "id": "v6", "hanzi": "国", "pinyin": "guó", "english": "country; nation", "audio": "exam-l1-l04-v6.mp3" },
+        { "id": "v7", "hanzi": "还", "pinyin": "hái", "english": "still; also; yet", "audio": "exam-l1-l04-v7.mp3" },
+        { "id": "v8", "hanzi": "孩子", "pinyin": "háizi", "english": "child", "audio": "exam-l1-l04-v8.mp3" },
+        { "id": "v9", "hanzi": "汉语", "pinyin": "Hànyǔ", "english": "the Chinese language", "audio": "exam-l1-l04-v9.mp3" },
+        { "id": "v10", "hanzi": "汉字", "pinyin": "Hànzì", "english": "Chinese characters", "audio": "exam-l1-l04-v10.mp3" },
+        { "id": "v11", "hanzi": "号", "pinyin": "hào", "english": "number; date", "audio": "exam-l1-l04-v11.mp3" },
+        { "id": "v12", "hanzi": "好", "pinyin": "hǎo", "english": "good; well", "audio": "exam-l1-l04-v12.mp3" },
+        { "id": "v13", "hanzi": "好吃", "pinyin": "hǎochī", "english": "tasty; delicious", "audio": "exam-l1-l04-v13.mp3" },
+        { "id": "v14", "hanzi": "好看", "pinyin": "hǎokàn", "english": "good-looking; nice to look at", "audio": "exam-l1-l04-v14.mp3" },
+        { "id": "v15", "hanzi": "好听", "pinyin": "hǎotīng", "english": "pleasant to hear", "audio": "exam-l1-l04-v15.mp3" },
+        { "id": "v16", "hanzi": "好玩儿", "pinyin": "hǎowánr", "english": "fun; enjoyable", "audio": "exam-l1-l04-v16.mp3" },
+        { "id": "v17", "hanzi": "和", "pinyin": "hé", "english": "and; with", "audio": "exam-l1-l04-v17.mp3" },
+        { "id": "v18", "hanzi": "喝", "pinyin": "hē", "english": "to drink", "audio": "exam-l1-l04-v18.mp3" },
+        { "id": "v19", "hanzi": "很", "pinyin": "hěn", "english": "very; quite", "audio": "exam-l1-l04-v19.mp3" },
+        { "id": "v20", "hanzi": "后", "pinyin": "hòu", "english": "back; behind; later", "audio": "exam-l1-l04-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我给他一本书。", "pinyin": "wǒ gěi tā yì běn shū", "english": "I give him a book.", "audio": "exam-l1-l04-s1.mp3" },
+        { "id": "s2", "hanzi": "爸爸在公司工作。", "pinyin": "bàba zài gōngsī gōngzuò", "english": "Dad works at a company.", "audio": "exam-l1-l04-s2.mp3" },
+        { "id": "s3", "hanzi": "孩子和狗在后边。", "pinyin": "háizi hé gǒu zài hòu biān", "english": "The child and the dog are at the back.", "audio": "exam-l1-l04-s3.mp3" },
+        { "id": "s4", "hanzi": "这个很贵。", "pinyin": "zhège hěn guì", "english": "This is very expensive.", "audio": "exam-l1-l04-s4.mp3" },
+        { "id": "s5", "hanzi": "中国是很大的国。", "pinyin": "zhōngguó shì hěn dà de guó", "english": "China is a very big country.", "audio": "exam-l1-l04-s5.mp3" },
+        { "id": "s6", "hanzi": "我还喝茶。", "pinyin": "wǒ hái hē chá", "english": "I still drink tea.", "audio": "exam-l1-l04-s6.mp3" },
+        { "id": "s7", "hanzi": "我学汉语和汉字。", "pinyin": "wǒ xué Hànyǔ hé Hànzì", "english": "I study Chinese and Chinese characters.", "audio": "exam-l1-l04-s7.mp3" },
+        { "id": "s8", "hanzi": "你的电话号码是多少？", "pinyin": "nǐ de diànhuà hàomǎ shì duōshao", "english": "What is your phone number?", "audio": "exam-l1-l04-s8.mp3" },
+        { "id": "s9", "hanzi": "你好吗？我很好。", "pinyin": "nǐ hǎo ma wǒ hěn hǎo", "english": "How are you? I am very well.", "audio": "exam-l1-l04-s9.mp3" },
+        { "id": "s10", "hanzi": "包子好吃。", "pinyin": "bāozi hǎochī", "english": "The steamed bun is tasty.", "audio": "exam-l1-l04-s10.mp3" },
+        { "id": "s11", "hanzi": "她好看，歌好听。", "pinyin": "tā hǎokàn gē hǎotīng", "english": "She is good-looking; the song is pleasant.", "audio": "exam-l1-l04-s11.mp3" },
+        { "id": "s12", "hanzi": "公园好玩儿。", "pinyin": "gōngyuán hǎowánr", "english": "The park is fun.", "audio": "exam-l1-l04-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l1-l05",
+      "title": "Home, Meals and New Skills",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Home is where we begin and end the day. Huí means to return, and jiā is home, so huí jiā simply means to go home.",
+          "say": "Home is where we begin and end the day. Hway means to return, and jya is home, so hway jya simply means to go home.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l05-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "今天我回家。",
+          "pinyin": "jīntiān wǒ huí jiā",
+          "translation": "Today I am going home.",
+          "audio": "exam-l1-l05-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Getting places is simple. Huǒchē is a train, and if you huì kāichē, you know how to drive a car.",
+          "say": "Getting places is simple. Hwoh cheh is a train, and if you hway ki cheh, you know how to drive a car.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l05-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我会开车，也坐火车。",
+          "pinyin": "wǒ huì kāichē yě zuò huǒchē",
+          "translation": "I can drive, and I also take the train.",
+          "audio": "exam-l1-l05-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Ask with jǐ when you want to know how many. Jiārén are the people in your family, and jiàn means to meet them.",
+          "say": "Ask with jee when you want to know how many. Jya ren are the people in your family, and jyen means to meet them.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l05-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "你家有几个人？我见家人。",
+          "pinyin": "nǐ jiā yǒu jǐ ge rén wǒ jiàn jiārén",
+          "translation": "How many people are in your family? I meet my family.",
+          "audio": "exam-l1-l05-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Around the dinner table, jiǎozi are dumplings and jīdàn are eggs. Jiějie is an older sister who may cook them.",
+          "say": "Around the dinner table, jyow dzuh are dumplings and jee dahn are eggs. Jyeh jyeh is an older sister who may cook them.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l05-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "姐姐做饺子和鸡蛋。",
+          "pinyin": "jiějie zuò jiǎozi hé jīdàn",
+          "translation": "Older sister makes dumplings and eggs.",
+          "audio": "exam-l1-l05-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Time words close the circle. Jīntiān is today, jīnnián is this year, and jiǔ is the number nine.",
+          "say": "Time words close the circle. Jin tyen is today, jin nyan is this year, and jyo is the number nine.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l05-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "今天九点，今年回家。",
+          "pinyin": "jīntiān jiǔ diǎn jīnnián huí jiā",
+          "translation": "Today at nine, this year I go home.",
+          "audio": "exam-l1-l05-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "What you think matters. Juéde means to feel or think, kàn is to look, and kànbìng is to see a doctor.",
+          "say": "What you think matters. Jweh duh means to feel or think, kahn is to look, and kahn bing is to see a doctor.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l05-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我觉得该看病。看，车来了。",
+          "pinyin": "wǒ juéde gāi kànbìng kàn chē lái le",
+          "translation": "I think I should see a doctor. Look, the car is here.",
+          "audio": "exam-l1-l05-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "回", "pinyin": "huí", "english": "to return; to go back", "audio": "exam-l1-l05-v1.mp3" },
+        { "id": "v2", "hanzi": "会", "pinyin": "huì", "english": "can; to know how to; meeting", "audio": "exam-l1-l05-v2.mp3" },
+        { "id": "v3", "hanzi": "火车", "pinyin": "huǒchē", "english": "train", "audio": "exam-l1-l05-v3.mp3" },
+        { "id": "v4", "hanzi": "几", "pinyin": "jǐ", "english": "how many; a few", "audio": "exam-l1-l05-v4.mp3" },
+        { "id": "v5", "hanzi": "家", "pinyin": "jiā", "english": "home; family; house", "audio": "exam-l1-l05-v5.mp3" },
+        { "id": "v6", "hanzi": "见", "pinyin": "jiàn", "english": "to see; to meet", "audio": "exam-l1-l05-v6.mp3" },
+        { "id": "v7", "hanzi": "件", "pinyin": "jiàn", "english": "measure word for matters or items", "audio": "exam-l1-l05-v7.mp3" },
+        { "id": "v8", "hanzi": "叫", "pinyin": "jiào", "english": "to call; to be called", "audio": "exam-l1-l05-v8.mp3" },
+        { "id": "v9", "hanzi": "饺子", "pinyin": "jiǎozi", "english": "dumpling", "audio": "exam-l1-l05-v9.mp3" },
+        { "id": "v10", "hanzi": "家人", "pinyin": "jiārén", "english": "family member", "audio": "exam-l1-l05-v10.mp3" },
+        { "id": "v11", "hanzi": "鸡蛋", "pinyin": "jīdàn", "english": "egg", "audio": "exam-l1-l05-v11.mp3" },
+        { "id": "v12", "hanzi": "姐姐", "pinyin": "jiějie", "english": "older sister", "audio": "exam-l1-l05-v12.mp3" },
+        { "id": "v13", "hanzi": "今年", "pinyin": "jīnnián", "english": "this year", "audio": "exam-l1-l05-v13.mp3" },
+        { "id": "v14", "hanzi": "今天", "pinyin": "jīntiān", "english": "today", "audio": "exam-l1-l05-v14.mp3" },
+        { "id": "v15", "hanzi": "九", "pinyin": "jiǔ", "english": "the number nine", "audio": "exam-l1-l05-v15.mp3" },
+        { "id": "v16", "hanzi": "觉得", "pinyin": "juéde", "english": "to feel; to think", "audio": "exam-l1-l05-v16.mp3" },
+        { "id": "v17", "hanzi": "开", "pinyin": "kāi", "english": "to open; to drive", "audio": "exam-l1-l05-v17.mp3" },
+        { "id": "v18", "hanzi": "开车", "pinyin": "kāichē", "english": "to drive a car", "audio": "exam-l1-l05-v18.mp3" },
+        { "id": "v19", "hanzi": "看", "pinyin": "kàn", "english": "to look; to watch; to see", "audio": "exam-l1-l05-v19.mp3" },
+        { "id": "v20", "hanzi": "看病", "pinyin": "kànbìng", "english": "to see a doctor", "audio": "exam-l1-l05-v20.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "我今天回家。", "pinyin": "wǒ jīntiān huí jiā", "english": "I go home today.", "audio": "exam-l1-l05-s1.mp3" },
+        { "id": "s2", "hanzi": "我会开车。", "pinyin": "wǒ huì kāichē", "english": "I know how to drive.", "audio": "exam-l1-l05-s2.mp3" },
+        { "id": "s3", "hanzi": "火车九点到。", "pinyin": "huǒchē jiǔ diǎn dào", "english": "The train arrives at nine.", "audio": "exam-l1-l05-s3.mp3" },
+        { "id": "s4", "hanzi": "你家有几个人？", "pinyin": "nǐ jiā yǒu jǐ ge rén", "english": "How many people are in your family?", "audio": "exam-l1-l05-s4.mp3" },
+        { "id": "s5", "hanzi": "我见姐姐。", "pinyin": "wǒ jiàn jiějie", "english": "I meet my older sister.", "audio": "exam-l1-l05-s5.mp3" },
+        { "id": "s6", "hanzi": "一件事。", "pinyin": "yí jiàn shì", "english": "One matter.", "audio": "exam-l1-l05-s6.mp3" },
+        { "id": "s7", "hanzi": "他叫我姐姐。", "pinyin": "tā jiào wǒ jiějie", "english": "He calls me older sister.", "audio": "exam-l1-l05-s7.mp3" },
+        { "id": "s8", "hanzi": "我们吃饺子和鸡蛋。", "pinyin": "wǒmen chī jiǎozi hé jīdàn", "english": "We eat dumplings and eggs.", "audio": "exam-l1-l05-s8.mp3" },
+        { "id": "s9", "hanzi": "今年我家人来了。", "pinyin": "jīnnián wǒ jiārén lái le", "english": "This year my family came.", "audio": "exam-l1-l05-s9.mp3" },
+        { "id": "s10", "hanzi": "我觉得好看。", "pinyin": "wǒ juéde hǎokàn", "english": "I think it is good-looking.", "audio": "exam-l1-l05-s10.mp3" },
+        { "id": "s11", "hanzi": "开门，看车。", "pinyin": "kāi mén kàn chē", "english": "Open the door and look at the car.", "audio": "exam-l1-l05-s11.mp3" },
+        { "id": "s12", "hanzi": "他看病。", "pinyin": "tā kànbìng", "english": "He sees a doctor.", "audio": "exam-l1-l05-s12.mp3" }
+      ]
+    }
+  ]
+}

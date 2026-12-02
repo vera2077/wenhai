@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l116",
+      "title": "Rest, Rust and Other Small Matters",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "牺牲 (xīshēng) is a verb for giving something up for a larger purpose. It often pairs with time, rest, or personal interests and carries a formal, noble tone.",
+          "say": "牺牲 (shee sheng) is a verb for giving something up for a larger purpose. It often pairs with time, rest, or personal interests and carries a formal, noble tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l116-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他宁愿牺牲休息时间，也不愿袖手旁观。",
+          "pinyin": "tā nìngyuàn xīshēng xiūxi shíjiān, yě bù yuàn xiùshǒu-pángguān.",
+          "translation": "He would rather give up his rest time than stand idly by.",
+          "audio": "exam-l7-l116-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "修补 (xiūbǔ) means to mend something damaged, while 锈 (xiù) refers to rust. You will often hear of a metal object going rusty. Both are everyday words with a neutral register.",
+          "say": "修补 (shyo boo) means to mend something damaged, while 锈 (shyo) refers to rust. You will often hear of a metal object going rusty. Both are everyday words with a neutral register.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l116-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "小狗用嗅觉在门口嗅来嗅去。",
+          "pinyin": "xiǎo gǒu yòng xiùjué zài ménkǒu xiù lái xiù qù.",
+          "translation": "The puppy uses its sense of smell to sniff around the door.",
+          "audio": "exam-l7-l116-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "嗅觉 (xiùjué) is the noun for the sense of smell, built from the verb 嗅 (xiù). The word 羞愧 (xiūkuì) sounds close but means ashamed; the different tone on the first syllable keeps them apart.",
+          "say": "嗅觉 (shyo jyweh) is the noun for the sense of smell, built from the verb 嗅 (shyo). The word 羞愧 (shyo kway) sounds close but means ashamed; the different tone on the first syllable keeps them apart.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l116-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "她修长的手指在布上绣出秀美的花。",
+          "pinyin": "tā xiūcháng de shǒuzhǐ zài bù shàng xiù chū xiùměi de huā.",
+          "translation": "Her slender fingers embroidered lovely flowers on the cloth.",
+          "audio": "exam-l7-l116-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "修长 (xiūcháng) describes something tall and slender, often fingers or legs. 秀丽 (xiùlì) and 秀美 (xiùměi) are near synonyms for scenic beauty, with 秀美 sounding a little softer.",
+          "say": "修长 (shyo chang) describes something tall and slender, often fingers or legs. 秀丽 (shyo lee) and 秀美 (shyo may) are near synonyms for scenic beauty, with 秀美 sounding a little softer.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l116-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "工人把生锈的铁门修补好了。",
+          "pinyin": "gōngrén bǎ shēng xiù de tiěmén xiūbǔ hǎo le.",
+          "translation": "The worker repaired the rusty iron gate.",
+          "audio": "exam-l7-l116-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "休想 (xiūxiǎng) is a blunt way to say that something is out of the question. 袖手旁观 (xiùshǒu-pángguān) is a four-character idiom for standing idly by; it is literary and suits serious discussion.",
+          "say": "休想 (shyo shyang) is a blunt way to say that something is out of the question. 袖手旁观 (shyo shoh pang gwan) is a four-character idiom for standing idly by; it is literary and suits serious discussion.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l116-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "听到消息，大家喜洋洋的，脸上满是喜悦。",
+          "pinyin": "tīng dào xiāoxi, dàjiā xǐyángyáng de, liǎn shàng mǎn shì xǐyuè.",
+          "translation": "On hearing the news, everyone beamed, their faces full of joy.",
+          "audio": "exam-l7-l116-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "稀有 (xīyǒu) means rare and is common in descriptions of animals or minerals. 宣称 (xuānchēng) means to claim in public, and 宣读 (xuāndú) means to read a document aloud; both sound official.",
+          "say": "稀有 (shee yo) means rare and is common in descriptions of animals or minerals. 宣称 (shwan cheng) means to claim in public, and 宣读 (shwan doo) means to read a document aloud; both sound official.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l116-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "稀有动物需要安静的环境来休养。",
+          "pinyin": "xīyǒu dòngwù xūyào ānjìng de huánjìng lái xiūyǎng.",
+          "translation": "Rare animals need a quiet place in which to recuperate.",
+          "audio": "exam-l7-l116-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "牺牲",
+          "pinyin": "xīshēng",
+          "english": "giving something up for a larger purpose",
+          "audio": "exam-l7-l116-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "喜糖",
+          "pinyin": "xǐtáng",
+          "english": "wedding candy shared with guests",
+          "audio": "exam-l7-l116-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "绣",
+          "pinyin": "xiù",
+          "english": "to embroider",
+          "audio": "exam-l7-l116-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "锈",
+          "pinyin": "xiù",
+          "english": "rust; to become rusty",
+          "audio": "exam-l7-l116-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "嗅",
+          "pinyin": "xiù",
+          "english": "to sniff or smell",
+          "audio": "exam-l7-l116-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "修补",
+          "pinyin": "xiūbǔ",
+          "english": "to mend or patch up",
+          "audio": "exam-l7-l116-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "修长",
+          "pinyin": "xiūcháng",
+          "english": "tall and slender",
+          "audio": "exam-l7-l116-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "羞耻",
+          "pinyin": "xiūchǐ",
+          "english": "a sense of shame",
+          "audio": "exam-l7-l116-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "嗅觉",
+          "pinyin": "xiùjué",
+          "english": "the sense of smell",
+          "audio": "exam-l7-l116-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "休克",
+          "pinyin": "xiūkè",
+          "english": "medical shock",
+          "audio": "exam-l7-l116-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "羞愧",
+          "pinyin": "xiūkuì",
+          "english": "ashamed",
+          "audio": "exam-l7-l116-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "秀丽",
+          "pinyin": "xiùlì",
+          "english": "beautiful and graceful",
+          "audio": "exam-l7-l116-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "秀美",
+          "pinyin": "xiùměi",
+          "english": "pretty and elegant",
+          "audio": "exam-l7-l116-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "休眠",
+          "pinyin": "xiūmián",
+          "english": "dormancy; to lie dormant",
+          "audio": "exam-l7-l116-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "袖手旁观",
+          "pinyin": "xiùshǒu-pángguān",
+          "english": "to stand by with folded arms",
+          "audio": "exam-l7-l116-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "休想",
+          "pinyin": "xiūxiǎng",
+          "english": "don't even think about it",
+          "audio": "exam-l7-l116-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "休养",
+          "pinyin": "xiūyǎng",
+          "english": "to recuperate",
+          "audio": "exam-l7-l116-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "修养",
+          "pinyin": "xiūyǎng",
+          "english": "personal cultivation or refinement",
+          "audio": "exam-l7-l116-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "袖珍",
+          "pinyin": "xiùzhēn",
+          "english": "pocket-sized; miniature",
+          "audio": "exam-l7-l116-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "修正",
+          "pinyin": "xiūzhèng",
+          "english": "to revise or correct",
+          "audio": "exam-l7-l116-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "席位",
+          "pinyin": "xíwèi",
+          "english": "a seat or place at a meeting",
+          "audio": "exam-l7-l116-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "细微",
+          "pinyin": "xìwēi",
+          "english": "tiny and subtle",
+          "audio": "exam-l7-l116-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "喜闻乐见",
+          "pinyin": "xǐwén-lèjiàn",
+          "english": "widely loved and welcomed",
+          "audio": "exam-l7-l116-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "嬉笑",
+          "pinyin": "xīxiào",
+          "english": "to laugh and play",
+          "audio": "exam-l7-l116-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "熙熙攘攘",
+          "pinyin": "xīxī-rǎngrǎng",
+          "english": "bustling and crowded",
+          "audio": "exam-l7-l116-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "息息相关",
+          "pinyin": "xīxī-xiāngguān",
+          "english": "closely connected",
+          "audio": "exam-l7-l116-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "夕阳",
+          "pinyin": "xīyáng",
+          "english": "the setting sun",
+          "audio": "exam-l7-l116-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "喜洋洋",
+          "pinyin": "xǐyángyáng",
+          "english": "beaming with joy",
+          "audio": "exam-l7-l116-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "稀有",
+          "pinyin": "xīyǒu",
+          "english": "rare and scarce",
+          "audio": "exam-l7-l116-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "喜悦",
+          "pinyin": "xǐyuè",
+          "english": "joy or delight",
+          "audio": "exam-l7-l116-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "锡纸",
+          "pinyin": "xīzhǐ",
+          "english": "tinfoil or aluminum foil",
+          "audio": "exam-l7-l116-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "序",
+          "pinyin": "xù",
+          "english": "order or sequence; a preface",
+          "audio": "exam-l7-l116-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "续",
+          "pinyin": "xù",
+          "english": "to continue",
+          "audio": "exam-l7-l116-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "许",
+          "pinyin": "xǔ",
+          "english": "to allow; to promise",
+          "audio": "exam-l7-l116-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "须",
+          "pinyin": "xū",
+          "english": "must; to need to",
+          "audio": "exam-l7-l116-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "虚",
+          "pinyin": "xū",
+          "english": "empty; false; weak",
+          "audio": "exam-l7-l116-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "玄",
+          "pinyin": "xuán",
+          "english": "mysterious or profound",
+          "audio": "exam-l7-l116-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "悬",
+          "pinyin": "xuán",
+          "english": "to hang or suspend",
+          "audio": "exam-l7-l116-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "宣称",
+          "pinyin": "xuānchēng",
+          "english": "to claim publicly",
+          "audio": "exam-l7-l116-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "宣读",
+          "pinyin": "xuāndú",
+          "english": "to read a document aloud",
+          "audio": "exam-l7-l116-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他甘愿牺牲休息时间来帮忙。",
+          "pinyin": "tā gānyuàn xīshēng xiūxi shíjiān lái bāngmáng.",
+          "english": "He willingly gives up his rest time to help out.",
+          "audio": "exam-l7-l116-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "婚礼上新娘给客人分发喜糖。",
+          "pinyin": "hūnlǐ shàng xīnniáng gěi kèrén fēnfā xǐtáng.",
+          "english": "At the wedding the bride handed out wedding candy to the guests.",
+          "audio": "exam-l7-l116-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "她在那块布上绣了一只小鸟。",
+          "pinyin": "tā zài nà kuài bù shàng xiù le yì zhī xiǎo niǎo.",
+          "english": "She embroidered a little bird on that piece of cloth.",
+          "audio": "exam-l7-l116-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这把旧刀已经生锈了。",
+          "pinyin": "zhè bǎ jiù dāo yǐjīng shēng xiù le.",
+          "english": "This old knife has already gone rusty.",
+          "audio": "exam-l7-l116-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "狗在门口嗅来嗅去。",
+          "pinyin": "gǒu zài ménkǒu xiù lái xiù qù.",
+          "english": "The dog sniffed around the doorway.",
+          "audio": "exam-l7-l116-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "师傅把破裂的碗修补好了。",
+          "pinyin": "shīfu bǎ pòliè de wǎn xiūbǔ hǎo le.",
+          "english": "The craftsman mended the cracked bowl.",
+          "audio": "exam-l7-l116-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "她有一双修长的手。",
+          "pinyin": "tā yǒu yì shuāng xiūcháng de shǒu.",
+          "english": "She has a pair of long, slender hands.",
+          "audio": "exam-l7-l116-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "说谎让他感到羞耻。",
+          "pinyin": "shuōhuǎng ràng tā gǎndào xiūchǐ.",
+          "english": "Lying made him feel a deep sense of shame.",
+          "audio": "exam-l7-l116-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "狗的嗅觉很灵敏。",
+          "pinyin": "gǒu de xiùjué hěn língmǐn.",
+          "english": "A dog's sense of smell is very sensitive.",
+          "audio": "exam-l7-l116-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "病人突然休克了。",
+          "pinyin": "bìngrén tūrán xiūkè le.",
+          "english": "The patient went into shock suddenly.",
+          "audio": "exam-l7-l116-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他为过去的无礼感到羞愧。",
+          "pinyin": "tā wèi guòqù de wúlǐ gǎndào xiūkuì.",
+          "english": "He felt ashamed of his earlier rudeness.",
+          "audio": "exam-l7-l116-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这里的风景秀丽，鸟类也很稀有。",
+          "pinyin": "zhèlǐ de fēngjǐng xiùlì, niǎolèi yě hěn xīyǒu.",
+          "english": "The scenery here is beautiful and the birds are rare too.",
+          "audio": "exam-l7-l116-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l117",
+      "title": "Declarations, Melodies and Cliffside Oaths",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "宣告 (xuāngào) and a public claim both involve statements, but 宣告 is more formal, as when a result is made known. 选举 (xuǎnjǔ) is the neutral word for an election, and its participant is a 选民 (xuǎnmín).",
+          "say": "宣告 (shwan gow) and a public claim both involve statements, but 宣告 is more formal, as when a result is made known. 选举 (shwan joo) is the neutral word for an election, and its participant is a 选民 (shwan min).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l117-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "公司宣告选举结果，选民们鼓掌。",
+          "pinyin": "gōngsī xuāngào xuǎnjǔ jiéguǒ, xuǎnmínmen gǔzhǎng.",
+          "translation": "The company announced the election result and the voters applauded.",
+          "audio": "exam-l7-l117-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "悬念 (xuánniàn) is suspense in a story, and 旋律 (xuánlǜ) is a melody. They share the syllable xuan but differ in tone and in the second character, so listeners rarely confuse them.",
+          "say": "悬念 (shwan nyan) is suspense in a story, and 旋律 (shwan lyoo) is a melody. They share the syllable xuan but differ in tone and in the second character, so listeners rarely confuse them.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l117-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "礼堂里悬挂着彩旗，十分喧闹。",
+          "pinyin": "lǐtáng lǐ xuánguà zhe cǎiqí, shífēn xuānnào.",
+          "translation": "Colored flags hung in the hall, which was very noisy.",
+          "audio": "exam-l7-l117-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "悬崖 (xuányá) is a cliff, and 宣誓 (xuānshì) is to take an oath. In formal writing you may also meet 宣言 for a published declaration; note the falling tone on the shi of 宣誓.",
+          "say": "悬崖 (shwan yah) is a cliff, and 宣誓 (shwan shr) is to take an oath. In formal writing you may also meet 宣言 for a published declaration; note the falling tone on the shi of 宣誓.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l117-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这部戏悬念重重，旋律也很美。",
+          "pinyin": "zhè bù xì xuánniàn chóngchóng, xuánlǜ yě hěn měi.",
+          "translation": "The play is full of suspense and its melody is lovely too.",
+          "audio": "exam-l7-l117-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "悬殊 (xuánshū) describes a large gap, often between strengths or numbers. 削弱 (xuēruò) means to weaken and 削减 means to cut a budget. Both xue words are formal and frequent in news reports.",
+          "say": "悬殊 (shwan shoo) describes a large gap, often between strengths or numbers. 削弱 (shweh rwoh) means to weaken and 削减 means to cut a budget. Both xue words are formal and frequent in news reports.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l117-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他站在悬崖边大声宣誓。",
+          "pinyin": "tā zhàn zài xuányá biān dà shēng xuānshì.",
+          "translation": "He stood by the cliff and took a solemn oath.",
+          "audio": "exam-l7-l117-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "炫耀 (xuànyào) means to show off and carries a mild negative tone. 宣扬 (xuānyáng) is to publicize an idea and is more neutral. 学识 (xuéshí) means learning and sounds respectful.",
+          "say": "炫耀 (shwan yaow) means to show off and carries a mild negative tone. 宣扬 (shwan yang) is to publicize an idea and is more neutral. 学识 (shweh shr) means learning and sounds respectful.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l117-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "两人实力悬殊，结果并不意外。",
+          "pinyin": "liǎng rén shílì xuánshū, jiéguǒ bìng bù yìwài.",
+          "translation": "Their strengths were far apart, so the result was no surprise.",
+          "audio": "exam-l7-l117-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "虚构 (xūgòu) means to fabricate or invent, and 虚假 (xūjiǎ) means false. 絮叨 (xùdao) describes someone who nags; the neutral tone on dao makes the word sound casual.",
+          "say": "虚构 (shoo goh) means to fabricate or invent, and 虚假 (shoo jya) means false. 絮叨 (shoo dow) describes someone who nags; the neutral tone on dao makes the word sound casual.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l117-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他把学识用来宣扬真理，从不炫耀。",
+          "pinyin": "tā bǎ xuéshí yòng lái xuānyáng zhēnlǐ, cóng bù xuànyào.",
+          "translation": "He used his learning to promote truth and never showed off.",
+          "audio": "exam-l7-l117-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "宣告",
+          "pinyin": "xuāngào",
+          "english": "to declare or announce formally",
+          "audio": "exam-l7-l117-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "悬挂",
+          "pinyin": "xuánguà",
+          "english": "to hang or suspend",
+          "audio": "exam-l7-l117-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "喧哗",
+          "pinyin": "xuānhuá",
+          "english": "noisy; to make a racket",
+          "audio": "exam-l7-l117-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "玄机",
+          "pinyin": "xuánjī",
+          "english": "a hidden deeper meaning",
+          "audio": "exam-l7-l117-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "选举",
+          "pinyin": "xuǎnjǔ",
+          "english": "to elect; an election",
+          "audio": "exam-l7-l117-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "旋律",
+          "pinyin": "xuánlǜ",
+          "english": "a melody",
+          "audio": "exam-l7-l117-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "选民",
+          "pinyin": "xuǎnmín",
+          "english": "a voter or member of the electorate",
+          "audio": "exam-l7-l117-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "喧闹",
+          "pinyin": "xuānnào",
+          "english": "noisy and boisterous",
+          "audio": "exam-l7-l117-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "悬念",
+          "pinyin": "xuánniàn",
+          "english": "suspense; a lingering concern",
+          "audio": "exam-l7-l117-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "宣誓",
+          "pinyin": "xuānshì",
+          "english": "to take an oath",
+          "audio": "exam-l7-l117-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "悬殊",
+          "pinyin": "xuánshū",
+          "english": "widely different; disparate",
+          "audio": "exam-l7-l117-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "旋涡",
+          "pinyin": "xuánwō",
+          "english": "a whirlpool or vortex",
+          "audio": "exam-l7-l117-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "选项",
+          "pinyin": "xuǎnxiàng",
+          "english": "an option or choice",
+          "audio": "exam-l7-l117-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "宣泄",
+          "pinyin": "xuānxiè",
+          "english": "to vent or release emotion",
+          "audio": "exam-l7-l117-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "悬崖",
+          "pinyin": "xuányá",
+          "english": "a cliff",
+          "audio": "exam-l7-l117-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "宣言",
+          "pinyin": "xuānyán",
+          "english": "a declaration or manifesto",
+          "audio": "exam-l7-l117-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "宣扬",
+          "pinyin": "xuānyáng",
+          "english": "to promote or publicize",
+          "audio": "exam-l7-l117-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "炫耀",
+          "pinyin": "xuànyào",
+          "english": "to show off",
+          "audio": "exam-l7-l117-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "选用",
+          "pinyin": "xuǎnyòng",
+          "english": "to select and use",
+          "audio": "exam-l7-l117-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "絮叨",
+          "pinyin": "xùdao",
+          "english": "talkative; to nag",
+          "audio": "exam-l7-l117-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "削减",
+          "pinyin": "xuējiǎn",
+          "english": "to cut down or reduce",
+          "audio": "exam-l7-l117-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "血脉",
+          "pinyin": "xuèmài",
+          "english": "bloodline or lineage",
+          "audio": "exam-l7-l117-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "削弱",
+          "pinyin": "xuēruò",
+          "english": "to weaken",
+          "audio": "exam-l7-l117-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "雪山",
+          "pinyin": "xuěshān",
+          "english": "a snow-covered mountain",
+          "audio": "exam-l7-l117-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "雪上加霜",
+          "pinyin": "xuěshàng-jiāshuāng",
+          "english": "adding insult to injury",
+          "audio": "exam-l7-l117-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "学识",
+          "pinyin": "xuéshí",
+          "english": "learning or knowledge",
+          "audio": "exam-l7-l117-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "学士",
+          "pinyin": "xuéshì",
+          "english": "a bachelor's degree; a scholar",
+          "audio": "exam-l7-l117-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "学说",
+          "pinyin": "xuéshuō",
+          "english": "a theory or doctrine",
+          "audio": "exam-l7-l117-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "穴位",
+          "pinyin": "xuéwèi",
+          "english": "an acupuncture point",
+          "audio": "exam-l7-l117-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "学业",
+          "pinyin": "xuéyè",
+          "english": "academic work or studies",
+          "audio": "exam-l7-l117-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "血缘",
+          "pinyin": "xuèyuán",
+          "english": "a blood relationship",
+          "audio": "exam-l7-l117-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "学子",
+          "pinyin": "xuézǐ",
+          "english": "a student or scholar",
+          "audio": "exam-l7-l117-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "靴子",
+          "pinyin": "xuēzi",
+          "english": "a boot",
+          "audio": "exam-l7-l117-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "虚构",
+          "pinyin": "xūgòu",
+          "english": "to fabricate; fiction",
+          "audio": "exam-l7-l117-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "续航",
+          "pinyin": "xùháng",
+          "english": "range or endurance of a battery",
+          "audio": "exam-l7-l117-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "虚幻",
+          "pinyin": "xūhuàn",
+          "english": "illusory or unreal",
+          "audio": "exam-l7-l117-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "虚假",
+          "pinyin": "xūjiǎ",
+          "english": "false or fake",
+          "audio": "exam-l7-l117-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "酗酒",
+          "pinyin": "xùjiǔ",
+          "english": "to drink excessively",
+          "audio": "exam-l7-l117-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "序列",
+          "pinyin": "xùliè",
+          "english": "a sequence or series",
+          "audio": "exam-l7-l117-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "畜牧",
+          "pinyin": "xùmù",
+          "english": "livestock farming",
+          "audio": "exam-l7-l117-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "公司宣告了新的计划。",
+          "pinyin": "gōngsī xuāngào le xīn de jìhuà.",
+          "english": "The company announced a new plan.",
+          "audio": "exam-l7-l117-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "墙上悬挂着一幅画。",
+          "pinyin": "qiáng shàng xuánguà zhe yì fú huà.",
+          "english": "A painting hung on the wall.",
+          "audio": "exam-l7-l117-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "市场里一片喧哗。",
+          "pinyin": "shìchǎng lǐ yí piàn xuānhuá.",
+          "english": "The market was filled with noise.",
+          "audio": "exam-l7-l117-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这首诗里藏着很深的玄机。",
+          "pinyin": "zhè shǒu shī lǐ cáng zhe hěn shēn de xuánjī.",
+          "english": "A deeper meaning is hidden in this poem.",
+          "audio": "exam-l7-l117-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他们选举出了新的代表。",
+          "pinyin": "tāmen xuǎnjǔ chū le xīn de dàibiǎo.",
+          "english": "They elected a new representative.",
+          "audio": "exam-l7-l117-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这首曲子的旋律很优美。",
+          "pinyin": "zhè shǒu qǔzi de xuánlǜ hěn yōuměi.",
+          "english": "The melody of this tune is graceful.",
+          "audio": "exam-l7-l117-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "选民们投下了自己的一票。",
+          "pinyin": "xuǎnmínmen tóu xià le zìjǐ de yì piào.",
+          "english": "The voters cast their ballots.",
+          "audio": "exam-l7-l117-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "夜晚的街道喧闹起来。",
+          "pinyin": "yèwǎn de jiēdào xuānnào qǐlái.",
+          "english": "The street grew noisy at night.",
+          "audio": "exam-l7-l117-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这部电影充满了悬念。",
+          "pinyin": "zhè bù diànyǐng chōngmǎn le xuánniàn.",
+          "english": "This film is full of suspense.",
+          "audio": "exam-l7-l117-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他面对国旗宣誓。",
+          "pinyin": "tā miànduì guóqí xuānshì.",
+          "english": "He took an oath before the national flag.",
+          "audio": "exam-l7-l117-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "两人的实力相差悬殊。",
+          "pinyin": "liǎng rén de shílì xiāngchā xuánshū.",
+          "english": "The two differ greatly in strength.",
+          "audio": "exam-l7-l117-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他把压力宣泄出来。",
+          "pinyin": "tā bǎ yālì xuānxiè chūlái.",
+          "english": "He released the pressure he was feeling.",
+          "audio": "exam-l7-l117-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l118",
+      "title": "From Prologue to Patrol",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "序幕 (xùmù) is a prologue or the opening of an event, while 序言 is a written preface. The xu here has a falling tone, unlike 徐徐 (xúxú), which means slowly and uses a rising tone.",
+          "say": "序幕 (shoo moo) is a prologue or the opening of an event, while 序言 is a written preface. The xu here has a falling tone, unlike 徐徐 (shoo shoo), which means slowly and uses a rising tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l118-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "演出拉开序幕，旭日般的灯光亮起。",
+          "pinyin": "yǎnchū lā kāi xùmù, xùrì bān de dēngguāng liàng qǐ.",
+          "translation": "The show began and lights like a rising sun came up.",
+          "audio": "exam-l7-l118-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "巡回 (xúnhuí) means to tour a circuit, and 巡逻 (xúnluó) means to patrol. Both begin with xun, but the second syllable changes the sense: hui for a tour, luo for a patrol.",
+          "say": "巡回 (shoon hway) means to tour a circuit, and 巡逻 (shoon lwoh) means to patrol. Both begin with xun, but the second syllable changes the sense: hui for a tour, luo for a patrol.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l118-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他巡回各地，寻找寻常百姓的故事。",
+          "pinyin": "tā xúnhuí gèdì, xúnzhǎo xúncháng bǎixìng de gùshi.",
+          "translation": "He toured many places in search of ordinary people's stories.",
+          "audio": "exam-l7-l118-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "循序渐进 (xúnxù-jiànjìn) is an idiom for moving step by step; it is encouraging and common in education. 熏陶 (xūntáo) means to shape someone's character gradually, usually in a good way.",
+          "say": "循序渐进 (shoon shoo jyan jin) is an idiom for moving step by step; it is encouraging and common in education. 熏陶 (shoon tao) means to shape someone's character gradually, usually in a good way.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l118-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "警察沿街巡逻，态度温和。",
+          "pinyin": "jǐngchá yán jiē xúnluó, tàidù wēnhé.",
+          "translation": "The police patrolled along the street with a gentle manner.",
+          "audio": "exam-l7-l118-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "迅猛 (xùnměng) means swift and fierce and is often said of weather or an attack. 逊色 means less impressive. Both are descriptive words with a slightly literary flavor.",
+          "say": "迅猛 (shoon meng) means swift and fierce and is often said of weather or an attack. 逊色 means less impressive. Both are descriptive words with a slightly literary flavor.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l118-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "洪水来得迅猛，大家赶紧撤离。",
+          "pinyin": "hóngshuǐ lái de xùnměng, dàjiā gǎnjǐn chèlí.",
+          "translation": "The flood swept in swift and fierce, and everyone left quickly.",
+          "audio": "exam-l7-l118-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "虚弱 (xūruò) means physically weak, while 虚伪 (xūwěi) means hypocritical. Both begin with xu, yet the second syllable separates them completely in sound and meaning.",
+          "say": "虚弱 (shoo rwoh) means physically weak, while 虚伪 (shoo way) means hypocritical. Both begin with xu, yet the second syllable separates them completely in sound and meaning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l118-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他循序渐进地学习，态度并不虚伪。",
+          "pinyin": "tā xúnxù-jiànjìn de xuéxí, tàidù bìng bù xūwěi.",
+          "translation": "He studied step by step with a sincerely unpretentious attitude.",
+          "audio": "exam-l7-l118-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "旭日 (xùrì) is the rising sun, a rather poetic word. 许愿 (xǔyuàn) means to make a wish, often at a shrine. 沿岸 (yán'àn) means along the bank and is a common location phrase.",
+          "say": "旭日 (shoo ri) is the rising sun, a rather poetic word. 许愿 (shoo ywan) means to make a wish, often at a shrine. 沿岸 (yen an) means along the bank and is a common location phrase.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l118-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "花园里的芽徐徐长大。",
+          "pinyin": "huāyuán lǐ de yá xúxú zhǎngdà.",
+          "translation": "The sprouts in the garden grew slowly.",
+          "audio": "exam-l7-l118-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "序幕",
+          "pinyin": "xùmù",
+          "english": "a prologue or prelude",
+          "audio": "exam-l7-l118-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "旬",
+          "pinyin": "xún",
+          "english": "a ten-day period",
+          "audio": "exam-l7-l118-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "寻",
+          "pinyin": "xún",
+          "english": "to search or look for",
+          "audio": "exam-l7-l118-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "训",
+          "pinyin": "xùn",
+          "english": "to train; to scold",
+          "audio": "exam-l7-l118-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "驯",
+          "pinyin": "xùn",
+          "english": "to tame an animal",
+          "audio": "exam-l7-l118-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "熏",
+          "pinyin": "xūn",
+          "english": "to smoke or fumigate",
+          "audio": "exam-l7-l118-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "寻常",
+          "pinyin": "xúncháng",
+          "english": "ordinary and common",
+          "audio": "exam-l7-l118-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "巡回",
+          "pinyin": "xúnhuí",
+          "english": "to tour a circuit",
+          "audio": "exam-l7-l118-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "虚拟",
+          "pinyin": "xūnǐ",
+          "english": "virtual",
+          "audio": "exam-l7-l118-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "巡逻",
+          "pinyin": "xúnluó",
+          "english": "to patrol",
+          "audio": "exam-l7-l118-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "迅猛",
+          "pinyin": "xùnměng",
+          "english": "swift and fierce",
+          "audio": "exam-l7-l118-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "寻觅",
+          "pinyin": "xúnmì",
+          "english": "to seek or look for",
+          "audio": "exam-l7-l118-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "逊色",
+          "pinyin": "xùnsè",
+          "english": "inferior; less impressive",
+          "audio": "exam-l7-l118-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "巡视",
+          "pinyin": "xúnshì",
+          "english": "to inspect on a tour of duty",
+          "audio": "exam-l7-l118-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "熏陶",
+          "pinyin": "xūntáo",
+          "english": "to shape someone by example",
+          "audio": "exam-l7-l118-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "循序渐进",
+          "pinyin": "xúnxù-jiànjìn",
+          "english": "to proceed step by step",
+          "audio": "exam-l7-l118-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "勋章",
+          "pinyin": "xūnzhāng",
+          "english": "a medal or decoration",
+          "audio": "exam-l7-l118-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "旭日",
+          "pinyin": "xùrì",
+          "english": "the rising sun",
+          "audio": "exam-l7-l118-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "虚荣",
+          "pinyin": "xūróng",
+          "english": "vanity",
+          "audio": "exam-l7-l118-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "虚弱",
+          "pinyin": "xūruò",
+          "english": "physically weak",
+          "audio": "exam-l7-l118-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "虚伪",
+          "pinyin": "xūwěi",
+          "english": "hypocritical",
+          "audio": "exam-l7-l118-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "徐徐",
+          "pinyin": "xúxú",
+          "english": "slowly and gently",
+          "audio": "exam-l7-l118-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "序言",
+          "pinyin": "xùyán",
+          "english": "a preface or foreword",
+          "audio": "exam-l7-l118-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "许愿",
+          "pinyin": "xǔyuàn",
+          "english": "to make a wish",
+          "audio": "exam-l7-l118-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "须知",
+          "pinyin": "xūzhī",
+          "english": "things one should know; instructions",
+          "audio": "exam-l7-l118-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "芽",
+          "pinyin": "yá",
+          "english": "a sprout or bud",
+          "audio": "exam-l7-l118-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "哑",
+          "pinyin": "yǎ",
+          "english": "mute or hoarse",
+          "audio": "exam-l7-l118-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "押",
+          "pinyin": "yā",
+          "english": "to pledge; to hold in custody",
+          "audio": "exam-l7-l118-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "压倒",
+          "pinyin": "yādǎo",
+          "english": "to overwhelm or outweigh",
+          "audio": "exam-l7-l118-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "揠苗助长",
+          "pinyin": "yàmiáo-zhùzhǎng",
+          "english": "pulling shoots to help them grow; harming by forcing",
+          "audio": "exam-l7-l118-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "延",
+          "pinyin": "yán",
+          "english": "to extend or delay",
+          "audio": "exam-l7-l118-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "咽",
+          "pinyin": "yàn",
+          "english": "to swallow",
+          "audio": "exam-l7-l118-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "验",
+          "pinyin": "yàn",
+          "english": "to test or verify",
+          "audio": "exam-l7-l118-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "沿岸",
+          "pinyin": "yán'àn",
+          "english": "along the bank or coast",
+          "audio": "exam-l7-l118-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "演变",
+          "pinyin": "yǎnbiàn",
+          "english": "to evolve gradually",
+          "audio": "exam-l7-l118-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "言辞",
+          "pinyin": "yáncí",
+          "english": "wording or choice of words",
+          "audio": "exam-l7-l118-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "烟囱",
+          "pinyin": "yāncōng",
+          "english": "a chimney",
+          "audio": "exam-l7-l118-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "掩耳盗铃",
+          "pinyin": "yǎn'ěr-dàolíng",
+          "english": "covering the ears while stealing a bell; self-deception",
+          "audio": "exam-l7-l118-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "厌烦",
+          "pinyin": "yànfán",
+          "english": "to be fed up or bored",
+          "audio": "exam-l7-l118-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "扬",
+          "pinyin": "yáng",
+          "english": "to raise or spread",
+          "audio": "exam-l7-l118-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "演出拉开了序幕。",
+          "pinyin": "yǎnchū lā kāi le xùmù.",
+          "english": "The performance raised the curtain.",
+          "audio": "exam-l7-l118-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他每月上旬都会去一次。",
+          "pinyin": "tā měi yuè shàngxún dōu huì qù yí cì.",
+          "english": "He goes once every early part of the month.",
+          "audio": "exam-l7-l118-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我在寻找丢失的钥匙。",
+          "pinyin": "wǒ zài xúnzhǎo diūshī de yàoshi.",
+          "english": "I am looking for the lost key.",
+          "audio": "exam-l7-l118-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "教练的训练很严格。",
+          "pinyin": "jiàoliàn de xùnliàn hěn yángé.",
+          "english": "The coach's training is strict.",
+          "audio": "exam-l7-l118-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这匹马已经被驯服了。",
+          "pinyin": "zhè pǐ mǎ yǐjīng bèi xùnfú le.",
+          "english": "This horse has already been tamed.",
+          "audio": "exam-l7-l118-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "屋里熏着香。",
+          "pinyin": "wū lǐ xūn zhe xiāng.",
+          "english": "Incense was burning in the room.",
+          "audio": "exam-l7-l118-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这里的一切都很寻常。",
+          "pinyin": "zhèlǐ de yíqiè dōu hěn xúncháng.",
+          "english": "Everything here is quite ordinary.",
+          "audio": "exam-l7-l118-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "剧团在全国巡回演出。",
+          "pinyin": "jùtuán zài quánguó xúnhuí yǎnchū.",
+          "english": "The troupe toured the whole country.",
+          "audio": "exam-l7-l118-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "虚拟现实技术发展很快。",
+          "pinyin": "xūnǐ xiànshí jìshù fāzhǎn hěn kuài.",
+          "english": "Virtual reality technology is developing fast.",
+          "audio": "exam-l7-l118-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "警察在街上巡逻。",
+          "pinyin": "jǐngchá zài jiē shàng xúnluó.",
+          "english": "The police patrol the street.",
+          "audio": "exam-l7-l118-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "洪水来得迅猛。",
+          "pinyin": "hóngshuǐ lái de xùnměng.",
+          "english": "The flood came on swift and fierce.",
+          "audio": "exam-l7-l118-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他在人群中寻觅老朋友。",
+          "pinyin": "tā zài rénqún zhōng xúnmì lǎo péngyou.",
+          "english": "He searched the crowd for an old friend.",
+          "audio": "exam-l7-l118-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l119",
+      "title": "Samples, Preservation and a Wider View",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "掩盖 (yǎngài) means to cover or conceal, and 掩饰 (yǎnshì) is to gloss over a mistake. Both are formal; one can be physical or abstract, while the other is about appearances.",
+          "say": "掩盖 (yang ai) means to cover or conceal, and 掩饰 (yen shr) is to gloss over a mistake. Both are formal; one can be physical or abstract, while the other is about appearances.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l119-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "事实无法掩盖，样本已经说明问题。",
+          "pinyin": "shìshí wúfǎ yǎngài, yàngběn yǐjīng shuōmíng wèntí.",
+          "translation": "The facts cannot be hidden; the sample already tells the story.",
+          "audio": "exam-l7-l119-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "养活 (yǎnghuo) means to support someone financially, and 养育 (yǎngyù) means to raise a child. The neutral tone on huo makes the first everyday, while the second is warmer and more formal.",
+          "say": "养活 (yang hwo) means to support someone financially, and 养育 (yang yoo) means to raise a child. The neutral tone on huo makes the first everyday, while the second is warmer and more formal.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l119-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "广场上有人扭秧歌，烟花在夜空开放。",
+          "pinyin": "guǎngchǎng shàng yǒurén niǔ yāngge, yānhuā zài yèkōng kāifàng.",
+          "translation": "People danced the yangge in the square as fireworks bloomed overhead.",
+          "audio": "exam-l7-l119-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "阳历 (yánglì) is the solar calendar, set against the lunar one. 养生 means taking care of one's health and is a very common lifestyle word. Both begin with the rising tone yang.",
+          "say": "阳历 (yang lee) is the solar calendar, set against the lunar one. 养生 means taking care of one's health and is a very common lifestyle word. Both begin with the rising tone yang.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l119-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "父母养育我们，还教我们养生。",
+          "pinyin": "fùmǔ yǎngyù wǒmen, hái jiāo wǒmen yǎngshēng.",
+          "translation": "Our parents raised us and taught us how to stay healthy.",
+          "audio": "exam-l7-l119-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "仰望 (yǎngwàng) means to look upward, literally or figuratively. 眼界 means a person's outlook or horizon. Together they suggest the widening of one's view of the world.",
+          "say": "仰望 (yang wang) means to look upward, literally or figuratively. 眼界 means a person's outlook or horizon. Together they suggest the widening of one's view of the world.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l119-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "仰望星空时，他眼界大开。",
+          "pinyin": "yǎngwàng xīngkōng shí, tā yǎnjiè dà kāi.",
+          "translation": "Gazing at the starry sky widened his horizons.",
+          "audio": "exam-l7-l119-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "严谨 (yánjǐn) means rigorous or meticulous, and 严密 (yánmì) means tight or airtight, as with logic or security. Words for 演技, or acting skill, fit the same careful register.",
+          "say": "严谨 (yen jin) means rigorous or meticulous, and 严密 (yen mee) means tight or airtight, as with logic or security. Words for 演技, or acting skill, fit the same careful register.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l119-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他的演技严谨，眼神很到位。",
+          "pinyin": "tā de yǎnjì yánjǐn, yǎnshén hěn dàowèi.",
+          "translation": "His acting was meticulous and his eye expression was right on.",
+          "audio": "exam-l7-l119-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "沿途 (yántú) means along the way, and 岩石 means rock. 艳丽 means gorgeously bright, often of flowers. These descriptive nouns and adjectives combine freely in writing.",
+          "say": "沿途 (yen too) means along the way, and 岩石 means rock. 艳丽 means gorgeously bright, often of flowers. These descriptive nouns and adjectives combine freely in writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l119-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "沿途的岩石十分艳丽。",
+          "pinyin": "yántú de yánshí shífēn yànlì.",
+          "translation": "The rocks along the route were strikingly beautiful.",
+          "audio": "exam-l7-l119-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "掩盖",
+          "pinyin": "yǎngài",
+          "english": "to cover up or conceal",
+          "audio": "exam-l7-l119-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "样本",
+          "pinyin": "yàngběn",
+          "english": "a sample or specimen",
+          "audio": "exam-l7-l119-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "秧歌",
+          "pinyin": "yāngge",
+          "english": "the yangge folk dance",
+          "audio": "exam-l7-l119-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "养活",
+          "pinyin": "yǎnghuo",
+          "english": "to support or feed a family",
+          "audio": "exam-l7-l119-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "阳历",
+          "pinyin": "yánglì",
+          "english": "the solar calendar",
+          "audio": "exam-l7-l119-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "样品",
+          "pinyin": "yàngpǐn",
+          "english": "a sample product",
+          "audio": "exam-l7-l119-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "养生",
+          "pinyin": "yǎngshēng",
+          "english": "to preserve one's health",
+          "audio": "exam-l7-l119-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "杨树",
+          "pinyin": "yángshù",
+          "english": "a poplar tree",
+          "audio": "exam-l7-l119-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "仰望",
+          "pinyin": "yǎngwàng",
+          "english": "to look up at",
+          "audio": "exam-l7-l119-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "阳性",
+          "pinyin": "yángxìng",
+          "english": "positive, as a test result",
+          "audio": "exam-l7-l119-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "洋溢",
+          "pinyin": "yángyì",
+          "english": "to brim with or overflow",
+          "audio": "exam-l7-l119-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "养育",
+          "pinyin": "yǎngyù",
+          "english": "to raise and nurture a child",
+          "audio": "exam-l7-l119-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "养殖",
+          "pinyin": "yǎngzhí",
+          "english": "to breed or cultivate",
+          "audio": "exam-l7-l119-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "眼红",
+          "pinyin": "yǎnhóng",
+          "english": "jealous or envious",
+          "audio": "exam-l7-l119-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "咽喉",
+          "pinyin": "yānhóu",
+          "english": "the throat",
+          "audio": "exam-l7-l119-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "掩护",
+          "pinyin": "yǎnhù",
+          "english": "to cover or shield",
+          "audio": "exam-l7-l119-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "演化",
+          "pinyin": "yǎnhuà",
+          "english": "evolution; to evolve",
+          "audio": "exam-l7-l119-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "烟花",
+          "pinyin": "yānhuā",
+          "english": "fireworks",
+          "audio": "exam-l7-l119-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "延缓",
+          "pinyin": "yánhuǎn",
+          "english": "to delay or postpone",
+          "audio": "exam-l7-l119-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "烟火",
+          "pinyin": "yānhuǒ",
+          "english": "smoke and fire; fireworks",
+          "audio": "exam-l7-l119-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "演技",
+          "pinyin": "yǎnjì",
+          "english": "acting skill",
+          "audio": "exam-l7-l119-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "眼界",
+          "pinyin": "yǎnjiè",
+          "english": "one's horizon or outlook",
+          "audio": "exam-l7-l119-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "严谨",
+          "pinyin": "yánjǐn",
+          "english": "rigorous and meticulous",
+          "audio": "exam-l7-l119-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "厌倦",
+          "pinyin": "yànjuàn",
+          "english": "weary of or tired of",
+          "audio": "exam-l7-l119-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "严峻",
+          "pinyin": "yánjùn",
+          "english": "severe or grim",
+          "audio": "exam-l7-l119-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "艳丽",
+          "pinyin": "yànlì",
+          "english": "gorgeously bright",
+          "audio": "exam-l7-l119-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "演练",
+          "pinyin": "yǎnliàn",
+          "english": "to rehearse or drill",
+          "audio": "exam-l7-l119-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "言论",
+          "pinyin": "yánlùn",
+          "english": "speech or remarks",
+          "audio": "exam-l7-l119-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "严密",
+          "pinyin": "yánmì",
+          "english": "tight or airtight",
+          "audio": "exam-l7-l119-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "眼色",
+          "pinyin": "yǎnsè",
+          "english": "a hint with the eyes",
+          "audio": "exam-l7-l119-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "眼神",
+          "pinyin": "yǎnshén",
+          "english": "the expression in one's eyes",
+          "audio": "exam-l7-l119-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "衍生",
+          "pinyin": "yǎnshēng",
+          "english": "to derive or branch off",
+          "audio": "exam-l7-l119-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "岩石",
+          "pinyin": "yánshí",
+          "english": "a rock",
+          "audio": "exam-l7-l119-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "掩饰",
+          "pinyin": "yǎnshì",
+          "english": "to gloss over or disguise",
+          "audio": "exam-l7-l119-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "演示",
+          "pinyin": "yǎnshì",
+          "english": "to demonstrate",
+          "audio": "exam-l7-l119-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "验收",
+          "pinyin": "yànshōu",
+          "english": "to check and accept; an inspection",
+          "audio": "exam-l7-l119-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "演说",
+          "pinyin": "yǎnshuō",
+          "english": "a speech or lecture",
+          "audio": "exam-l7-l119-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "沿途",
+          "pinyin": "yántú",
+          "english": "along the way",
+          "audio": "exam-l7-l119-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "阎王",
+          "pinyin": "Yánwang",
+          "english": "the King of Hell",
+          "audio": "exam-l7-l119-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "延误",
+          "pinyin": "yánwù",
+          "english": "to delay or hold up",
+          "audio": "exam-l7-l119-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他试图掩盖事实。",
+          "pinyin": "tā shìtú yǎngài shìshí.",
+          "english": "He tried to cover up the facts.",
+          "audio": "exam-l7-l119-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这是产品的样本。",
+          "pinyin": "zhè shì chǎnpǐn de yàngběn.",
+          "english": "This is a sample of the product.",
+          "audio": "exam-l7-l119-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "广场上有人扭秧歌。",
+          "pinyin": "guǎngchǎng shàng yǒurén niǔ yāngge.",
+          "english": "Some people were dancing the yangge in the square.",
+          "audio": "exam-l7-l119-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他一个人养活了一家人。",
+          "pinyin": "tā yí gè rén yǎnghuo le yì jiā rén.",
+          "english": "He supported a whole family on his own.",
+          "audio": "exam-l7-l119-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "阳历一月一日是元旦。",
+          "pinyin": "yánglì yī yuè yī rì shì yuándàn.",
+          "english": "New Year's Day falls on January first in the solar calendar.",
+          "audio": "exam-l7-l119-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这是新产品的样品。",
+          "pinyin": "zhè shì xīn chǎnpǐn de yàngpǐn.",
+          "english": "This is a sample of the new product.",
+          "audio": "exam-l7-l119-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "老年人注重养生。",
+          "pinyin": "lǎonián rén zhùzhòng yǎngshēng.",
+          "english": "Older people pay attention to keeping healthy.",
+          "audio": "exam-l7-l119-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "门前有一棵高大的杨树。",
+          "pinyin": "mén qián yǒu yì kē gāodà de yángshù.",
+          "english": "A tall poplar stands in front of the gate.",
+          "audio": "exam-l7-l119-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他仰望星空。",
+          "pinyin": "tā yǎngwàng xīngkōng.",
+          "english": "He gazed up at the starry sky.",
+          "audio": "exam-l7-l119-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "检测结果是阳性。",
+          "pinyin": "jiǎncè jiéguǒ shì yángxìng.",
+          "english": "The test result came back positive.",
+          "audio": "exam-l7-l119-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "孩子们的眼里洋溢着快乐。",
+          "pinyin": "háizimen de yǎn lǐ yángyì zhe kuàilè.",
+          "english": "The children's eyes brimmed with happiness.",
+          "audio": "exam-l7-l119-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "父母养育子女很不容易。",
+          "pinyin": "fùmǔ yǎngyù zǐnǚ hěn bù róngyì.",
+          "english": "It is not easy for parents to raise children.",
+          "audio": "exam-l7-l119-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l120",
+      "title": "Rumors, Drills and the Finale",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "厌恶 (yànwù) means to detest, a strong and formal word. A 谣言 is a rumor. 言行 means words and deeds and is often paired with a phrase meaning consistency between them.",
+          "say": "厌恶 (yen woo) means to detest, a strong and formal word. A 谣言 is a rumor. 言行 means words and deeds and is often paired with a phrase meaning consistency between them.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l120-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他厌恶谣言，说话向来言行一致。",
+          "pinyin": "tā yànwù yáoyán, shuōhuà xiànglái yánxíng yízhì.",
+          "translation": "He detests rumors and his words always match his deeds.",
+          "audio": "exam-l7-l120-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "演习 (yǎnxí) is a drill or exercise, usually military. 演绎 means to interpret or perform a story. Both begin with yan but differ in tone and in the second syllable.",
+          "say": "演习 (yen shee) is a drill or exercise, usually military. 演绎 means to interpret or perform a story. Both begin with yan but differ in tone and in the second syllable.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l120-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "演习中，他抓住了要害。",
+          "pinyin": "yǎnxí zhōng, tā zhuā zhù le yàohài.",
+          "translation": "During the drill he latched onto the crucial point.",
+          "audio": "exam-l7-l120-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "摇摆 (yáobǎi) and 摇晃 (yáohuàng) both mean to sway; the first is gentler, the second can imply shaking. A 摇篮 is a cradle and also appears in phrases for a birthplace.",
+          "say": "摇摆 (yaow bai) and 摇晃 (yaow hwang) both mean to sway; the first is gentler, the second can imply shaking. A 摇篮 is a cradle and also appears in phrases for a birthplace.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l120-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "眼下风筝在空中摇摆，像个摇篮。",
+          "pinyin": "yǎnxià fēngzheng zài kōngzhōng yáobǎi, xiàng gè yáolán.",
+          "translation": "Right now the kite sways in the air like a cradle.",
+          "audio": "exam-l7-l120-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "药方 (yàofāng) is a prescription and 药材 means medicinal ingredients. 要紧 means important or urgent, while 要领 means the key point; the yao syllable ties them together.",
+          "say": "药方 (yaow fang) is a prescription and 药材 means medicinal ingredients. 要紧 means important or urgent, while 要领 means the key point; the yao syllable ties them together.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l120-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "药方里的药材很珍贵。",
+          "pinyin": "yàofāng lǐ de yàocái hěn zhēnguì.",
+          "translation": "The medicinal ingredients in the prescription are precious.",
+          "audio": "exam-l7-l120-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "压迫 (yāpò) means to oppress, and 压抑 means to suppress or feel suppressed. 鸦雀无声 is an idiom for dead silence. All three begin with a ya sound at different tones.",
+          "say": "压迫 (yah poh) means to oppress, and 压抑 means to suppress or feel suppressed. 鸦雀无声 is an idiom for dead silence. All three begin with a ya sound at different tones.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l120-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "孩子要强又耀眼，压轴出场。",
+          "pinyin": "háizi yàoqiáng yòu yàoyǎn, yāzhòu chūchǎng.",
+          "translation": "The ambitious and dazzling child came on as the finale.",
+          "audio": "exam-l7-l120-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "眼下 (yǎnxià) means right now, and 沿线 means along a line such as a railway. 夜校 is night school, and 业绩 means work performance. These are concrete, everyday nouns.",
+          "say": "眼下 (yen shya) means right now, and 沿线 means along a line such as a railway. 夜校 is night school, and 业绩 means work performance. These are concrete, everyday nouns.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l120-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "夜校里鸦雀无声，只有他压抑着咳嗽。",
+          "pinyin": "yèxiào lǐ yāquè-wúshēng, zhǐyǒu tā yāyì zhe késou.",
+          "translation": "Night school was dead silent, with only him stifling a cough.",
+          "audio": "exam-l7-l120-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "厌恶",
+          "pinyin": "yànwù",
+          "english": "to detest or loathe",
+          "audio": "exam-l7-l120-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "演习",
+          "pinyin": "yǎnxí",
+          "english": "a drill or exercise",
+          "audio": "exam-l7-l120-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "眼下",
+          "pinyin": "yǎnxià",
+          "english": "right now; at present",
+          "audio": "exam-l7-l120-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "沿线",
+          "pinyin": "yánxiàn",
+          "english": "along a railway or road line",
+          "audio": "exam-l7-l120-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "言行",
+          "pinyin": "yánxíng",
+          "english": "words and deeds",
+          "audio": "exam-l7-l120-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "演绎",
+          "pinyin": "yǎnyì",
+          "english": "to interpret or perform a story",
+          "audio": "exam-l7-l120-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "沿用",
+          "pinyin": "yányòng",
+          "english": "to continue using a practice",
+          "audio": "exam-l7-l120-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "燕子",
+          "pinyin": "yànzi",
+          "english": "a swallow (bird)",
+          "audio": "exam-l7-l120-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "窑",
+          "pinyin": "yáo",
+          "english": "a kiln or cave dwelling",
+          "audio": "exam-l7-l120-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "邀",
+          "pinyin": "yāo",
+          "english": "to invite",
+          "audio": "exam-l7-l120-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "摇摆",
+          "pinyin": "yáobǎi",
+          "english": "to sway or rock",
+          "audio": "exam-l7-l120-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "药材",
+          "pinyin": "yàocái",
+          "english": "medicinal material",
+          "audio": "exam-l7-l120-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "药方",
+          "pinyin": "yàofāng",
+          "english": "a medical prescription",
+          "audio": "exam-l7-l120-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "妖怪",
+          "pinyin": "yāoguài",
+          "english": "a monster or demon",
+          "audio": "exam-l7-l120-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "要害",
+          "pinyin": "yàohài",
+          "english": "a vital part; the crucial point",
+          "audio": "exam-l7-l120-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "要好",
+          "pinyin": "yàohǎo",
+          "english": "to be on good terms; preferable",
+          "audio": "exam-l7-l120-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "摇晃",
+          "pinyin": "yáohuàng",
+          "english": "to shake or sway",
+          "audio": "exam-l7-l120-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "要紧",
+          "pinyin": "yàojǐn",
+          "english": "important or urgent",
+          "audio": "exam-l7-l120-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "遥控",
+          "pinyin": "yáokòng",
+          "english": "remote control",
+          "audio": "exam-l7-l120-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "摇篮",
+          "pinyin": "yáolán",
+          "english": "a cradle",
+          "audio": "exam-l7-l120-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "要领",
+          "pinyin": "yàolǐng",
+          "english": "the key point or essential",
+          "audio": "exam-l7-l120-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "要命",
+          "pinyin": "yàomìng",
+          "english": "deadly; extremely",
+          "audio": "exam-l7-l120-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "要强",
+          "pinyin": "yàoqiáng",
+          "english": "eager to excel; ambitious",
+          "audio": "exam-l7-l120-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "谣言",
+          "pinyin": "yáoyán",
+          "english": "a rumor",
+          "audio": "exam-l7-l120-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "耀眼",
+          "pinyin": "yàoyǎn",
+          "english": "dazzling",
+          "audio": "exam-l7-l120-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "摇摇欲坠",
+          "pinyin": "yáoyáo-yùzhuì",
+          "english": "tottering; on the verge of collapse",
+          "audio": "exam-l7-l120-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "压迫",
+          "pinyin": "yāpò",
+          "english": "to oppress or pressure",
+          "audio": "exam-l7-l120-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "鸦雀无声",
+          "pinyin": "yāquè-wúshēng",
+          "english": "dead silence",
+          "audio": "exam-l7-l120-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "丫头",
+          "pinyin": "yātou",
+          "english": "a girl or young maid",
+          "audio": "exam-l7-l120-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "压抑",
+          "pinyin": "yāyì",
+          "english": "to suppress; oppressive",
+          "audio": "exam-l7-l120-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "压榨",
+          "pinyin": "yāzhà",
+          "english": "to squeeze or exploit",
+          "audio": "exam-l7-l120-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "压制",
+          "pinyin": "yāzhì",
+          "english": "to suppress or restrain",
+          "audio": "exam-l7-l120-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "压轴",
+          "pinyin": "yāzhòu",
+          "english": "the grand finale or headline act",
+          "audio": "exam-l7-l120-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "夜班",
+          "pinyin": "yèbān",
+          "english": "a night shift",
+          "audio": "exam-l7-l120-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "野餐",
+          "pinyin": "yěcān",
+          "english": "a picnic",
+          "audio": "exam-l7-l120-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "业绩",
+          "pinyin": "yèjì",
+          "english": "work performance or achievement",
+          "audio": "exam-l7-l120-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "液晶",
+          "pinyin": "yèjīng",
+          "english": "liquid crystal",
+          "audio": "exam-l7-l120-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "野蛮",
+          "pinyin": "yěmán",
+          "english": "barbaric or savage",
+          "audio": "exam-l7-l120-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "野兽",
+          "pinyin": "yěshòu",
+          "english": "a wild beast",
+          "audio": "exam-l7-l120-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "夜校",
+          "pinyin": "yèxiào",
+          "english": "a night school",
+          "audio": "exam-l7-l120-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他厌恶这种谣言。",
+          "pinyin": "tā yànwù zhè zhǒng yáoyán.",
+          "english": "He detests this kind of rumor.",
+          "audio": "exam-l7-l120-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "军队举行了演习。",
+          "pinyin": "jūnduì jǔxíng le yǎnxí.",
+          "english": "The army held a drill.",
+          "audio": "exam-l7-l120-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "眼下正是农忙季节。",
+          "pinyin": "yǎnxià zhèng shì nóngmáng jìjié.",
+          "english": "Right now is the busy farming season.",
+          "audio": "exam-l7-l120-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "沿线有很多小站。",
+          "pinyin": "yánxiàn yǒu hěn duō xiǎo zhàn.",
+          "english": "There are many small stops along the line.",
+          "audio": "exam-l7-l120-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他言行一致。",
+          "pinyin": "tā yánxíng yízhì.",
+          "english": "His words and deeds are consistent.",
+          "audio": "exam-l7-l120-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这部戏演绎了一个古老传说。",
+          "pinyin": "zhè bù xì yǎnyì le yí gè gǔlǎo chuánshuō.",
+          "english": "This play interprets an ancient legend.",
+          "audio": "exam-l7-l120-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "学校沿用了旧制度。",
+          "pinyin": "xuéxiào yányòng le jiù zhìdù.",
+          "english": "The school kept using the old system.",
+          "audio": "exam-l7-l120-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "燕子在屋檐下做窝。",
+          "pinyin": "yànzi zài wūyán xià zuò wō.",
+          "english": "Swallows built a nest under the eaves.",
+          "audio": "exam-l7-l120-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他邀请朋友吃饭。",
+          "pinyin": "tā yāoqǐng péngyou chīfàn.",
+          "english": "He invited a friend to a meal.",
+          "audio": "exam-l7-l120-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "树枝在风中摇摆。",
+          "pinyin": "shùzhī zài fēng zhōng yáobǎi.",
+          "english": "The branches swayed in the wind.",
+          "audio": "exam-l7-l120-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "药方里有几味药材。",
+          "pinyin": "yàofāng lǐ yǒu jǐ wèi yàocái.",
+          "english": "The prescription contains several medicinal ingredients.",
+          "audio": "exam-l7-l120-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "夜校的课很实用。",
+          "pinyin": "yèxiào de kè hěn shíyòng.",
+          "english": "The night school classes are practical.",
+          "audio": "exam-l7-l120-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

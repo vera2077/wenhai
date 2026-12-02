@@ -1,0 +1,2036 @@
+{
+  "level": 5,
+  "unitId": "hsk5-u1",
+  "lessons": [
+    {
+      "id": "exam-l5-l31",
+      "title": "People, Places, and Shifting Trends",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word quánxīn means brand new. Use it for things that feel completely fresh, not merely repaired.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l31-b1.mp3",
+          "say": "The word chwenn shin means brand new. Use it for things that feel completely fresh, not merely repaired."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这本日历是全新的，我们都喜欢。",
+          "pinyin": "Zhè běn rìlì shì quánxīn de, wǒmen dōu xǐhuan.",
+          "translation": "This calendar is brand new, and we all like it.",
+          "audio": "exam-l5-l31-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Quèbǎo means to ensure or make certain. It often takes a whole clause after it, as in quèbǎo tāmen ānquán, make sure they are safe.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l31-b3.mp3",
+          "say": "Chweh bau means to ensure or make certain. It often takes a whole clause after it, as in chweh bau tah men an chwenn, make sure they are safe."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "请确保每个人都确认了时间。",
+          "pinyin": "Qǐng quèbǎo měi gè rén dōu quèrèn le shíjiān.",
+          "translation": "Please make sure everyone has confirmed the time.",
+          "audio": "exam-l5-l31-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Quēfá is a verb for lacking something. It pairs with abstract needs such as quēfá xìnxīn, a lack of confidence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l31-b5.mp3",
+          "say": "Chweh fah is a verb for lacking something. It pairs with abstract needs such as chweh fah shin shin, a lack of confidence."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这个群体缺乏人才，也缺乏耐心。",
+          "pinyin": "Zhège qúntǐ quēfá réncái, yě quēfá nàixīn.",
+          "translation": "This group lacks talent and also patience.",
+          "audio": "exam-l5-l31-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Qūshì means a trend, and qūyù means a region. Reports on social change place the two side by side.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l31-b7.mp3",
+          "say": "Chyoo shih means a trend, and chyoo yoo means a region. Reports on social change place the two side by side."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个区域的趋势很难预测。",
+          "pinyin": "Zhège qūyù de qūshì hěn nán yùcè.",
+          "translation": "The trend in this region is hard to predict.",
+          "audio": "exam-l5-l31-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Rè'ài is stronger than xǐhuan. It describes deep love for a cause or activity and sounds sincere rather than casual.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l31-b9.mp3",
+          "say": "Reh ai is stronger than shee hwan. It describes deep love for a cause or activity and sounds sincere rather than casual."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "她热爱工作，也热爱人民。",
+          "pinyin": "Tā rè'ài gōngzuò, yě rè'ài rénmín.",
+          "translation": "She loves her work and loves the people.",
+          "audio": "exam-l5-l31-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Rénlèi, rénmín and rénqún all involve people, but they differ: humankind, the people, and a crowd. Choose with care.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l31-b11.mp3",
+          "say": "Ren lay, ren min and ren chyun all involve people, but they differ: humankind, the people, and a crowd. Choose with care."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "人群里有很多人，人类历史很长。",
+          "pinyin": "Rénqún lǐ yǒu hěn duō rén, rénlèi lìshǐ hěn cháng.",
+          "translation": "There are many people in the crowd, and human history is long.",
+          "audio": "exam-l5-l31-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "全新",
+          "pinyin": "quánxīn",
+          "english": "brand new; completely fresh",
+          "audio": "exam-l5-l31-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "确保",
+          "pinyin": "quèbǎo",
+          "english": "to make certain; guarantee",
+          "audio": "exam-l5-l31-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "确定",
+          "pinyin": "quèdìng",
+          "english": "certain; to settle firmly",
+          "audio": "exam-l5-l31-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "缺乏",
+          "pinyin": "quēfá",
+          "english": "to be short of; lack",
+          "audio": "exam-l5-l31-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "确认",
+          "pinyin": "quèrèn",
+          "english": "to confirm; verify",
+          "audio": "exam-l5-l31-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "群",
+          "pinyin": "qún",
+          "english": "group; crowd; a flock of",
+          "audio": "exam-l5-l31-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "群体",
+          "pinyin": "qúntǐ",
+          "english": "a social group; community",
+          "audio": "exam-l5-l31-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "去世",
+          "pinyin": "qùshì",
+          "english": "to pass away",
+          "audio": "exam-l5-l31-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "趋势",
+          "pinyin": "qūshì",
+          "english": "a trend; direction of change",
+          "audio": "exam-l5-l31-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "区域",
+          "pinyin": "qūyù",
+          "english": "area; district",
+          "audio": "exam-l5-l31-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "燃烧",
+          "pinyin": "ránshāo",
+          "english": "to burn; be ablaze",
+          "audio": "exam-l5-l31-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "绕",
+          "pinyin": "rào",
+          "english": "to go around; wind about",
+          "audio": "exam-l5-l31-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "热爱",
+          "pinyin": "rè'ài",
+          "english": "to love deeply; be devoted to",
+          "audio": "exam-l5-l31-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "热量",
+          "pinyin": "rèliàng",
+          "english": "heat; calories",
+          "audio": "exam-l5-l31-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "热烈",
+          "pinyin": "rèliè",
+          "english": "warm; enthusiastic",
+          "audio": "exam-l5-l31-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "认",
+          "pinyin": "rèn",
+          "english": "to recognize; to admit",
+          "audio": "exam-l5-l31-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "忍",
+          "pinyin": "rěn",
+          "english": "to bear; put up with",
+          "audio": "exam-l5-l31-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "人才",
+          "pinyin": "réncái",
+          "english": "a gifted person; talent",
+          "audio": "exam-l5-l31-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "人工",
+          "pinyin": "réngōng",
+          "english": "artificial; done by hand",
+          "audio": "exam-l5-l31-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "人际",
+          "pinyin": "rénjì",
+          "english": "interpersonal; between people",
+          "audio": "exam-l5-l31-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "人口",
+          "pinyin": "rénkǒu",
+          "english": "population; number of people",
+          "audio": "exam-l5-l31-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "人类",
+          "pinyin": "rénlèi",
+          "english": "humankind; the human race",
+          "audio": "exam-l5-l31-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "人力",
+          "pinyin": "rénlì",
+          "english": "manpower; human effort",
+          "audio": "exam-l5-l31-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "人民",
+          "pinyin": "rénmín",
+          "english": "the people; citizens",
+          "audio": "exam-l5-l31-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "人民币",
+          "pinyin": "rénmínbì",
+          "english": "Renminbi; China's currency",
+          "audio": "exam-l5-l31-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "人群",
+          "pinyin": "rénqún",
+          "english": "a crowd of people",
+          "audio": "exam-l5-l31-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "人体",
+          "pinyin": "réntǐ",
+          "english": "the human body",
+          "audio": "exam-l5-l31-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "人物",
+          "pinyin": "rénwù",
+          "english": "a person; a figure in a story",
+          "audio": "exam-l5-l31-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "热心",
+          "pinyin": "rèxīn",
+          "english": "warm-hearted; eager to help",
+          "audio": "exam-l5-l31-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "日历",
+          "pinyin": "rìlì",
+          "english": "calendar; date book",
+          "audio": "exam-l5-l31-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这本日历是全新的。",
+          "pinyin": "Zhè běn rìlì shì quánxīn de.",
+          "english": "This calendar is brand new.",
+          "audio": "exam-l5-l31-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我们确定了价格，也确认了人民币付款方式。",
+          "pinyin": "Wǒmen quèdìng le jiàgé, yě quèrèn le rénmínbì fùkuǎn fāngshì.",
+          "english": "We settled the price and confirmed the Renminbi payment method.",
+          "audio": "exam-l5-l31-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "请确保这个群体不缺乏人才。",
+          "pinyin": "Qǐng quèbǎo zhège qúntǐ bù quēfá réncái.",
+          "english": "Please make sure this group does not lack talent.",
+          "audio": "exam-l5-l31-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他的去世让很多人民难过。",
+          "pinyin": "Tā de qùshì ràng hěn duō rénmín nánguò.",
+          "english": "His passing saddened many people.",
+          "audio": "exam-l5-l31-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这个区域的人口趋势很清楚。",
+          "pinyin": "Zhège qūyù de rénkǒu qūshì hěn qīngchu.",
+          "english": "The population trend in this region is clear.",
+          "audio": "exam-l5-l31-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "燃烧产生热量。",
+          "pinyin": "Ránshāo chǎnshēng rèliàng.",
+          "english": "Burning produces heat.",
+          "audio": "exam-l5-l31-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我们绕着人群走了一圈。",
+          "pinyin": "Wǒmen rào zhe rénqún zǒu le yì quān.",
+          "english": "We walked around the crowd once.",
+          "audio": "exam-l5-l31-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他研究人工智能，也热爱人力管理。",
+          "pinyin": "Tā yánjiū réngōng zhìnéng, yě rè'ài rénlì guǎnlǐ.",
+          "english": "He studies artificial intelligence and loves people management.",
+          "audio": "exam-l5-l31-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "大家热烈欢迎这群新人。",
+          "pinyin": "Dàjiā rèliè huānyíng zhè qún xīn rén.",
+          "english": "Everyone warmly welcomed this group of newcomers.",
+          "audio": "exam-l5-l31-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他认错了人，只好忍着不说。",
+          "pinyin": "Tā rèn cuò le rén, zhǐhǎo rěn zhe bù shuō.",
+          "english": "He mistook the person and had to hold back from saying so.",
+          "audio": "exam-l5-l31-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "人际沟通需要热心和耐心。",
+          "pinyin": "Rénjì gōutōng xūyào rèxīn hé nàixīn.",
+          "english": "Interpersonal communication needs warmth and patience.",
+          "audio": "exam-l5-l31-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这位人物对人体很感兴趣。",
+          "pinyin": "Zhè wèi rénwù duì réntǐ hěn gǎn xìngqù.",
+          "english": "This figure is very interested in the human body.",
+          "audio": "exam-l5-l31-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l32",
+      "title": "Software, Shops, and Everyday Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Rújīn means nowadays. It sets a present-day frame and often contrasts with an earlier time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l32-b1.mp3",
+          "say": "Roo jeen means nowadays. It sets a present-day frame and often contrasts with an earlier time."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "如今的软件比过去方便。",
+          "pinyin": "Rújīn de ruǎnjiàn bǐ guòqù fāngbiàn.",
+          "translation": "Software today is more convenient than before.",
+          "audio": "exam-l5-l32-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Ruǎnjiàn is software; the literal sense of ruǎn is soft. Its opposite, yìngjiàn, pairs hard with pieces.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l32-b3.mp3",
+          "say": "Rwan jeen is software; the literal sense of rwan is soft. Its opposite, ing jeen, pairs hard with pieces."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这块布很软，扇子也很轻。",
+          "pinyin": "Zhè kuài bù hěn ruǎn, shànzi yě hěn qīng.",
+          "translation": "This cloth is soft, and the fan is light too.",
+          "audio": "exam-l5-l32-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shānchú means to delete. In conversation people also say shān diào for removing a file or a line.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l32-b5.mp3",
+          "say": "Shan choo means to delete. In conversation people also say shan diau for removing a file or a line."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "请把旧文件删除，不要留着。",
+          "pinyin": "Qǐng bǎ jiù wénjiàn shānchú, búyào liú zhe.",
+          "translation": "Please delete the old file; don't keep it.",
+          "audio": "exam-l5-l32-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Shāngjiā and shāngrén both touch on business. The first is a shop or merchant, the second the trader as a person.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l32-b7.mp3",
+          "say": "Shang jia and shang ren both touch on business. The first is a shop or merchant, the second the trader as a person."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "商家和商人都来了。",
+          "pinyin": "Shāngjiā hé shāngrén dōu lái le.",
+          "translation": "Both the shop and the trader have come.",
+          "audio": "exam-l5-l32-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Shàngshēng means to rise. Use it for prices, numbers or status, not for simply standing up from a chair.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l32-b9.mp3",
+          "say": "Shang sheng means to rise. Use it for prices, numbers or status, not for simply standing up from a chair."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "价格上升了，商人很高兴。",
+          "pinyin": "Jiàgé shàngshēng le, shāngrén hěn gāoxìng.",
+          "translation": "Prices rose, and the trader was happy.",
+          "audio": "exam-l5-l32-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Rúxià means as follows. It introduces a list and sounds formal, which suits notices and short instructions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l32-b11.mp3",
+          "say": "Roo shah means as follows. It introduces a list and sounds formal, which suits notices and short instructions."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "如下是我们需要的日用品。",
+          "pinyin": "Rúxià shì wǒmen xūyào de rìyòngpǐn.",
+          "translation": "Below are the daily necessities we need.",
+          "audio": "exam-l5-l32-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "日用品",
+          "pinyin": "rìyòngpǐn",
+          "english": "daily necessities; things used every day",
+          "audio": "exam-l5-l32-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "如",
+          "pinyin": "rú",
+          "english": "as; like; if",
+          "audio": "exam-l5-l32-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "软",
+          "pinyin": "ruǎn",
+          "english": "soft; yielding to touch",
+          "audio": "exam-l5-l32-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "软件",
+          "pinyin": "ruǎnjiàn",
+          "english": "software; computer programs",
+          "audio": "exam-l5-l32-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "如此",
+          "pinyin": "rúcǐ",
+          "english": "like this; so; in this way",
+          "audio": "exam-l5-l32-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "如何",
+          "pinyin": "rúhé",
+          "english": "how; in what way",
+          "audio": "exam-l5-l32-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "如今",
+          "pinyin": "rújīn",
+          "english": "nowadays; in our time",
+          "audio": "exam-l5-l32-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "弱",
+          "pinyin": "ruò",
+          "english": "weak; feeble",
+          "audio": "exam-l5-l32-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "如同",
+          "pinyin": "rútóng",
+          "english": "as if; just like",
+          "audio": "exam-l5-l32-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "如下",
+          "pinyin": "rúxià",
+          "english": "as follows; listed below",
+          "audio": "exam-l5-l32-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "洒",
+          "pinyin": "sǎ",
+          "english": "to sprinkle; to spill",
+          "audio": "exam-l5-l32-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "赛场",
+          "pinyin": "sàichǎng",
+          "english": "sports ground; competition arena",
+          "audio": "exam-l5-l32-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "色彩",
+          "pinyin": "sècǎi",
+          "english": "color; coloring",
+          "audio": "exam-l5-l32-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "傻",
+          "pinyin": "shǎ",
+          "english": "silly; foolish",
+          "audio": "exam-l5-l32-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "晒",
+          "pinyin": "shài",
+          "english": "to dry in the sun; to bask",
+          "audio": "exam-l5-l32-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "沙漠",
+          "pinyin": "shāmò",
+          "english": "desert; sandy wasteland",
+          "audio": "exam-l5-l32-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "删",
+          "pinyin": "shān",
+          "english": "to delete; to cross out",
+          "audio": "exam-l5-l32-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "扇",
+          "pinyin": "shān",
+          "english": "to fan; to stir with a fan",
+          "audio": "exam-l5-l32-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "擅长",
+          "pinyin": "shàncháng",
+          "english": "to be good at; specialize in",
+          "audio": "exam-l5-l32-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "删除",
+          "pinyin": "shānchú",
+          "english": "to delete; to remove",
+          "audio": "exam-l5-l32-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "赏",
+          "pinyin": "shǎng",
+          "english": "to reward; to appreciate",
+          "audio": "exam-l5-l32-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "伤",
+          "pinyin": "shāng",
+          "english": "wound; injury; to hurt",
+          "audio": "exam-l5-l32-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "上传",
+          "pinyin": "shàngchuán",
+          "english": "to upload; send upward",
+          "audio": "exam-l5-l32-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "伤害",
+          "pinyin": "shānghài",
+          "english": "to harm; damage",
+          "audio": "exam-l5-l32-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "商家",
+          "pinyin": "shāngjiā",
+          "english": "shop; business; merchant",
+          "audio": "exam-l5-l32-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "商人",
+          "pinyin": "shāngrén",
+          "english": "trader; businessman",
+          "audio": "exam-l5-l32-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "上升",
+          "pinyin": "shàngshēng",
+          "english": "to rise; go upward",
+          "audio": "exam-l5-l32-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "商务",
+          "pinyin": "shāngwù",
+          "english": "business; commerce",
+          "audio": "exam-l5-l32-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "上下",
+          "pinyin": "shàngxià",
+          "english": "up and down; roughly",
+          "audio": "exam-l5-l32-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "商业",
+          "pinyin": "shāngyè",
+          "english": "commerce; commercial activity",
+          "audio": "exam-l5-l32-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "如今的商业软件让工作变得容易。",
+          "pinyin": "Rújīn de shāngyè ruǎnjiàn ràng gōngzuò biàn de róngyì.",
+          "english": "Today's commercial software makes work easier.",
+          "audio": "exam-l5-l32-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这种色彩如同晚霞，他赏了很久。",
+          "pinyin": "Zhè zhǒng sècǎi rútóng wǎnxiá, tā shǎng le hěn jiǔ.",
+          "english": "This color is like the evening glow; he admired it for a long time.",
+          "audio": "exam-l5-l32-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "请把旧文件删除。",
+          "pinyin": "Qǐng bǎ jiù wénjiàn shānchú.",
+          "english": "Please delete the old file.",
+          "audio": "exam-l5-l32-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "她擅长在赛场上奔跑。",
+          "pinyin": "Tā shàncháng zài sàichǎng shang bēnpǎo.",
+          "english": "She is good at running on the field.",
+          "audio": "exam-l5-l32-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他把水洒在软布上，又用扇子扇了扇。",
+          "pinyin": "Tā bǎ shuǐ sǎ zài ruǎn bù shang, yòu yòng shànzi shān le shān.",
+          "english": "He sprinkled water on the soft cloth and fanned it a little.",
+          "audio": "exam-l5-l32-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "沙漠的太阳晒得人发晕。",
+          "pinyin": "Shāmò de tàiyáng shài de rén fāyūn.",
+          "english": "The desert sun makes people dizzy.",
+          "audio": "exam-l5-l32-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "价格上升后，商家和商人都很高兴。",
+          "pinyin": "Jiàgé shàngshēng hòu, shāngjiā hé shāngrén dōu hěn gāoxìng.",
+          "english": "After prices rose, both the shop and the trader were pleased.",
+          "audio": "exam-l5-l32-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这话会伤害他的感情。",
+          "pinyin": "Zhè huà huì shānghài tā de gǎnqíng.",
+          "english": "These words will hurt his feelings.",
+          "audio": "exam-l5-l32-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "上传后，上下两个版本都能看到。",
+          "pinyin": "Shàngchuán hòu, shàngxià liǎng gè bǎnběn dōu néng kàndào.",
+          "english": "After uploading, both versions can be seen.",
+          "audio": "exam-l5-l32-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他受了重伤，身体很弱，还笑着说自己傻。",
+          "pinyin": "Tā shòu le zhòng shāng, shēntǐ hěn ruò, hái xiào zhe shuō zìjǐ shǎ.",
+          "english": "He was seriously hurt and weak, yet laughed and called himself silly.",
+          "audio": "exam-l5-l32-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "如需购买日用品，请看如下说明。",
+          "pinyin": "Rú xū gòumǎi rìyòngpǐn, qǐng kàn rúxià shuōmíng.",
+          "english": "If you need to buy daily necessities, see the notes below.",
+          "audio": "exam-l5-l32-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "如何申请商务合作？",
+          "pinyin": "Rúhé shēnqǐng shāngwù hézuò?",
+          "english": "How does one apply for business cooperation?",
+          "audio": "exam-l5-l32-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l33",
+      "title": "Design, Growth, and the Mountain Region",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Shàngzhǎng means to rise, especially for prices or water levels. It is narrower than shàngshēng.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l33-b1.mp3",
+          "say": "Shang jang means to rise, especially for prices or water levels. It is narrower than shang sheng."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "山区的价格最近上涨了。",
+          "pinyin": "Shānqū de jiàgé zuìjìn shàngzhǎng le.",
+          "translation": "Prices in the mountain area have risen recently.",
+          "audio": "exam-l5-l33-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Shànliáng describes a kind heart, while shànyú means to be skilled at something. They share shàn but work differently.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l33-b3.mp3",
+          "say": "Shan lyang describes a kind heart, while shan yoo means to be skilled at something. They share shan but work differently."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "她善良，又善于照顾别人。",
+          "pinyin": "Tā shànliáng, yòu shànyú zhàogù biérén.",
+          "translation": "She is kind and good at caring for others.",
+          "audio": "exam-l5-l33-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shěbude means unwilling to part with, and shěde means willing to give. They are opposites, so mind the negation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l33-b5.mp3",
+          "say": "Sheh bu de means unwilling to part with, and sheh de means willing to give. They are opposites, so mind the negation."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他舍不得钱，却舍得花时间。",
+          "pinyin": "Tā shěbude qián, què shěde huā shíjiān.",
+          "translation": "He is stingy with money but willing to spend time.",
+          "audio": "exam-l5-l33-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Shèjì means to design and shèlì means to establish. Both start with shè, the idea of setting something in place.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l33-b7.mp3",
+          "say": "Sheh jee means to design and sheh lee means to establish. Both start with sheh, the idea of setting something in place."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "公司设计了新设备，也设立了新部门。",
+          "pinyin": "Gōngsī shèjì le xīn shèbèi, yě shèlì le xīn bùmén.",
+          "translation": "The company designed new equipment and set up a new department.",
+          "audio": "exam-l5-l33-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Shēngzhǎng is to grow, while shēngcún is to survive. Plants shēngzhǎng; living things shēngcún.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l33-b9.mp3",
+          "say": "Sheng jang is to grow, while sheng chwun is to survive. Plants sheng jang; living things sheng chwun."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "植物在山区生长，动物也要生存。",
+          "pinyin": "Zhíwù zài shānqū shēngzhǎng, dòngwù yě yào shēngcún.",
+          "translation": "Plants grow in the mountains, and animals must survive too.",
+          "audio": "exam-l5-l33-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Shěng can be the verb to save, as in shěng qián, or a province, as in shěngfèn. Context decides the reading.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l33-b11.mp3",
+          "say": "Sheng can be the verb to save, as in sheng chyen, or a province, as in sheng fen. Context decides the reading."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这个省份的省会很热闹。",
+          "pinyin": "Zhège shěngfèn de shěnghuì hěn rènao.",
+          "translation": "The provincial capital of this province is lively.",
+          "audio": "exam-l5-l33-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "上涨",
+          "pinyin": "shàngzhǎng",
+          "english": "to rise; climb (of prices or water)",
+          "audio": "exam-l5-l33-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "善良",
+          "pinyin": "shànliáng",
+          "english": "kind-hearted; good-natured",
+          "audio": "exam-l5-l33-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "山区",
+          "pinyin": "shānqū",
+          "english": "mountain district; hilly area",
+          "audio": "exam-l5-l33-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "善于",
+          "pinyin": "shànyú",
+          "english": "skilled at; good at doing",
+          "audio": "exam-l5-l33-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "扇子",
+          "pinyin": "shànzi",
+          "english": "hand fan; folding fan",
+          "audio": "exam-l5-l33-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "烧",
+          "pinyin": "shāo",
+          "english": "to burn; to cook; to run a fever",
+          "audio": "exam-l5-l33-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "烧烤",
+          "pinyin": "shāokǎo",
+          "english": "barbecue; grilled meat",
+          "audio": "exam-l5-l33-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "沙子",
+          "pinyin": "shāzi",
+          "english": "sand; small grains of sand",
+          "audio": "exam-l5-l33-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "蛇",
+          "pinyin": "shé",
+          "english": "snake; serpent",
+          "audio": "exam-l5-l33-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "设备",
+          "pinyin": "shèbèi",
+          "english": "equipment; installed devices",
+          "audio": "exam-l5-l33-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "舍不得",
+          "pinyin": "shěbude",
+          "english": "unwilling to give up or spend",
+          "audio": "exam-l5-l33-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "舍得",
+          "pinyin": "shěde",
+          "english": "willing to spend or give",
+          "audio": "exam-l5-l33-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "设计",
+          "pinyin": "shèjì",
+          "english": "to design; a design",
+          "audio": "exam-l5-l33-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "设立",
+          "pinyin": "shèlì",
+          "english": "to establish; set up",
+          "audio": "exam-l5-l33-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "伸",
+          "pinyin": "shēn",
+          "english": "to stretch; extend outward",
+          "audio": "exam-l5-l33-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "身材",
+          "pinyin": "shēncái",
+          "english": "figure; bodily build",
+          "audio": "exam-l5-l33-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "深度",
+          "pinyin": "shēndù",
+          "english": "depth; how deep something is",
+          "audio": "exam-l5-l33-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "身份",
+          "pinyin": "shēnfèn",
+          "english": "identity; social status",
+          "audio": "exam-l5-l33-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "胜",
+          "pinyin": "shèng",
+          "english": "to win; come out ahead",
+          "audio": "exam-l5-l33-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "english": "to save; a province",
+          "audio": "exam-l5-l33-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "升",
+          "pinyin": "shēng",
+          "english": "to rise; to promote; a liter",
+          "audio": "exam-l5-l33-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "生产",
+          "pinyin": "shēngchǎn",
+          "english": "to produce; manufacturing",
+          "audio": "exam-l5-l33-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "生存",
+          "pinyin": "shēngcún",
+          "english": "to survive; keep living",
+          "audio": "exam-l5-l33-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "生动",
+          "pinyin": "shēngdòng",
+          "english": "vivid; full of life",
+          "audio": "exam-l5-l33-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "省份",
+          "pinyin": "shěngfèn",
+          "english": "province; administrative region",
+          "audio": "exam-l5-l33-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "省会",
+          "pinyin": "shěnghuì",
+          "english": "provincial capital",
+          "audio": "exam-l5-l33-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "升级",
+          "pinyin": "shēngjí",
+          "english": "to upgrade; move to a higher level",
+          "audio": "exam-l5-l33-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "胜利",
+          "pinyin": "shènglì",
+          "english": "victory; a win",
+          "audio": "exam-l5-l33-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "升温",
+          "pinyin": "shēngwēn",
+          "english": "to warm up; rise in temperature",
+          "audio": "exam-l5-l33-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "生物",
+          "pinyin": "shēngwù",
+          "english": "living thing; organism",
+          "audio": "exam-l5-l33-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "山区的价格上涨了。",
+          "pinyin": "Shānqū de jiàgé shàngzhǎng le.",
+          "english": "Prices in the mountain area have risen.",
+          "audio": "exam-l5-l33-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "她善良，又善于帮助别人。",
+          "pinyin": "Tā shànliáng, yòu shànyú bāngzhù biérén.",
+          "english": "She is kind and good at helping others.",
+          "audio": "exam-l5-l33-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "夏天我用扇子，也爱吃烧烤。",
+          "pinyin": "Xiàtiān wǒ yòng shànzi, yě ài chī shāokǎo.",
+          "english": "In summer I use a fan and enjoy barbecue.",
+          "audio": "exam-l5-l33-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "孩子在沙子堆里看到一条蛇。",
+          "pinyin": "Háizi zài shāzi duī lǐ kàndào yì tiáo shé.",
+          "english": "The child saw a snake in the pile of sand.",
+          "audio": "exam-l5-l33-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这套设备设计得很好，生产生物饲料很省电。",
+          "pinyin": "Zhè tào shèbèi shèjì de hěn hǎo, shēngchǎn shēngwù sìliào hěn shěng diàn.",
+          "english": "This well-designed equipment produces bio-feed and saves power.",
+          "audio": "exam-l5-l33-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他舍不得花钱，不太舍得买新东西。",
+          "pinyin": "Tā shěbude huā qián, bú tài shěde mǎi xīn dōngxi.",
+          "english": "He is reluctant to spend money and not very willing to buy new things.",
+          "audio": "exam-l5-l33-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "公司设立了新部门，升级了设备，还赢得了胜利。",
+          "pinyin": "Gōngsī shèlì le xīn bùmén, shēngjí le shèbèi, hái yíngdé le shènglì.",
+          "english": "The company set up a new department, upgraded equipment, and won a victory.",
+          "audio": "exam-l5-l33-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他伸开手臂，展示自己的身材。",
+          "pinyin": "Tā shēnkāi shǒubì, zhǎnshì zìjǐ de shēncái.",
+          "english": "He stretched his arms to show his figure.",
+          "audio": "exam-l5-l33-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这首歌很有深度，也很生动。",
+          "pinyin": "Zhè shǒu gē hěn yǒu shēndù, yě hěn shēngdòng.",
+          "english": "This song has real depth and is vivid.",
+          "audio": "exam-l5-l33-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他来自南方省份，身份是省会代表。",
+          "pinyin": "Tā láizì nánfāng shěngfèn, shēnfèn shì shěnghuì dàibiǎo.",
+          "english": "He comes from a southern province and is a representative of its capital.",
+          "audio": "exam-l5-l33-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他升了职，也在比赛中胜出。",
+          "pinyin": "Tā shēng le zhí, yě zài bǐsài zhōng shèngchū.",
+          "english": "He was promoted and also came out ahead in the match.",
+          "audio": "exam-l5-l33-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "天气升温，火还在烧，动植物要生存下去。",
+          "pinyin": "Tiānqì shēngwēn, huǒ hái zài shāo, dòngzhíwù yào shēngcún xiàqù.",
+          "english": "As the weather warms and fires still burn, plants and animals must survive.",
+          "audio": "exam-l5-l33-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l34",
+      "title": "Community, Myth, and the Times",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Shénhuà means myth and shénmì means mysterious. Both begin with shén, the spirit or god element.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l34-b1.mp3",
+          "say": "Shen hwa means myth and shen mee means mysterious. Both begin with shen, the spirit or god element."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "那个神话很神秘，没人说得清。",
+          "pinyin": "Nàge shénhuà hěn shénmì, méi rén shuō de qīng.",
+          "translation": "That myth is mysterious; no one can explain it clearly.",
+          "audio": "exam-l5-l34-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Shēnkè means deep or profound, often of an impression. Shēnhòu is deep for feelings such as friendship.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l34-b3.mp3",
+          "say": "Shen keh means deep or profound, often of an impression. Shen hoh is deep for feelings such as friendship."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他的话给我深刻的印象，我们的友谊也很深厚。",
+          "pinyin": "Tā de huà gěi wǒ shēnkè de yìnxiàng, wǒmen de yǒuyì yě hěn shēnhòu.",
+          "translation": "His words left a deep impression, and our friendship is deep.",
+          "audio": "exam-l5-l34-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shēnrù means to go deep or in-depth, and shēnyuǎn means far-reaching. Use the first for study, the second for influence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l34-b5.mp3",
+          "say": "Shen roo means to go deep or in-depth, and shen ywan means far-reaching. Use the first for study, the second for influence."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我们要深入研究这个深远的问题。",
+          "pinyin": "Wǒmen yào shēnrù yánjiū zhège shēnyuǎn de wèntí.",
+          "translation": "We need to study this far-reaching issue in depth.",
+          "audio": "exam-l5-l34-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Shèqū means a residential community and shèshī means facilities. A well-planned shèqū needs good shèshī.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l34-b7.mp3",
+          "say": "Sheh chyoo means a residential community and sheh shr means facilities. A well-planned sheh chyoo needs good sheh shr."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个社区的设施很齐全。",
+          "pinyin": "Zhège shèqū de shèshī hěn qíquán.",
+          "translation": "This community has complete facilities.",
+          "audio": "exam-l5-l34-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Shíjiàn means to put into practice, and shìjiàn means an event. They sound nearly alike but mean quite different things.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l34-b9.mp3",
+          "say": "Shr jyen means to put into practice, and shr jyen means an event. They sound nearly alike but mean quite different things."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "通过实践，我们明白了这个事件。",
+          "pinyin": "Tōngguò shíjiàn, wǒmen míngbai le zhège shìjiàn.",
+          "translation": "Through practice, we understood this event.",
+          "audio": "exam-l5-l34-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Shǐde means to make or cause and is followed by a result. Shìde means like or as if and closes a phrase.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l34-b11.mp3",
+          "say": "Shr de means to make or cause and is followed by a result. Shr de means like or as if and closes a phrase."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这件事使得市民像孩子似的笑了。",
+          "pinyin": "Zhè jiàn shì shǐde shìmín xiàng háizi shìde xiào le.",
+          "translation": "This event made the residents laugh like children.",
+          "audio": "exam-l5-l34-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "生肖",
+          "pinyin": "shēngxiào",
+          "english": "Chinese zodiac animal; birth-year sign",
+          "audio": "exam-l5-l34-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "生长",
+          "pinyin": "shēngzhǎng",
+          "english": "to grow; growth over time",
+          "audio": "exam-l5-l34-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "深厚",
+          "pinyin": "shēnhòu",
+          "english": "deep; strong (of feelings)",
+          "audio": "exam-l5-l34-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "神话",
+          "pinyin": "shénhuà",
+          "english": "myth; ancient sacred story",
+          "audio": "exam-l5-l34-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "深刻",
+          "pinyin": "shēnkè",
+          "english": "deep; profound; strongly felt",
+          "audio": "exam-l5-l34-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "神秘",
+          "pinyin": "shénmì",
+          "english": "mysterious; hard to explain",
+          "audio": "exam-l5-l34-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "深入",
+          "pinyin": "shēnrù",
+          "english": "to go deep; thorough; in-depth",
+          "audio": "exam-l5-l34-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "深远",
+          "pinyin": "shēnyuǎn",
+          "english": "far-reaching; lasting in effect",
+          "audio": "exam-l5-l34-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "社区",
+          "pinyin": "shèqū",
+          "english": "residential community; neighborhood",
+          "audio": "exam-l5-l34-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "设施",
+          "pinyin": "shèshī",
+          "english": "facilities; public installations",
+          "audio": "exam-l5-l34-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "摄影",
+          "pinyin": "shèyǐng",
+          "english": "photography; taking pictures",
+          "audio": "exam-l5-l34-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "设置",
+          "pinyin": "shèzhì",
+          "english": "to set up; to configure",
+          "audio": "exam-l5-l34-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "式",
+          "pinyin": "shì",
+          "english": "form; style; pattern suffix",
+          "audio": "exam-l5-l34-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "诗",
+          "pinyin": "shī",
+          "english": "poem; poetic writing",
+          "audio": "exam-l5-l34-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "湿",
+          "pinyin": "shī",
+          "english": "wet; damp",
+          "audio": "exam-l5-l34-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "时差",
+          "pinyin": "shíchā",
+          "english": "time difference; jet lag",
+          "audio": "exam-l5-l34-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "时常",
+          "pinyin": "shícháng",
+          "english": "often; from time to time",
+          "audio": "exam-l5-l34-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "时代",
+          "pinyin": "shídài",
+          "english": "era; age; period",
+          "audio": "exam-l5-l34-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "适当",
+          "pinyin": "shìdàng",
+          "english": "appropriate; suitable",
+          "audio": "exam-l5-l34-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "似的",
+          "pinyin": "shìde",
+          "english": "like; as if; seeming",
+          "audio": "exam-l5-l34-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "使得",
+          "pinyin": "shǐde",
+          "english": "to make; to cause",
+          "audio": "exam-l5-l34-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "事故",
+          "pinyin": "shìgù",
+          "english": "accident; mishap",
+          "audio": "exam-l5-l34-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "实践",
+          "pinyin": "shíjiàn",
+          "english": "to put into practice; practice",
+          "audio": "exam-l5-l34-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "事件",
+          "pinyin": "shìjiàn",
+          "english": "event; occurrence",
+          "audio": "exam-l5-l34-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "试卷",
+          "pinyin": "shìjuàn",
+          "english": "exam paper; test sheet",
+          "audio": "exam-l5-l34-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "时刻",
+          "pinyin": "shíkè",
+          "english": "moment; at all times",
+          "audio": "exam-l5-l34-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "实力",
+          "pinyin": "shílì",
+          "english": "strength; real ability",
+          "audio": "exam-l5-l34-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "失恋",
+          "pinyin": "shīliàn",
+          "english": "to go through a breakup",
+          "audio": "exam-l5-l34-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "失眠",
+          "pinyin": "shīmián",
+          "english": "to suffer from sleeplessness",
+          "audio": "exam-l5-l34-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "市民",
+          "pinyin": "shìmín",
+          "english": "city dweller; resident",
+          "audio": "exam-l5-l34-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这个社区设施很好。",
+          "pinyin": "Zhège shèqū shèshī hěn hǎo.",
+          "english": "This community has good facilities.",
+          "audio": "exam-l5-l34-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他喜欢摄影，时常拍诗一样的照片。",
+          "pinyin": "Tā xǐhuan shèyǐng, shícháng pāi shī yíyàng de zhàopiàn.",
+          "english": "He enjoys photography and often takes poem-like photos.",
+          "audio": "exam-l5-l34-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这里的气候湿润，植物生长得很好。",
+          "pinyin": "Zhèlǐ de qìhòu shīrùn, zhíwù shēngzhǎng de hěn hǎo.",
+          "english": "The climate here is humid and plants grow well.",
+          "audio": "exam-l5-l34-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "那个神话很神秘，给人深刻的印象。",
+          "pinyin": "Nàge shénhuà hěn shénmì, gěi rén shēnkè de yìnxiàng.",
+          "english": "That myth is mysterious and leaves a deep impression.",
+          "audio": "exam-l5-l34-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我们要深入研究这段深远的历史。",
+          "pinyin": "Wǒmen yào shēnrù yánjiū zhè duàn shēnyuǎn de lìshǐ.",
+          "english": "We should study this far-reaching history in depth.",
+          "audio": "exam-l5-l34-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我们的友谊很深厚。",
+          "pinyin": "Wǒmen de yǒuyì hěn shēnhòu.",
+          "english": "Our friendship is deep.",
+          "audio": "exam-l5-l34-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "剪纸式样里，兔的生肖很常见。",
+          "pinyin": "Jiǎnzhǐ shìyàng lǐ, tù de shēngxiào hěn chángjiàn.",
+          "english": "In paper-cut designs, the rabbit zodiac sign is common.",
+          "audio": "exam-l5-l34-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "请设置适当的时间，避免时差带来的事故。",
+          "pinyin": "Qǐng shèzhì shìdàng de shíjiān, bìmiǎn shíchā dài lái de shìgù.",
+          "english": "Please set a suitable time to avoid trouble caused by jet lag.",
+          "audio": "exam-l5-l34-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "考试时，试卷上的问题让他失眠。",
+          "pinyin": "Kǎoshì shí, shìjuàn shàng de wèntí ràng tā shīmián.",
+          "english": "During the exam, the questions on the paper kept him awake.",
+          "audio": "exam-l5-l34-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "失恋后，他通过实践提升了实力。",
+          "pinyin": "Shīliàn hòu, tā tōngguò shíjiàn tíshēng le shílì.",
+          "english": "After a breakup, he improved his ability through practice.",
+          "audio": "exam-l5-l34-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这个时代里，事件使得市民很激动。",
+          "pinyin": "Zhège shídài lǐ, shìjiàn shǐde shìmín hěn jīdòng.",
+          "english": "In this era, events stir up the city residents.",
+          "audio": "exam-l5-l34-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他像孩子似的，在每一时刻都努力。",
+          "pinyin": "Tā xiàng háizi shìde, zài měi yì shíkè dōu nǔlì.",
+          "english": "He is like a child, working hard at every moment.",
+          "audio": "exam-l5-l34-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l35",
+      "title": "Work, Study, and Real Results",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Shíyàn means an experiment, while shìyàn is a trial or test. A shíyànshì is a lab where you do both.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l35-b1.mp3",
+          "say": "Shr yen means an experiment, while shr yen is a trial or test. A shr yen shr is a lab where you do both."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "她在实验室做实验，也试验新机器。",
+          "pinyin": "Tā zài shíyànshì zuò shíyàn, yě shìyàn xīn jīqì.",
+          "translation": "She does experiments in the lab and tests new machines.",
+          "audio": "exam-l5-l35-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Shíshī and shíxíng both mean to carry out. Shíshī is more formal and travels with policies and plans.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l35-b3.mp3",
+          "say": "Shr shr and shr shing both mean to carry out. Shr shr is more formal and travels with policies and plans."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "公司实施了计划，也实行了新制度。",
+          "pinyin": "Gōngsī shíshī le jìhuà, yě shíxíng le xīn zhìdù.",
+          "translation": "The company carried out the plan and introduced a new system.",
+          "audio": "exam-l5-l35-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Shíyòng has several readings: edible, practical, to try out, or to apply. The characters stay the same; the context decides.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l35-b5.mp3",
+          "say": "Shr yong has several readings: edible, practical, to try out, or to apply. The characters stay the same; the context decides."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这种食物可以食用，也很实用。",
+          "pinyin": "Zhè zhǒng shíwù kěyǐ shíyòng, yě hěn shíyòng.",
+          "translation": "This food is edible and also very practical.",
+          "audio": "exam-l5-l35-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Shíxiàn means to achieve and shìxiān means beforehand. Doing a task shìxiān helps you shíxiàn a goal.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l35-b7.mp3",
+          "say": "Shr shen means to achieve and shr shen means beforehand. Doing a task shr shen helps you shr shen a goal."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "事先做好准备，才能实现目标。",
+          "pinyin": "Shìxiān zuò hǎo zhǔnbèi, cáinéng shíxiàn mùbiāo.",
+          "translation": "Prepare in advance in order to reach your goal.",
+          "audio": "exam-l5-l35-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Shǐzhōng means always, from beginning to end. Shǒucì means for the first time. Both are frequent in reports.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l35-b9.mp3",
+          "say": "Shr jong means always, from beginning to end. Sho tsee means for the first time. Both are frequent in reports."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他始终认真，首次实习就很出色。",
+          "pinyin": "Tā shǐzhōng rènzhēn, shǒucì shíxí jiù hěn chūsè.",
+          "translation": "He is always serious, and his first internship went very well.",
+          "audio": "exam-l5-l35-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Shōuhuò means harvest or gain, and shōují means to collect. You shōují data and then shōuhuò results.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l35-b11.mp3",
+          "say": "Shoh hwo means harvest or gain, and shoh jee means to collect. You shoh jee data and then shoh hwo results."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "收集资料后，我们收获很大。",
+          "pinyin": "Shōují zīliào hòu, wǒmen shōuhuò hěn dà.",
+          "translation": "After collecting materials, we gained a great deal.",
+          "audio": "exam-l5-l35-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "时期",
+          "pinyin": "shíqī",
+          "english": "period; stretch of time",
+          "audio": "exam-l5-l35-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "诗人",
+          "pinyin": "shīrén",
+          "english": "writer of poems; poet",
+          "audio": "exam-l5-l35-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "实施",
+          "pinyin": "shíshī",
+          "english": "to put into effect; implement",
+          "audio": "exam-l5-l35-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "事实",
+          "pinyin": "shìshí",
+          "english": "reality; the actual facts",
+          "audio": "exam-l5-l35-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "石头",
+          "pinyin": "shítou",
+          "english": "stone; a piece of rock",
+          "audio": "exam-l5-l35-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "视为",
+          "pinyin": "shìwéi",
+          "english": "to regard as; look on as",
+          "audio": "exam-l5-l35-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "事物",
+          "pinyin": "shìwù",
+          "english": "thing; object; matter",
+          "audio": "exam-l5-l35-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "失误",
+          "pinyin": "shīwù",
+          "english": "a slip; error; to blunder",
+          "audio": "exam-l5-l35-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "实习",
+          "pinyin": "shíxí",
+          "english": "internship; to work as an intern",
+          "audio": "exam-l5-l35-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "实现",
+          "pinyin": "shíxiàn",
+          "english": "to achieve; make real",
+          "audio": "exam-l5-l35-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "事先",
+          "pinyin": "shìxiān",
+          "english": "beforehand; in advance",
+          "audio": "exam-l5-l35-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "实行",
+          "pinyin": "shíxíng",
+          "english": "to carry out; put in force",
+          "audio": "exam-l5-l35-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "实验",
+          "pinyin": "shíyàn",
+          "english": "experiment; to experiment",
+          "audio": "exam-l5-l35-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "试验",
+          "pinyin": "shìyàn",
+          "english": "trial; to test out",
+          "audio": "exam-l5-l35-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "实验室",
+          "pinyin": "shíyànshì",
+          "english": "laboratory; experiment room",
+          "audio": "exam-l5-l35-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "事业",
+          "pinyin": "shìyè",
+          "english": "career; life's work",
+          "audio": "exam-l5-l35-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "失业",
+          "pinyin": "shīyè",
+          "english": "to be out of work; job loss",
+          "audio": "exam-l5-l35-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "实用",
+          "pinyin": "shíyòng",
+          "english": "practical; of real use",
+          "audio": "exam-l5-l35-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "食用",
+          "pinyin": "shíyòng",
+          "english": "edible; fit to eat",
+          "audio": "exam-l5-l35-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "试用",
+          "pinyin": "shìyòng",
+          "english": "to try out; on approval",
+          "audio": "exam-l5-l35-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "适用",
+          "pinyin": "shìyòng",
+          "english": "applicable; to apply to",
+          "audio": "exam-l5-l35-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "始终",
+          "pinyin": "shǐzhōng",
+          "english": "from start to finish; continually",
+          "audio": "exam-l5-l35-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "守",
+          "pinyin": "shǒu",
+          "english": "to guard; to keep; observe",
+          "audio": "exam-l5-l35-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "首次",
+          "pinyin": "shǒucì",
+          "english": "for the first time; debut",
+          "audio": "exam-l5-l35-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "手段",
+          "pinyin": "shǒuduàn",
+          "english": "method; means; measure",
+          "audio": "exam-l5-l35-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "手工",
+          "pinyin": "shǒugōng",
+          "english": "by hand; handmade work",
+          "audio": "exam-l5-l35-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "收获",
+          "pinyin": "shōuhuò",
+          "english": "harvest; gain; reward",
+          "audio": "exam-l5-l35-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "收集",
+          "pinyin": "shōují",
+          "english": "to gather; collect",
+          "audio": "exam-l5-l35-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "售价",
+          "pinyin": "shòujià",
+          "english": "selling price; tagged cost",
+          "audio": "exam-l5-l35-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "收看",
+          "pinyin": "shōukàn",
+          "english": "to watch; tune in to",
+          "audio": "exam-l5-l35-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "那个时期，诗人写了许多诗。",
+          "pinyin": "Nàge shíqī, shīrén xiě le xǔduō shī.",
+          "english": "During that period, the poet wrote many poems.",
+          "audio": "exam-l5-l35-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "事实说明，这个办法是可行的。",
+          "pinyin": "Shìshí shuōmíng, zhège bànfǎ shì kěxíng de.",
+          "english": "The facts show that this method works.",
+          "audio": "exam-l5-l35-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这块石头做成手工艺术品，既实用又好看。",
+          "pinyin": "Zhè kuài shítou zuò chéng shǒugōng yìshùpǐn, jì shíyòng yòu hǎokàn.",
+          "english": "This stone made into a handmade artwork is both practical and good-looking.",
+          "audio": "exam-l5-l35-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他把失败视为一次失误。",
+          "pinyin": "Tā bǎ shībài shìwéi yí cì shīwù.",
+          "english": "He viewed the failure as one mistake.",
+          "audio": "exam-l5-l35-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "她在实验室做实验，试验新产品。",
+          "pinyin": "Tā zài shíyànshì zuò shíyàn, shìyàn xīn chǎnpǐn.",
+          "english": "She does experiments in the lab, testing new products.",
+          "audio": "exam-l5-l35-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "实习期间，他始终认真守时。",
+          "pinyin": "Shíxí qījiān, tā shǐzhōng rènzhēn shǒushí.",
+          "english": "During his internship, he was always punctual.",
+          "audio": "exam-l5-l35-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "公司实施了新政策，实行了新手段。",
+          "pinyin": "Gōngsī shíshī le xīn zhèngcè, shíxíng le xīn shǒuduàn.",
+          "english": "The company implemented new policies and adopted new methods.",
+          "audio": "exam-l5-l35-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "事先收集资料，才实现了目标。",
+          "pinyin": "Shìxiān shōují zīliào, cái shíxiàn le mùbiāo.",
+          "english": "By gathering materials in advance, he achieved his goal.",
+          "audio": "exam-l5-l35-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这种食物可以食用，售价也不高。",
+          "pinyin": "Zhè zhǒng shíwù kěyǐ shíyòng, shòujià yě bù gāo.",
+          "english": "This food is edible and its price is not high.",
+          "audio": "exam-l5-l35-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "试用之后，我们发现它适用于多数事物。",
+          "pinyin": "Shìyòng zhīhòu, wǒmen fāxiàn tā shìyòng yú duōshù shìwù.",
+          "english": "After trying it, we found it applies to most things.",
+          "audio": "exam-l5-l35-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他首次收看这个节目，收获很大。",
+          "pinyin": "Tā shǒucì shōukàn zhège jiémù, shōuhuò hěn dà.",
+          "english": "He watched this program for the first time and gained a lot.",
+          "audio": "exam-l5-l35-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "即使失业，他也没有放弃自己的事业。",
+          "pinyin": "Jíshǐ shīyè, tā yě méiyǒu fàngqì zìjǐ de shìyè.",
+          "english": "Even after losing his job, he did not give up on his career.",
+          "audio": "exam-l5-l35-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

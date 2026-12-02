@@ -1,0 +1,122 @@
+<UserControl FontFamily="{StaticResource AppFontFamily}"
+    x:Class="ChineseLearningApp.Views.LecturePage"
+    x:Name="LectureRoot"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer
+        VerticalScrollBarVisibility="Visible"
+        HorizontalScrollBarVisibility="Disabled">
+        <Grid Padding="16">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock
+                Text="{Binding Lesson.Title}"
+                FontSize="24"
+                FontWeight="SemiBold"
+                TextWrapping="Wrap" />
+
+            <StackPanel Grid.Row="1" Spacing="6" Margin="0,12,0,16">
+                <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
+                    <Grid ColumnSpacing="12" HorizontalAlignment="Left">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Text="Pinyin"
+                            FontSize="12"
+                            Opacity="0.7" />
+                        <ToggleSwitch
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            IsOn="{Binding ShowPinyin, Mode=TwoWay}"
+                            MinWidth="0" />
+                        <Button
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Content="{Binding PlayPauseLabel}"
+                            Command="{Binding PlayPauseCommand}"
+                            VerticalAlignment="Center" />
+                        <Button
+                            Grid.Row="1"
+                            Grid.Column="2"
+                            Content="Stop"
+                            Command="{Binding StopCommand}"
+                            VerticalAlignment="Center" />
+                        <TextBlock
+                            Grid.Row="0"
+                            Grid.Column="3"
+                            Text="Speed"
+                            FontSize="12"
+                            Opacity="0.7" />
+                        <ComboBox
+                            Grid.Row="1"
+                            Grid.Column="3"
+                            ItemsSource="{Binding Rates}"
+                            SelectedItem="{Binding Rate, Mode=TwoWay}"
+                            VerticalAlignment="Center" />
+                    </Grid>
+                </ScrollViewer>
+                <Button
+                    Content="Practice this lesson"
+                    Command="{Binding GoToPracticeCommand}"
+                    HorizontalAlignment="Left"
+                    Padding="12,4"
+                    Margin="0,4,0,0" />
+                <TextBlock
+                    Text="{Binding NoticeText}"
+                    FontSize="13"
+                    Opacity="0.7"
+                    TextWrapping="Wrap" />
+            </StackPanel>
+
+            <ListView
+                Grid.Row="2"
+                ItemsSource="{Binding Blocks}"
+                SelectedItem="{Binding SelectedBlock, Mode=TwoWay}"
+                ScrollViewer.VerticalScrollBarVisibility="Disabled">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Padding="8" ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Button
+                                Grid.Column="0"
+                                Content="Play"
+                                VerticalAlignment="Top"
+                                Command="{Binding ElementName=LectureRoot, Path=DataContext.PlayBlockCommand}"
+                                CommandParameter="{Binding}" />
+                            <StackPanel Grid.Column="1" Spacing="4">
+                                <TextBlock Text="{Binding Text}" TextWrapping="Wrap" FontSize="16" />
+                                <TextBlock
+                                    Text="{Binding Pinyin}"
+                                    TextWrapping="Wrap"
+                                    FontSize="14"
+                                    Opacity="0.7"
+                                    Visibility="{Binding PinyinVisible, Converter={StaticResource BoolToVisibility}}" />
+                                <TextBlock Text="{Binding Translation}" TextWrapping="Wrap" FontSize="13" Opacity="0.6" />
+                            </StackPanel>
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

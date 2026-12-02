@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l126",
+      "title": "Tracing Roots and Voicing Grudges",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word 怨 (yuàn) means resentment or blame, while 怨气 (yuànqì) is the mood that lingers after a dispute. 怨 (yuàn) also appears in 怨言 (yuànyán), a complaint.",
+          "say": "The word 怨 (yoo-en) means resentment or blame, while 怨气 (yoo-en-chee) is the mood that lingers after a dispute. 怨 (yoo-en) also appears in 怨言 (yoo-en-yen), a complaint.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l126-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他心里有怨气，说话带着怨言。",
+          "pinyin": "Tā xīnlǐ yǒu yuànqì, shuōhuà dài zhe yuànyán.",
+          "translation": "He feels resentful, and his words are full of complaints.",
+          "audio": "exam-l7-l126-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "原创 (yuánchuàng) means original creation; pair it with 作品 (zuòpǐn) to speak of original work. 原型 (yuánxíng), the original model, and 原装 (yuánzhuāng), genuine factory packaging, share 原 (yuán), meaning original.",
+          "say": "原创 (yoo-en-chwang) means original creation; pair it with 作品 (zwoh-pin) to speak of original work. 原型 (yoo-en-shing), the original model, and 原装 (yoo-en-jwang), genuine factory packaging, share 原 (yoo-en), meaning original.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l126-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这部原创电影的原型来自真实故事。",
+          "pinyin": "Zhè bù yuánchuàng diànyǐng de yuánxíng láizì zhēnshí gùshi.",
+          "translation": "The prototype of this original film came from a true story.",
+          "audio": "exam-l7-l126-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "渊源 (yuānyuán) describes a deep historical root, and 源远流长 (yuányuǎn-liúcháng) praises a long, rich heritage. Both use 源 (yuán), source; 源头 (yuántóu) is the literal headwater.",
+          "say": "渊源 (yoo-en-yoo-en) describes a deep historical root, and 源远流长 (yoo-en-yoo-en lyoo-chahng) praises a long, rich heritage. Both use 源 (yoo-en), source; 源头 (yoo-en-toe) is the literal headwater.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l126-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这条河源远流长，源头在远方。",
+          "pinyin": "Zhè tiáo hé yuányuǎn-liúcháng, yuántóu zài yuǎnfāng.",
+          "translation": "This river has a long history, its source far away.",
+          "audio": "exam-l7-l126-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "援助 (yuánzhù) means aid or assistance; it is formal and often used for relief work. 救援 (jiùyuán) is rescue, a close relative.",
+          "say": "援助 (yoo-en-joo) means aid or assistance; it is formal and often used for relief work. 救援 (jyo-yoo-en) is rescue, a close relative.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l126-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "大家援助了受灾的园区。",
+          "pinyin": "Dàjiā yuánzhù le shòuzāi de yuánqū.",
+          "translation": "Everyone aided the affected industrial park.",
+          "audio": "exam-l7-l126-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "岳父 (yuèfù) and 岳母 (yuèmǔ) are the wife's parents; 岳 (yuè) is a respectful root. 乐队 (yuèduì) uses the same sound but a different character for music.",
+          "say": "岳父 (yew-foo) and 岳母 (yew-moo) are the wife's parents; 岳 (yew) is a respectful root. 乐队 (yew-dway) uses the same sound but a different character for music.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l126-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "岳父送给乐队一份乐谱。",
+          "pinyin": "Yuèfù sòng gěi yuèduì yí fèn yuèpǔ.",
+          "translation": "The father in law gave the band a sheet of music.",
+          "audio": "exam-l7-l126-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "阅览 (yuèlǎn) is to read or browse, common in 阅览室 (yuèlǎnshì), a reading room. 阅历 (yuèlì) is experience built over years.",
+          "say": "阅览 (yew-lan) is to read or browse, common in 阅览室 (yew-lan-shih), a reading room. 阅历 (yew-lee) is experience built over years.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l126-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他阅历丰富，常在阅览室看书。",
+          "pinyin": "Tā yuèlì fēngfù, cháng zài yuèlǎnshì kàn shū.",
+          "translation": "He is experienced and often reads in the reading room.",
+          "audio": "exam-l7-l126-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "怨",
+          "pinyin": "yuàn",
+          "english": "to blame; resentment",
+          "audio": "exam-l7-l126-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "冤",
+          "pinyin": "yuān",
+          "english": "wrongful; injustice",
+          "audio": "exam-l7-l126-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "原创",
+          "pinyin": "yuánchuàng",
+          "english": "original creation",
+          "audio": "exam-l7-l126-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "缘分",
+          "pinyin": "yuánfèn",
+          "english": "fateful bond; affinity",
+          "audio": "exam-l7-l126-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "原告",
+          "pinyin": "yuángào",
+          "english": "plaintiff",
+          "audio": "exam-l7-l126-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "缘故",
+          "pinyin": "yuángù",
+          "english": "reason; cause",
+          "audio": "exam-l7-l126-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "怨恨",
+          "pinyin": "yuànhèn",
+          "english": "resentment; grudge",
+          "audio": "exam-l7-l126-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "远见",
+          "pinyin": "yuǎnjiàn",
+          "english": "foresight; long view",
+          "audio": "exam-l7-l126-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "远近闻名",
+          "pinyin": "yuǎnjìn-wénmíng",
+          "english": "famous far and wide",
+          "audio": "exam-l7-l126-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "元老",
+          "pinyin": "yuánlǎo",
+          "english": "senior founding member",
+          "audio": "exam-l7-l126-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "怨气",
+          "pinyin": "yuànqì",
+          "english": "resentful air; grudge",
+          "audio": "exam-l7-l126-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "园区",
+          "pinyin": "yuánqū",
+          "english": "park; industrial zone",
+          "audio": "exam-l7-l126-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "源泉",
+          "pinyin": "yuánquán",
+          "english": "source; fountainhead",
+          "audio": "exam-l7-l126-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "院士",
+          "pinyin": "yuànshì",
+          "english": "academician",
+          "audio": "exam-l7-l126-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "元首",
+          "pinyin": "yuánshǒu",
+          "english": "head of state",
+          "audio": "exam-l7-l126-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "源头",
+          "pinyin": "yuántóu",
+          "english": "source; origin",
+          "audio": "exam-l7-l126-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "冤枉",
+          "pinyin": "yuānwang",
+          "english": "wronged; to wrong someone",
+          "audio": "exam-l7-l126-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "原型",
+          "pinyin": "yuánxíng",
+          "english": "original model; prototype",
+          "audio": "exam-l7-l126-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "怨言",
+          "pinyin": "yuànyán",
+          "english": "complaint; grumbling",
+          "audio": "exam-l7-l126-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "渊源",
+          "pinyin": "yuānyuán",
+          "english": "deep root; origin",
+          "audio": "exam-l7-l126-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "源源不断",
+          "pinyin": "yuányuán-búduàn",
+          "english": "continuous; incessant",
+          "audio": "exam-l7-l126-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "源远流长",
+          "pinyin": "yuányuǎn-liúcháng",
+          "english": "long and rich history",
+          "audio": "exam-l7-l126-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "原汁原味",
+          "pinyin": "yuánzhī-yuánwèi",
+          "english": "authentic; original flavor",
+          "audio": "exam-l7-l126-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "援助",
+          "pinyin": "yuánzhù",
+          "english": "aid; assistance",
+          "audio": "exam-l7-l126-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "原装",
+          "pinyin": "yuánzhuāng",
+          "english": "genuine factory packaging",
+          "audio": "exam-l7-l126-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "预备",
+          "pinyin": "yùbèi",
+          "english": "to prepare; reserve",
+          "audio": "exam-l7-l126-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "渔船",
+          "pinyin": "yúchuán",
+          "english": "fishing boat",
+          "audio": "exam-l7-l126-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "愚蠢",
+          "pinyin": "yúchǔn",
+          "english": "foolish; stupid",
+          "audio": "exam-l7-l126-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "余地",
+          "pinyin": "yúdì",
+          "english": "room; leeway",
+          "audio": "exam-l7-l126-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "曰",
+          "pinyin": "yuē",
+          "english": "to say; called",
+          "audio": "exam-l7-l126-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "约定俗成",
+          "pinyin": "yuēdìng-súchéng",
+          "english": "established by convention",
+          "audio": "exam-l7-l126-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "乐队",
+          "pinyin": "yuèduì",
+          "english": "band; orchestra",
+          "audio": "exam-l7-l126-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "悦耳",
+          "pinyin": "yuè'ěr",
+          "english": "pleasant to the ear",
+          "audio": "exam-l7-l126-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "越发",
+          "pinyin": "yuèfā",
+          "english": "increasingly; all the more",
+          "audio": "exam-l7-l126-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "岳父",
+          "pinyin": "yuèfù",
+          "english": "father in law",
+          "audio": "exam-l7-l126-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "越过",
+          "pinyin": "yuèguò",
+          "english": "to cross; to surpass",
+          "audio": "exam-l7-l126-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "阅览",
+          "pinyin": "yuèlǎn",
+          "english": "to read; to browse",
+          "audio": "exam-l7-l126-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "阅历",
+          "pinyin": "yuèlì",
+          "english": "life experience",
+          "audio": "exam-l7-l126-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "岳母",
+          "pinyin": "yuèmǔ",
+          "english": "mother in law",
+          "audio": "exam-l7-l126-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "乐谱",
+          "pinyin": "yuèpǔ",
+          "english": "musical score; sheet music",
+          "audio": "exam-l7-l126-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这件事的缘故还不清楚。",
+          "pinyin": "Zhè jiàn shì de yuángù hái bù qīngchu.",
+          "english": "The reason for this matter is still unclear.",
+          "audio": "exam-l7-l126-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他的原创作品很受欢迎。",
+          "pinyin": "Tā de yuánchuàng zuòpǐn hěn shòu huānyíng.",
+          "english": "His original works are very popular.",
+          "audio": "exam-l7-l126-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我们之间有缘分。",
+          "pinyin": "Wǒmen zhī jiān yǒu yuánfèn.",
+          "english": "There is a fateful bond between us.",
+          "audio": "exam-l7-l126-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "原告提出了新的证据。",
+          "pinyin": "Yuángào tí chū le xīn de zhèngjù.",
+          "english": "The plaintiff presented new evidence.",
+          "audio": "exam-l7-l126-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他说话带着怨气。",
+          "pinyin": "Tā shuōhuà dài zhe yuànqì.",
+          "english": "He spoke in a resentful tone.",
+          "audio": "exam-l7-l126-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这园区里有很多公司。",
+          "pinyin": "Zhè yuánqū lǐ yǒu hěn duō gōngsī.",
+          "english": "There are many companies in this park.",
+          "audio": "exam-l7-l126-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "知识是力量的源泉。",
+          "pinyin": "Zhīshì shì lìliàng de yuánquán.",
+          "english": "Knowledge is the source of power.",
+          "audio": "exam-l7-l126-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他是公司的元老。",
+          "pinyin": "Tā shì gōngsī de yuánlǎo.",
+          "english": "He is a senior founding member of the company.",
+          "audio": "exam-l7-l126-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "源头的水很干净。",
+          "pinyin": "Yuántóu de shuǐ hěn gānjìng.",
+          "english": "The water at the source is clean.",
+          "audio": "exam-l7-l126-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这首曲子的乐谱不见了。",
+          "pinyin": "Zhè shǒu qǔzi de yuèpǔ bù jiàn le.",
+          "english": "The sheet music for this tune is missing.",
+          "audio": "exam-l7-l126-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "乐队明天要演出。",
+          "pinyin": "Yuèduì míngtiān yào yǎnchū.",
+          "english": "The band is performing tomorrow.",
+          "audio": "exam-l7-l126-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "越过这座山就到了。",
+          "pinyin": "Yuèguò zhè zuò shān jiù dào le.",
+          "english": "Once you cross this mountain, you arrive.",
+          "audio": "exam-l7-l126-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l127",
+      "title": "Hunches, Harvests and Hidden Meanings",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "预感 (yùgǎn) is a hunch about the future, while 预见 (yùjiàn) is more reasoned foresight. 预告 (yùgào) is an advance notice, and 预警 (yùjǐng) is an early warning.",
+          "say": "预感 (yoo-gan) is a hunch about the future, while 预见 (yoo-jen) is more reasoned foresight. 预告 (yoo-gow) is an advance notice, and 预警 (yoo-jing) is an early warning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l127-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他有预感，所以提前做了预告。",
+          "pinyin": "Tā yǒu yùgǎn, suǒyǐ tíqián zuò le yùgào.",
+          "translation": "He had a hunch, so he gave notice ahead of time.",
+          "audio": "exam-l7-l127-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "愚昧 (yúmèi) means ignorant, and 愚公移山 (yúgōng-yíshān) is the famous idiom about perseverance. Its tone is admiring, not mocking.",
+          "say": "愚昧 (yoo-may) means ignorant, and 愚公移山 (yoo-gong ee-shan) is the famous idiom about perseverance. Its tone is admiring, not mocking.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l127-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他不愚昧，做事很有毅力。",
+          "pinyin": "Tā bù yúmèi, zuòshì hěn yǒu yìlì.",
+          "translation": "He is not ignorant; he acts with great perseverance.",
+          "audio": "exam-l7-l127-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "运筹帷幄 (yùnchóu-wéiwò) means to plan from the command tent. 酝酿 (yùnniàng) is to brew or deliberate before a decision; both are formal and suit writing.",
+          "say": "运筹帷幄 (yoon-cho way-woh) means to plan from the command tent. 酝酿 (yoon-nyahng) is to brew or deliberate before a decision; both are formal and suit writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l127-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "领导在后方运筹帷幄。",
+          "pinyin": "Lǐngdǎo zài hòufāng yùnchóu-wéiwò.",
+          "translation": "The leaders plan strategy from the rear.",
+          "audio": "exam-l7-l127-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "与日俱增 (yǔrì-jùzēng) means to grow each passing day; 与时俱进 (yǔshí-jùjìn) means to keep pace with the times. Both begin with 与 (yǔ), with.",
+          "say": "与日俱增 (yoo-ry joo-zeng) means to grow each passing day; 与时俱进 (yoo-shih joo-jin) means to keep pace with the times. Both begin with 与 (yoo), with.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l127-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "观众与日俱增，节目与时俱进。",
+          "pinyin": "Guānzhòng yǔrì-jùzēng, jiémù yǔshí-jùjìn.",
+          "translation": "The audience grows daily, and the program keeps pace with the times.",
+          "audio": "exam-l7-l127-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "寓言 (yùyán) is a fable; 预言 (yùyán) is a prediction, same sound but different characters. 寓意 (yùyì) is the moral of a story.",
+          "say": "寓言 (yoo-yen) is a fable; 预言 (yoo-yen) is a prediction, same sound but different characters. 寓意 (yoo-ee) is the moral of a story.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l127-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这则寓言的寓意很深。",
+          "pinyin": "Zhè zé yùyán de yùyì hěn shēn.",
+          "translation": "This fable has a deep moral.",
+          "audio": "exam-l7-l127-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "逾期 (yúqī) means past due, used of deadlines and payments. 预赛 (yùsài) is a preliminary round, and 预售 (yùshòu) is an advance sale; 预 (yù) means beforehand.",
+          "say": "逾期 (yoo-chee) means past due, used of deadlines and payments. 预赛 (yoo-sigh) is a preliminary round, and 预售 (yoo-show) is an advance sale; 预 (yoo) means beforehand.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l127-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "预售开始了，别逾期付款。",
+          "pinyin": "Yùshòu kāishǐ le, bié yúqī fùkuǎn.",
+          "translation": "The advance sale has begun; do not pay late.",
+          "audio": "exam-l7-l127-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "预感",
+          "pinyin": "yùgǎn",
+          "english": "hunch; premonition",
+          "audio": "exam-l7-l127-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "预告",
+          "pinyin": "yùgào",
+          "english": "advance notice; preview",
+          "audio": "exam-l7-l127-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "愚公移山",
+          "pinyin": "yúgōng-yíshān",
+          "english": "perseverance idiom",
+          "audio": "exam-l7-l127-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "愈合",
+          "pinyin": "yùhé",
+          "english": "to heal",
+          "audio": "exam-l7-l127-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "愈加",
+          "pinyin": "yùjiā",
+          "english": "increasingly; more",
+          "audio": "exam-l7-l127-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "预见",
+          "pinyin": "yùjiàn",
+          "english": "to foresee; prediction",
+          "audio": "exam-l7-l127-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "预警",
+          "pinyin": "yùjǐng",
+          "english": "early warning; to alert",
+          "audio": "exam-l7-l127-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "舆论",
+          "pinyin": "yúlùn",
+          "english": "public opinion",
+          "audio": "exam-l7-l127-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "愚昧",
+          "pinyin": "yúmèi",
+          "english": "ignorant; backward",
+          "audio": "exam-l7-l127-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "郁闷",
+          "pinyin": "yùmèn",
+          "english": "gloomy; depressed",
+          "audio": "exam-l7-l127-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "渔民",
+          "pinyin": "yúmín",
+          "english": "fisherman",
+          "audio": "exam-l7-l127-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "熨",
+          "pinyin": "yùn",
+          "english": "to iron clothes",
+          "audio": "exam-l7-l127-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "遇难",
+          "pinyin": "yùnàn",
+          "english": "to perish in an accident",
+          "audio": "exam-l7-l127-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "蕴藏",
+          "pinyin": "yùncáng",
+          "english": "to hold in store",
+          "audio": "exam-l7-l127-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "运筹帷幄",
+          "pinyin": "yùnchóu-wéiwò",
+          "english": "strategic planning idiom",
+          "audio": "exam-l7-l127-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "孕妇",
+          "pinyin": "yùnfù",
+          "english": "pregnant woman",
+          "audio": "exam-l7-l127-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "蕴含",
+          "pinyin": "yùnhán",
+          "english": "to contain; imply",
+          "audio": "exam-l7-l127-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "运河",
+          "pinyin": "yùnhé",
+          "english": "canal",
+          "audio": "exam-l7-l127-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "淤泥",
+          "pinyin": "yūní",
+          "english": "silt; mud",
+          "audio": "exam-l7-l127-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "酝酿",
+          "pinyin": "yùnniàng",
+          "english": "to brew; to deliberate",
+          "audio": "exam-l7-l127-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "陨石",
+          "pinyin": "yǔnshí",
+          "english": "meteorite",
+          "audio": "exam-l7-l127-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "运算",
+          "pinyin": "yùnsuàn",
+          "english": "calculation; operation",
+          "audio": "exam-l7-l127-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "晕头转向",
+          "pinyin": "yūntóu-zhuànxiàng",
+          "english": "dizzy and disoriented",
+          "audio": "exam-l7-l127-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "韵味",
+          "pinyin": "yùnwèi",
+          "english": "charm; lingering flavor",
+          "audio": "exam-l7-l127-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "孕育",
+          "pinyin": "yùnyù",
+          "english": "to nurture; to breed",
+          "audio": "exam-l7-l127-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "运转",
+          "pinyin": "yùnzhuǎn",
+          "english": "to operate; to run",
+          "audio": "exam-l7-l127-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "运作",
+          "pinyin": "yùnzuò",
+          "english": "operation; to function",
+          "audio": "exam-l7-l127-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "逾期",
+          "pinyin": "yúqī",
+          "english": "overdue; past due",
+          "audio": "exam-l7-l127-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "与日俱增",
+          "pinyin": "yǔrì-jùzēng",
+          "english": "to grow day by day",
+          "audio": "exam-l7-l127-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "预赛",
+          "pinyin": "yùsài",
+          "english": "preliminary round",
+          "audio": "exam-l7-l127-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "预示",
+          "pinyin": "yùshì",
+          "english": "to foreshadow; indicate",
+          "audio": "exam-l7-l127-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "与时俱进",
+          "pinyin": "yǔshí-jùjìn",
+          "english": "to keep pace with the times",
+          "audio": "exam-l7-l127-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "预售",
+          "pinyin": "yùshòu",
+          "english": "advance sale",
+          "audio": "exam-l7-l127-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "预算",
+          "pinyin": "yùsuàn",
+          "english": "budget",
+          "audio": "exam-l7-l127-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "遇险",
+          "pinyin": "yùxiǎn",
+          "english": "to meet with danger",
+          "audio": "exam-l7-l127-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "预先",
+          "pinyin": "yùxiān",
+          "english": "beforehand; in advance",
+          "audio": "exam-l7-l127-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "预言",
+          "pinyin": "yùyán",
+          "english": "to predict; prophecy",
+          "audio": "exam-l7-l127-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "寓言",
+          "pinyin": "yùyán",
+          "english": "fable; allegory",
+          "audio": "exam-l7-l127-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "愈演愈烈",
+          "pinyin": "yùyǎn-yùliè",
+          "english": "to intensify",
+          "audio": "exam-l7-l127-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "寓意",
+          "pinyin": "yùyì",
+          "english": "implied meaning; moral",
+          "audio": "exam-l7-l127-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我有一种不祥的预感。",
+          "pinyin": "Wǒ yǒu yì zhǒng bù xiáng de yùgǎn.",
+          "english": "I have a sense of foreboding.",
+          "audio": "exam-l7-l127-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "会议预告已经发出。",
+          "pinyin": "Huìyì yùgào yǐjīng fā chū.",
+          "english": "The meeting notice has been sent out.",
+          "audio": "exam-l7-l127-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他的伤口正在愈合。",
+          "pinyin": "Tā de shāngkǒu zhèngzài yùhé.",
+          "english": "His wound is healing.",
+          "audio": "exam-l7-l127-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "舆论关注这件事。",
+          "pinyin": "Yúlùn guānzhù zhè jiàn shì.",
+          "english": "Public opinion is focused on this matter.",
+          "audio": "exam-l7-l127-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "渔民们一早出海了。",
+          "pinyin": "Yúmín men yì zǎo chū hǎi le.",
+          "english": "The fishermen went out to sea early.",
+          "audio": "exam-l7-l127-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "她把衬衫熨平了。",
+          "pinyin": "Tā bǎ chènshān yùn píng le.",
+          "english": "She ironed the shirt smooth.",
+          "audio": "exam-l7-l127-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "运河连接两座城市。",
+          "pinyin": "Yùnhé liánjiē liǎng zuò chéngshì.",
+          "english": "The canal connects two cities.",
+          "audio": "exam-l7-l127-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "河底有很多淤泥。",
+          "pinyin": "Hédǐ yǒu hěn duō yūní.",
+          "english": "There is a lot of silt at the riverbed.",
+          "audio": "exam-l7-l127-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这个问题需要酝酿很久。",
+          "pinyin": "Zhège wèntí xūyào yùnniàng hěn jiǔ.",
+          "english": "This issue needs a long period of deliberation.",
+          "audio": "exam-l7-l127-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "预算今年增加了。",
+          "pinyin": "Yùsuàn jīnnián zēngjiā le.",
+          "english": "The budget increased this year.",
+          "audio": "exam-l7-l127-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "预言后来实现了。",
+          "pinyin": "Yùyán hòulái shíxiàn le.",
+          "english": "The prediction later came true.",
+          "audio": "exam-l7-l127-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "宇宙比我们想象的更大。",
+          "pinyin": "Yǔzhòu bǐ wǒmen xiǎngxiàng de gèng dà.",
+          "english": "The universe is larger than we imagine.",
+          "audio": "exam-l7-l127-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l128",
+      "title": "Giving Praise and Making Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "予以 (yǔyǐ) is a formal way to say to give: 予以支持 (yǔyǐ zhīchí), to give support. 愉悦 (yúyuè) means joyful, a literary word beside everyday 高兴 (gāoxīng).",
+          "say": "予以 (yoo-ee) is a formal way to say to give: 予以支持 (yoo-ee jih-chih), to give support. 愉悦 (yoo-yew) means joyful, a literary word beside everyday 高兴 (gow-shing).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l128-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "大家予以支持，心情愉悦。",
+          "pinyin": "Dàjiā yǔyǐ zhīchí, xīnqíng yúyuè.",
+          "translation": "Everyone gave support and felt joyful.",
+          "audio": "exam-l7-l128-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "与众不同 (yǔzhòng-bùtóng) means distinct from others; 宇宙 (yǔzhòu) is the universe. 与 (yǔ) means with in the first word.",
+          "say": "与众不同 (yoo-jong boo-tong) means distinct from others; 宇宙 (yoo-joe) is the universe. 与 (yoo) means with in the first word.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l128-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他的想法与众不同。",
+          "pinyin": "Tā de xiǎngfǎ yǔzhòng-bùtóng.",
+          "translation": "His ideas are out of the ordinary.",
+          "audio": "exam-l7-l128-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "栽 (zāi) is to plant, as in 栽培 (zāipéi), to cultivate or groom a person. 栽赃 (zāizāng) means to plant evidence to frame someone, a serious legal term.",
+          "say": "栽 (zigh) is to plant, as in 栽培 (zigh-pay), to cultivate or groom a person. 栽赃 (zigh-zahng) means to plant evidence to frame someone, a serious legal term.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l128-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他们栽培年轻人，却被人栽赃。",
+          "pinyin": "Tāmen zāipéi niánqīngrén, què bèi rén zāizāng.",
+          "translation": "They groomed young people but were framed by others.",
+          "audio": "exam-l7-l128-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "赞 (zàn) is praise: 赞美 (zànměi), 赞叹 (zàntàn), and 赞扬 (zànyáng) all show approval. 赞不绝口 (zànbùjuékǒu) means praise that never stops.",
+          "say": "赞 (zahn) is praise: 赞美 (zahn-may), 赞叹 (zahn-tan), and 赞扬 (zahn-yahng) all show approval. 赞不绝口 (zahn-boo-jyew-koe) means praise that never stops.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l128-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "大家赞不绝口，赞叹他的才华。",
+          "pinyin": "Dàjiā zànbùjuékǒu, zàntàn tā de cáihuá.",
+          "translation": "Everyone praised him endlessly and marveled at his talent.",
+          "audio": "exam-l7-l128-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "造 (zào) is to make: 造福 (zàofú) brings benefit, 造价 (zàojià) is cost, and 造假 (zàojiǎ) is to counterfeit. 造就 (zàojiù) means to train or bring up talent.",
+          "say": "造 (zow) is to make: 造福 (zow-foo) brings benefit, 造价 (zow-jyah) is cost, and 造假 (zow-jyah) is to counterfeit. 造就 (zow-jyo) means to train or bring up talent.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l128-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "造假会提高造价。",
+          "pinyin": "Zàojiǎ huì tígāo zàojià.",
+          "translation": "Counterfeiting raises the cost.",
+          "audio": "exam-l7-l128-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "暂 (zàn) means temporary: 暂且 (zànqiě) means for now. 葬礼 (zànglǐ) is a funeral; note the final ng sound.",
+          "say": "暂 (zahn) means temporary: 暂且 (zahn-chyeh) means for now. 葬礼 (zahng-lee) is a funeral; note the final ng sound.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l128-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "暂且不谈葬礼的事。",
+          "pinyin": "Zànqiě bù tán zànglǐ de shì.",
+          "translation": "Let us not talk about the funeral for now.",
+          "audio": "exam-l7-l128-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "予以",
+          "pinyin": "yǔyǐ",
+          "english": "to give; to grant",
+          "audio": "exam-l7-l128-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "愉悦",
+          "pinyin": "yúyuè",
+          "english": "joyful; delighted",
+          "audio": "exam-l7-l128-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "预兆",
+          "pinyin": "yùzhào",
+          "english": "omen; sign",
+          "audio": "exam-l7-l128-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "与众不同",
+          "pinyin": "yǔzhòng-bùtóng",
+          "english": "out of the ordinary",
+          "audio": "exam-l7-l128-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "宇宙",
+          "pinyin": "yǔzhòu",
+          "english": "universe; cosmos",
+          "audio": "exam-l7-l128-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "砸",
+          "pinyin": "zá",
+          "english": "to smash; to crush",
+          "audio": "exam-l7-l128-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "宰",
+          "pinyin": "zǎi",
+          "english": "to slaughter",
+          "audio": "exam-l7-l128-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "栽",
+          "pinyin": "zāi",
+          "english": "to plant; to topple",
+          "audio": "exam-l7-l128-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "再度",
+          "pinyin": "zàidù",
+          "english": "once again",
+          "audio": "exam-l7-l128-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "再接再厉",
+          "pinyin": "zàijiē-zàilì",
+          "english": "to make persistent efforts",
+          "audio": "exam-l7-l128-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "栽培",
+          "pinyin": "zāipéi",
+          "english": "to cultivate; to groom",
+          "audio": "exam-l7-l128-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "在所难免",
+          "pinyin": "zàisuǒnánmiǎn",
+          "english": "unavoidable",
+          "audio": "exam-l7-l128-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "载体",
+          "pinyin": "zàitǐ",
+          "english": "carrier; medium",
+          "audio": "exam-l7-l128-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "再现",
+          "pinyin": "zàixiàn",
+          "english": "to reappear; to reproduce",
+          "audio": "exam-l7-l128-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "栽赃",
+          "pinyin": "zāizāng",
+          "english": "to plant evidence; frame",
+          "audio": "exam-l7-l128-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "在职",
+          "pinyin": "zàizhí",
+          "english": "on the job",
+          "audio": "exam-l7-l128-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "杂技",
+          "pinyin": "zájì",
+          "english": "acrobatics",
+          "audio": "exam-l7-l128-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "杂交",
+          "pinyin": "zájiāo",
+          "english": "to crossbreed",
+          "audio": "exam-l7-l128-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "杂乱无章",
+          "pinyin": "záluàn-wúzhāng",
+          "english": "messy and disorderly",
+          "audio": "exam-l7-l128-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "暂",
+          "pinyin": "zàn",
+          "english": "temporary; for now",
+          "audio": "exam-l7-l128-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "攒",
+          "pinyin": "zǎn",
+          "english": "to accumulate; save up",
+          "audio": "exam-l7-l128-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "赞不绝口",
+          "pinyin": "zànbùjuékǒu",
+          "english": "praise without cease",
+          "audio": "exam-l7-l128-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "葬",
+          "pinyin": "zàng",
+          "english": "to bury",
+          "audio": "exam-l7-l128-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "葬礼",
+          "pinyin": "zànglǐ",
+          "english": "funeral",
+          "audio": "exam-l7-l128-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "赞美",
+          "pinyin": "zànměi",
+          "english": "to praise; extol",
+          "audio": "exam-l7-l128-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "暂且",
+          "pinyin": "zànqiě",
+          "english": "for the time being",
+          "audio": "exam-l7-l128-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "赞叹",
+          "pinyin": "zàntàn",
+          "english": "to marvel; exclaim in admiration",
+          "audio": "exam-l7-l128-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "赞许",
+          "pinyin": "zànxǔ",
+          "english": "to approve; commend",
+          "audio": "exam-l7-l128-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "赞扬",
+          "pinyin": "zànyáng",
+          "english": "to praise; commend",
+          "audio": "exam-l7-l128-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "赞助",
+          "pinyin": "zànzhù",
+          "english": "to sponsor",
+          "audio": "exam-l7-l128-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "凿",
+          "pinyin": "záo",
+          "english": "to chisel; to drill",
+          "audio": "exam-l7-l128-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "灶",
+          "pinyin": "zào",
+          "english": "stove; kitchen range",
+          "audio": "exam-l7-l128-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "枣",
+          "pinyin": "zǎo",
+          "english": "jujube; date",
+          "audio": "exam-l7-l128-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "造福",
+          "pinyin": "zàofú",
+          "english": "to bring benefit",
+          "audio": "exam-l7-l128-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "造价",
+          "pinyin": "zàojià",
+          "english": "construction cost",
+          "audio": "exam-l7-l128-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "造假",
+          "pinyin": "zàojiǎ",
+          "english": "to counterfeit; fake",
+          "audio": "exam-l7-l128-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "造就",
+          "pinyin": "zàojiù",
+          "english": "to train; bring up",
+          "audio": "exam-l7-l128-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "早年",
+          "pinyin": "zǎonián",
+          "english": "early years",
+          "audio": "exam-l7-l128-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "糟粕",
+          "pinyin": "zāopò",
+          "english": "dross; worthless residue",
+          "audio": "exam-l7-l128-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "早日",
+          "pinyin": "zǎorì",
+          "english": "at an early date; soon",
+          "audio": "exam-l7-l128-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "公司予以支持。",
+          "pinyin": "Gōngsī yǔyǐ zhīchí.",
+          "english": "The company gave its support.",
+          "audio": "exam-l7-l128-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "大家心情愉悦。",
+          "pinyin": "Dàjiā xīnqíng yúyuè.",
+          "english": "Everyone was in a cheerful mood.",
+          "audio": "exam-l7-l128-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这是好的兆头。",
+          "pinyin": "Zhè shì hǎo de zhàotou.",
+          "english": "This is a good omen.",
+          "audio": "exam-l7-l128-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他的想法与众不同。",
+          "pinyin": "Tā de xiǎngfǎ yǔzhòng-bùtóng.",
+          "english": "His ideas are out of the ordinary.",
+          "audio": "exam-l7-l128-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他不小心砸碎了杯子。",
+          "pinyin": "Tā bù xiǎoxīn zá suì le bēizi.",
+          "english": "He accidentally smashed the cup.",
+          "audio": "exam-l7-l128-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "农民在田里栽树。",
+          "pinyin": "Nóngmín zài tián lǐ zāi shù.",
+          "english": "The farmers plant trees in the fields.",
+          "audio": "exam-l7-l128-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他再度当选。",
+          "pinyin": "Tā zàidù dāngxuǎn.",
+          "english": "He was elected once again.",
+          "audio": "exam-l7-l128-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "文字是文化的载体。",
+          "pinyin": "Wénzì shì wénhuà de zàitǐ.",
+          "english": "Writing is the carrier of culture.",
+          "audio": "exam-l7-l128-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "杂技表演很精彩。",
+          "pinyin": "Zájì biǎoyǎn hěn jīngcǎi.",
+          "english": "The acrobatic performance was spectacular.",
+          "audio": "exam-l7-l128-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他赞不绝口。",
+          "pinyin": "Tā zànbùjuékǒu.",
+          "english": "He praised it without cease.",
+          "audio": "exam-l7-l128-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我们要造福后代。",
+          "pinyin": "Wǒmen yào zàofú hòudài.",
+          "english": "We should benefit future generations.",
+          "audio": "exam-l7-l128-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "不要造假。",
+          "pinyin": "Bùyào zàojiǎ.",
+          "english": "Do not counterfeit.",
+          "audio": "exam-l7-l128-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l129",
+      "title": "Blame, Growth and Decisive Acts",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "糟蹋 (zāotà) means to waste or spoil, and 遭殃 (zāoyāng) means to suffer misfortune. Both begin with 糟 (zāo) but differ in the second syllable.",
+          "say": "糟蹋 (zow-tah) means to waste or spoil, and 遭殃 (zow-yahng) means to suffer misfortune. Both begin with 糟 (zow) but differ in the second syllable.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l129-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "糟蹋粮食的人最后遭殃。",
+          "pinyin": "Zāotà liángshi de rén zuìhòu zāoyāng.",
+          "translation": "Those who waste food end up suffering.",
+          "audio": "exam-l7-l129-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "责备 (zébèi) and 责怪 (zéguài) both mean to blame; the first is a little more formal. 责任 (zérèn) is responsibility, from the same root 责 (zé).",
+          "say": "责备 (zeh-bay) and 责怪 (zeh-gwigh) both mean to blame; the first is a little more formal. 责任 (zeh-ren) is responsibility, from the same root 责 (zeh).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l129-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他责备孩子不负责。",
+          "pinyin": "Tā zébèi háizi bù fùzé.",
+          "translation": "He blamed the child for not being responsible.",
+          "audio": "exam-l7-l129-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "增 (zēng) means to increase: 增产 (zēngchǎn) raises output, 增收 (zēngshōu) raises income, 增速 (zēngsù) speeds growth, 增添 (zēngtiān) adds, and 增值 (zēngzhí) adds value.",
+          "say": "增 (zeng) means to increase: 增产 (zeng-chan) raises output, 增收 (zeng-show) raises income, 增速 (zeng-soo) speeds growth, 增添 (zeng-tyen) adds, and 增值 (zeng-jih) adds value.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l129-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "增产增收，还增添了信心。",
+          "pinyin": "Zēngchǎn zēngshōu, hái zēngtiān le xìnxīn.",
+          "translation": "Output and income rose, and confidence grew too.",
+          "audio": "exam-l7-l129-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "炸 (zhà) is to explode: 炸弹 (zhàdàn) is a bomb and 炸药 (zhàyào) is explosive. 扎根 (zhāgēn) is to take root, where the first syllable is read zhā.",
+          "say": "炸 (jah) is to explode: 炸弹 (jah-dahn) is a bomb and 炸药 (jah-yow) is explosive. 扎根 (jah-gen) is to take root, where the first syllable is read jah.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l129-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "炸弹爆炸，他躲在帐篷后。",
+          "pinyin": "Zhàdàn bàozhà, tā duǒ zài zhàngpeng hòu.",
+          "translation": "The bomb exploded; he hid behind the tent.",
+          "audio": "exam-l7-l129-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "债 (zhài) is debt: 债券 (zhàiquàn) is a bond and 债务 (zhàiwù) is liabilities. 摘要 (zhāiyào) is a summary, from a verb meaning to pick out.",
+          "say": "债 (jigh) is debt: 债券 (jigh-chwen) is a bond and 债务 (jigh-woo) is liabilities. 摘要 (jigh-yow) is a summary, from a verb meaning to pick out.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l129-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他看完摘要，知道了债务。",
+          "pinyin": "Tā kàn wán zhāiyào, zhīdào le zhàiwù.",
+          "translation": "After reading the summary, he learned about the debts.",
+          "audio": "exam-l7-l129-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "斩钉截铁 (zhǎndīng-jiétiě) means resolute. 绽放 (zhànfàng) is to bloom, and 涨 (zhàng) and 胀 (zhàng) both mean to swell.",
+          "say": "斩钉截铁 (jan-ding jyeh-tyeh) means resolute. 绽放 (jan-fahng) is to bloom, and 涨 (jahng) and 胀 (jahng) both mean to swell.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l129-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他斩钉截铁地作了决定。",
+          "pinyin": "Tā zhǎndīng-jiétiě de zuò le juédìng.",
+          "translation": "He made the decision resolutely.",
+          "audio": "exam-l7-l129-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "糟蹋",
+          "pinyin": "zāotà",
+          "english": "to waste; to spoil",
+          "audio": "exam-l7-l129-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "遭殃",
+          "pinyin": "zāoyāng",
+          "english": "to suffer disaster",
+          "audio": "exam-l7-l129-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "则",
+          "pinyin": "zé",
+          "english": "rule; then",
+          "audio": "exam-l7-l129-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "责备",
+          "pinyin": "zébèi",
+          "english": "to blame; reproach",
+          "audio": "exam-l7-l129-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "责怪",
+          "pinyin": "zéguài",
+          "english": "to hold responsible",
+          "audio": "exam-l7-l129-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "贼",
+          "pinyin": "zéi",
+          "english": "thief; crook",
+          "audio": "exam-l7-l129-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "增产",
+          "pinyin": "zēngchǎn",
+          "english": "to increase production",
+          "audio": "exam-l7-l129-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "增收",
+          "pinyin": "zēngshōu",
+          "english": "to increase revenue",
+          "audio": "exam-l7-l129-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "增速",
+          "pinyin": "zēngsù",
+          "english": "to accelerate; growth rate",
+          "audio": "exam-l7-l129-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "增添",
+          "pinyin": "zēngtiān",
+          "english": "to add; increase",
+          "audio": "exam-l7-l129-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "增值",
+          "pinyin": "zēngzhí",
+          "english": "to appreciate; add value",
+          "audio": "exam-l7-l129-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "闸",
+          "pinyin": "zhá",
+          "english": "sluice; gate",
+          "audio": "exam-l7-l129-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "榨",
+          "pinyin": "zhà",
+          "english": "to squeeze; extract",
+          "audio": "exam-l7-l129-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "渣",
+          "pinyin": "zhā",
+          "english": "dregs; residue",
+          "audio": "exam-l7-l129-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "炸弹",
+          "pinyin": "zhàdàn",
+          "english": "bomb",
+          "audio": "exam-l7-l129-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "扎根",
+          "pinyin": "zhāgēn",
+          "english": "to take root",
+          "audio": "exam-l7-l129-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "债",
+          "pinyin": "zhài",
+          "english": "debt",
+          "audio": "exam-l7-l129-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "债券",
+          "pinyin": "zhàiquàn",
+          "english": "bond; debenture",
+          "audio": "exam-l7-l129-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "债务",
+          "pinyin": "zhàiwù",
+          "english": "liabilities",
+          "audio": "exam-l7-l129-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "摘要",
+          "pinyin": "zhāiyào",
+          "english": "summary; abstract",
+          "audio": "exam-l7-l129-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "蘸",
+          "pinyin": "zhàn",
+          "english": "to dip",
+          "audio": "exam-l7-l129-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "斩",
+          "pinyin": "zhǎn",
+          "english": "to behead; cut off",
+          "audio": "exam-l7-l129-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "盏",
+          "pinyin": "zhǎn",
+          "english": "measure word for lamps",
+          "audio": "exam-l7-l129-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "沾",
+          "pinyin": "zhān",
+          "english": "to get on; to touch",
+          "audio": "exam-l7-l129-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "占卜",
+          "pinyin": "zhānbǔ",
+          "english": "divination; to divine",
+          "audio": "exam-l7-l129-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "战场",
+          "pinyin": "zhànchǎng",
+          "english": "battlefield",
+          "audio": "exam-l7-l129-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "斩钉截铁",
+          "pinyin": "zhǎndīng-jiétiě",
+          "english": "resolute; decisive",
+          "audio": "exam-l7-l129-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "绽放",
+          "pinyin": "zhànfàng",
+          "english": "to bloom; burst forth",
+          "audio": "exam-l7-l129-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "涨",
+          "pinyin": "zhàng",
+          "english": "to rise; to swell",
+          "audio": "exam-l7-l129-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "胀",
+          "pinyin": "zhàng",
+          "english": "to swell; distend",
+          "audio": "exam-l7-l129-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "章程",
+          "pinyin": "zhāngchéng",
+          "english": "rules; constitution",
+          "audio": "exam-l7-l129-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "张灯结彩",
+          "pinyin": "zhāngdēng-jiécǎi",
+          "english": "to decorate with lanterns",
+          "audio": "exam-l7-l129-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "掌舵",
+          "pinyin": "zhǎngduò",
+          "english": "to steer; helmsman",
+          "audio": "exam-l7-l129-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "涨幅",
+          "pinyin": "zhǎngfú",
+          "english": "rate of increase",
+          "audio": "exam-l7-l129-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "掌管",
+          "pinyin": "zhǎngguǎn",
+          "english": "to be in charge of",
+          "audio": "exam-l7-l129-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "帐篷",
+          "pinyin": "zhàngpeng",
+          "english": "tent",
+          "audio": "exam-l7-l129-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "张贴",
+          "pinyin": "zhāngtiē",
+          "english": "to post; put up",
+          "audio": "exam-l7-l129-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "沾光",
+          "pinyin": "zhānguāng",
+          "english": "to benefit from association",
+          "audio": "exam-l7-l129-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "长相",
+          "pinyin": "zhǎngxiàng",
+          "english": "looks; appearance",
+          "audio": "exam-l7-l129-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "张扬",
+          "pinyin": "zhāngyáng",
+          "english": "to publicize; flaunt",
+          "audio": "exam-l7-l129-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "别浪费粮食，不要糟蹋。",
+          "pinyin": "Bié làngfèi liángshi, bùyào zāotà.",
+          "english": "Do not waste food; do not squander it.",
+          "audio": "exam-l7-l129-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "洪水来了，村庄遭殃。",
+          "pinyin": "Hóngshuǐ lái le, cūnzhuāng zāoyāng.",
+          "english": "The flood came and the village suffered.",
+          "audio": "exam-l7-l129-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他责备孩子。",
+          "pinyin": "Tā zébèi háizi.",
+          "english": "He reproached the child.",
+          "audio": "exam-l7-l129-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "不要责怪别人。",
+          "pinyin": "Bùyào zéguài biérén.",
+          "english": "Do not blame others.",
+          "audio": "exam-l7-l129-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "小偷是个贼。",
+          "pinyin": "Xiǎotōu shì ge zéi.",
+          "english": "The thief is a crook.",
+          "audio": "exam-l7-l129-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "工厂增产又增收。",
+          "pinyin": "Gōngchǎng zēngchǎn yòu zēngshōu.",
+          "english": "The factory increased both output and revenue.",
+          "audio": "exam-l7-l129-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "生活增添了乐趣。",
+          "pinyin": "Shēnghuó zēngtiān le lèqù.",
+          "english": "Life has gained more joy.",
+          "audio": "exam-l7-l129-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "河上有一座闸。",
+          "pinyin": "Hé shàng yǒu yí zuò zhá.",
+          "english": "There is a sluice gate on the river.",
+          "audio": "exam-l7-l129-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "炸弹爆炸了。",
+          "pinyin": "Zhàdàn bàozhà le.",
+          "english": "The bomb exploded.",
+          "audio": "exam-l7-l129-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他在乡下扎根。",
+          "pinyin": "Tā zài xiāngxià zhāgēn.",
+          "english": "He put down roots in the countryside.",
+          "audio": "exam-l7-l129-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他欠了很多债。",
+          "pinyin": "Tā qiàn le hěn duō zhài.",
+          "english": "He owes a great deal of debt.",
+          "audio": "exam-l7-l129-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这是文章的摘要。",
+          "pinyin": "Zhè shì wénzhāng de zhāiyào.",
+          "english": "This is the summary of the article.",
+          "audio": "exam-l7-l129-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l130",
+      "title": "Standing, Shining and Folding",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "战 (zhàn) is war or battle: 战士 (zhànshì) is a soldier, 战略 (zhànlüè) is strategy, 战术 (zhànshù) is tactics, and 战役 (zhànyì) is a campaign. 战友 (zhànyǒu) is a comrade in arms.",
+          "say": "战 (jahn) is war or battle: 战士 (jahn-shih) is a soldier, 战略 (jahn-lyew) is strategy, 战术 (jahn-shoo) is tactics, and 战役 (jahn-ee) is a campaign. 战友 (jahn-yo) is a comrade in arms.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l130-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "战士们讨论战略和战术。",
+          "pinyin": "Zhànshì men tǎolùn zhànlüè hé zhànshù.",
+          "translation": "The soldiers discussed strategy and tactics.",
+          "audio": "exam-l7-l130-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "站 (zhàn) is to stand; 站立 (zhànlì) is to stand upright, while 占领 (zhànlǐng) is to occupy. Same sound, different characters. 占用 (zhànyòng) is to take up space or time.",
+          "say": "站 (jahn) is to stand; 站立 (jahn-lee) is to stand upright, while 占领 (jahn-ling) is to occupy. Same sound, different characters. 占用 (jahn-yong) is to take up space or time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l130-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他们站立着，占领了阵地。",
+          "pinyin": "Tāmen zhànlì zhe, zhànlǐng le zhèndì.",
+          "translation": "They stood and occupied the position.",
+          "audio": "exam-l7-l130-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "照 (zhào) means according to, or to shine: 照办 (zhàobàn) is to act accordingly, 照常 (zhàocháng) is as usual, 照样 (zhàoyàng) is all the same, and 照耀 (zhàoyào) is to shine upon.",
+          "say": "照 (jow) means according to, or to shine: 照办 (jow-bahn) is to act accordingly, 照常 (jow-chahng) is as usual, 照样 (jow-yahng) is all the same, and 照耀 (jow-yow) is to shine upon.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l130-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我们照常照办。",
+          "pinyin": "Wǒmen zhàocháng zhàobàn.",
+          "translation": "We follow the usual procedure.",
+          "audio": "exam-l7-l130-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "招 (zhāo) is to beckon or recruit: 招募 (zhāomù) is to recruit, 招商 (zhāoshāng) is to attract business, 招牌 (zhāopai) is a shop sign, and 招数 (zhāoshù) is a move or trick.",
+          "say": "招 (jow) is to beckon or recruit: 招募 (jow-moo) is to recruit, 招商 (jow-shahng) is to attract business, 招牌 (jow-pigh) is a shop sign, and 招数 (jow-shoo) is a move or trick.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l130-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "公司招商，招募新人。",
+          "pinyin": "Gōngsī zhāoshāng, zhāomù xīnrén.",
+          "translation": "The company attracts investment and recruits new people.",
+          "audio": "exam-l7-l130-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "朝气蓬勃 (zhāoqì-péngbó) means full of vitality; 朝三暮四 (zhāosān-mùsì) means fickle, changing often. 朝夕相处 (zhāoxī-xiāngchǔ) is to be together day and night.",
+          "say": "朝气蓬勃 (jow-chee peng-bwoh) means full of vitality; 朝三暮四 (jow-san moo-suh) means fickle, changing often. 朝夕相处 (jow-she shee-ang-chew) is to be together day and night.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l130-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他们朝夕相处，朝气蓬勃。",
+          "pinyin": "Tāmen zhāoxī-xiāngchǔ, zhāoqì-péngbó.",
+          "translation": "They are together day and night, full of vitality.",
+          "audio": "exam-l7-l130-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "遮 (zhē) is to cover or block: 遮挡 (zhēdǎng) is to shelter from view, and 折叠 (zhédié) is to fold, where 折 (zhé) is read zhé. 扎实 (zhāshi) means solid or down to earth.",
+          "say": "遮 (jeh) is to cover or block: 遮挡 (jeh-dahng) is to shelter from view, and 折叠 (jeh-dyeh) is to fold, where 折 (jeh) is read jeh. 扎实 (jah-shih) means solid or down to earth.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l130-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "把帐篷折叠好，遮挡阳光。",
+          "pinyin": "Bǎ zhàngpeng zhédié hǎo, zhēdǎng yángguāng.",
+          "translation": "Fold the tent properly to block the sunlight.",
+          "audio": "exam-l7-l130-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "站立",
+          "pinyin": "zhànlì",
+          "english": "to stand",
+          "audio": "exam-l7-l130-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "占领",
+          "pinyin": "zhànlǐng",
+          "english": "to occupy; capture",
+          "audio": "exam-l7-l130-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "战略",
+          "pinyin": "zhànlüè",
+          "english": "strategy",
+          "audio": "exam-l7-l130-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "战士",
+          "pinyin": "zhànshì",
+          "english": "soldier; fighter",
+          "audio": "exam-l7-l130-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "战术",
+          "pinyin": "zhànshù",
+          "english": "tactics",
+          "audio": "exam-l7-l130-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "展望",
+          "pinyin": "zhǎnwàng",
+          "english": "to look forward to; outlook",
+          "audio": "exam-l7-l130-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "瞻仰",
+          "pinyin": "zhānyǎng",
+          "english": "to look up to; revere",
+          "audio": "exam-l7-l130-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "战役",
+          "pinyin": "zhànyì",
+          "english": "campaign; battle",
+          "audio": "exam-l7-l130-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "占用",
+          "pinyin": "zhànyòng",
+          "english": "to occupy; take up",
+          "audio": "exam-l7-l130-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "战友",
+          "pinyin": "zhànyǒu",
+          "english": "comrade in arms",
+          "audio": "exam-l7-l130-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "辗转",
+          "pinyin": "zhǎnzhuǎn",
+          "english": "to toss and turn; wander",
+          "audio": "exam-l7-l130-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "罩",
+          "pinyin": "zhào",
+          "english": "cover; to cover",
+          "audio": "exam-l7-l130-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "照办",
+          "pinyin": "zhàobàn",
+          "english": "to act accordingly",
+          "audio": "exam-l7-l130-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "招标",
+          "pinyin": "zhāobiāo",
+          "english": "to invite bids; tender",
+          "audio": "exam-l7-l130-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "照常",
+          "pinyin": "zhàocháng",
+          "english": "as usual",
+          "audio": "exam-l7-l130-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "召集",
+          "pinyin": "zhàojí",
+          "english": "to convene; call together",
+          "audio": "exam-l7-l130-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "招揽",
+          "pinyin": "zhāolǎn",
+          "english": "to solicit; canvass",
+          "audio": "exam-l7-l130-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "照例",
+          "pinyin": "zhàolì",
+          "english": "as a rule; usually",
+          "audio": "exam-l7-l130-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "照料",
+          "pinyin": "zhàoliào",
+          "english": "to look after; care for",
+          "audio": "exam-l7-l130-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "着迷",
+          "pinyin": "zháomí",
+          "english": "to be fascinated",
+          "audio": "exam-l7-l130-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "招募",
+          "pinyin": "zhāomù",
+          "english": "to recruit; enlist",
+          "audio": "exam-l7-l130-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "招牌",
+          "pinyin": "zhāopai",
+          "english": "shop sign; hallmark",
+          "audio": "exam-l7-l130-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "朝气蓬勃",
+          "pinyin": "zhāoqì-péngbó",
+          "english": "vigorous; full of vitality",
+          "audio": "exam-l7-l130-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "朝三暮四",
+          "pinyin": "zhāosān-mùsì",
+          "english": "fickle; changeable",
+          "audio": "exam-l7-l130-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "招商",
+          "pinyin": "zhāoshāng",
+          "english": "to attract investment",
+          "audio": "exam-l7-l130-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "照射",
+          "pinyin": "zhàoshè",
+          "english": "to shine; irradiate",
+          "audio": "exam-l7-l130-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "肇事",
+          "pinyin": "zhàoshì",
+          "english": "to cause trouble",
+          "audio": "exam-l7-l130-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "招数",
+          "pinyin": "zhāoshù",
+          "english": "move; trick; tactic",
+          "audio": "exam-l7-l130-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "兆头",
+          "pinyin": "zhàotou",
+          "english": "omen; sign",
+          "audio": "exam-l7-l130-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "朝夕相处",
+          "pinyin": "zhāoxī-xiāngchǔ",
+          "english": "together day and night",
+          "audio": "exam-l7-l130-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "照样",
+          "pinyin": "zhàoyàng",
+          "english": "as before; all the same",
+          "audio": "exam-l7-l130-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "照耀",
+          "pinyin": "zhàoyào",
+          "english": "to shine upon",
+          "audio": "exam-l7-l130-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "沼泽",
+          "pinyin": "zhǎozé",
+          "english": "swamp; marsh",
+          "audio": "exam-l7-l130-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "诈骗",
+          "pinyin": "zhàpiàn",
+          "english": "to swindle; defraud",
+          "audio": "exam-l7-l130-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "扎实",
+          "pinyin": "zhāshi",
+          "english": "solid; down to earth",
+          "audio": "exam-l7-l130-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "眨眼",
+          "pinyin": "zhǎyǎn",
+          "english": "to blink; an instant",
+          "audio": "exam-l7-l130-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "炸药",
+          "pinyin": "zhàyào",
+          "english": "explosive; dynamite",
+          "audio": "exam-l7-l130-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "遮",
+          "pinyin": "zhē",
+          "english": "to cover; block",
+          "audio": "exam-l7-l130-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "遮挡",
+          "pinyin": "zhēdǎng",
+          "english": "to shelter; block view",
+          "audio": "exam-l7-l130-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "折叠",
+          "pinyin": "zhédié",
+          "english": "to fold",
+          "audio": "exam-l7-l130-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "战士们站立在岗位上。",
+          "pinyin": "Zhànshì men zhànlì zài gǎngwèi shàng.",
+          "english": "The soldiers stand at their posts.",
+          "audio": "exam-l7-l130-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "军队占领了城市。",
+          "pinyin": "Jūnduì zhànlǐng le chéngshì.",
+          "english": "The army occupied the city.",
+          "audio": "exam-l7-l130-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这是重要的战略。",
+          "pinyin": "Zhè shì zhòngyào de zhànlüè.",
+          "english": "This is an important strategy.",
+          "audio": "exam-l7-l130-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他善于用战术。",
+          "pinyin": "Tā shànyú yòng zhànshù.",
+          "english": "He is good at using tactics.",
+          "audio": "exam-l7-l130-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我们展望将来。",
+          "pinyin": "Wǒmen zhǎnwàng jiānglái.",
+          "english": "We look forward to the future.",
+          "audio": "exam-l7-l130-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "大家瞻仰纪念碑。",
+          "pinyin": "Dàjiā zhānyǎng jìniànbēi.",
+          "english": "Everyone reverently gazed at the monument.",
+          "audio": "exam-l7-l130-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这场战役很激烈。",
+          "pinyin": "Zhè chǎng zhànyì hěn jīliè.",
+          "english": "This campaign was fierce.",
+          "audio": "exam-l7-l130-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "桌子占用了空间。",
+          "pinyin": "Zhuōzi zhànyòng le kōngjiān.",
+          "english": "The table takes up space.",
+          "audio": "exam-l7-l130-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他和战友一起。",
+          "pinyin": "Tā hé zhànyǒu yìqǐ.",
+          "english": "He is with his comrades in arms.",
+          "audio": "exam-l7-l130-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他辗转反侧睡不着。",
+          "pinyin": "Tā zhǎnzhuǎn fǎncè shuì bù zháo.",
+          "english": "He tossed and turned, unable to sleep.",
+          "audio": "exam-l7-l130-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "请照办。",
+          "pinyin": "Qǐng zhàobàn.",
+          "english": "Please follow the instructions.",
+          "audio": "exam-l7-l130-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "阳光照耀大地。",
+          "pinyin": "Yángguāng zhàoyào dàdì.",
+          "english": "Sunlight shines on the earth.",
+          "audio": "exam-l7-l130-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1686 @@
+{
+  "level": 3,
+  "unitId": "hsk3-u1",
+  "lessons": [
+    {
+      "id": "exam-l3-l21",
+      "title": "Trips, News and Daily Care",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Welcome. This lesson gathers words for trips, news and everyday care. The pinyin xíng can mean 'okay' or 'to walk'; xíngli means the bags you carry when you travel.",
+          "say": "Welcome. This lesson gathers words for trips, news and everyday care. The pinyin shing can mean 'okay' or 'to walk'; shing-lee means the bags you carry when you travel.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l21-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "新年快到了，我心里很高兴。",
+          "pinyin": "Xīnnián kuài dào le, wǒ xīnlǐ hěn gāoxìng.",
+          "translation": "New Year is coming soon, and I feel happy in my heart.",
+          "audio": "exam-l3-l21-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Xīnwén means news, and xīnxiān means fresh. A report can be fresh when it has just arrived.",
+          "say": "Shin-wen means news, and shin-syen means fresh. A report can be fresh when it has just arrived.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l21-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这条新闻很新鲜。",
+          "pinyin": "Zhè tiáo xīnwén hěn xīnxiān.",
+          "translation": "This news is very fresh.",
+          "audio": "exam-l3-l21-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "When you shop, a xìnyòngkǎ can pay for a xǐyījī.",
+          "say": "When you shop, a shin-yong-kah can pay for a shee-ee-jee.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l21-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我用信用卡买洗衣机。",
+          "pinyin": "Wǒ yòng xìnyòngkǎ mǎi xǐyījī.",
+          "translation": "I use a credit card to buy a washing machine.",
+          "audio": "exam-l3-l21-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "For personal care, xǐzǎo is taking a shower, yá is a tooth, and yáshuā is a toothbrush.",
+          "say": "For personal care, shee-tsow is taking a shower, yah is a tooth, and yah-shwah is a toothbrush.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l21-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我每天洗澡，然后刷牙。",
+          "pinyin": "Wǒ měitiān xǐzǎo, ránhòu shuā yá.",
+          "translation": "I shower every day and then brush my teeth.",
+          "audio": "exam-l3-l21-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "When you xuǎn, you pick one from many; xuǎnzé is the choice you make.",
+          "say": "When you swen, you pick one from many; swen-tzuh is the choice you make.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l21-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "请你选一个，选择很多。",
+          "pinyin": "Qǐng nǐ xuǎn yí ge, xuǎnzé hěn duō.",
+          "translation": "Please choose one; there are many choices.",
+          "audio": "exam-l3-l21-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Xuéqī is a school term, xūyào means to need, and yāoqiú means to ask for something.",
+          "say": "Sweh-chee is a school term, syoo-yow means to need, and yow-chee-oh means to ask for something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l21-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "新学期我需要新书，老师要求认真。",
+          "pinyin": "Xīn xuéqī wǒ xūyào xīn shū, lǎoshī yāoqiú rènzhēn.",
+          "translation": "In the new term I need new books, and the teacher asks for seriousness.",
+          "audio": "exam-l3-l21-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "行",
+          "pinyin": "xíng",
+          "english": "okay; to walk on foot",
+          "audio": "exam-l3-l21-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "行李",
+          "pinyin": "xíngli",
+          "english": "luggage; the bags you take on a trip",
+          "audio": "exam-l3-l21-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "兴趣",
+          "pinyin": "xìngqù",
+          "english": "interest; a liking for something",
+          "audio": "exam-l3-l21-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "心里",
+          "pinyin": "xīnlǐ",
+          "english": "in one's heart; inwardly",
+          "audio": "exam-l3-l21-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "新年",
+          "pinyin": "xīnnián",
+          "english": "New Year",
+          "audio": "exam-l3-l21-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "新闻",
+          "pinyin": "xīnwén",
+          "english": "news; a reported item",
+          "audio": "exam-l3-l21-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "新鲜",
+          "pinyin": "xīnxiān",
+          "english": "fresh; newly made or arrived",
+          "audio": "exam-l3-l21-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "信用卡",
+          "pinyin": "xìnyòngkǎ",
+          "english": "credit card",
+          "audio": "exam-l3-l21-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "休假",
+          "pinyin": "xiūjià",
+          "english": "to take a vacation; time off work",
+          "audio": "exam-l3-l21-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "洗衣机",
+          "pinyin": "xǐyījī",
+          "english": "washing machine",
+          "audio": "exam-l3-l21-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "洗澡",
+          "pinyin": "xǐzǎo",
+          "english": "to take a bath or shower",
+          "audio": "exam-l3-l21-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "选",
+          "pinyin": "xuǎn",
+          "english": "to pick; to choose",
+          "audio": "exam-l3-l21-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "选择",
+          "pinyin": "xuǎnzé",
+          "english": "a choice; the act of choosing",
+          "audio": "exam-l3-l21-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "学期",
+          "pinyin": "xuéqī",
+          "english": "school term; semester",
+          "audio": "exam-l3-l21-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "需要",
+          "pinyin": "xūyào",
+          "english": "to need; to require",
+          "audio": "exam-l3-l21-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "牙",
+          "pinyin": "yá",
+          "english": "tooth",
+          "audio": "exam-l3-l21-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "羊",
+          "pinyin": "yáng",
+          "english": "sheep or goat",
+          "audio": "exam-l3-l21-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "养",
+          "pinyin": "yǎng",
+          "english": "to raise an animal; to support",
+          "audio": "exam-l3-l21-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "要求",
+          "pinyin": "yāoqiú",
+          "english": "a requirement; to ask for",
+          "audio": "exam-l3-l21-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "牙刷",
+          "pinyin": "yáshuā",
+          "english": "toothbrush",
+          "audio": "exam-l3-l21-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "新年快到了，我心里很高兴。",
+          "pinyin": "Xīnnián kuài dào le, wǒ xīnlǐ hěn gāoxìng.",
+          "english": "New Year is coming soon, and I feel happy in my heart.",
+          "audio": "exam-l3-l21-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这条新闻很新鲜。",
+          "pinyin": "Zhè tiáo xīnwén hěn xīnxiān.",
+          "english": "This piece of news is very fresh.",
+          "audio": "exam-l3-l21-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "休假的时候，我带着行李去旅行。",
+          "pinyin": "Xiūjià de shíhou, wǒ dài zhe xíngli qù lǚxíng.",
+          "english": "On my vacation I travel with my luggage.",
+          "audio": "exam-l3-l21-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我用信用卡买了一台洗衣机。",
+          "pinyin": "Wǒ yòng xìnyòngkǎ mǎi le yì tái xǐyījī.",
+          "english": "I bought a washing machine with a credit card.",
+          "audio": "exam-l3-l21-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我先洗澡，再刷牙。",
+          "pinyin": "Wǒ xiān xǐzǎo, zài shuā yá.",
+          "english": "I shower first, then brush my teeth.",
+          "audio": "exam-l3-l21-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "请你选一个，选择很多。",
+          "pinyin": "Qǐng nǐ xuǎn yí ge, xuǎnzé hěn duō.",
+          "english": "Please choose one; there are many choices.",
+          "audio": "exam-l3-l21-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "新学期开始了，我需要一本新书。",
+          "pinyin": "Xīn xuéqī kāishǐ le, wǒ xūyào yì běn xīn shū.",
+          "english": "The new term has begun; I need a new book.",
+          "audio": "exam-l3-l21-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他养了一群羊。",
+          "pinyin": "Tā yǎng le yì qún yáng.",
+          "english": "He raises a flock of sheep.",
+          "audio": "exam-l3-l21-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "刷牙要用牙刷。",
+          "pinyin": "Shuā yá yào yòng yáshuā.",
+          "english": "To brush your teeth you need a toothbrush.",
+          "audio": "exam-l3-l21-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "老师要求我们认真做作业。",
+          "pinyin": "Lǎoshī yāoqiú wǒmen rènzhēn zuò zuòyè.",
+          "english": "The teacher asks us to do our homework carefully.",
+          "audio": "exam-l3-l21-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这样行吗？我觉得行。",
+          "pinyin": "Zhèyàng xíng ma? Wǒ juéde xíng.",
+          "english": "Is this okay? I think it is okay.",
+          "audio": "exam-l3-l21-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我对音乐很感兴趣。",
+          "pinyin": "Wǒ duì yīnyuè hěn gǎn xìngqù.",
+          "english": "I am very interested in music.",
+          "audio": "exam-l3-l21-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l22",
+      "title": "Counts, Time and Money",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about counts, time and money. Yè is a page, and yígòng means altogether.",
+          "say": "This lesson is about counts, time and money. Yeh is a page, and ee-gong means altogether.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l22-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这本书一共有二百页。",
+          "pinyin": "Zhè běn shū yígòng yǒu èrbǎi yè.",
+          "translation": "This book has two hundred pages in all.",
+          "audio": "exam-l3-l22-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Yìbān means usually, and yìbiān describes doing two things at the same time.",
+          "say": "Ee-bahn means usually, and ee-byen describes doing two things at the same time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l22-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我一边听音乐一边写字。",
+          "pinyin": "Wǒ yìbiān tīng yīnyuè yìbiān xiě zì.",
+          "translation": "I listen to music while I write characters.",
+          "audio": "exam-l3-l22-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Yídìng means certainly, and yīnggāi means should. Use them when you give advice with confidence.",
+          "say": "Ee-ding means certainly, and ying-gai means should. Use them when you give advice with confidence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l22-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "你一定要去银行。",
+          "pinyin": "Nǐ yídìng yào qù yínháng.",
+          "translation": "You must certainly go to the bank.",
+          "audio": "exam-l3-l22-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Yínháng is a bank, yínhángkǎ is a bank card, and yǐnliào means a drink.",
+          "say": "Yin-hahng is a bank, yin-hahng-kah is a bank card, and yin-lyow means a drink.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l22-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我用银行卡买饮料。",
+          "pinyin": "Wǒ yòng yínhángkǎ mǎi yǐnliào.",
+          "translation": "I use my bank card to buy a drink.",
+          "audio": "exam-l3-l22-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Yǐqián means before, yǐhòu means after, and yǐwéi is to suppose, often by mistake.",
+          "say": "Ee-chen means before, ee-ho means after, and ee-way is to suppose, often by mistake.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l22-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "以前我以为他不来。",
+          "pinyin": "Yǐqián wǒ yǐwéi tā bù lái.",
+          "translation": "Before, I supposed he would not come.",
+          "audio": "exam-l3-l22-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Yíyàng means the same, yìzhí means continuously, and yǐngxiǎng is an effect you have on something.",
+          "say": "Ee-yahng means the same, ee-jr means continuously, and ying-syang is an effect you have on something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l22-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这两件衣服一样，我一直穿。",
+          "pinyin": "Zhè liǎng jiàn yīfu yíyàng, wǒ yìzhí chuān.",
+          "translation": "These two shirts are the same; I keep wearing them.",
+          "audio": "exam-l3-l22-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "页",
+          "pinyin": "yè",
+          "english": "a page of a book",
+          "audio": "exam-l3-l22-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "一般",
+          "pinyin": "yìbān",
+          "english": "ordinary; general; usually",
+          "audio": "exam-l3-l22-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "一边",
+          "pinyin": "yìbiān",
+          "english": "on one side; while doing something else",
+          "audio": "exam-l3-l22-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "一定",
+          "pinyin": "yídìng",
+          "english": "certainly; fixed; definitely",
+          "audio": "exam-l3-l22-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "一共",
+          "pinyin": "yígòng",
+          "english": "altogether; in total",
+          "audio": "exam-l3-l22-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "以后",
+          "pinyin": "yǐhòu",
+          "english": "after; from now on",
+          "audio": "exam-l3-l22-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "一块儿",
+          "pinyin": "yíkuàir",
+          "english": "together",
+          "audio": "exam-l3-l22-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "应该",
+          "pinyin": "yīnggāi",
+          "english": "should; ought to",
+          "audio": "exam-l3-l22-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "影响",
+          "pinyin": "yǐngxiǎng",
+          "english": "to influence; an effect",
+          "audio": "exam-l3-l22-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "english": "bank",
+          "audio": "exam-l3-l22-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "银行卡",
+          "pinyin": "yínhángkǎ",
+          "english": "bank card; debit card",
+          "audio": "exam-l3-l22-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "饮料",
+          "pinyin": "yǐnliào",
+          "english": "a drink; a beverage",
+          "audio": "exam-l3-l22-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "音乐",
+          "pinyin": "yīnyuè",
+          "english": "music",
+          "audio": "exam-l3-l22-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "以前",
+          "pinyin": "yǐqián",
+          "english": "before; formerly",
+          "audio": "exam-l3-l22-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "以上",
+          "pinyin": "yǐshàng",
+          "english": "above; more than; the above",
+          "audio": "exam-l3-l22-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "以外",
+          "pinyin": "yǐwài",
+          "english": "outside; besides; except for",
+          "audio": "exam-l3-l22-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "以为",
+          "pinyin": "yǐwéi",
+          "english": "to suppose; to think wrongly",
+          "audio": "exam-l3-l22-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "以下",
+          "pinyin": "yǐxià",
+          "english": "below; under; the following",
+          "audio": "exam-l3-l22-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "一样",
+          "pinyin": "yíyàng",
+          "english": "the same; alike",
+          "audio": "exam-l3-l22-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "一直",
+          "pinyin": "yìzhí",
+          "english": "continuously; straight; all along",
+          "audio": "exam-l3-l22-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这本书一共有二百页。",
+          "pinyin": "Zhè běn shū yígòng yǒu èrbǎi yè.",
+          "english": "This book has two hundred pages in all.",
+          "audio": "exam-l3-l22-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我一般一边听音乐一边做作业。",
+          "pinyin": "Wǒ yìbān yìbiān tīng yīnyuè yìbiān zuò zuòyè.",
+          "english": "I usually do my homework while listening to music.",
+          "audio": "exam-l3-l22-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "你一定要去银行。",
+          "pinyin": "Nǐ yídìng yào qù yínháng.",
+          "english": "You must certainly go to the bank.",
+          "audio": "exam-l3-l22-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "以后我用银行卡买饮料。",
+          "pinyin": "Yǐhòu wǒ yòng yínhángkǎ mǎi yǐnliào.",
+          "english": "From now on I'll use my bank card to buy drinks.",
+          "audio": "exam-l3-l22-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我们一块儿去看电影吧。",
+          "pinyin": "Wǒmen yíkuàir qù kàn diànyǐng ba.",
+          "english": "Let's go to the movies together.",
+          "audio": "exam-l3-l22-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "你应该多休息。",
+          "pinyin": "Nǐ yīnggāi duō xiūxi.",
+          "english": "You should get more rest.",
+          "audio": "exam-l3-l22-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这件事影响很大。",
+          "pinyin": "Zhè jiàn shì yǐngxiǎng hěn dà.",
+          "english": "This matter has a big effect.",
+          "audio": "exam-l3-l22-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "以前我以为他不喜欢音乐。",
+          "pinyin": "Yǐqián wǒ yǐwéi tā bù xǐhuan yīnyuè.",
+          "english": "Before, I wrongly thought he disliked music.",
+          "audio": "exam-l3-l22-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "以上的话我都记住了。",
+          "pinyin": "Yǐshàng de huà wǒ dōu jìzhù le.",
+          "english": "I have remembered all the above words.",
+          "audio": "exam-l3-l22-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "除了他以外，大家都来了。",
+          "pinyin": "Chúle tā yǐwài, dàjiā dōu lái le.",
+          "english": "Everyone came except him.",
+          "audio": "exam-l3-l22-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "以下的题目很难。",
+          "pinyin": "Yǐxià de tímù hěn nán.",
+          "english": "The following questions are very hard.",
+          "audio": "exam-l3-l22-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这两件衣服一样，我一直穿它们。",
+          "pinyin": "Zhè liǎng jiàn yīfu yíyàng, wǒ yìzhí chuān tāmen.",
+          "english": "These two shirts are the same; I keep wearing them.",
+          "audio": "exam-l3-l22-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l23",
+      "title": "Things We Use, People We Meet",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is about things you use and people you meet. Yòng means to use, and yóujiàn is mail.",
+          "say": "This lesson is about things you use and people you meet. Yong means to use, and yo-jyen is mail.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l23-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我用手机发邮件。",
+          "pinyin": "Wǒ yòng shǒujī fā yóujiàn.",
+          "translation": "I use my phone to send email.",
+          "audio": "exam-l3-l23-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Yòu means again, yóuxì is a game, and yǒuguān means related to a topic.",
+          "say": "Yo means again, yo-shee is a game, and yo-gwahn means related to a topic.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l23-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他又玩了一个游戏。",
+          "pinyin": "Tā yòu wán le yí ge yóuxì.",
+          "translation": "He played a game again.",
+          "audio": "exam-l3-l23-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "A yóukè is a tourist, and a place that is yǒumíng is famous. Yuèliang is the moon.",
+          "say": "A yo-kuh is a tourist, and a place that is yo-ming is famous. Yweh-lyang is the moon.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l23-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "月亮越升越高。",
+          "pinyin": "Yuèliang yuè shēng yuè gāo.",
+          "translation": "The moon rises higher and higher.",
+          "audio": "exam-l3-l23-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Yùdào and yùjiàn both mean to meet someone by chance; yuànyì means to be willing.",
+          "say": "Yoo-dow and yoo-jyen both mean to meet someone by chance; ywen-ee means to be willing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l23-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我愿意帮忙，遇到了朋友。",
+          "pinyin": "Wǒ yuànyì bāngmáng, yùdào le péngyou.",
+          "translation": "I am willing to help and I ran into a friend.",
+          "audio": "exam-l3-l23-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Yǔyán is language and yǔmáoqiú is badminton; both may appear at a yùndònghuì, or sports meet.",
+          "say": "Yoo-yen is language and yoo-mow-chee-oh is badminton; both may appear at a yoon-dong-hway, or sports meet.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l23-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "运动员打羽毛球。",
+          "pinyin": "Yùndòngyuán dǎ yǔmáoqiú.",
+          "translation": "The athlete plays badminton.",
+          "audio": "exam-l3-l23-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Yóuxiāng is a mailbox or email address, yǒuyòng means useful, and yuán can mean a garden or a member.",
+          "say": "Yo-syang is a mailbox or email address, yo-yong means useful, and ywen can mean a garden or a member.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l23-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "邮箱有用，园里有很多人。",
+          "pinyin": "Yóuxiāng yǒuyòng, yuán lǐ yǒu hěn duō rén.",
+          "translation": "The mailbox is useful, and there are many people in the garden.",
+          "audio": "exam-l3-l23-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "english": "to use",
+          "audio": "exam-l3-l23-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "english": "again; also",
+          "audio": "exam-l3-l23-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "有关",
+          "pinyin": "yǒuguān",
+          "english": "related to; concerning",
+          "audio": "exam-l3-l23-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "邮件",
+          "pinyin": "yóujiàn",
+          "english": "mail; an email message",
+          "audio": "exam-l3-l23-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "游客",
+          "pinyin": "yóukè",
+          "english": "tourist; visitor",
+          "audio": "exam-l3-l23-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "有名",
+          "pinyin": "yǒumíng",
+          "english": "famous; well known",
+          "audio": "exam-l3-l23-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "游戏",
+          "pinyin": "yóuxì",
+          "english": "game",
+          "audio": "exam-l3-l23-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "邮箱",
+          "pinyin": "yóuxiāng",
+          "english": "mailbox; email address",
+          "audio": "exam-l3-l23-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "有用",
+          "pinyin": "yǒuyòng",
+          "english": "useful",
+          "audio": "exam-l3-l23-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "园",
+          "pinyin": "yuán",
+          "english": "garden; park",
+          "audio": "exam-l3-l23-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "员",
+          "pinyin": "yuán",
+          "english": "member; person (a suffix)",
+          "audio": "exam-l3-l23-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "愿意",
+          "pinyin": "yuànyì",
+          "english": "to be willing; to want to",
+          "audio": "exam-l3-l23-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "遇到",
+          "pinyin": "yùdào",
+          "english": "to run into; to encounter",
+          "audio": "exam-l3-l23-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "越",
+          "pinyin": "yuè",
+          "english": "the more... the more...; to surpass",
+          "audio": "exam-l3-l23-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "月亮",
+          "pinyin": "yuèliang",
+          "english": "the moon",
+          "audio": "exam-l3-l23-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "遇见",
+          "pinyin": "yùjiàn",
+          "english": "to meet; to come across",
+          "audio": "exam-l3-l23-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "羽毛球",
+          "pinyin": "yǔmáoqiú",
+          "english": "badminton; shuttlecock",
+          "audio": "exam-l3-l23-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "运动会",
+          "pinyin": "yùndònghuì",
+          "english": "sports meet; games",
+          "audio": "exam-l3-l23-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "运动员",
+          "pinyin": "yùndòngyuán",
+          "english": "athlete; sports player",
+          "audio": "exam-l3-l23-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "语言",
+          "pinyin": "yǔyán",
+          "english": "language",
+          "audio": "exam-l3-l23-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我用手机发邮件。",
+          "pinyin": "Wǒ yòng shǒujī fā yóujiàn.",
+          "english": "I use my phone to send email.",
+          "audio": "exam-l3-l23-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他又玩了一个游戏。",
+          "pinyin": "Tā yòu wán le yí ge yóuxì.",
+          "english": "He played a game again.",
+          "audio": "exam-l3-l23-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这个问题有关语言。",
+          "pinyin": "Zhège wèntí yǒuguān yǔyán.",
+          "english": "This question is related to language.",
+          "audio": "exam-l3-l23-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "游客很多，公园很有名。",
+          "pinyin": "Yóukè hěn duō, gōngyuán hěn yǒumíng.",
+          "english": "There are many tourists; the park is famous.",
+          "audio": "exam-l3-l23-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "请把邮箱写在这里。",
+          "pinyin": "Qǐng bǎ yóuxiāng xiě zài zhèlǐ.",
+          "english": "Please write the email address here.",
+          "audio": "exam-l3-l23-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这本字典很有用。",
+          "pinyin": "Zhè běn zìdiǎn hěn yǒuyòng.",
+          "english": "This dictionary is very useful.",
+          "audio": "exam-l3-l23-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我愿意当一名运动员。",
+          "pinyin": "Wǒ yuànyì dāng yì míng yùndòngyuán.",
+          "english": "I am willing to become an athlete.",
+          "audio": "exam-l3-l23-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "昨天我遇到了一位老朋友。",
+          "pinyin": "Zuótiān wǒ yùdào le yí wèi lǎo péngyou.",
+          "english": "Yesterday I ran into an old friend.",
+          "audio": "exam-l3-l23-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "月亮越升越高。",
+          "pinyin": "Yuèliang yuè shēng yuè gāo.",
+          "english": "The moon rises higher and higher.",
+          "audio": "exam-l3-l23-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我在路上遇见了他。",
+          "pinyin": "Wǒ zài lùshang yùjiàn le tā.",
+          "english": "I met him on the road.",
+          "audio": "exam-l3-l23-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他们打羽毛球，还开了运动会。",
+          "pinyin": "Tāmen dǎ yǔmáoqiú, hái kāi le yùndònghuì.",
+          "english": "They play badminton and also hold a sports meet.",
+          "audio": "exam-l3-l23-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这个园子里有一位老员工。",
+          "pinyin": "Zhège yuánzi lǐ yǒu yí wèi lǎo yuángōng.",
+          "english": "There is an old staff member in this garden.",
+          "audio": "exam-l3-l23-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l24",
+      "title": "Weather, Care and Limits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson covers weather, care and limits. Yǔyī is a raincoat, and zāng means dirty.",
+          "say": "This lesson covers weather, care and limits. Yoo-ee is a raincoat, and zahng means dirty.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l24-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "下雨了，请穿雨衣。",
+          "pinyin": "Xià yǔ le, qǐng chuān yǔyī.",
+          "translation": "It is raining; please put on your raincoat.",
+          "audio": "exam-l3-l24-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zánmen means we, including the listener. Zěnme bàn asks what should be done.",
+          "say": "Zahn-men means we, including the listener. Tsen-meh bahn asks what should be done.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l24-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "咱们怎么办？",
+          "pinyin": "Zánmen zěnme bàn?",
+          "translation": "What should we do?",
+          "audio": "exam-l3-l24-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zhàn means to stand, zhǎng means to grow, and zhāng counts flat sheets such as paper.",
+          "say": "Jahn means to stand, jahng means to grow, and jahng counts flat sheets such as paper.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l24-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "请站在这里，给我一张纸。",
+          "pinyin": "Qǐng zhàn zài zhèlǐ, gěi wǒ yì zhāng zhǐ.",
+          "translation": "Please stand here and give me a sheet of paper.",
+          "audio": "exam-l3-l24-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zhàogù means to look after, and zháojí means to feel anxious; both often describe family life.",
+          "say": "Jow-goo means to look after, and jow-jee means to feel anxious; both often describe family life.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l24-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "别着急，妈妈照顾你。",
+          "pinyin": "Bié zháojí, māma zhàogù nǐ.",
+          "translation": "Do not worry; Mom will look after you.",
+          "audio": "exam-l3-l24-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zhào means to take a photo, zhàopiàn is the photo, and zhàoxiàng is the act of taking one.",
+          "say": "Jow means to take a photo, jow-pyen is the photo, and jow-syang is the act of taking one.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l24-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "请你照一张照片。",
+          "pinyin": "Qǐng nǐ zhào yì zhāng zhàopiàn.",
+          "translation": "Please take a photograph for me.",
+          "audio": "exam-l3-l24-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zhǐ means only, zhǐ néng is can only, zhǐyào means as long as, and zhǐshì softens a statement.",
+          "say": "Jr means only, jr neng is can only, jr-yow means as long as, and jr-shih softens a statement.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l24-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "只要你能来，我就放心。",
+          "pinyin": "Zhǐyào nǐ néng lái, wǒ jiù fàngxīn.",
+          "translation": "As long as you can come, I will be at ease.",
+          "audio": "exam-l3-l24-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "雨衣",
+          "pinyin": "yǔyī",
+          "english": "raincoat",
+          "audio": "exam-l3-l24-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "脏",
+          "pinyin": "zāng",
+          "english": "dirty",
+          "audio": "exam-l3-l24-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "咱们",
+          "pinyin": "zánmen",
+          "english": "we; us, including the listener",
+          "audio": "exam-l3-l24-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "怎么办",
+          "pinyin": "zěnme bàn",
+          "english": "what should be done?; what to do",
+          "audio": "exam-l3-l24-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "怎样",
+          "pinyin": "zěnyàng",
+          "english": "how; in what way",
+          "audio": "exam-l3-l24-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "站",
+          "pinyin": "zhàn",
+          "english": "to stand; a station",
+          "audio": "exam-l3-l24-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "长",
+          "pinyin": "zhǎng",
+          "english": "to grow; to increase in length",
+          "audio": "exam-l3-l24-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "english": "to open; a sheet of paper",
+          "audio": "exam-l3-l24-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "照",
+          "pinyin": "zhào",
+          "english": "to shine; to take a photo; according to",
+          "audio": "exam-l3-l24-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "照顾",
+          "pinyin": "zhàogù",
+          "english": "to look after; to care for",
+          "audio": "exam-l3-l24-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "着急",
+          "pinyin": "zháojí",
+          "english": "to feel anxious; worried",
+          "audio": "exam-l3-l24-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "照片",
+          "pinyin": "zhàopiàn",
+          "english": "photo; picture",
+          "audio": "exam-l3-l24-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "照相",
+          "pinyin": "zhàoxiàng",
+          "english": "to take a photograph",
+          "audio": "exam-l3-l24-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "只",
+          "pinyin": "zhǐ",
+          "english": "only; merely",
+          "audio": "exam-l3-l24-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "纸",
+          "pinyin": "zhǐ",
+          "english": "paper",
+          "audio": "exam-l3-l24-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "只能",
+          "pinyin": "zhǐ néng",
+          "english": "can only; can do no more than",
+          "audio": "exam-l3-l24-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "直到",
+          "pinyin": "zhídào",
+          "english": "until; up to",
+          "audio": "exam-l3-l24-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "只是",
+          "pinyin": "zhǐshì",
+          "english": "only; it is just that",
+          "audio": "exam-l3-l24-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "只要",
+          "pinyin": "zhǐyào",
+          "english": "as long as; if only",
+          "audio": "exam-l3-l24-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "只有",
+          "pinyin": "zhǐyǒu",
+          "english": "the only; only if",
+          "audio": "exam-l3-l24-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "下雨了，快穿上雨衣。",
+          "pinyin": "Xià yǔ le, kuài chuānshang yǔyī.",
+          "english": "It is raining; put on your raincoat quickly.",
+          "audio": "exam-l3-l24-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "你的手有点脏。",
+          "pinyin": "Nǐ de shǒu yǒudiǎn zāng.",
+          "english": "Your hands are a bit dirty.",
+          "audio": "exam-l3-l24-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "咱们现在怎么办？",
+          "pinyin": "Zánmen xiànzài zěnme bàn?",
+          "english": "What should we do now?",
+          "audio": "exam-l3-l24-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "你打算怎样做这件事？",
+          "pinyin": "Nǐ dǎsuàn zěnyàng zuò zhè jiàn shì?",
+          "english": "How do you plan to do this thing?",
+          "audio": "exam-l3-l24-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "请站在这里。",
+          "pinyin": "Qǐng zhàn zài zhèlǐ.",
+          "english": "Please stand here.",
+          "audio": "exam-l3-l24-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "树苗长高了。",
+          "pinyin": "Shùmiáo zhǎng gāo le.",
+          "english": "The sapling has grown tall.",
+          "audio": "exam-l3-l24-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "给我一张纸写信。",
+          "pinyin": "Gěi wǒ yì zhāng zhǐ xiě xìn.",
+          "english": "Give me a sheet of paper to write a letter.",
+          "audio": "exam-l3-l24-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我们去公园照相吧。",
+          "pinyin": "Wǒmen qù gōngyuán zhàoxiàng ba.",
+          "english": "Let's go to the park to take photos.",
+          "audio": "exam-l3-l24-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请你照一张照片。",
+          "pinyin": "Qǐng nǐ zhào yì zhāng zhàopiàn.",
+          "english": "Please take a photograph for me.",
+          "audio": "exam-l3-l24-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "姐姐照顾生病的孩子，别着急。",
+          "pinyin": "Jiějie zhàogù shēngbìng de háizi, bié zháojí.",
+          "english": "Big sister looks after the sick child, so don't worry.",
+          "audio": "exam-l3-l24-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我只喝茶，只能等你一会儿。",
+          "pinyin": "Wǒ zhǐ hē chá, zhǐ néng děng nǐ yíhuìr.",
+          "english": "I only drink tea and can wait for you a little while.",
+          "audio": "exam-l3-l24-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "只要他来，只有他能帮忙，直到晚上我一直在等，只是没说出来。",
+          "pinyin": "Zhǐyào tā lái, zhǐyǒu tā néng bāngmáng, zhídào wǎnshang wǒ yìzhí zài děng, zhǐshì méi shuō chūlái.",
+          "english": "As long as he comes, only he can help; I kept waiting until evening but just did not say so.",
+          "audio": "exam-l3-l24-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l3-l25",
+      "title": "School, Health and Habits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson looks at school, health and habits. Zhǒng is a kind, and zìxíngchē is a bicycle.",
+          "say": "This lesson looks at school, health and habits. Jong is a kind, and dz-shing-chuh is a bicycle.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l25-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这是一种新自行车。",
+          "pinyin": "Zhè shì yì zhǒng xīn zìxíngchē.",
+          "translation": "This is a new kind of bicycle.",
+          "audio": "exam-l3-l25-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zhōngjiān means the middle, zhòngyào means important, and zhùyì means to pay attention.",
+          "say": "Jong-jyen means the middle, jong-yow means important, and joo-ee means to pay attention.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l25-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "中间的位置很重要。",
+          "pinyin": "Zhōngjiān de wèizhì hěn zhòngyào.",
+          "translation": "The middle position is very important.",
+          "audio": "exam-l3-l25-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zhōumò is the weekend, zuòkè means to visit as a guest, and zuòyè is homework.",
+          "say": "Joh-moh is the weekend, dzwoh-kuh means to visit as a guest, and dzwoh-yeh is homework.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l25-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "周末我去做客，还要写作业。",
+          "pinyin": "Zhōumò wǒ qù zuòkè, hái yào xiě zuòyè.",
+          "translation": "On the weekend I visit friends and also write homework.",
+          "audio": "exam-l3-l25-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zhùyuàn means to stay in hospital, zhōngyú means finally, and zìdiǎn is a dictionary.",
+          "say": "Joo-ywen means to stay in hospital, jong-yoo means finally, and dz-dyen is a dictionary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l25-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他终于出院，我查字典。",
+          "pinyin": "Tā zhōngyú chūyuàn, wǒ chá zìdiǎn.",
+          "translation": "He finally left hospital; I looked in the dictionary.",
+          "audio": "exam-l3-l25-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zǒng and zǒngshì both mean always. Zuǐ is the mouth, and háizi means a child.",
+          "say": "Dzong and dzong-shih both mean always. Dzway is the mouth, and haizi means a child.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l25-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他总是笑着，嘴很甜。",
+          "pinyin": "Tā zǒngshì xiào zhe, zuǐ hěn tián.",
+          "translation": "He is always smiling, with a sweet mouth.",
+          "audio": "exam-l3-l25-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zuìhǎo means best, zuìhòu means last, and zuìjìn means recently; these help order events.",
+          "say": "Dzway-how means best, dzway-ho means last, and dzway-jin means recently; these help order events.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l3-l25-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "最好最后决定，最近很忙。",
+          "pinyin": "Zuìhǎo zuìhòu juédìng, zuìjìn hěn máng.",
+          "translation": "It is best to decide at the end; lately things are busy.",
+          "audio": "exam-l3-l25-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "种",
+          "pinyin": "zhǒng",
+          "english": "kind; sort; type",
+          "audio": "exam-l3-l25-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "中",
+          "pinyin": "zhōng",
+          "english": "middle; center; in the midst of",
+          "audio": "exam-l3-l25-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān",
+          "english": "the middle; between",
+          "audio": "exam-l3-l25-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "重要",
+          "pinyin": "zhòngyào",
+          "english": "important",
+          "audio": "exam-l3-l25-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "终于",
+          "pinyin": "zhōngyú",
+          "english": "finally; at last",
+          "audio": "exam-l3-l25-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "周末",
+          "pinyin": "zhōumò",
+          "english": "weekend",
+          "audio": "exam-l3-l25-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "主要",
+          "pinyin": "zhǔyào",
+          "english": "main; principal",
+          "audio": "exam-l3-l25-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "注意",
+          "pinyin": "zhùyì",
+          "english": "to pay attention; to notice",
+          "audio": "exam-l3-l25-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "住院",
+          "pinyin": "zhùyuàn",
+          "english": "to stay in hospital; to be hospitalized",
+          "audio": "exam-l3-l25-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "子",
+          "pinyin": "zi",
+          "english": "child; son (a suffix)",
+          "audio": "exam-l3-l25-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "字典",
+          "pinyin": "zìdiǎn",
+          "english": "dictionary",
+          "audio": "exam-l3-l25-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē",
+          "english": "bicycle; bike",
+          "audio": "exam-l3-l25-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "总",
+          "pinyin": "zǒng",
+          "english": "always; in general; to sum up",
+          "audio": "exam-l3-l25-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "总是",
+          "pinyin": "zǒngshì",
+          "english": "always; all the time",
+          "audio": "exam-l3-l25-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "嘴",
+          "pinyin": "zuǐ",
+          "english": "mouth",
+          "audio": "exam-l3-l25-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "最好",
+          "pinyin": "zuìhǎo",
+          "english": "best; had better",
+          "audio": "exam-l3-l25-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "最后",
+          "pinyin": "zuìhòu",
+          "english": "last; in the end",
+          "audio": "exam-l3-l25-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "最近",
+          "pinyin": "zuìjìn",
+          "english": "recently; nearest",
+          "audio": "exam-l3-l25-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "做客",
+          "pinyin": "zuòkè",
+          "english": "to be a guest; to visit",
+          "audio": "exam-l3-l25-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "作业",
+          "pinyin": "zuòyè",
+          "english": "homework; assignment",
+          "audio": "exam-l3-l25-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这是一种新自行车。",
+          "pinyin": "Zhè shì yì zhǒng xīn zìxíngchē.",
+          "english": "This is a new kind of bicycle.",
+          "audio": "exam-l3-l25-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他站在人群中间。",
+          "pinyin": "Tā zhàn zài rénqún zhōngjiān.",
+          "english": "He stands in the middle of the crowd.",
+          "audio": "exam-l3-l25-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "健康很重要，要注意身体。",
+          "pinyin": "Jiànkāng hěn zhòngyào, yào zhùyì shēntǐ.",
+          "english": "Health is important, so pay attention to your body.",
+          "audio": "exam-l3-l25-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他终于出院了。",
+          "pinyin": "Tā zhōngyú chūyuàn le.",
+          "english": "He finally left the hospital.",
+          "audio": "exam-l3-l25-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "周末我去做客。",
+          "pinyin": "Zhōumò wǒ qù zuòkè.",
+          "english": "I am going visiting on the weekend.",
+          "audio": "exam-l3-l25-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "主要的问题是作业太多。",
+          "pinyin": "Zhǔyào de wèntí shì zuòyè tài duō.",
+          "english": "The main problem is that there is too much homework.",
+          "audio": "exam-l3-l25-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他住院了，我们去看他。",
+          "pinyin": "Tā zhùyuàn le, wǒmen qù kàn tā.",
+          "english": "He is hospitalized; we are going to see him.",
+          "audio": "exam-l3-l25-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这个孩子很可爱。",
+          "pinyin": "Zhège háizi hěn kě'ài.",
+          "english": "This child is very cute.",
+          "audio": "exam-l3-l25-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我查字典学习新词。",
+          "pinyin": "Wǒ chá zìdiǎn xuéxí xīn cí.",
+          "english": "I look in the dictionary to learn new words.",
+          "audio": "exam-l3-l25-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他总是骑自行车，嘴上不说。",
+          "pinyin": "Tā zǒngshì qí zìxíngchē, zuǐ shang bù shuō.",
+          "english": "He always rides a bicycle but does not say so out loud.",
+          "audio": "exam-l3-l25-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "最好的办法是最后再决定。",
+          "pinyin": "Zuìhǎo de bànfǎ shì zuìhòu zài juédìng.",
+          "english": "The best approach is to decide at the very end.",
+          "audio": "exam-l3-l25-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "最近他总在同一个地方。",
+          "pinyin": "Zuìjìn tā zǒng zài tóng yí ge dìfang.",
+          "english": "Recently he is always in the same place.",
+          "audio": "exam-l3-l25-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

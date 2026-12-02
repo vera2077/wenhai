@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l06",
+      "title": "Marks, Signs and Clear Statements",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Words built on 标 (biāo) share the idea of a mark: 标记 (biāojì) is a marker, 标签 (biāoqiān) a label, and 标点 (biāodiǎn) a punctuation mark.",
+          "say": "Words built on 'byow' share the idea of a mark: 'byow ji' is a marker, 'byow chen' a label, and 'byow dyen' a punctuation mark.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l06-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这个标本的标签掉了，请重新标记。",
+          "pinyin": "Zhège biāoběn de biāoqiān diào le, qǐng chóngxīn biāojì.",
+          "translation": "The label fell off this specimen; please mark it again.",
+          "audio": "exam-l7-l06-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "别看 (biékàn) means do not judge by appearances, while 别说 (biéshuō) means let alone. Both open a concession but lead in different directions.",
+          "say": "'bye kan' means do not judge by appearances, while 'bye shwoh' means let alone. Both open a concession but lead in different directions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l06-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这座小别墅的设计别具匠心，很别致。",
+          "pinyin": "Zhè zuò xiǎo biéshù de shèjì biéjù-jiàngxīn, hěn biézhì.",
+          "translation": "The design of this small villa is ingenious and quite distinctive.",
+          "audio": "exam-l7-l06-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "弊病 (bìbìng) is a deep-seated malady, whereas 弊端 (bìduān) is a drawback that can be listed. 必不可少 (bìbùkěshǎo) describes something that cannot be done without.",
+          "say": "'bee bing' is a deep-seated malady, whereas 'bee dwan' is a drawback that can be listed. 'bee boo keh shaow' describes something that cannot be done without.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l06-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "别看她年纪小，她已经能表述得很清楚了。",
+          "pinyin": "Biékàn tā niánjì xiǎo, tā yǐjīng néng biǎoshù de hěn qīngchu le.",
+          "translation": "Do not be fooled by her age; she can already express herself clearly.",
+          "audio": "exam-l7-l06-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "表白 (biǎobái) is to confess feelings, 表态 (biǎotài) to declare a position, and 表述 (biǎoshù) to put something into words. Each takes different objects.",
+          "say": "'byow bai' is to confess feelings, 'byow tai' to declare a position, and 'byow shoo' to put something into words. Each takes different objects.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l06-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "壁画上的颜色有点变异，边缘也模糊了。",
+          "pinyin": "Bìhuà shàng de yánsè yǒudiǎn biànyì, biānyuán yě móhu le.",
+          "translation": "The colours in the mural have shifted a little and the edges are blurred.",
+          "audio": "exam-l7-l06-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "变形 (biànxíng) and 变异 (biànyì) both describe change, but the first concerns shape while the second concerns variation within a kind.",
+          "say": "'byen shing' and 'byen yee' both describe change, but the first concerns shape while the second concerns variation within a kind.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l06-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他憋了一肚子话，终于在会上表态。",
+          "pinyin": "Tā biē le yí dùzi huà, zhōngyú zài huì shàng biǎotài.",
+          "translation": "He held his tongue for a long time and finally stated his position at the meeting.",
+          "audio": "exam-l7-l06-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "比比皆是 (bǐbǐ-jiēshì) says something is everywhere; 别致 (biézhì) says it stands apart. 别具匠心 (biéjù-jiàngxīn) praises original design.",
+          "say": "'bee bee jyeh shr' says something is everywhere; 'bye jr' says it stands apart. 'bye jyoo jyang shin' praises original design.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l06-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "弊病在所难免，好的制度必不可少。",
+          "pinyin": "Bìbìng zài suǒ nánmiǎn, hǎo de zhìdù bìbùkěshǎo.",
+          "translation": "Defects are hard to avoid, but a sound system is indispensable.",
+          "audio": "exam-l7-l06-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "变形",
+          "pinyin": "biànxíng",
+          "english": "to change shape; to deform",
+          "audio": "exam-l7-l06-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "变异",
+          "pinyin": "biànyì",
+          "english": "variation; mutation",
+          "audio": "exam-l7-l06-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "边缘",
+          "pinyin": "biānyuán",
+          "english": "edge; margin; outer fringe",
+          "audio": "exam-l7-l06-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "边远",
+          "pinyin": "biānyuǎn",
+          "english": "remote; far from the centre",
+          "audio": "exam-l7-l06-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "编造",
+          "pinyin": "biānzào",
+          "english": "to fabricate; to invent falsely",
+          "audio": "exam-l7-l06-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "辩证",
+          "pinyin": "biànzhèng",
+          "english": "dialectical; to look at things in balance",
+          "audio": "exam-l7-l06-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "贬值",
+          "pinyin": "biǎnzhí",
+          "english": "to lose value; to depreciate",
+          "audio": "exam-l7-l06-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "编制",
+          "pinyin": "biānzhì",
+          "english": "to draw up; to compile; staffing plan",
+          "audio": "exam-l7-l06-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "编织",
+          "pinyin": "biānzhī",
+          "english": "to weave; to knit",
+          "audio": "exam-l7-l06-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "辫子",
+          "pinyin": "biànzi",
+          "english": "a braid; a plait of hair",
+          "audio": "exam-l7-l06-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "标",
+          "pinyin": "biāo",
+          "english": "to mark; a mark; a standard",
+          "audio": "exam-l7-l06-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "表白",
+          "pinyin": "biǎobái",
+          "english": "to confess one's feelings; to declare",
+          "audio": "exam-l7-l06-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "标榜",
+          "pinyin": "biāobǎng",
+          "english": "to flaunt; to advertise oneself as",
+          "audio": "exam-l7-l06-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "标本",
+          "pinyin": "biāoběn",
+          "english": "a specimen; a sample",
+          "audio": "exam-l7-l06-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "标点",
+          "pinyin": "biāodiǎn",
+          "english": "a punctuation mark",
+          "audio": "exam-l7-l06-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "标记",
+          "pinyin": "biāojì",
+          "english": "to mark; a marker",
+          "audio": "exam-l7-l06-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "表决",
+          "pinyin": "biǎojué",
+          "english": "to put to a vote; to vote",
+          "audio": "exam-l7-l06-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "标签",
+          "pinyin": "biāoqiān",
+          "english": "a label; a tag",
+          "audio": "exam-l7-l06-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "飙升",
+          "pinyin": "biāoshēng",
+          "english": "to soar; to shoot up",
+          "audio": "exam-l7-l06-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "标示",
+          "pinyin": "biāoshì",
+          "english": "to indicate; to mark clearly",
+          "audio": "exam-l7-l06-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "表述",
+          "pinyin": "biǎoshù",
+          "english": "to state; to phrase in words",
+          "audio": "exam-l7-l06-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "表率",
+          "pinyin": "biǎoshuài",
+          "english": "an example worth following; a role model",
+          "audio": "exam-l7-l06-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "表态",
+          "pinyin": "biǎotài",
+          "english": "to state one's position; to take a stand",
+          "audio": "exam-l7-l06-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "标语",
+          "pinyin": "biāoyǔ",
+          "english": "a slogan; a poster line",
+          "audio": "exam-l7-l06-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "表彰",
+          "pinyin": "biǎozhāng",
+          "english": "to commend; to honour publicly",
+          "audio": "exam-l7-l06-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "标识",
+          "pinyin": "biāoshí",
+          "english": "a sign; an identifier; to mark",
+          "audio": "exam-l7-l06-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "标致",
+          "pinyin": "biāozhì",
+          "english": "pretty; attractive in a delicate way",
+          "audio": "exam-l7-l06-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "比比皆是",
+          "pinyin": "bǐbǐ-jiēshì",
+          "english": "to be found everywhere; very common",
+          "audio": "exam-l7-l06-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "弊病",
+          "pinyin": "bìbìng",
+          "english": "a deep-seated defect; a malady",
+          "audio": "exam-l7-l06-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "必不可少",
+          "pinyin": "bìbùkěshǎo",
+          "english": "indispensable; absolutely necessary",
+          "audio": "exam-l7-l06-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "必定",
+          "pinyin": "bìdìng",
+          "english": "certainly; without fail",
+          "audio": "exam-l7-l06-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "弊端",
+          "pinyin": "bìduān",
+          "english": "a drawback; an abuse",
+          "audio": "exam-l7-l06-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "憋",
+          "pinyin": "biē",
+          "english": "to hold back; to feel stifled",
+          "audio": "exam-l7-l06-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "别具匠心",
+          "pinyin": "biéjù-jiàngxīn",
+          "english": "showing original ingenuity; inventive",
+          "audio": "exam-l7-l06-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "别看",
+          "pinyin": "biékàn",
+          "english": "do not be misled by; even though",
+          "audio": "exam-l7-l06-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "别扭",
+          "pinyin": "bièniu",
+          "english": "awkward; hard to get along with",
+          "audio": "exam-l7-l06-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "别墅",
+          "pinyin": "biéshù",
+          "english": "a villa; a country house",
+          "audio": "exam-l7-l06-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "别说",
+          "pinyin": "biéshuō",
+          "english": "let alone; not to mention",
+          "audio": "exam-l7-l06-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "别致",
+          "pinyin": "biézhì",
+          "english": "distinctive; out of the ordinary",
+          "audio": "exam-l7-l06-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "壁画",
+          "pinyin": "bìhuà",
+          "english": "a mural; a wall painting",
+          "audio": "exam-l7-l06-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这种材料遇热会变形，颜色也会变异。",
+          "pinyin": "Zhè zhǒng cáiliào yù rè huì biànxíng, yánsè yě huì biànyì.",
+          "english": "This material changes shape when heated, and its colour varies too.",
+          "audio": "exam-l7-l06-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "村子在小河的边缘，交通很不方便。",
+          "pinyin": "Cūnzi zài xiǎo hé de biānyuán, jiāotōng hěn bù fāngbiàn.",
+          "english": "The village sits on the edge of a small river, and transport is inconvenient.",
+          "audio": "exam-l7-l06-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "边远地区的老师需要更多人手。",
+          "pinyin": "Biānyuǎn dìqū de lǎoshī xūyào gèng duō rénshǒu.",
+          "english": "Teachers in remote areas need more helping hands.",
+          "audio": "exam-l7-l06-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "那份报告是编造出来的，数据并不可靠。",
+          "pinyin": "Nà fèn bàogào shì biānzào chūlái de, shùjù bìng bù kěkào.",
+          "english": "That report was fabricated, so its figures are unreliable.",
+          "audio": "exam-l7-l06-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他看问题很辩证，也乐于指出弊端。",
+          "pinyin": "Tā kàn wèntí hěn biànzhèng, yě lèyú zhǐchū bìduān.",
+          "english": "He considers issues dialectically and is ready to point out the drawbacks.",
+          "audio": "exam-l7-l06-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "货币贬值以后，进口商品的价格飙升。",
+          "pinyin": "Huòbì biǎnzhí yǐhòu, jìnkǒu shāngpǐn de jiàgé biāoshēng.",
+          "english": "After the currency lost value, prices of imported goods shot up.",
+          "audio": "exam-l7-l06-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "工厂编制了新的计划，还编织了防护网。",
+          "pinyin": "Gōngchǎng biānzhì le xīn de jìhuà, hái biānzhī le fánghù wǎng.",
+          "english": "The factory drew up a new plan and also wove a safety net.",
+          "audio": "exam-l7-l06-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "小姑娘梳着辫子，看起来很标致。",
+          "pinyin": "Xiǎo gūniang shū zhe biànzi, kànqǐlái hěn biāozhì.",
+          "english": "The little girl wears a braid and looks very pretty.",
+          "audio": "exam-l7-l06-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请在地图上标出边界，并把标签贴好，标示清楚。",
+          "pinyin": "Qǐng zài dìtú shàng biāo chū biānjiè, bìng bǎ biāoqiān tiē hǎo, biāoshì qīngchu.",
+          "english": "Please mark the border on the map, stick the labels on properly, and show it clearly.",
+          "audio": "exam-l7-l06-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他当众表白，又公开表态支持这个决定。",
+          "pinyin": "Tā dāngzhòng biǎobái, yòu gōngkāi biǎotài zhīchí zhège juédìng.",
+          "english": "He confessed in public and openly declared his support for the decision.",
+          "audio": "exam-l7-l06-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "标本旁边有标点清楚的说明，表述很简洁。",
+          "pinyin": "Biāoběn pángbiān yǒu biāodiǎn qīngchu de shuōmíng, biǎoshù hěn jiǎnjié.",
+          "english": "Beside the specimen is a clearly punctuated caption; the wording is concise.",
+          "audio": "exam-l7-l06-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "大家表决通过后，墙上贴出标语表彰她，公认她是表率。",
+          "pinyin": "Dàjiā biǎojué tōngguò hòu, qiáng shàng tiē chū biāoyǔ biǎozhāng tā, gōngrèn tā shì biǎoshuài.",
+          "english": "After the vote, slogans went up on the wall to commend her, and all regarded her as a role model.",
+          "audio": "exam-l7-l06-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l07",
+      "title": "Nearness, Nature and Duty",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The 并 (bìng) component carries a sense of together: 并肩 (bìngjiān) is side by side, 并列 (bìngliè) is juxtaposed, and 并行 (bìngxíng) is running in parallel.",
+          "say": "The 'bing' component carries a sense of together: 'bing jen' is side by side, 'bing lyeh' is juxtaposed, and 'bing shing' is running in parallel.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l07-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "冰雹下了半天，冰棍儿都卖不动。",
+          "pinyin": "Bīngbáo xià le bàntiān, bīnggùnr dōu mài bu dòng.",
+          "translation": "Hail fell for half a day, and even popsicles would not sell.",
+          "audio": "exam-l7-l07-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "避 (bì) means to avoid: 避难 (bìnàn) is taking refuge, 避让 (bìràng) is yielding, and 避暑 (bìshǔ) is escaping the heat. The following noun names what is avoided.",
+          "say": "'bee' means to avoid: 'bee nan' is taking refuge, 'bee rang' is yielding, and 'bee shoo' is escaping the heat. The following noun names what is avoided.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l07-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他秉承家风，比试时从不鄙视对手。",
+          "pinyin": "Tā bǐngchéng jiāfēng, bǐshi shí cóngbù bǐshì duìshǒu.",
+          "translation": "He carries on the family tradition and never looks down on opponents in a contest.",
+          "audio": "exam-l7-l07-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "逼 (bī) presses: 逼近 (bījìn) is drawing near and 逼迫 (bīpò) is compelling. In contrast, 彬彬有礼 (bīnbīn-yǒulǐ) describes a gentle, courteous manner.",
+          "say": "'bee' presses: 'bee jin' is drawing near and 'bee paw' is compelling. In contrast, 'bin bin yo lee' describes a gentle, courteous manner.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l07-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "病症很多，但病历写得很清楚。",
+          "pinyin": "Bìngzhèng hěn duō, dàn bìnglì xiě de hěn qīngchu.",
+          "translation": "The symptoms were many, but the medical record was written clearly.",
+          "audio": "exam-l7-l07-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "冰雹 (bīngbáo) is hail, 冰棍儿 (bīnggùnr) is a popsicle, 冰山一角 (bīngshān-yìjiǎo) is the tip of the iceberg, and 冰天雪地 (bīngtiān-xuědì) paints a whole frozen landscape.",
+          "say": "'bing baw' is hail, 'bing gurr' is a popsicle, 'bing shan ee jyow' is the tip of the iceberg, and 'bing tyen syweh dee' paints a whole frozen landscape.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l07-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "小船濒临险滩，大家被迫避让。",
+          "pinyin": "Xiǎochuán bīnlín xiǎntān, dàjiā bèi pò bìràng.",
+          "translation": "The boat was on the verge of a shoal, so everyone was forced to give way.",
+          "audio": "exam-l7-l07-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "伯伯 (bóbo) is a warm everyday address for an uncle, while 伯父 (bófù) is the formal term used in writing and introductions.",
+          "say": "'baw baw' is a warm everyday address for an uncle, while 'baw foo' is the formal term used in writing and introductions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l07-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "弟弟流着鼻涕看画，画里的鸟逼真极了。",
+          "pinyin": "Dìdi liú zhe bítì kàn huà, huà lǐ de niǎo bīzhēn jí le.",
+          "translation": "The younger brother watched the painting with a runny nose; the birds in it were wonderfully lifelike.",
+          "audio": "exam-l7-l07-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Idioms such as 博大精深 (bódà-jīngshēn) and 彬彬有礼 (bīnbīn-yǒulǐ) are set phrases whose parts cannot be rearranged. 濒临 (bīnlín) and 濒危 (bīnwēi) share 濒, on the brink.",
+          "say": "Idioms such as 'baw dah jing shen' and 'bin bin yo lee' are set phrases whose parts cannot be rearranged. 'bin lin' and 'bin way' share 'bin', on the brink.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l07-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "丙组写得不多，笔墨却很精彩。",
+          "pinyin": "Bǐng zǔ xiě de bù duō, bǐmò què hěn jīngcǎi.",
+          "translation": "Group C wrote little, but the writing was excellent.",
+          "audio": "exam-l7-l07-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "必将",
+          "pinyin": "bìjiāng",
+          "english": "will surely; is bound to",
+          "audio": "exam-l7-l07-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "逼近",
+          "pinyin": "bījìn",
+          "english": "to draw near; to close in",
+          "audio": "exam-l7-l07-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "壁垒",
+          "pinyin": "bìlěi",
+          "english": "a barrier; a rampart",
+          "audio": "exam-l7-l07-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "碧绿",
+          "pinyin": "bìlǜ",
+          "english": "emerald green; vivid green",
+          "audio": "exam-l7-l07-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "笔墨",
+          "pinyin": "bǐmò",
+          "english": "pen and ink; literary writing",
+          "audio": "exam-l7-l07-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "避难",
+          "pinyin": "bìnàn",
+          "english": "to take refuge; to seek shelter",
+          "audio": "exam-l7-l07-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "彬彬有礼",
+          "pinyin": "bīnbīn-yǒulǐ",
+          "english": "courteous; refined and polite",
+          "audio": "exam-l7-l07-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "缤纷",
+          "pinyin": "bīnfēn",
+          "english": "colourful; a riot of colour",
+          "audio": "exam-l7-l07-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "丙",
+          "pinyin": "bǐng",
+          "english": "third of the heavenly stems; grade C",
+          "audio": "exam-l7-l07-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "冰雹",
+          "pinyin": "bīngbáo",
+          "english": "hail; a hailstone",
+          "audio": "exam-l7-l07-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "秉承",
+          "pinyin": "bǐngchéng",
+          "english": "to inherit; to carry on a tradition",
+          "audio": "exam-l7-l07-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "秉持",
+          "pinyin": "bǐngchí",
+          "english": "to hold; to adhere to a principle",
+          "audio": "exam-l7-l07-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "并发症",
+          "pinyin": "bìngfāzhèng",
+          "english": "a medical complication",
+          "audio": "exam-l7-l07-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "并非",
+          "pinyin": "bìngfēi",
+          "english": "is not by any means; is not",
+          "audio": "exam-l7-l07-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "并购",
+          "pinyin": "bìnggòu",
+          "english": "merger and acquisition; to acquire",
+          "audio": "exam-l7-l07-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "冰棍儿",
+          "pinyin": "bīnggùnr",
+          "english": "a popsicle; an ice cream bar",
+          "audio": "exam-l7-l07-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "并肩",
+          "pinyin": "bìngjiān",
+          "english": "side by side; shoulder to shoulder",
+          "audio": "exam-l7-l07-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "病历",
+          "pinyin": "bìnglì",
+          "english": "a medical record; case history",
+          "audio": "exam-l7-l07-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "并列",
+          "pinyin": "bìngliè",
+          "english": "juxtaposed; to rank equally",
+          "audio": "exam-l7-l07-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "冰山一角",
+          "pinyin": "bīngshān-yìjiǎo",
+          "english": "the tip of the iceberg",
+          "audio": "exam-l7-l07-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "冰天雪地",
+          "pinyin": "bīngtiān-xuědì",
+          "english": "a world of ice and snow",
+          "audio": "exam-l7-l07-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "并行",
+          "pinyin": "bìngxíng",
+          "english": "in parallel; to run side by side",
+          "audio": "exam-l7-l07-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "病症",
+          "pinyin": "bìngzhèng",
+          "english": "an illness; a disease; a symptom",
+          "audio": "exam-l7-l07-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "濒临",
+          "pinyin": "bīnlín",
+          "english": "to be on the verge of; to border on",
+          "audio": "exam-l7-l07-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "濒危",
+          "pinyin": "bīnwēi",
+          "english": "endangered; near extinction",
+          "audio": "exam-l7-l07-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "逼迫",
+          "pinyin": "bīpò",
+          "english": "to force; to compel",
+          "audio": "exam-l7-l07-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "避让",
+          "pinyin": "bìràng",
+          "english": "to give way; to yield",
+          "audio": "exam-l7-l07-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "毕生",
+          "pinyin": "bìshēng",
+          "english": "a lifetime; all one's life",
+          "audio": "exam-l7-l07-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "比试",
+          "pinyin": "bǐshi",
+          "english": "to compete; to match skills",
+          "audio": "exam-l7-l07-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "鄙视",
+          "pinyin": "bǐshì",
+          "english": "to despise; to look down on",
+          "audio": "exam-l7-l07-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "避暑",
+          "pinyin": "bìshǔ",
+          "english": "to escape the heat; to holiday in a cool place",
+          "audio": "exam-l7-l07-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "鼻涕",
+          "pinyin": "bítì",
+          "english": "nasal mucus; a runny nose",
+          "audio": "exam-l7-l07-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "逼真",
+          "pinyin": "bīzhēn",
+          "english": "lifelike; realistic",
+          "audio": "exam-l7-l07-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "拨",
+          "pinyin": "bō",
+          "english": "to dial; to turn; to allocate",
+          "audio": "exam-l7-l07-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "伯伯",
+          "pinyin": "bóbo",
+          "english": "uncle; father's elder brother",
+          "audio": "exam-l7-l07-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "博大精深",
+          "pinyin": "bódà-jīngshēn",
+          "english": "broad and profound",
+          "audio": "exam-l7-l07-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "波动",
+          "pinyin": "bōdòng",
+          "english": "fluctuation; to fluctuate",
+          "audio": "exam-l7-l07-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "搏斗",
+          "pinyin": "bódòu",
+          "english": "to wrestle; to fight hard",
+          "audio": "exam-l7-l07-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "剥夺",
+          "pinyin": "bōduó",
+          "english": "to deprive; to strip away",
+          "audio": "exam-l7-l07-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "伯父",
+          "pinyin": "bófù",
+          "english": "father's elder brother; uncle (formal)",
+          "audio": "exam-l7-l07-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "暴风雨逼近，冰雹落了下来。",
+          "pinyin": "Bàofēngyǔ bījìn, bīngbáo luò le xiàlái.",
+          "english": "The storm drew near and hail began to fall.",
+          "audio": "exam-l7-l07-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "那里的冰天雪地让濒危动物难以生存。",
+          "pinyin": "Nàlǐ de bīngtiān-xuědì ràng bīnwēi dòngwù nányǐ shēngcún.",
+          "english": "The world of ice and snow there makes survival hard for endangered animals.",
+          "audio": "exam-l7-l07-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他毕生秉持着诚实的原则。",
+          "pinyin": "Tā bìshēng bǐngchí zhe chéngshí de yuánzé.",
+          "english": "He held to the principle of honesty all his life.",
+          "audio": "exam-l7-l07-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "医生查看病历，担心手术会出现并发症。",
+          "pinyin": "Yīshēng chákàn bìnglì, dānxīn shǒushù huì chūxiàn bìngfāzhèng.",
+          "english": "The doctor examined the medical record, worried that complications might arise during surgery.",
+          "audio": "exam-l7-l07-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这家公司的并购只是冰山一角。",
+          "pinyin": "Zhè jiā gōngsī de bìnggòu zhǐshì bīngshān-yìjiǎo.",
+          "english": "This company's acquisition is only the tip of the iceberg.",
+          "audio": "exam-l7-l07-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "两国并肩搏斗，终于推倒了壁垒。",
+          "pinyin": "Liǎng guó bìngjiān bódòu, zhōngyú tuīdǎo le bìlěi.",
+          "english": "The two countries fought side by side and finally brought down the barrier.",
+          "audio": "exam-l7-l07-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他并非故意剥夺别人的机会。",
+          "pinyin": "Tā bìngfēi gùyì bōduó biérén de jīhuì.",
+          "english": "He did not deliberately deprive others of their chances.",
+          "audio": "exam-l7-l07-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "湖水碧绿，岸边的花草缤纷。",
+          "pinyin": "Húshuǐ bìlǜ, ànbiān de huācǎo bīnfēn.",
+          "english": "The lake is emerald green and the flowers along the shore are a riot of colour.",
+          "audio": "exam-l7-l07-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "伯伯彬彬有礼，带着我们上山避暑。",
+          "pinyin": "Bóbo bīnbīn-yǒulǐ, dài zhe wǒmen shàngshān bìshǔ.",
+          "english": "Uncle is most courteous and took us up the mountain to escape the heat.",
+          "audio": "exam-l7-l07-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他拨通电话，请伯父帮忙避难。",
+          "pinyin": "Tā bōtōng diànhuà, qǐng bófù bāngmáng bìnàn.",
+          "english": "He dialled the phone and asked his uncle to help him take refuge.",
+          "audio": "exam-l7-l07-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "画中的人物很逼真，笔墨也很精湛。",
+          "pinyin": "Huà zhōng de rénwù hěn bīzhēn, bǐmò yě hěn jīngzhàn.",
+          "english": "The figures in the painting are lifelike and the brushwork is masterly.",
+          "audio": "exam-l7-l07-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "价格时有波动，双方避让一步才能继续。",
+          "pinyin": "Jiàgé shí yǒu bōdòng, shuāngfāng bìràng yí bù cáinéng jìxù.",
+          "english": "Prices fluctuate from time to time; both sides must give a little to carry on.",
+          "audio": "exam-l7-l07-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l08",
+      "title": "Waves, Deals and Careful Words",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The 波 (bō) family is about water and ripples: 波浪 (bōlàng) is a wave, 波涛 (bōtāo) a big billow, 波澜 (bōlán) a stir, and 波及 (bōjí) is to spread out and affect others.",
+          "say": "The 'boh' family is about water and ripples: 'boh lang' is a wave, 'boh taw' a big billow, 'boh lan' a stir, and 'boh jee' is to spread out and affect others.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l08-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "波浪拍打着船，波涛声很大。",
+          "pinyin": "Bōlàng pāidǎ zhe chuán, bōtāo shēng hěn dà.",
+          "translation": "Waves beat against the boat; the roar of the billows was loud.",
+          "audio": "exam-l7-l08-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "不 (bù) changes tone before a fourth-tone syllable, so 不算 is spoken bú suàn. Compare 不准 (bù zhǔn), not permitted, with 不予 (bù yǔ), not granted.",
+          "say": "'boo' changes tone before a fourth-tone syllable, so 'boo swan' is spoken 'boo swan'. Compare 'boo joon', not permitted, with 'boo yew', not granted.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l08-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "驳回申请后，他又波折不断。",
+          "pinyin": "Bóhuí shēnqǐng hòu, tā yòu bōzhé bùduàn.",
+          "translation": "After the application was rejected, he met with one setback after another.",
+          "audio": "exam-l7-l08-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Idioms beginning with 不 are fixed: 不耻下问 (bùchǐ-xiàwèn) praises humility, 不假思索 (bùjiǎ-sīsuǒ) means acting without thinking, and 不可或缺 (bùkě-huòquē) means essential.",
+          "say": "Idioms beginning with 'boo' are fixed: 'boo chr shya wen' praises humility, 'boo jya sy soh' means acting without thinking, and 'boo keh hwoh chyweh' means essential.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l08-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "伯母博学，问起问题来不耻下问。",
+          "pinyin": "Bómǔ bóxué, wèn qǐ wèntí lái bùchǐ-xiàwèn.",
+          "translation": "My aunt is learned and is never ashamed to ask anyone about a problem.",
+          "audio": "exam-l7-l08-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "补给 (bǔjǐ) is replenishment, 补救 (bǔjiù) is a remedy after a mistake, and 捕获 (bǔhuò) is a catch. They share 补, but the second character decides the job.",
+          "say": "'boo jee' is replenishment, 'boo jyoh' is a remedy after a mistake, and 'boo hwoh' is a catch. They share 'boo', but the second character decides the job.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l08-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他不经意说错了话，补救也来不及。",
+          "pinyin": "Tā bù jīngyì shuō cuò le huà, bǔjiù yě lái bu jí.",
+          "translation": "He carelessly said the wrong thing, and it was too late to make up for it.",
+          "audio": "exam-l7-l08-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "不当 (búdàng) means improper, while 不堪 (bùkān) means unbearable or unfit. Use 不妨 (bùfáng) to suggest that there is no harm in doing something.",
+          "say": "'boo dang' means improper, while 'boo kan' means unbearable or unfit. Use 'boo fahng' to suggest that there is no harm in doing something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l08-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "布局虽然合理，部件却不齐，数据不堪用。",
+          "pinyin": "Bùjú suīrán hé lǐ, bùjiàn què bù qí, shùjù bùkān yòng.",
+          "translation": "The layout is reasonable, but the parts are incomplete and the data is unusable.",
+          "audio": "exam-l7-l08-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "博弈 (bóyì) is a strategic contest, 剥削 (bōxuē) is exploitation, and 博学 (bóxué) describes a learned person. The similar sounds should not be confused.",
+          "say": "'baw yee' is a strategic contest, 'boh syewh' is exploitation, and 'baw syweh' describes a learned person. The similar sounds should not be confused.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l08-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "补给到了，大家步伐一致，继续博弈。",
+          "pinyin": "Bǔjǐ dào le, dàjiā bùfá yí zhì, jìxù bóyì.",
+          "translation": "Supplies arrived; everyone moved in step and continued the contest.",
+          "audio": "exam-l7-l08-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "驳回",
+          "pinyin": "bóhuí",
+          "english": "to reject; to dismiss a claim",
+          "audio": "exam-l7-l08-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "波及",
+          "pinyin": "bōjí",
+          "english": "to affect; to spread to",
+          "audio": "exam-l7-l08-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "拨款",
+          "pinyin": "bōkuǎn",
+          "english": "to allocate funds; an appropriation",
+          "audio": "exam-l7-l08-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "波澜",
+          "pinyin": "bōlán",
+          "english": "billows; a stir",
+          "audio": "exam-l7-l08-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "波浪",
+          "pinyin": "bōlàng",
+          "english": "a wave; a billow",
+          "audio": "exam-l7-l08-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "伯母",
+          "pinyin": "bómǔ",
+          "english": "aunt; father's elder brother's wife",
+          "audio": "exam-l7-l08-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "波涛",
+          "pinyin": "bōtāo",
+          "english": "large waves; billows",
+          "audio": "exam-l7-l08-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "博学",
+          "pinyin": "bóxué",
+          "english": "learned; erudite",
+          "audio": "exam-l7-l08-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "剥削",
+          "pinyin": "bōxuē",
+          "english": "to exploit; exploitation",
+          "audio": "exam-l7-l08-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "博弈",
+          "pinyin": "bóyì",
+          "english": "a strategic contest; a game",
+          "audio": "exam-l7-l08-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "波折",
+          "pinyin": "bōzhé",
+          "english": "twists and turns; setbacks",
+          "audio": "exam-l7-l08-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "不经意",
+          "pinyin": "bù jīngyì",
+          "english": "carelessly; inadvertently",
+          "audio": "exam-l7-l08-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "不算",
+          "pinyin": "bú suàn",
+          "english": "does not count; not really",
+          "audio": "exam-l7-l08-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "不予",
+          "pinyin": "bù yǔ",
+          "english": "not to grant; to refuse to",
+          "audio": "exam-l7-l08-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "不准",
+          "pinyin": "bù zhǔn",
+          "english": "not allowed; to forbid",
+          "audio": "exam-l7-l08-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "不耻下问",
+          "pinyin": "bùchǐ-xiàwèn",
+          "english": "humble enough to ask others, even juniors",
+          "audio": "exam-l7-l08-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "不辞而别",
+          "pinyin": "bùcí’érbié",
+          "english": "to leave without saying goodbye",
+          "audio": "exam-l7-l08-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "不当",
+          "pinyin": "búdàng",
+          "english": "improper; inappropriate",
+          "audio": "exam-l7-l08-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "不得而知",
+          "pinyin": "bùdé’érzhī",
+          "english": "there is no way of knowing",
+          "audio": "exam-l7-l08-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "不得已",
+          "pinyin": "bùdéyǐ",
+          "english": "to have no alternative; reluctantly",
+          "audio": "exam-l7-l08-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "不定",
+          "pinyin": "búdìng",
+          "english": "uncertain; indefinite",
+          "audio": "exam-l7-l08-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "不动产",
+          "pinyin": "búdòngchǎn",
+          "english": "real estate; immovable property",
+          "audio": "exam-l7-l08-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "不乏",
+          "pinyin": "bùfá",
+          "english": "not lacking; quite a few",
+          "audio": "exam-l7-l08-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "步伐",
+          "pinyin": "bùfá",
+          "english": "pace; stride",
+          "audio": "exam-l7-l08-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "不法",
+          "pinyin": "bùfǎ",
+          "english": "unlawful; illegal",
+          "audio": "exam-l7-l08-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "不妨",
+          "pinyin": "bùfáng",
+          "english": "might as well; there is no harm in",
+          "audio": "exam-l7-l08-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "不服",
+          "pinyin": "bùfú",
+          "english": "not convinced; to refuse to accept",
+          "audio": "exam-l7-l08-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "不敢当",
+          "pinyin": "bùgǎndāng",
+          "english": "I do not deserve it; you flatter me",
+          "audio": "exam-l7-l08-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "捕获",
+          "pinyin": "bǔhuò",
+          "english": "to capture; to catch",
+          "audio": "exam-l7-l08-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "不及",
+          "pinyin": "bùjí",
+          "english": "not as good as; too late to",
+          "audio": "exam-l7-l08-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "补给",
+          "pinyin": "bǔjǐ",
+          "english": "supplies; to replenish",
+          "audio": "exam-l7-l08-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "部件",
+          "pinyin": "bùjiàn",
+          "english": "a component; a part",
+          "audio": "exam-l7-l08-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "不见得",
+          "pinyin": "bújiàndé",
+          "english": "not necessarily; unlikely",
+          "audio": "exam-l7-l08-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "不假思索",
+          "pinyin": "bùjiǎ-sīsuǒ",
+          "english": "without thinking; readily",
+          "audio": "exam-l7-l08-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "不解",
+          "pinyin": "bùjiě",
+          "english": "puzzled; unable to understand",
+          "audio": "exam-l7-l08-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "不景气",
+          "pinyin": "bùjǐngqì",
+          "english": "a slump; depressed business",
+          "audio": "exam-l7-l08-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "补救",
+          "pinyin": "bǔjiù",
+          "english": "to remedy; to make up for",
+          "audio": "exam-l7-l08-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "布局",
+          "pinyin": "bùjú",
+          "english": "layout; to arrange; an opening",
+          "audio": "exam-l7-l08-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "不堪",
+          "pinyin": "bùkān",
+          "english": "unbearable; unfit",
+          "audio": "exam-l7-l08-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "不可或缺",
+          "pinyin": "bùkě-huòquē",
+          "english": "indispensable; essential",
+          "audio": "exam-l7-l08-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "海面上的波浪变成波涛，波及了小船。",
+          "pinyin": "Hǎimiàn shàng de bōlàng biànchéng bōtāo, bōjí le xiǎo chuán.",
+          "english": "The waves on the sea grew into billows that reached the little boat.",
+          "audio": "exam-l7-l08-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "经费拨款被驳回，计划出现了波折。",
+          "pinyin": "Jīngfèi bōkuǎn bèi bóhuí, jìhuà chūxiàn le bōzhé.",
+          "english": "The funding was rejected, and the plan met with setbacks.",
+          "audio": "exam-l7-l08-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "伯母博学，从不摆架子，不耻下问。",
+          "pinyin": "Bómǔ bóxué, cóngbù bǎi jiàzi, bùchǐ-xiàwèn.",
+          "english": "My aunt is learned, never puts on airs, and is humble enough to ask anyone.",
+          "audio": "exam-l7-l08-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他不经意说的话并不算数。",
+          "pinyin": "Tā bù jīngyì shuō de huà bìng bú suàn shù.",
+          "english": "What he said casually does not count.",
+          "audio": "exam-l7-l08-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这不法行为不予宽恕，也不准再犯。",
+          "pinyin": "Zhè búfǎ xíngwéi bù yǔ kuānshù, yě bù zhǔn zài fàn.",
+          "english": "This unlawful act will not be forgiven and must not be repeated.",
+          "audio": "exam-l7-l08-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他没打招呼就不辞而别，大家很不服。",
+          "pinyin": "Tā méi dǎ zhāohu jiù bùcí’érbié, dàjiā hěn bùfú.",
+          "english": "He left without saying goodbye, and everyone was unhappy about it.",
+          "audio": "exam-l7-l08-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "处理不当会得不偿失，补救也来不及。",
+          "pinyin": "Chǔlǐ búdàng huì débùchángshī, bǔjiù yě lái bu jí.",
+          "english": "Handling it improperly would cost more than it gains, and it would be too late to remedy.",
+          "audio": "exam-l7-l08-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "结果不得而知，答案也不见得对。",
+          "pinyin": "Jiéguǒ bùdé’érzhī, dá’àn yě bújiàndé duì.",
+          "english": "The outcome cannot be known, and the answer is not necessarily right.",
+          "audio": "exam-l7-l08-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他不得已放弃了不动产，心里很不甘。",
+          "pinyin": "Tā bùdéyǐ fàngqì le búdòngchǎn, xīnlǐ hěn bù gān.",
+          "english": "He had to give up the property and felt reluctant about it.",
+          "audio": "exam-l7-l08-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "市场不景气，但这里不乏机会。",
+          "pinyin": "Shìchǎng bùjǐngqì, dàn zhèlǐ bùfá jīhuì.",
+          "english": "The market is depressed, yet opportunities are not lacking here.",
+          "audio": "exam-l7-l08-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他步伐稳健，布局周密，博弈时很少出错。",
+          "pinyin": "Tā bùfá wěnjiàn, bùjú zhōumì, bóyì shí hěn shǎo chūcuò.",
+          "english": "His stride is steady and his layout careful; he rarely errs in a strategic contest.",
+          "audio": "exam-l7-l08-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "部件缺失，捕获的数据不堪使用，得重新来过。",
+          "pinyin": "Bùjiàn quēshī, bǔhuò de shùjù bùkān shǐyòng, děi chóngxīn lái guò.",
+          "english": "A component was missing and the captured data was unusable, so we had to start over.",
+          "audio": "exam-l7-l08-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l09",
+      "title": "Doubt, Chance and Care",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "不屑 (búxiè) is to disdain and 不懈 (búxiè) is tireless. Note the tone change: 不 is bù before first, second and third tones, but bú before a fourth tone, as in 不愧 (búkuì).",
+          "say": "'boo syeh' is to disdain and 'boo syeh' is tireless. Note the tone change: 'boo' stays 'boo' before first, second and third tones, but becomes 'boo' before a fourth tone, as in 'boo kway'.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l09-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他的话不以为然，大家不屑一顾。",
+          "pinyin": "Tā de huà bùyǐwéirán, dàjiā búxiè yí gù.",
+          "translation": "People disagreed with what he said and disdained it.",
+          "audio": "exam-l7-l09-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "不可思议 (bùkě-sīyì) and 不翼而飞 (búyì’érfēi) both mark the unexpected, while 不约而同 (bùyuē’értóng) marks people acting alike without arranging it.",
+          "say": "'boo keh sy yee' and 'boo yee er fey' both mark the unexpected, while 'boo yweh er tong' marks people acting alike without arranging it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l09-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "多年的不懈努力终于有了结果。",
+          "pinyin": "Duōnián de búxiè nǔlì zhōngyú yǒu le jiéguǒ.",
+          "translation": "Years of tireless effort finally bore fruit.",
+          "audio": "exam-l7-l09-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "不由得 (bùyóude) and 不由自主 (bùyóuzìzhǔ) both mean involuntarily, but the longer form is more literary. 不言而喻 (bùyán’éryù) means self-evident.",
+          "say": "'boo yoh de' and 'boo yoh tz joo' both mean involuntarily, but the longer form is more literary. 'boo yen er yew' means self-evident.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l09-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他做事不厌其烦，进步不亚于任何人。",
+          "pinyin": "Tā zuòshì búyàn-qífán, jìnbù búyàyú rènhé rén.",
+          "translation": "He works painstakingly, and his progress is second to none.",
+          "audio": "exam-l7-l09-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "不折不扣 (bùzhé-búkòu) means thoroughly, 不厌其烦 (búyàn-qífán) means painstakingly, and 不亦乐乎 (búyìlèhū) means greatly.",
+          "say": "'boo jeh boo koh' means thoroughly, 'boo yen chee fan' means painstakingly, and 'boo yee leh hoo' means greatly.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l09-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "不知不觉中，不正之风蔓延了。",
+          "pinyin": "Bùzhī-bùjué zhōng, búzhèngzhīfēng mànyán le.",
+          "translation": "Before anyone knew it, unhealthy practices had spread.",
+          "audio": "exam-l7-l09-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "补助 (bǔzhù) is a subsidy, 哺育 (bǔyù) is nurturing the young, and 捕捉 (bǔzhuō) is catching. The similar sounds should not hide their different meanings.",
+          "say": "'boo joo' is a subsidy, 'boo yew' is nurturing the young, and 'boo jwoh' is catching. The similar sounds should not hide their different meanings.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l09-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "孩子由母亲哺育长大，补助也按时发放。",
+          "pinyin": "Háizi yóu mǔqīn bǔyù zhǎngdà, bǔzhù yě ànshí fāfàng.",
+          "translation": "The child was nurtured by its mother, and the subsidy was paid on time.",
+          "audio": "exam-l7-l09-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "裁 (cái) means to cut or decide, and 裁定 (cáidìng) is a formal ruling. 采 (cǎi) means to pick or gather. Keep the two characters apart in writing.",
+          "say": "'tsai' means to cut or decide, and 'tsai ding' is a formal ruling. 'tsai' means to pick or gather. Keep the two characters apart in writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l09-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他不屑辩解，只把裁好的纸采来一用。",
+          "pinyin": "Tā búxiè biànjiě, zhǐ bǎ cái hǎo de zhǐ cǎi lái yí yòng.",
+          "translation": "He disdained to explain and simply took the cut paper for use.",
+          "audio": "exam-l7-l09-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "不可思议",
+          "pinyin": "bùkě-sīyì",
+          "english": "unthinkable; incredible",
+          "audio": "exam-l7-l09-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "不愧",
+          "pinyin": "búkuì",
+          "english": "deserving of a reputation; worthy of",
+          "audio": "exam-l7-l09-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "不力",
+          "pinyin": "búlì",
+          "english": "ineffective; lacking effort",
+          "audio": "exam-l7-l09-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "不了了之",
+          "pinyin": "bùliǎo-liǎozhī",
+          "english": "to let a matter drop; to settle by doing nothing",
+          "audio": "exam-l7-l09-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "不免",
+          "pinyin": "bùmiǎn",
+          "english": "unavoidably; cannot help but",
+          "audio": "exam-l7-l09-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "不妙",
+          "pinyin": "búmiào",
+          "english": "not good; ominous",
+          "audio": "exam-l7-l09-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "不平",
+          "pinyin": "bùpíng",
+          "english": "unfair; indignant; uneven",
+          "audio": "exam-l7-l09-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "不容",
+          "pinyin": "bùróng",
+          "english": "not to allow; to tolerate no",
+          "audio": "exam-l7-l09-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "步入",
+          "pinyin": "bùrù",
+          "english": "to step into; to enter a stage",
+          "audio": "exam-l7-l09-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "哺乳",
+          "pinyin": "bǔrǔ",
+          "english": "to suckle; to breastfeed",
+          "audio": "exam-l7-l09-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "不慎",
+          "pinyin": "búshèn",
+          "english": "careless; inadvertently",
+          "audio": "exam-l7-l09-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "捕食",
+          "pinyin": "bǔshí",
+          "english": "to prey on; to feed on",
+          "audio": "exam-l7-l09-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "部首",
+          "pinyin": "bùshǒu",
+          "english": "a radical of a Chinese character",
+          "audio": "exam-l7-l09-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "部署",
+          "pinyin": "bùshǔ",
+          "english": "to deploy; to arrange",
+          "audio": "exam-l7-l09-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "不惜",
+          "pinyin": "bùxī",
+          "english": "not to stint; to spare no cost",
+          "audio": "exam-l7-l09-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "不下",
+          "pinyin": "búxià",
+          "english": "no less than; not stop",
+          "audio": "exam-l7-l09-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "不像话",
+          "pinyin": "búxiànghuà",
+          "english": "unreasonable; outrageous",
+          "audio": "exam-l7-l09-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "不相上下",
+          "pinyin": "bùxiāng-shàngxià",
+          "english": "roughly equal; neck and neck",
+          "audio": "exam-l7-l09-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "不肖",
+          "pinyin": "búxiào",
+          "english": "unworthy of one's family; unfilial",
+          "audio": "exam-l7-l09-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "不屑",
+          "pinyin": "búxiè",
+          "english": "to disdain; not worth doing",
+          "audio": "exam-l7-l09-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "不懈",
+          "pinyin": "búxiè",
+          "english": "unremitting; tireless",
+          "audio": "exam-l7-l09-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "不言而喻",
+          "pinyin": "bùyán’éryù",
+          "english": "self-evident; going without saying",
+          "audio": "exam-l7-l09-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "不厌其烦",
+          "pinyin": "búyàn-qífán",
+          "english": "not minding the trouble; painstaking",
+          "audio": "exam-l7-l09-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "不亚于",
+          "pinyin": "búyàyú",
+          "english": "no less than; second to none",
+          "audio": "exam-l7-l09-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "不翼而飞",
+          "pinyin": "búyì’érfēi",
+          "english": "to vanish without a trace",
+          "audio": "exam-l7-l09-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "不亦乐乎",
+          "pinyin": "búyìlèhū",
+          "english": "greatly; enormously",
+          "audio": "exam-l7-l09-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "不以为然",
+          "pinyin": "bùyǐwéirán",
+          "english": "to disagree; not to consider correct",
+          "audio": "exam-l7-l09-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "不由得",
+          "pinyin": "bùyóude",
+          "english": "cannot help but; involuntarily",
+          "audio": "exam-l7-l09-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "不由自主",
+          "pinyin": "bùyóuzìzhǔ",
+          "english": "involuntarily; without self-control",
+          "audio": "exam-l7-l09-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "哺育",
+          "pinyin": "bǔyù",
+          "english": "to nurture; to raise",
+          "audio": "exam-l7-l09-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "不约而同",
+          "pinyin": "bùyuē’értóng",
+          "english": "by coincidence; to act alike unbidden",
+          "audio": "exam-l7-l09-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "不折不扣",
+          "pinyin": "bùzhé-búkòu",
+          "english": "out and out; thoroughgoing",
+          "audio": "exam-l7-l09-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "不正之风",
+          "pinyin": "búzhèngzhīfēng",
+          "english": "unhealthy tendencies; malpractice",
+          "audio": "exam-l7-l09-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "不知不觉",
+          "pinyin": "bùzhī-bùjué",
+          "english": "unconsciously; before one knows it",
+          "audio": "exam-l7-l09-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "不知所措",
+          "pinyin": "bùzhī-suǒcuò",
+          "english": "at a loss; at one's wits' end",
+          "audio": "exam-l7-l09-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "补助",
+          "pinyin": "bǔzhù",
+          "english": "a subsidy; to subsidise",
+          "audio": "exam-l7-l09-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "捕捉",
+          "pinyin": "bǔzhuō",
+          "english": "to catch; to capture an opportunity",
+          "audio": "exam-l7-l09-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "裁",
+          "pinyin": "cái",
+          "english": "to cut; to decide; to dismiss",
+          "audio": "exam-l7-l09-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "采",
+          "pinyin": "cǎi",
+          "english": "to pick; to gather; to adopt",
+          "audio": "exam-l7-l09-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "裁定",
+          "pinyin": "cáidìng",
+          "english": "to rule; to adjudicate; a ruling",
+          "audio": "exam-l7-l09-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "结局不可思议，大家不由自主地笑了。",
+          "pinyin": "Jiéjú bùkě-sīyì, dàjiā bùyóuzìzhǔ de xiào le.",
+          "english": "The ending was incredible, and everyone laughed involuntarily.",
+          "audio": "exam-l7-l09-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他工作不力，问题最后不了了之。",
+          "pinyin": "Tā gōngzuò búlì, wèntí zuìhòu bùliǎo-liǎozhī.",
+          "english": "His work was ineffective, and the matter was eventually dropped.",
+          "audio": "exam-l7-l09-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "听到坏消息，她不免有些不妙的感觉。",
+          "pinyin": "Tīng dào huàixiāoxi, tā bùmiǎn yǒuxiē búmiào de gǎnjué.",
+          "english": "Hearing the bad news, she could not help feeling that something was wrong.",
+          "audio": "exam-l7-l09-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "遇到不平的事，他从不保持沉默。",
+          "pinyin": "Yù dào bùpíng de shì, tā cóngbù bǎochí chénmò.",
+          "english": "When he meets with unfairness, he never stays silent.",
+          "audio": "exam-l7-l09-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这里不容喧哗，也不像话。",
+          "pinyin": "Zhèlǐ bùróng xuānhuá, yě búxiànghuà.",
+          "english": "Noise is not allowed here; it is simply not done.",
+          "audio": "exam-l7-l09-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他步入会场，部署好工作后开始捕捉商机。",
+          "pinyin": "Tā bùrù huìchǎng, bùshǔ hǎo gōngzuò hòu kāishǐ bǔzhuō shāngjī.",
+          "english": "He entered the hall, arranged the work, and began to seize business opportunities.",
+          "audio": "exam-l7-l09-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "母兽哺乳幼崽，也教它们捕食。",
+          "pinyin": "Mǔ shòu bǔrǔ yòuzǎi, yě jiāo tāmen bǔshí.",
+          "english": "The mother animal suckles her young and teaches them to hunt.",
+          "audio": "exam-l7-l09-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他查部首时不慎翻错了页。",
+          "pinyin": "Tā chá bùshǒu shí búshèn fān cuò le yè.",
+          "english": "While looking up the radical, he carelessly turned to the wrong page.",
+          "audio": "exam-l7-l09-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他不惜代价钻研，果然不愧是能手。",
+          "pinyin": "Tā bùxī dàijià zuānyán, guǒrán búkuì shì néngshǒu.",
+          "english": "He studied at any cost and truly deserved his reputation as an expert.",
+          "audio": "exam-l7-l09-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "两人水平不相上下，比赛不亦乐乎。",
+          "pinyin": "Liǎng rén shuǐpíng bùxiāng-shàngxià, bǐsài búyìlèhū.",
+          "english": "The two are neck and neck, and the match is hugely enjoyable.",
+          "audio": "exam-l7-l09-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "钱不翼而飞，他不知所措。",
+          "pinyin": "Qián búyì’érfēi, tā bùzhī-suǒcuò.",
+          "english": "The money vanished without a trace, and he was at a loss.",
+          "audio": "exam-l7-l09-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "法官裁定前仔细采证，捕捉每一处细节。",
+          "pinyin": "Fǎguān cáidìng qián zǐxì cǎizhèng, bǔzhuō měi yí chù xìjié.",
+          "english": "Before ruling, the judge gathered evidence carefully and caught every detail.",
+          "audio": "exam-l7-l09-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l10",
+      "title": "Talent, Money and the Shape of Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "才 and 财 sound alike but split cleanly: 才干 (cáigàn) is ability, 裁缝 (cáifeng) a tailor, while 财经 (cáijīng), 财力 (cáilì) and 财政 (cáizhèng) concern money.",
+          "say": "'tsai' and 'tsai' sound alike but split cleanly: 'tsai gan' is ability, 'tsai feng' a tailor, while 'tsai jing', 'tsai lee' and 'tsai jeng' concern money.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l10-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "裁缝量好尺寸，裁剪时十分仔细。",
+          "pinyin": "Cáifeng liáng hǎo chǐcùn, cáijiǎn shí shífēn zǐxì.",
+          "translation": "The tailor took the measurements and cut with great care.",
+          "audio": "exam-l7-l10-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "残 (cán) and 惨 (cǎn) are close neighbours: 残缺 (cánquē) is incomplete, 残忍 (cánrěn) is merciless, and 惨白 (cǎnbái), 惨重 (cǎnzhòng), 惨痛 (cǎntòng) all colour misfortune.",
+          "say": "'tsan' and 'tsan' are close neighbours: 'tsan chyweh' is incomplete, 'tsan ren' is merciless, and 'tsan bai', 'tsan jong', 'tsan tong' all colour misfortune.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l10-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "草案写在草坪边的草丛旁。",
+          "pinyin": "Cǎo'àn xiě zài cǎopíng biān de cǎocóng páng.",
+          "translation": "The draft was written beside the clump of grass by the lawn.",
+          "audio": "exam-l7-l10-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "舱 (cāng) is a cabin, 仓促 (cāngcù) is hurried, 苍白 (cāngbái) is pale, 沧桑 (cāngsāng) is the passage of years, and 藏身 (cángshēn) is hiding oneself.",
+          "say": "'tsang' is a cabin, 'tsang tsoo' is hurried, 'tsang bai' is pale, 'tsang sang' is the passage of years, and 'tsang shen' is hiding oneself.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l10-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "苍白的老人讲起沧桑的往事。",
+          "pinyin": "Cāngbái de lǎorén jiǎng qǐ cāngsāng de wǎngshì.",
+          "translation": "The pale old man spoke of the vicissitudes of the past.",
+          "audio": "exam-l7-l10-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "操控 (cāokòng) is to manipulate, 操劳 (cāoláo) is to labour, and 操练 (cāoliàn) is to drill. 草坪 (cǎopíng), 草丛 (cǎocóng) and 草案 (cǎo'àn) all begin with the word for grass.",
+          "say": "'tsaw kong' is to manipulate, 'tsaw law' is to labour, and 'tsaw lyen' is to drill. 'tsaw ping', 'tsaw tsong' and 'tsaw an' all begin with the word for grass.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l10-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "藏品藏在舱里，避开苍蝇和灰尘。",
+          "pinyin": "Cángpǐn cáng zài cāng lǐ, bìkāi cāngying hé huīchén.",
+          "translation": "The collection was hidden in the hold, away from flies and dust.",
+          "audio": "exam-l7-l10-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "参见 (cānjiàn) is a formal see-also used in notes, while 参照 (cānzhào) means with reference to in practical rules and calculations.",
+          "say": "'tsan jen' is a formal see-also used in notes, while 'tsan jaw' means with reference to in practical rules and calculations.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l10-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "参谋参照旧例裁决，采证很齐全。",
+          "pinyin": "Cānmóu cānzhào jiù lì cáijué, cǎizhèng hěn qíquán.",
+          "translation": "The adviser ruled with reference to precedent, and the evidence was complete.",
+          "audio": "exam-l7-l10-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "草率 (cǎoshuài) criticises haste and carelessness, not simplicity. 猜想 (cāixiǎng) is a tentative guess, and 裁决 (cáijué) is a formal decision by an arbiter.",
+          "say": "'tsaw shwai' criticises haste and carelessness, not simplicity. 'tsai syang' is a tentative guess, and 'tsai jyweh' is a formal decision by an arbiter.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l10-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他操练时很仓促，草率的动作留下残疾。",
+          "pinyin": "Tā cāoliàn shí hěn cāngcù, cǎoshuài de dòngzuò liúxià cánjí.",
+          "translation": "He drilled in a hurry, and careless movements left a disability.",
+          "audio": "exam-l7-l10-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "裁缝",
+          "pinyin": "cáifeng",
+          "english": "a tailor; a dressmaker",
+          "audio": "exam-l7-l10-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "才干",
+          "pinyin": "cáigàn",
+          "english": "talent; ability",
+          "audio": "exam-l7-l10-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "财经",
+          "pinyin": "cáijīng",
+          "english": "finance and economics",
+          "audio": "exam-l7-l10-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "裁决",
+          "pinyin": "cáijué",
+          "english": "to arbitrate; a verdict",
+          "audio": "exam-l7-l10-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "采矿",
+          "pinyin": "cǎikuàng",
+          "english": "mining; to mine",
+          "audio": "exam-l7-l10-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "财力",
+          "pinyin": "cáilì",
+          "english": "financial resources; means",
+          "audio": "exam-l7-l10-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "猜想",
+          "pinyin": "cāixiǎng",
+          "english": "to guess; to suppose",
+          "audio": "exam-l7-l10-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "菜肴",
+          "pinyin": "càiyáo",
+          "english": "a dish; a culinary dish",
+          "audio": "exam-l7-l10-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "裁员",
+          "pinyin": "cáiyuán",
+          "english": "to lay off staff; redundancies",
+          "audio": "exam-l7-l10-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "采摘",
+          "pinyin": "cǎizhāi",
+          "english": "to pick; to harvest",
+          "audio": "exam-l7-l10-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "财政",
+          "pinyin": "cáizhèng",
+          "english": "public finance; the treasury",
+          "audio": "exam-l7-l10-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "残",
+          "pinyin": "cán",
+          "english": "incomplete; damaged; a remnant",
+          "audio": "exam-l7-l10-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "惨",
+          "pinyin": "cǎn",
+          "english": "miserable; tragic; terribly",
+          "audio": "exam-l7-l10-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "惨白",
+          "pinyin": "cǎnbái",
+          "english": "pale; ashen; deathly white",
+          "audio": "exam-l7-l10-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "舱",
+          "pinyin": "cāng",
+          "english": "a cabin; a compartment; a hold",
+          "audio": "exam-l7-l10-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "苍白",
+          "pinyin": "cāngbái",
+          "english": "pale; wan; bloodless",
+          "audio": "exam-l7-l10-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "仓促",
+          "pinyin": "cāngcù",
+          "english": "hurried; rushed",
+          "audio": "exam-l7-l10-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "藏匿",
+          "pinyin": "cángnì",
+          "english": "to hide; to conceal",
+          "audio": "exam-l7-l10-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "藏品",
+          "pinyin": "cángpǐn",
+          "english": "a collection; a collectible",
+          "audio": "exam-l7-l10-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "沧桑",
+          "pinyin": "cāngsāng",
+          "english": "vicissitudes; the changes of time",
+          "audio": "exam-l7-l10-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "藏身",
+          "pinyin": "cángshēn",
+          "english": "to take shelter; to hide oneself",
+          "audio": "exam-l7-l10-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "苍蝇",
+          "pinyin": "cāngying",
+          "english": "a fly (insect)",
+          "audio": "exam-l7-l10-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "参见",
+          "pinyin": "cānjiàn",
+          "english": "to refer to; to see also",
+          "audio": "exam-l7-l10-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "残酷",
+          "pinyin": "cánkù",
+          "english": "cruel; brutal",
+          "audio": "exam-l7-l10-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "惭愧",
+          "pinyin": "cánkuì",
+          "english": "ashamed; embarrassed",
+          "audio": "exam-l7-l10-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "灿烂",
+          "pinyin": "cànlàn",
+          "english": "brilliant; splendid",
+          "audio": "exam-l7-l10-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "残留",
+          "pinyin": "cánliú",
+          "english": "to remain; residual; leftover",
+          "audio": "exam-l7-l10-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "参谋",
+          "pinyin": "cānmóu",
+          "english": "a staff officer; to advise",
+          "audio": "exam-l7-l10-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "残缺",
+          "pinyin": "cánquē",
+          "english": "incomplete; damaged; fragmentary",
+          "audio": "exam-l7-l10-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "残忍",
+          "pinyin": "cánrěn",
+          "english": "cruel; merciless",
+          "audio": "exam-l7-l10-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "惨痛",
+          "pinyin": "cǎntòng",
+          "english": "painful; a bitter experience",
+          "audio": "exam-l7-l10-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "参照",
+          "pinyin": "cānzhào",
+          "english": "to refer to; with reference to",
+          "audio": "exam-l7-l10-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "惨重",
+          "pinyin": "cǎnzhòng",
+          "english": "heavy losses; grievous",
+          "audio": "exam-l7-l10-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "草案",
+          "pinyin": "cǎo'àn",
+          "english": "a draft; a proposed bill",
+          "audio": "exam-l7-l10-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "草丛",
+          "pinyin": "cǎocóng",
+          "english": "a thicket; a clump of grass",
+          "audio": "exam-l7-l10-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "操控",
+          "pinyin": "cāokòng",
+          "english": "to manipulate; to control",
+          "audio": "exam-l7-l10-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "操劳",
+          "pinyin": "cāoláo",
+          "english": "to work hard; to take pains",
+          "audio": "exam-l7-l10-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "操练",
+          "pinyin": "cāoliàn",
+          "english": "to drill; to practise",
+          "audio": "exam-l7-l10-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "草坪",
+          "pinyin": "cǎopíng",
+          "english": "a lawn; a grass plot",
+          "audio": "exam-l7-l10-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "草率",
+          "pinyin": "cǎoshuài",
+          "english": "careless; cursory; sloppy",
+          "audio": "exam-l7-l10-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "那位裁缝很有才干，做事从不草率。",
+          "pinyin": "Nà wèi cáifeng hěn yǒu cáigàn, zuòshì cóngbù cǎoshuài.",
+          "english": "That tailor is very talented and never does things carelessly.",
+          "audio": "exam-l7-l10-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他学财经，懂财政，也熟悉采矿。",
+          "pinyin": "Tā xué cáijīng, dǒng cáizhèng, yě shúxī cǎikuàng.",
+          "english": "He studies finance and economics, understands public finance, and is familiar with mining.",
+          "audio": "exam-l7-l10-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "公司财力不足，只能裁员。",
+          "pinyin": "Gōngsī cáilì bùzú, zhǐnéng cáiyuán.",
+          "english": "The company lacks funds and can only lay off staff.",
+          "audio": "exam-l7-l10-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我猜想草案还需要参照旧版本。",
+          "pinyin": "Wǒ cāixiǎng cǎo'àn hái xūyào cānzhào jiù bǎnběn.",
+          "english": "I guess the draft still needs to refer to the old version.",
+          "audio": "exam-l7-l10-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "大家采摘水果时，草丛里飞出苍蝇。",
+          "pinyin": "Dàjiā cǎizhāi shuǐguǒ shí, cǎocóng lǐ fēi chū cāngying.",
+          "english": "As everyone picked fruit, a fly flew out of the grass.",
+          "audio": "exam-l7-l10-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "老人经历的沧桑写在苍白的脸上。",
+          "pinyin": "Lǎorén jīnglì de cāngsāng xiě zài cāngbái de liǎn shàng.",
+          "english": "The vicissitudes the old man has known are written on his pale face.",
+          "audio": "exam-l7-l10-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他躲在舱里藏身，藏匿的藏品无人知晓。",
+          "pinyin": "Tā duǒ zài cāng lǐ cángshēn, cángnì de cángpǐn wúrén zhīxiǎo.",
+          "english": "He hid in the cabin, and the concealed collection was known to no one.",
+          "audio": "exam-l7-l10-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "战争惨重而残酷，幸存者脸色惨白。",
+          "pinyin": "Zhànzhēng cǎnzhòng ér cánkù, xìngcúnzhě liǎnsè cǎnbái.",
+          "english": "The war brought heavy losses and cruelty, and the survivors' faces were ashen.",
+          "audio": "exam-l7-l10-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "工程残酷地让工人操劳，参谋看了很惭愧。",
+          "pinyin": "Gōngchéng cánkù de ràng gōngrén cāoláo, cānmóu kàn le hěn cánkuì.",
+          "english": "The project cruelly made the labourers toil, and the adviser felt ashamed.",
+          "audio": "exam-l7-l10-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他操练时很仓促，动作残留着许多错误。",
+          "pinyin": "Tā cāoliàn shí hěn cāngcù, dòngzuò cánliú zhe xǔduō cuòwù.",
+          "english": "He drilled in a hurry, and many errors remained in his movements.",
+          "audio": "exam-l7-l10-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "残缺的花瓶依然灿烂。",
+          "pinyin": "Cánquē de huāpíng yīrán cànlàn.",
+          "english": "The damaged vase is still brilliantly beautiful.",
+          "audio": "exam-l7-l10-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "草坪上有人操控机器，大家参见说明再行动。",
+          "pinyin": "Cǎopíng shàng yǒurén cāokòng jīqì, dàjiā cānjiàn shuōmíng zài xíngdòng.",
+          "english": "Someone is operating a machine on the lawn; everyone consulted the instructions before acting.",
+          "audio": "exam-l7-l10-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l46",
+      "title": "Fire, Voices and Clear Meanings",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words built around huǒ, fire, and expressions of voice and confusion. The verb hùnxiáo means to blur two things together, while hùnzhuó describes liquid that is no longer clear. Keeping them apart is a useful reading skill.",
+          "say": "This lesson gathers words built around hwoh, fire, and expressions of voice and confusion. The verb hoon shyao means to blur two things together, while hoon jwoh describes liquid that is no longer clear. Keeping them apart is a useful reading skill.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l46-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这份报告把事实和猜测混淆了，数据也显得混浊不清。",
+          "pinyin": "Zhè fèn bàogào bǎ shìshí hé cāicè hùnxiáo le, shùjù yě xiǎnde hùnzhuó bù qīng",
+          "translation": "This report mixes facts with guesswork, and the data looks murky too.",
+          "audio": "exam-l7-l46-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Huōchuqu is a colloquial way of saying that someone commits fully, often with a touch of risk. It is stronger than nǔlì, to work hard. Pair it with an action verb: huōchuqu pǎo, huōchuqu shì.",
+          "say": "Hwoh choo chew is a colloquial way of saying that someone commits fully, often with a touch of risk. It is stronger than noo lee, to work hard. Pair it with an action verb: hwoh choo chew pow, hwoh choo chew shr.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l46-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "既然报名了，我就豁出去练，哪怕浑身是汗。",
+          "pinyin": "Jìrán bàomíng le, wǒ jiù huōchuqu liàn, nǎpà húnshēn shì hàn",
+          "translation": "Since I signed up, I will throw myself into practice, even if I am soaked in sweat.",
+          "audio": "exam-l7-l46-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Huòdá describes a broad, forgiving outlook and is usually complimentary. A common collocation is xīnxiōng huòdá, open-minded in disposition. Húshuō, by contrast, is dismissive: it means to talk nonsense.",
+          "say": "Hwoh dah describes a broad, forgiving outlook and is usually complimentary. A common collocation is sheen shyohng hwoh dah, open-minded in disposition. Hoo shwoh, by contrast, is dismissive: it means to talk nonsense.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l46-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他心胸豁达，听人胡说也只是一笑。",
+          "pinyin": "Tā xīnxiōng huòdá, tīng rén húshuō yě zhǐshì yí xiào",
+          "translation": "He is open-minded; even hearing nonsense only makes him smile.",
+          "audio": "exam-l7-l46-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Huǒhou literally refers to the heat of a fire, and by extension to the right moment in cooking or work. Note the neutral second syllable: it is pronounced hou, not hòu.",
+          "say": "Hwoh ho literally refers to the heat of a fire, and by extension to the right moment in cooking or work. Note the neutral second syllable: it is pronounced ho, not hoh.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l46-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "炒菜要看火候，早了不香，晚了发苦。",
+          "pinyin": "Chǎo cài yào kàn huǒhou, zǎo le bù xiāng, wǎn le fā kǔ",
+          "translation": "Stir-frying depends on timing: too early and it lacks aroma, too late and it turns bitter.",
+          "audio": "exam-l7-l46-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Huòxī is formal written Chinese for learning news, common in notices and reports. In conversation people prefer tīngshuō. The noun hūshēng turns a demand into something audible, as in jūmín de hūshēng.",
+          "say": "Hwoh shee is formal written Chinese for learning news, common in notices and reports. In conversation people prefer ting shwoh. The noun hoo sheng turns a demand into something audible, as in joo min de hoo sheng.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l46-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "获悉方案已定，居民的呼声也渐渐平息。",
+          "pinyin": "Huòxī fāng'àn yǐ dìng, jūmín de hūshēng yě jiànjiàn píngxī",
+          "translation": "Learning that the plan was settled, the residents' calls gradually quieted down.",
+          "audio": "exam-l7-l46-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "To wrap up: huòduō-huòshǎo softens a claim, much like 'more or less'. Húsī-luànxiǎng is mildly critical, suggesting thoughts that wander without purpose.",
+          "say": "To wrap up: hwoh dwor hwoh shaow softens a claim, much like 'more or less'. Hoo sih lwan shyang is mildly critical, suggesting thoughts that wander without purpose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l46-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别胡思乱想了，事情或多或少会好转。",
+          "pinyin": "Bié húsī-luànxiǎng le, shìqíng huòduō-huòshǎo huì hǎozhuǎn",
+          "translation": "Stop letting your mind wander; things will improve more or less.",
+          "audio": "exam-l7-l46-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "婚纱",
+          "pinyin": "hūnshā",
+          "english": "wedding gown",
+          "audio": "exam-l7-l46-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "浑身",
+          "pinyin": "húnshēn",
+          "english": "all over the body",
+          "audio": "exam-l7-l46-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "混淆",
+          "pinyin": "hùnxiáo",
+          "english": "to mix up; to blur",
+          "audio": "exam-l7-l46-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "混浊",
+          "pinyin": "hùnzhuó",
+          "english": "murky; turbid",
+          "audio": "exam-l7-l46-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "豁",
+          "pinyin": "huō",
+          "english": "to open a gap; to crack",
+          "audio": "exam-l7-l46-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "火爆",
+          "pinyin": "huǒbào",
+          "english": "explosively popular; fiery",
+          "audio": "exam-l7-l46-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "豁出去",
+          "pinyin": "huōchuqu",
+          "english": "to go all out; to throw caution aside",
+          "audio": "exam-l7-l46-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "豁达",
+          "pinyin": "huòdá",
+          "english": "open-minded and forgiving",
+          "audio": "exam-l7-l46-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "或多或少",
+          "pinyin": "huòduō-huòshǎo",
+          "english": "more or less",
+          "audio": "exam-l7-l46-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "活该",
+          "pinyin": "huógāi",
+          "english": "to deserve what one gets",
+          "audio": "exam-l7-l46-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "祸害",
+          "pinyin": "huòhai",
+          "english": "to harm; a nuisance",
+          "audio": "exam-l7-l46-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "火候",
+          "pinyin": "huǒhou",
+          "english": "heat; the right timing",
+          "audio": "exam-l7-l46-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "火花",
+          "pinyin": "huǒhuā",
+          "english": "spark",
+          "audio": "exam-l7-l46-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "火箭",
+          "pinyin": "huǒjiàn",
+          "english": "rocket",
+          "audio": "exam-l7-l46-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "火炬",
+          "pinyin": "huǒjù",
+          "english": "torch",
+          "audio": "exam-l7-l46-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "火辣辣",
+          "pinyin": "huǒlàlà",
+          "english": "burning hot; stinging",
+          "audio": "exam-l7-l46-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "活期",
+          "pinyin": "huóqī",
+          "english": "demand (deposit)",
+          "audio": "exam-l7-l46-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "火热",
+          "pinyin": "huǒrè",
+          "english": "red-hot; burning",
+          "audio": "exam-l7-l46-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "火山",
+          "pinyin": "huǒshān",
+          "english": "volcano",
+          "audio": "exam-l7-l46-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "伙食",
+          "pinyin": "huǒshí",
+          "english": "meals provided; board",
+          "audio": "exam-l7-l46-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "火速",
+          "pinyin": "huǒsù",
+          "english": "at top speed",
+          "audio": "exam-l7-l46-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "火腿",
+          "pinyin": "huǒtuǐ",
+          "english": "ham",
+          "audio": "exam-l7-l46-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "获悉",
+          "pinyin": "huòxī",
+          "english": "to learn; to be informed",
+          "audio": "exam-l7-l46-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "火焰",
+          "pinyin": "huǒyàn",
+          "english": "flame",
+          "audio": "exam-l7-l46-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "货运",
+          "pinyin": "huòyùn",
+          "english": "freight; cargo transport",
+          "audio": "exam-l7-l46-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "湖泊",
+          "pinyin": "húpō",
+          "english": "lake",
+          "audio": "exam-l7-l46-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "呼声",
+          "pinyin": "hūshēng",
+          "english": "a call; voiced demand",
+          "audio": "exam-l7-l46-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "胡说",
+          "pinyin": "húshuō",
+          "english": "to talk nonsense",
+          "audio": "exam-l7-l46-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "胡思乱想",
+          "pinyin": "húsī-luànxiǎng",
+          "english": "to let the mind wander wildly",
+          "audio": "exam-l7-l46-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "糊涂",
+          "pinyin": "hútu",
+          "english": "muddled; confused",
+          "audio": "exam-l7-l46-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "呼啸",
+          "pinyin": "hūxiào",
+          "english": "to whistle; to roar",
+          "audio": "exam-l7-l46-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "呼应",
+          "pinyin": "hūyìng",
+          "english": "to echo; to correspond",
+          "audio": "exam-l7-l46-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "忽悠",
+          "pinyin": "hūyou",
+          "english": "to fool; to hoodwink",
+          "audio": "exam-l7-l46-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "呼吁",
+          "pinyin": "hūyù",
+          "english": "to appeal; to call on",
+          "audio": "exam-l7-l46-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "即",
+          "pinyin": "jí",
+          "english": "namely; at once",
+          "audio": "exam-l7-l46-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "计",
+          "pinyin": "jì",
+          "english": "to count; a plan",
+          "audio": "exam-l7-l46-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "忌",
+          "pinyin": "jì",
+          "english": "to avoid; a taboo",
+          "audio": "exam-l7-l46-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "剂",
+          "pinyin": "jì",
+          "english": "dose; chemical agent",
+          "audio": "exam-l7-l46-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "继",
+          "pinyin": "jì",
+          "english": "to follow; to continue",
+          "audio": "exam-l7-l46-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "祭",
+          "pinyin": "jì",
+          "english": "to offer; to commemorate",
+          "audio": "exam-l7-l46-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "姐姐的婚纱上绣着细小的火花图案。",
+          "pinyin": "Jiějie de hūnshā shàng xiù zhe xìxiǎo de huǒhuā tú'àn",
+          "english": "My sister's wedding gown is embroidered with tiny spark motifs.",
+          "audio": "exam-l7-l46-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "爬到山顶后他浑身是汗，火焰般的晚霞映在脸上。",
+          "pinyin": "Pá dào shāndǐng hòu tā húnshēn shì hàn, huǒyàn bān de wǎnxiá yìng zài liǎn shàng",
+          "english": "After climbing to the summit he was soaked in sweat, with flame-colored sunset light on his face.",
+          "audio": "exam-l7-l46-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "别把这两个概念混淆，意思差得远。",
+          "pinyin": "Bié bǎ zhè liǎng ge gàiniàn hùnxiáo, yìsi chà de yuǎn",
+          "english": "Don't mix up these two concepts; their meanings are far apart.",
+          "audio": "exam-l7-l46-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "雨后的河水有些混浊。",
+          "pinyin": "Yǔ hòu de héshuǐ yǒuxiē hùnzhuó",
+          "english": "The river water was somewhat murky after the rain.",
+          "audio": "exam-l7-l46-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他豁出去跑完全程，太阳火辣辣地晒着。",
+          "pinyin": "Tā huōchuqu pǎo wán quánchéng, tàiyáng huǒlàlà de shài zhe",
+          "english": "He threw himself into running the whole course while the sun beat down fiercely.",
+          "audio": "exam-l7-l46-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "王先生心胸豁达，听了胡说也不生气。",
+          "pinyin": "Wáng xiānsheng xīnxiōng huòdá, tīng le húshuō yě bù shēngqì",
+          "english": "Mr. Wang is open-minded, so even nonsense doesn't upset him.",
+          "audio": "exam-l7-l46-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我对那座火山或多或少有些了解。",
+          "pinyin": "Wǒ duì nà zuò huǒshān huòduō-huòshǎo yǒu xiē liǎojiě",
+          "english": "I know a little, more or less, about that volcano.",
+          "audio": "exam-l7-l46-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "炖肉讲究火候，火候不到就不烂。",
+          "pinyin": "Dùn ròu jiǎngjiu huǒhou, huǒhou bú dào jiù bú làn",
+          "english": "Stewing meat is all about timing; without the right heat it stays tough.",
+          "audio": "exam-l7-l46-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "火炬点燃的那一刻，人群发出欢呼。",
+          "pinyin": "Huǒjù diǎnrán de nà yí kè, rénqún fāchū huānhū",
+          "english": "At the moment the torch was lit, the crowd broke into cheers.",
+          "audio": "exam-l7-l46-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "获悉货运延迟，我们改了计划。",
+          "pinyin": "Huòxī huòyùn yánchí, wǒmen gǎi le jìhuà",
+          "english": "On learning that the freight was delayed, we changed our plan.",
+          "audio": "exam-l7-l46-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "居民的呼声终于被听见。",
+          "pinyin": "Jūmín de hūshēng zhōngyú bèi tīngjiàn",
+          "english": "The residents' calls were finally heard.",
+          "audio": "exam-l7-l46-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他胡思乱想了一夜，第二天还是糊涂。",
+          "pinyin": "Tā húsī-luànxiǎng le yí yè, dì'èr tiān háishì hútu",
+          "english": "He let his thoughts run wild all night and was still muddled the next day.",
+          "audio": "exam-l7-l46-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l47",
+      "title": "Home, Work and Deadlock",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Many words here share jiā, home, yet branch in different directions: jiājiào is tutoring, jiājìng is family means, and jiājié is a fine festival. The casual jiāhuo is the outlier.",
+          "say": "Many words here share jya, home, yet branch in different directions: jya jyow is tutoring, jya jing is family means, and jya jyeh is a fine festival. The casual jya hwoh is the outlier.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l47-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他家境不好，靠做家教加紧攒钱。",
+          "pinyin": "Tā jiājìng bù hǎo, kào zuò jiājiào jiājǐn zǎn qián",
+          "translation": "His family was not well off, so he stepped up saving by tutoring.",
+          "audio": "exam-l7-l47-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jiǎmào means to pass something off as genuine; jiāméng means to join a chain. Both are common in business writing. Here jiǎ carries the 'false' sense, not the holiday sense of jià in dùjià.",
+          "say": "Jya mow means to pass something off as genuine; jya meng means to join a chain. Both are common in business writing. Here jya carries the 'false' sense, not the holiday sense of jya in doo jya.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l47-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这家店假冒名牌，还到处招人加盟。",
+          "pinyin": "Zhè jiā diàn jiǎmào míngpái, hái dàochù zhāorén jiāméng",
+          "translation": "This shop counterfeits famous brands and recruits franchisees everywhere.",
+          "audio": "exam-l7-l47-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The pair jiǎnchá and jiānchá are pronounced almost alike. The first leans toward legal inspection, the second toward oversight. Context, not sound, tells them apart.",
+          "say": "The pair jen cha and jen cha are pronounced almost alike. The first leans toward legal inspection, the second toward oversight. Context, not sound, tells them apart.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l47-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "检察工作要细，监察工作要严。",
+          "pinyin": "Jiǎnchá gōngzuò yào xì, jiānchá gōngzuò yào yán",
+          "translation": "Inspection work must be thorough; oversight work must be strict.",
+          "audio": "exam-l7-l47-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Jiāng is the key sound family: jiāngjú is a deadlock, jiānghuà is becoming rigid, and jiāngyìng is stiffness. Jiāngjiu shares the sound but means to make do.",
+          "say": "Jyang is the key sound family: jyang joo is a deadlock, jyang hwa is becoming rigid, and jyang ying is stiffness. Jyang jyo shares the sound but means to make do.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l47-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "谈判僵住了，他不愿将就，也不想让局面僵化。",
+          "pinyin": "Tánpàn jiāng zhù le, tā bú yuàn jiāngjiu, yě bù xiǎng ràng júmiàn jiānghuà",
+          "translation": "The talks stalled; he would not make do, nor let the situation harden.",
+          "audio": "exam-l7-l47-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jiànduō-shíguǎng is a compliment about experience, while jiǎnduǎn and jiǎnchēng describe brevity. Jiǎnchēng is a noun, so it takes a measure word like ge.",
+          "say": "Jen dwor shr gwong is a compliment about experience, while jen dwan and jen cheng describe brevity. Jen cheng is a noun, so it takes a measure word like geh.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l47-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他见多识广，讲话简短，简称用得也准。",
+          "pinyin": "Tā jiànduō-shíguǎng, jiǎnghuà jiǎnduǎn, jiǎnchēng yòng de yě zhǔn",
+          "translation": "He is widely experienced, speaks briefly, and uses abbreviations accurately.",
+          "audio": "exam-l7-l47-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Finally, jì’ér marks what follows next, and jiǎdìng sets up a supposition. Both are formal, so they suit essays and reports more than chat.",
+          "say": "Finally, jee er marks what follows next, and jya ding sets up a supposition. Both are formal, so they suit essays and reports more than chat.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l47-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "假定情况有变，继而再决定是否加紧。",
+          "pinyin": "Jiǎdìng qíngkuàng yǒu biàn, jì’ér zài juédìng shìfǒu jiājǐn",
+          "translation": "Suppose conditions change, then decide whether to step things up.",
+          "audio": "exam-l7-l47-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "暨",
+          "pinyin": "jì",
+          "english": "and; as well as (formal)",
+          "audio": "exam-l7-l47-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "积",
+          "pinyin": "jī",
+          "english": "to accumulate; to build up",
+          "audio": "exam-l7-l47-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "继而",
+          "pinyin": "jì’ér",
+          "english": "then; subsequently",
+          "audio": "exam-l7-l47-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "驾",
+          "pinyin": "jià",
+          "english": "to drive; to steer",
+          "audio": "exam-l7-l47-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "假定",
+          "pinyin": "jiǎdìng",
+          "english": "to suppose; an assumption",
+          "audio": "exam-l7-l47-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "家伙",
+          "pinyin": "jiāhuo",
+          "english": "fellow; thing (casual)",
+          "audio": "exam-l7-l47-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "家教",
+          "pinyin": "jiājiào",
+          "english": "tutoring; home teaching",
+          "audio": "exam-l7-l47-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "佳节",
+          "pinyin": "jiājié",
+          "english": "a fine festival",
+          "audio": "exam-l7-l47-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "加紧",
+          "pinyin": "jiājǐn",
+          "english": "to step up; to intensify",
+          "audio": "exam-l7-l47-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "家境",
+          "pinyin": "jiājìng",
+          "english": "family circumstances",
+          "audio": "exam-l7-l47-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "假冒",
+          "pinyin": "jiǎmào",
+          "english": "to counterfeit; fake",
+          "audio": "exam-l7-l47-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "加盟",
+          "pinyin": "jiāméng",
+          "english": "to join a franchise",
+          "audio": "exam-l7-l47-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "贱",
+          "pinyin": "jiàn",
+          "english": "cheap; lowly",
+          "audio": "exam-l7-l47-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "溅",
+          "pinyin": "jiàn",
+          "english": "to splash; to spatter",
+          "audio": "exam-l7-l47-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "拣",
+          "pinyin": "jiǎn",
+          "english": "to pick out; to select",
+          "audio": "exam-l7-l47-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "兼",
+          "pinyin": "jiān",
+          "english": "to do concurrently",
+          "audio": "exam-l7-l47-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "煎",
+          "pinyin": "jiān",
+          "english": "to pan-fry",
+          "audio": "exam-l7-l47-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "煎熬",
+          "pinyin": "jiān'áo",
+          "english": "to endure; torment",
+          "audio": "exam-l7-l47-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "鉴别",
+          "pinyin": "jiànbié",
+          "english": "to distinguish; to appraise",
+          "audio": "exam-l7-l47-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "剪彩",
+          "pinyin": "jiǎncǎi",
+          "english": "to cut the ribbon",
+          "audio": "exam-l7-l47-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "检察",
+          "pinyin": "jiǎnchá",
+          "english": "to inspect; prosecution",
+          "audio": "exam-l7-l47-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "监察",
+          "pinyin": "jiānchá",
+          "english": "to supervise; oversight",
+          "audio": "exam-l7-l47-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "简称",
+          "pinyin": "jiǎnchēng",
+          "english": "abbreviated name",
+          "audio": "exam-l7-l47-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "间谍",
+          "pinyin": "jiàndié",
+          "english": "spy",
+          "audio": "exam-l7-l47-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "间断",
+          "pinyin": "jiànduàn",
+          "english": "to be intermittent",
+          "audio": "exam-l7-l47-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "简短",
+          "pinyin": "jiǎnduǎn",
+          "english": "brief; short",
+          "audio": "exam-l7-l47-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "尖端",
+          "pinyin": "jiānduān",
+          "english": "cutting edge; tip",
+          "audio": "exam-l7-l47-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "见多识广",
+          "pinyin": "jiànduō-shíguǎng",
+          "english": "well-traveled and knowledgeable",
+          "audio": "exam-l7-l47-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "减负",
+          "pinyin": "jiǎnfù",
+          "english": "to reduce a burden",
+          "audio": "exam-l7-l47-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "肩负",
+          "pinyin": "jiānfù",
+          "english": "to shoulder; to bear",
+          "audio": "exam-l7-l47-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "桨",
+          "pinyin": "jiǎng",
+          "english": "oar; paddle",
+          "audio": "exam-l7-l47-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "姜",
+          "pinyin": "jiāng",
+          "english": "ginger",
+          "audio": "exam-l7-l47-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "僵",
+          "pinyin": "jiāng",
+          "english": "stiff; rigid",
+          "audio": "exam-l7-l47-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "奖杯",
+          "pinyin": "jiǎngbēi",
+          "english": "trophy; cup",
+          "audio": "exam-l7-l47-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "僵化",
+          "pinyin": "jiānghuà",
+          "english": "to become rigid",
+          "audio": "exam-l7-l47-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "将就",
+          "pinyin": "jiāngjiu",
+          "english": "to make do with",
+          "audio": "exam-l7-l47-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "僵局",
+          "pinyin": "jiāngjú",
+          "english": "deadlock; stalemate",
+          "audio": "exam-l7-l47-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "讲理",
+          "pinyin": "jiǎnglǐ",
+          "english": "to listen to reason",
+          "audio": "exam-l7-l47-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "降临",
+          "pinyin": "jiànglín",
+          "english": "to descend; to arrive",
+          "audio": "exam-l7-l47-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "江山",
+          "pinyin": "jiāngshān",
+          "english": "landscape; the country",
+          "audio": "exam-l7-l47-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这家店卖假冒的姜茶，别上当。",
+          "pinyin": "Zhè jiā diàn mài jiǎmào de jiāng chá, bié shàngdàng",
+          "english": "This shop sells counterfeit ginger tea; don't be fooled.",
+          "audio": "exam-l7-l47-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "节日临近，家里加紧准备佳节的食物。",
+          "pinyin": "Jiérì línjìn, jiālǐ jiājǐn zhǔnbèi jiājié de shíwù",
+          "english": "As the holiday nears, the household is stepping up preparations for the festival food.",
+          "audio": "exam-l7-l47-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他家境一般，却靠家教攒钱。",
+          "pinyin": "Tā jiājìng yìbān, què kào jiājiào zǎn qián",
+          "english": "His family circumstances were modest, yet he saved money through tutoring.",
+          "audio": "exam-l7-l47-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "新店加盟后，我们拣选了最好的原料。",
+          "pinyin": "Xīn diàn jiāméng hòu, wǒmen jiǎnxuǎn le zuì hǎo de yuánliào",
+          "english": "After joining the franchise, we selected the finest ingredients.",
+          "audio": "exam-l7-l47-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他把简历中的水分鉴别出来。",
+          "pinyin": "Tā bǎ jiǎnlì zhōng de shuǐfèn jiànbié chūlái",
+          "english": "He spotted the exaggeration in the résumé.",
+          "audio": "exam-l7-l47-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "剪彩仪式结束后，奖杯被高高举起。",
+          "pinyin": "Jiǎncǎi yíshì jiéshù hòu, jiǎngbēi bèi gāogāo jǔ qǐ",
+          "english": "After the ribbon-cutting ceremony, the trophy was held high.",
+          "audio": "exam-l7-l47-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "检察和监察的职责不同。",
+          "pinyin": "Jiǎnchá hé jiānchá de zhízé bùtóng",
+          "english": "Inspection and oversight have different responsibilities.",
+          "audio": "exam-l7-l47-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这份简称表既简短又清楚。",
+          "pinyin": "Zhè fèn jiǎnchēng biǎo jì jiǎnduǎn yòu qīngchu",
+          "english": "This list of abbreviations is both brief and clear.",
+          "audio": "exam-l7-l47-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "尖端的设备需要专人来驾。",
+          "pinyin": "Jiānduān de shèbèi xūyào zhuānrén lái jià",
+          "english": "Cutting-edge equipment needs a specialist at the controls.",
+          "audio": "exam-l7-l47-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "谈判陷入僵局，双方都不肯将就。",
+          "pinyin": "Tánpàn xiànrù jiāngjú, shuāngfāng dōu bù kěn jiāngjiu",
+          "english": "The talks reached a deadlock; neither side would make concessions.",
+          "audio": "exam-l7-l47-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "夜幕降临时，他还在煎熬中等待。",
+          "pinyin": "Yèmù jiànglín shí, tā hái zài jiān'áo zhōng děngdài",
+          "english": "As night fell, he was still waiting in torment.",
+          "audio": "exam-l7-l47-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这位见多识广的老人肩负着传承的责任。",
+          "pinyin": "Zhè wèi jiànduō-shíguǎng de lǎorén jiānfù zhe chuánchéng de zérèn",
+          "english": "This knowledgeable elder shoulders the responsibility of passing the tradition on.",
+          "audio": "exam-l7-l47-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l48",
+      "title": "Judgement, Standards and Steadiness",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words about judging and holding firm. Jiànshǎng is appreciating art; jiànshi is the experience behind a judgement. The jiàn element also appears in jiànjiě and in the idioms jiànlì-wàngyì and jiànrén-jiànzhì.",
+          "say": "This lesson gathers words about judging and holding firm. Jen shong is appreciating art; jen shr is the experience behind a judgement. The jen element also appears in jen jyeh and in the idioms jen lee wong yee and jen ren jen jr.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l48-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "谈见解时要有见识，不能只凭感觉。",
+          "pinyin": "Tán jiànjiě shí yào yǒu jiànshi, bùnéng zhǐ píng gǎnjué",
+          "translation": "Discussing views calls for real insight, not just a feeling.",
+          "audio": "exam-l7-l48-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jiānruì can describe a sharp point or a sharp question. Jiǎnliàn and jiǎnjié are near synonyms for concise writing; the first stresses economy of words, the second cleanliness of style.",
+          "say": "Jen ray can describe a sharp point or a sharp question. Jen len and jen jyeh are near synonyms for concise writing; the first stresses economy of words, the second cleanliness of style.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l48-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "文章简练，提问却很尖锐。",
+          "pinyin": "Wénzhāng jiǎnliàn, tíwèn què hěn jiānruì",
+          "translation": "The essay is succinct, yet the questions raised are sharp.",
+          "audio": "exam-l7-l48-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Jiānguǎn, jiānkòng and jiānshì form a useful cluster. Jiānguǎn is rule-based oversight, jiānkòng is continuous monitoring, and jiānshì is simply keeping something in sight.",
+          "say": "Jen gwan, jen kong and jen shr form a useful cluster. Jen gwan is rule-based oversight, jen kong is continuous monitoring, and jen shr is simply keeping something in sight.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l48-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "监管靠制度，监控靠设备，监视靠人。",
+          "pinyin": "Jiānguǎn kào zhìdù, jiānkòng kào shèbèi, jiānshì kào rén",
+          "translation": "Regulation relies on rules, monitoring on equipment, and watching on people.",
+          "audio": "exam-l7-l48-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Jiānrèn describes a material or a person who does not give way; jiānshǒu is holding a position. Jiān as in jiānrèn means doing two jobs at once, so the two words are unrelated despite the sound.",
+          "say": "Jen ren describes a material or a person who does not give way; jen sho is holding a position. Jen as in jen ren means doing two jobs at once, so the two words are unrelated despite the sound.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l48-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他兼任两职，依然坚守原则，十分坚韧。",
+          "pinyin": "Tā jiānrèn liǎng zhí, yīrán jiānshǒu yuánzé, shífēn jiānrèn",
+          "translation": "He holds two posts at once, still holds to his principles, and is very tenacious.",
+          "audio": "exam-l7-l48-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jiànrén-jiànzhì means that reasonable people differ; it is a polite way to close a disagreement. Jiànlì-wàngyì is harsher, accusing someone of forgetting honor for gain.",
+          "say": "Jen ren jen jr means that reasonable people differ; it is a polite way to close a disagreement. Jen lee wong yee is harsher, accusing someone of forgetting honor for gain.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l48-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "对这幅画见仁见智，但见利忘义的事没人赞成。",
+          "pinyin": "Duì zhè fú huà jiànrén-jiànzhì, dàn jiànlì-wàngyì de shì méi rén zànchéng",
+          "translation": "Opinions differ about this painting, but nobody approves of sacrificing principles for profit.",
+          "audio": "exam-l7-l48-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Two practical notes: jiǎntǐzì is the standard script in mainland China, and jiànwài means behaving as if someone were a stranger. Both are everyday words in speech.",
+          "say": "Two practical notes: jen tee dz is the standard script in mainland China, and jen wai means behaving as if someone were a stranger. Both are everyday words in speech.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l48-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别跟我见外，这些简体字我也看得懂。",
+          "pinyin": "Bié gēn wǒ jiànwài, zhèxiē jiǎntǐzì wǒ yě kàn de dǒng",
+          "translation": "Don't treat me as a stranger; I can read these simplified characters too.",
+          "audio": "exam-l7-l48-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "奖赏",
+          "pinyin": "jiǎngshǎng",
+          "english": "reward; to reward",
+          "audio": "exam-l7-l48-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "兼顾",
+          "pinyin": "jiāngù",
+          "english": "to take into account as well",
+          "audio": "exam-l7-l48-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "监管",
+          "pinyin": "jiānguǎn",
+          "english": "to regulate; oversight",
+          "audio": "exam-l7-l48-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "坚果",
+          "pinyin": "jiānguǒ",
+          "english": "nuts",
+          "audio": "exam-l7-l48-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "奖项",
+          "pinyin": "jiǎngxiàng",
+          "english": "award category; prize",
+          "audio": "exam-l7-l48-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "僵硬",
+          "pinyin": "jiāngyìng",
+          "english": "stiff; inflexible",
+          "audio": "exam-l7-l48-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "监护",
+          "pinyin": "jiānhù",
+          "english": "guardianship; to monitor",
+          "audio": "exam-l7-l48-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "嘉年华",
+          "pinyin": "jiāniánhuá",
+          "english": "carnival; festival",
+          "audio": "exam-l7-l48-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "剪辑",
+          "pinyin": "jiǎnjí",
+          "english": "film editing; to edit",
+          "audio": "exam-l7-l48-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "见解",
+          "pinyin": "jiànjiě",
+          "english": "view; insight",
+          "audio": "exam-l7-l48-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "简洁",
+          "pinyin": "jiǎnjié",
+          "english": "concise; clean",
+          "audio": "exam-l7-l48-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "艰巨",
+          "pinyin": "jiānjù",
+          "english": "arduous; daunting",
+          "audio": "exam-l7-l48-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "监控",
+          "pinyin": "jiānkòng",
+          "english": "to monitor; surveillance",
+          "audio": "exam-l7-l48-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "简练",
+          "pinyin": "jiǎnliàn",
+          "english": "succinct; economical",
+          "audio": "exam-l7-l48-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "见利忘义",
+          "pinyin": "jiànlì-wàngyì",
+          "english": "to forget principles for profit",
+          "audio": "exam-l7-l48-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "简陋",
+          "pinyin": "jiǎnlòu",
+          "english": "crude; simply equipped",
+          "audio": "exam-l7-l48-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "健美",
+          "pinyin": "jiànměi",
+          "english": "fit and athletic; bodybuilding",
+          "audio": "exam-l7-l48-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "减免",
+          "pinyin": "jiǎnmiǎn",
+          "english": "to reduce or exempt",
+          "audio": "exam-l7-l48-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "歼灭",
+          "pinyin": "jiānmiè",
+          "english": "to annihilate",
+          "audio": "exam-l7-l48-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "坚韧",
+          "pinyin": "jiānrèn",
+          "english": "tenacious; resilient",
+          "audio": "exam-l7-l48-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "兼任",
+          "pinyin": "jiānrèn",
+          "english": "to hold concurrently",
+          "audio": "exam-l7-l48-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "见仁见智",
+          "pinyin": "jiànrén-jiànzhì",
+          "english": "opinions differ",
+          "audio": "exam-l7-l48-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "兼容",
+          "pinyin": "jiānróng",
+          "english": "compatible; to accommodate",
+          "audio": "exam-l7-l48-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "尖锐",
+          "pinyin": "jiānruì",
+          "english": "sharp; acute",
+          "audio": "exam-l7-l48-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "鉴赏",
+          "pinyin": "jiànshǎng",
+          "english": "to appreciate; connoisseurship",
+          "audio": "exam-l7-l48-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "见识",
+          "pinyin": "jiànshi",
+          "english": "experience; insight",
+          "audio": "exam-l7-l48-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "坚实",
+          "pinyin": "jiānshí",
+          "english": "solid; firm",
+          "audio": "exam-l7-l48-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "监视",
+          "pinyin": "jiānshì",
+          "english": "to keep watch on",
+          "audio": "exam-l7-l48-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "坚守",
+          "pinyin": "jiānshǒu",
+          "english": "to hold fast to",
+          "audio": "exam-l7-l48-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "建树",
+          "pinyin": "jiànshù",
+          "english": "achievement; contribution",
+          "audio": "exam-l7-l48-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "践踏",
+          "pinyin": "jiàntà",
+          "english": "to trample",
+          "audio": "exam-l7-l48-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "检讨",
+          "pinyin": "jiǎntǎo",
+          "english": "self-criticism; to review",
+          "audio": "exam-l7-l48-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "简体字",
+          "pinyin": "jiǎntǐzì",
+          "english": "simplified Chinese characters",
+          "audio": "exam-l7-l48-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "减退",
+          "pinyin": "jiǎntuì",
+          "english": "to decline; to subside",
+          "audio": "exam-l7-l48-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "见外",
+          "pinyin": "jiànwài",
+          "english": "to treat as an outsider",
+          "audio": "exam-l7-l48-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "见闻",
+          "pinyin": "jiànwén",
+          "english": "things seen and heard",
+          "audio": "exam-l7-l48-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "间隙",
+          "pinyin": "jiànxì",
+          "english": "gap; interval",
+          "audio": "exam-l7-l48-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "艰险",
+          "pinyin": "jiānxiǎn",
+          "english": "perilous; hazardous",
+          "audio": "exam-l7-l48-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "见效",
+          "pinyin": "jiànxiào",
+          "english": "to take effect",
+          "audio": "exam-l7-l48-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "间歇",
+          "pinyin": "jiànxiē",
+          "english": "intermittent; at intervals",
+          "audio": "exam-l7-l48-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "主办方给获奖者颁发了奖杯和奖赏。",
+          "pinyin": "Zhǔbānfāng gěi huòjiǎngzhě bānfā le jiǎngbēi hé jiǎngshǎng",
+          "english": "The organizers presented the winner with a trophy and a reward.",
+          "audio": "exam-l7-l48-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "安排要兼顾工作和休息。",
+          "pinyin": "Ānpái yào jiāngù gōngzuò hé xiūxi",
+          "english": "The schedule must take both work and rest into account.",
+          "audio": "exam-l7-l48-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "监管部门加强了食品检查。",
+          "pinyin": "Jiānguǎn bùmén jiāqiáng le shípǐn jiǎnchá",
+          "english": "The regulatory department has strengthened food inspections.",
+          "audio": "exam-l7-l48-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "坚果虽然营养，也别一次吃太多。",
+          "pinyin": "Jiānguǒ suīrán yíngyǎng, yě bié yí cì chī tài duō",
+          "english": "Nuts are nourishing, but don't eat too many at once.",
+          "audio": "exam-l7-l48-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这部纪录片的剪辑简洁而有力。",
+          "pinyin": "Zhè bù jìlùpiàn de jiǎnjí jiǎnjié ér yǒulì",
+          "english": "The editing of this documentary is concise and forceful.",
+          "audio": "exam-l7-l48-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他的见解尖锐，却不失客观。",
+          "pinyin": "Tā de jiànjiě jiānruì, què bù shī kèguān",
+          "english": "His views are sharp without losing objectivity.",
+          "audio": "exam-l7-l48-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "任务艰巨，但团队很坚韧。",
+          "pinyin": "Rènwù jiānjù, dàn tuánduì hěn jiānrèn",
+          "english": "The task is arduous, but the team is resilient.",
+          "audio": "exam-l7-l48-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "墙上装着监控，工作人员随时监视。",
+          "pinyin": "Qiáng shàng zhuāng zhe jiānkòng, gōngzuò rényuán suíshí jiānshì",
+          "english": "Monitoring equipment is mounted on the wall, and staff keep watch at all times.",
+          "audio": "exam-l7-l48-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他见利忘义，最终受到检讨。",
+          "pinyin": "Tā jiànlì-wàngyì, zuìzhōng shòudào jiǎntǎo",
+          "english": "He forgot his principles for profit and was finally called to account.",
+          "audio": "exam-l7-l48-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "简陋的棚屋里，他坚持鉴赏字画。",
+          "pinyin": "Jiǎnlòu de péngwū lǐ, tā jiānchí jiànshǎng zìhuà",
+          "english": "In a crude shed, he kept on appreciating calligraphy and painting.",
+          "audio": "exam-l7-l48-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "减负之后，学生的见闻反而更广。",
+          "pinyin": "Jiǎnfù zhī hòu, xuéshēng de jiànwén fǎn'ér gèng guǎng",
+          "english": "After the burden was reduced, students' range of experience grew instead.",
+          "audio": "exam-l7-l48-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "间歇的雨停了，治疗效果开始见效。",
+          "pinyin": "Jiànxiē de yǔ tíng le, zhìliáo xiàoguǒ kāishǐ jiànxiào",
+          "english": "The intermittent rain stopped, and the treatment began to take effect.",
+          "audio": "exam-l7-l48-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l49",
+      "title": "Crossings, Contests and Handovers",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Jiao is busy here: jiāofēng is a clash, jiāoshè is negotiation, jiāojiē is a handover, and jiāoqing is the bond between people. Jiāofù is the act of handing something over.",
+          "say": "Jyao is busy here: jyao feng is a clash, jyao sheh is negotiation, jyao jyeh is a handover, and jyao ching is the bond between people. Jyao foo is the act of handing something over.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l49-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "两家交情深，遇事愿意交涉，不愿交锋。",
+          "pinyin": "Liǎng jiā jiāoqíng shēn, yù shì yuànyì jiāoshè, bú yuàn jiāofēng",
+          "translation": "The two families are close; when issues arise they prefer talking to clashing.",
+          "audio": "exam-l7-l49-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jiǎonà and jiāonà both mean to pay, but the first is the standard form for fees and taxes. Jiǎo also appears in jiǎohuò, to seize. Tone distinguishes the two entries in the list.",
+          "say": "Jyao nah and jyao nah both mean to pay, but the first is the standard form for fees and taxes. Jyao also appears in jyao hwaw, to seize. Tone distinguishes the two entries in the list.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l49-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "领证前要缴纳费用，材料随后交纳。",
+          "pinyin": "Lǐng zhèng qián yào jiǎonà fèiyong, cáiliào suíhòu jiāonà",
+          "translation": "Fees are paid before the permit; the documents are handed in afterwards.",
+          "audio": "exam-l7-l49-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Jiāojí and jiāo share the sense of burning, literally and mentally. Jiǎohuá is sly, while jiānzhà is outright crafty. The colloquial jiàobǎn means to throw down a challenge.",
+          "say": "Jyao jee and jyao share the sense of burning, literally and mentally. Jyao hwa is sly, while jen jah is outright crafty. The colloquial jyao ban means to throw down a challenge.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l49-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他并不狡猾，只是焦急时才叫板。",
+          "pinyin": "Tā bìng bù jiǎohuá, zhǐshì jiāojí shí cái jiàobǎn",
+          "translation": "He isn't sly; he only challenges people when he is anxious.",
+          "audio": "exam-l7-l49-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Jiànyì-yǒngwéi is a formal compliment for brave, upright acts. Jiǎotāshídì praises someone down-to-earth. Both are four-character set phrases and are common in news reporting.",
+          "say": "Jen yee yong way is a formal compliment for brave, upright acts. Jyao tah shr dee praises someone down-to-earth. Both are four-character set phrases and are common in news reporting.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l49-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他见义勇为，平日里又脚踏实地。",
+          "pinyin": "Tā jiànyì-yǒngwéi, píngrì lǐ yòu jiǎotāshídì",
+          "translation": "He acts bravely for justice and is down-to-earth in daily life.",
+          "audio": "exam-l7-l49-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jiànyú is a formal connector meaning 'in view of'; it often opens a sentence. Jiǎnyì means simple in construction, while jiǎnyào means brief in expression. Keep that pair straight.",
+          "say": "Jen yoo is a formal connector meaning 'in view of'; it often opens a sentence. Jen yee means simple in construction, while jen yow means brief in expression. Keep that pair straight.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l49-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "鉴于时间有限，说明只作简要介绍，工具也是简易的。",
+          "pinyin": "Jiànyú shíjiān yǒuxiàn, shuōmíng zhǐ zuò jiǎnyào jièshào, gōngjù yě shì jiǎnyì de",
+          "translation": "Given the limited time, only a brief introduction is given, and the tools are simple.",
+          "audio": "exam-l7-l49-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "A final group: jiàojìn is stubborn competition, jiàoliàng is a trial of strength, and jiàohǎo is cheering approval. None of them implies hostility by itself.",
+          "say": "A final group: jyao jin is stubborn competition, jyao lyang is a trial of strength, and jyao how is cheering approval. None of them implies hostility by itself.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l49-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "双方较劲，观众叫好，较量还在继续。",
+          "pinyin": "Shuāngfāng jiàojìn, guānzhòng jiàohǎo, jiàoliàng hái zài jìxù",
+          "translation": "The two sides dig in, the crowd cheers, and the contest goes on.",
+          "audio": "exam-l7-l49-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "坚信",
+          "pinyin": "jiānxìn",
+          "english": "to firmly believe",
+          "audio": "exam-l7-l49-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "简要",
+          "pinyin": "jiǎnyào",
+          "english": "brief and to the point",
+          "audio": "exam-l7-l49-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "简易",
+          "pinyin": "jiǎnyì",
+          "english": "simple; easy to use",
+          "audio": "exam-l7-l49-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "见义勇为",
+          "pinyin": "jiànyì-yǒngwéi",
+          "english": "to act bravely for a just cause",
+          "audio": "exam-l7-l49-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "鉴于",
+          "pinyin": "jiànyú",
+          "english": "in view of; considering",
+          "audio": "exam-l7-l49-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "监狱",
+          "pinyin": "jiānyù",
+          "english": "prison",
+          "audio": "exam-l7-l49-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "奸诈",
+          "pinyin": "jiānzhà",
+          "english": "crafty; treacherous",
+          "audio": "exam-l7-l49-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "见证",
+          "pinyin": "jiànzhèng",
+          "english": "to witness; testimony",
+          "audio": "exam-l7-l49-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "健壮",
+          "pinyin": "jiànzhuàng",
+          "english": "robust; healthy and strong",
+          "audio": "exam-l7-l49-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "嚼",
+          "pinyin": "jiáo",
+          "english": "to chew",
+          "audio": "exam-l7-l49-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "绞",
+          "pinyin": "jiǎo",
+          "english": "to twist; to wring",
+          "audio": "exam-l7-l49-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "搅",
+          "pinyin": "jiǎo",
+          "english": "to stir; to mix",
+          "audio": "exam-l7-l49-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "缴",
+          "pinyin": "jiǎo",
+          "english": "to hand over; to pay",
+          "audio": "exam-l7-l49-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "焦",
+          "pinyin": "jiāo",
+          "english": "burnt; anxious",
+          "audio": "exam-l7-l49-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "叫板",
+          "pinyin": "jiàobǎn",
+          "english": "to throw down a challenge",
+          "audio": "exam-l7-l49-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "搅拌",
+          "pinyin": "jiǎobàn",
+          "english": "to stir; to blend",
+          "audio": "exam-l7-l49-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "交叉",
+          "pinyin": "jiāochā",
+          "english": "to cross; to overlap",
+          "audio": "exam-l7-l49-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "轿车",
+          "pinyin": "jiàochē",
+          "english": "sedan; passenger car",
+          "audio": "exam-l7-l49-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "交代",
+          "pinyin": "jiāodài",
+          "english": "to explain; to hand over",
+          "audio": "exam-l7-l49-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "交锋",
+          "pinyin": "jiāofēng",
+          "english": "to clash; a confrontation",
+          "audio": "exam-l7-l49-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "交付",
+          "pinyin": "jiāofù",
+          "english": "to deliver; to hand over",
+          "audio": "exam-l7-l49-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "娇惯",
+          "pinyin": "jiāoguàn",
+          "english": "to pamper; to spoil",
+          "audio": "exam-l7-l49-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "叫好",
+          "pinyin": "jiàohǎo",
+          "english": "to cheer; to applaud",
+          "audio": "exam-l7-l49-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "交互",
+          "pinyin": "jiāohù",
+          "english": "interactive; reciprocal",
+          "audio": "exam-l7-l49-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "狡猾",
+          "pinyin": "jiǎohuá",
+          "english": "sly; cunning",
+          "audio": "exam-l7-l49-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "交集",
+          "pinyin": "jiāojí",
+          "english": "intersection; common ground",
+          "audio": "exam-l7-l49-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "焦急",
+          "pinyin": "jiāojí",
+          "english": "anxious; impatient",
+          "audio": "exam-l7-l49-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "交界",
+          "pinyin": "jiāojiè",
+          "english": "border; boundary",
+          "audio": "exam-l7-l49-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "交接",
+          "pinyin": "jiāojiē",
+          "english": "handover; to hand over",
+          "audio": "exam-l7-l49-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "较劲",
+          "pinyin": "jiàojìn",
+          "english": "to compete stubbornly",
+          "audio": "exam-l7-l49-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "教科书",
+          "pinyin": "jiàokēshū",
+          "english": "textbook",
+          "audio": "exam-l7-l49-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "较量",
+          "pinyin": "jiàoliàng",
+          "english": "contest of strength",
+          "audio": "exam-l7-l49-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "缴纳",
+          "pinyin": "jiǎonà",
+          "english": "to pay (fees or taxes)",
+          "audio": "exam-l7-l49-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "交纳",
+          "pinyin": "jiāonà",
+          "english": "to pay; to turn in",
+          "audio": "exam-l7-l49-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "胶囊",
+          "pinyin": "jiāonáng",
+          "english": "capsule",
+          "audio": "exam-l7-l49-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "娇气",
+          "pinyin": "jiāoqì",
+          "english": "delicate; fussy",
+          "audio": "exam-l7-l49-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "交情",
+          "pinyin": "jiāoqing",
+          "english": "friendship; bond",
+          "audio": "exam-l7-l49-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "交涉",
+          "pinyin": "jiāoshè",
+          "english": "to negotiate; to deal with",
+          "audio": "exam-l7-l49-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "礁石",
+          "pinyin": "jiāoshí",
+          "english": "reef; submerged rock",
+          "audio": "exam-l7-l49-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "脚踏实地",
+          "pinyin": "jiǎotāshídì",
+          "english": "down-to-earth; practical",
+          "audio": "exam-l7-l49-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他坚信脚踏实地的人会有回报。",
+          "pinyin": "Tā jiānxìn jiǎotāshídì de rén huì yǒu huíbào",
+          "english": "He firmly believes that down-to-earth people will be rewarded.",
+          "audio": "exam-l7-l49-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这份说明书简要又易懂。",
+          "pinyin": "Zhè fèn shuōmíngshū jiǎnyào yòu yìdǒng",
+          "english": "This instruction sheet is brief and easy to understand.",
+          "audio": "exam-l7-l49-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "海边的礁石旁搭着简易帐篷。",
+          "pinyin": "Hǎibiān de jiāoshí páng dā zhe jiǎnyì zhàngpeng",
+          "english": "A simple tent stood beside the reef at the seaside.",
+          "audio": "exam-l7-l49-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他见义勇为的行为受到众人叫好。",
+          "pinyin": "Tā jiànyì-yǒngwéi de xíngwéi shòudào zhòngrén jiàohǎo",
+          "english": "His brave act for a just cause drew cheers from the crowd.",
+          "audio": "exam-l7-l49-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "鉴于情况紧急，警方与对方交涉。",
+          "pinyin": "Jiànyú qíngkuàng jǐnjí, jǐngfāng yǔ duìfāng jiāoshè",
+          "english": "In view of the urgency, the police negotiated with the other side.",
+          "audio": "exam-l7-l49-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "证人见证了那场交锋。",
+          "pinyin": "Zhèngrén jiànzhèng le nà chǎng jiāofēng",
+          "english": "The witness saw that confrontation.",
+          "audio": "exam-l7-l49-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他被娇惯得有些娇气。",
+          "pinyin": "Tā bèi jiāoguàn de yǒuxiē jiāoqì",
+          "english": "He has been pampered into being rather fussy.",
+          "audio": "exam-l7-l49-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "别把胶囊嚼碎，慢慢吞。",
+          "pinyin": "Bié bǎ jiāonáng jiáo suì, mànmàn tūn",
+          "english": "Don't chew the capsule; swallow it slowly.",
+          "audio": "exam-l7-l49-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他绞尽脑汁搅拌面糊。",
+          "pinyin": "Tā jiǎojìn nǎozhī jiǎobàn miànhú",
+          "english": "He racked his brains while stirring the batter.",
+          "audio": "exam-l7-l49-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "两条路交叉的地方是两县交界。",
+          "pinyin": "Liǎng tiáo lù jiāochā de dìfang shì liǎng xiàn jiāojiè",
+          "english": "Where the two roads cross is the border between the two counties.",
+          "audio": "exam-l7-l49-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "新车交付前要缴纳费用。",
+          "pinyin": "Xīn chē jiāofù qián yào jiǎonà fèiyong",
+          "english": "Fees must be paid before the new car is delivered.",
+          "audio": "exam-l7-l49-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "交接时他把教科书和账本都交代清楚。",
+          "pinyin": "Jiāojiē shí tā bǎ jiàokēshū hé zhàngběn dōu jiāodài qīngchu",
+          "english": "During the handover, he explained the textbooks and account books clearly.",
+          "audio": "exam-l7-l49-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l50",
+      "title": "Household Words and Hidden Depths",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The jia family continues: jiāyù-hùxiǎo means known in every home; jiāshì is family background; jiāzhèng is housekeeping; and jiāyòng is household use or expense.",
+          "say": "The jya family continues: jya yoo ho shyao means known in every home; jya shr is family background; jya cheng is housekeeping; and jya yong is household use or expense.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l50-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这位作家的家世普通，名字却家喻户晓。",
+          "pinyin": "Zhè wèi zuòjiā de jiāshì pǔtōng, míngzi què jiāyù-hùxiǎo",
+          "translation": "This writer's family background is ordinary, yet his name is a household word.",
+          "audio": "exam-l7-l50-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jiǎshǐ and jiāzhī are both connectors: the first introduces a condition, the second adds a reason. Jiǎshǐ belongs to written Chinese; in speech people say yàoshi.",
+          "say": "Jya shr and jya jr are both connectors: the first introduces a condition, the second adds a reason. Jya shr belongs to written Chinese; in speech people say yow shr.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l50-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "假使计划有变，加之预算有限，我们就换方案。",
+          "pinyin": "Jiǎshǐ jìhuà yǒu biàn, jiāzhī yùsuàn yǒuxiàn, wǒmen jiù huàn fāng'àn",
+          "translation": "If the plan changes, and on top of that the budget is tight, we will switch approaches.",
+          "audio": "exam-l7-l50-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Jia appears twice: jiāzá means mingled with, and jiāzi is a clip. Jiàzi is a rack or, figuratively, airs. Note the tone shift between the two.",
+          "say": "Jya appears twice: jya dza means mingled with, and jya dz is a clip. Jya dz is a rack or, figuratively, airs. Note the tone shift between the two.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l50-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他把夹子别在架子上，语气里夹杂着笑意。",
+          "pinyin": "Tā bǎ jiāzi bié zài jiàzi shàng, yǔqì lǐ jiāzá zhe xiàoyì",
+          "translation": "He pinned the clip on the rack, his tone tinged with amusement.",
+          "audio": "exam-l7-l50-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Ji and jī both suggest intensity: jícù is hurried rhythm, while jīdàng is turbulent emotion. Jídù simply means extremely and modifies adjectives.",
+          "say": "Jee and jee both suggest intensity: jee tsoo is hurried rhythm, while jee dong is turbulent emotion. Jee doo simply means extremely and modifies adjectives.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l50-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "呼吸急促，心绪激荡，他极度疲惫。",
+          "pinyin": "Hūxī jícù, xīnxù jīdàng, tā jídù píbèi",
+          "translation": "His breathing was rapid, his thoughts stirred, and he was extremely tired.",
+          "audio": "exam-l7-l50-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jìdiàn is a memorial rite; jīdiàn is accumulated layer upon layer. The two share the sound but not the meaning. Jīdòng means flexible or motorized.",
+          "say": "Jee den is a memorial rite; jee den is accumulated layer upon layer. The two share the sound but not the meaning. Jee dong means flexible or motorized.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l50-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "祭奠之后，积淀的往事又被提起。",
+          "pinyin": "Jìdiàn zhī hòu, jīdiàn de wǎngshì yòu bèi tíqǐ",
+          "translation": "After the memorial service, long-accumulated memories came up again.",
+          "audio": "exam-l7-l50-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "To finish: jídù is envy, while jiǎoxìng is relief at an escape by chance. Jiàotiáo means rigid doctrine; jiāotóu-jiē’ěr describes people leaning in to whisper.",
+          "say": "To finish: jee doo is envy, while jyao shing is relief at an escape by chance. Jyao tyow means rigid doctrine; jyao to jyeh er describes people leaning in to whisper.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l50-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别嫉妒别人，也别交头接耳，先练好基本功。",
+          "pinyin": "Bié jídù biérén, yě bié jiāotóu-jiē’ěr, xiān liàn hǎo jīběngōng",
+          "translation": "Don't envy others or whisper among yourselves; master the basics first.",
+          "audio": "exam-l7-l50-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "交替",
+          "pinyin": "jiāotì",
+          "english": "to alternate; in turn",
+          "audio": "exam-l7-l50-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "教条",
+          "pinyin": "jiàotiáo",
+          "english": "dogma; rigid doctrine",
+          "audio": "exam-l7-l50-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "交头接耳",
+          "pinyin": "jiāotóu-jiē’ěr",
+          "english": "to whisper to one another",
+          "audio": "exam-l7-l50-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "交响乐",
+          "pinyin": "jiāoxiǎngyuè",
+          "english": "symphony",
+          "audio": "exam-l7-l50-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "侥幸",
+          "pinyin": "jiǎoxìng",
+          "english": "by sheer luck; lucky escape",
+          "audio": "exam-l7-l50-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "教养",
+          "pinyin": "jiàoyǎng",
+          "english": "upbringing; good manners",
+          "audio": "exam-l7-l50-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "郊游",
+          "pinyin": "jiāoyóu",
+          "english": "outing; excursion",
+          "audio": "exam-l7-l50-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "焦躁",
+          "pinyin": "jiāozào",
+          "english": "restless; irritable",
+          "audio": "exam-l7-l50-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "矫正",
+          "pinyin": "jiǎozhèng",
+          "english": "to correct; to straighten",
+          "audio": "exam-l7-l50-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "交织",
+          "pinyin": "jiāozhī",
+          "english": "to interweave; to mingle",
+          "audio": "exam-l7-l50-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "家禽",
+          "pinyin": "jiāqín",
+          "english": "poultry; domestic fowl",
+          "audio": "exam-l7-l50-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "架势",
+          "pinyin": "jiàshi",
+          "english": "posture; airs",
+          "audio": "exam-l7-l50-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "假使",
+          "pinyin": "jiǎshǐ",
+          "english": "if; suppose",
+          "audio": "exam-l7-l50-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "家世",
+          "pinyin": "jiāshì",
+          "english": "family background",
+          "audio": "exam-l7-l50-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "价位",
+          "pinyin": "jiàwèi",
+          "english": "price range; price level",
+          "audio": "exam-l7-l50-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "佳肴",
+          "pinyin": "jiāyáo",
+          "english": "fine dish; delicacy",
+          "audio": "exam-l7-l50-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "家用",
+          "pinyin": "jiāyòng",
+          "english": "household use; living costs",
+          "audio": "exam-l7-l50-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "驾驭",
+          "pinyin": "jiàyù",
+          "english": "to drive; to master",
+          "audio": "exam-l7-l50-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "家喻户晓",
+          "pinyin": "jiāyù-hùxiǎo",
+          "english": "known to every household",
+          "audio": "exam-l7-l50-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "夹杂",
+          "pinyin": "jiāzá",
+          "english": "mingled with; mixed",
+          "audio": "exam-l7-l50-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "家政",
+          "pinyin": "jiāzhèng",
+          "english": "housekeeping; domestic service",
+          "audio": "exam-l7-l50-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "加之",
+          "pinyin": "jiāzhī",
+          "english": "besides; added to that",
+          "audio": "exam-l7-l50-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "价值观",
+          "pinyin": "jiàzhíguān",
+          "english": "values; outlook on life",
+          "audio": "exam-l7-l50-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "嫁妆",
+          "pinyin": "jiàzhuang",
+          "english": "dowry; trousseau",
+          "audio": "exam-l7-l50-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "假装",
+          "pinyin": "jiǎzhuāng",
+          "english": "to pretend; to feign",
+          "audio": "exam-l7-l50-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "架子",
+          "pinyin": "jiàzi",
+          "english": "rack; airs",
+          "audio": "exam-l7-l50-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "夹子",
+          "pinyin": "jiāzi",
+          "english": "clip; clamp",
+          "audio": "exam-l7-l50-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "家族",
+          "pinyin": "jiāzú",
+          "english": "clan; family line",
+          "audio": "exam-l7-l50-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "基本功",
+          "pinyin": "jīběngōng",
+          "english": "basic skills; fundamentals",
+          "audio": "exam-l7-l50-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "级别",
+          "pinyin": "jíbié",
+          "english": "level; rank",
+          "audio": "exam-l7-l50-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "机舱",
+          "pinyin": "jīcāng",
+          "english": "aircraft cabin",
+          "audio": "exam-l7-l50-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "计策",
+          "pinyin": "jìcè",
+          "english": "stratagem; plan",
+          "audio": "exam-l7-l50-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "基层",
+          "pinyin": "jīcéng",
+          "english": "grassroots; basic level",
+          "audio": "exam-l7-l50-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "急促",
+          "pinyin": "jícù",
+          "english": "rapid; hurried",
+          "audio": "exam-l7-l50-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "激荡",
+          "pinyin": "jīdàng",
+          "english": "to surge; to stir up",
+          "audio": "exam-l7-l50-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "祭奠",
+          "pinyin": "jìdiàn",
+          "english": "to hold a memorial rite",
+          "audio": "exam-l7-l50-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "积淀",
+          "pinyin": "jīdiàn",
+          "english": "accumulation; to build up over time",
+          "audio": "exam-l7-l50-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "机动",
+          "pinyin": "jīdòng",
+          "english": "mobile; flexible",
+          "audio": "exam-l7-l50-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "极度",
+          "pinyin": "jídù",
+          "english": "extremely; utmost",
+          "audio": "exam-l7-l50-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "嫉妒",
+          "pinyin": "jídù",
+          "english": "jealous; envious",
+          "audio": "exam-l7-l50-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "四季交替，郊游的好时候又到了。",
+          "pinyin": "Sìjì jiāotì, jiāoyóu de hǎo shíhou yòu dào le",
+          "english": "The seasons alternate, and the good time for outings is here again.",
+          "audio": "exam-l7-l50-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "交响乐里夹杂着熟悉的旋律。",
+          "pinyin": "Jiāoxiǎngyuè lǐ jiāzá zhe shúxī de xuánlǜ",
+          "english": "A familiar melody is mingled into the symphony.",
+          "audio": "exam-l7-l50-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他侥幸通过，心里仍有些焦躁。",
+          "pinyin": "Tā jiǎoxìng tōngguò, xīnlǐ réng yǒuxiē jiāozào",
+          "english": "He passed by sheer luck and still felt rather restless.",
+          "audio": "exam-l7-l50-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "良好的教养来自家族的规矩。",
+          "pinyin": "Liánghǎo de jiàoyǎng láizì jiāzú de guīju",
+          "english": "Good upbringing comes from the family's rules.",
+          "audio": "exam-l7-l50-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "老师的矫正让他姿势端正。",
+          "pinyin": "Lǎoshī de jiǎozhèng ràng tā zīshì duānzhèng",
+          "english": "The teacher's correction straightened up his posture.",
+          "audio": "exam-l7-l50-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "田野和村庄交织在一起。",
+          "pinyin": "Tiányě hé cūnzhuāng jiāozhī zài yìqǐ",
+          "english": "Fields and villages are interwoven together.",
+          "audio": "exam-l7-l50-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "院子里的家禽正在啄食。",
+          "pinyin": "Yuànzi lǐ de jiāqín zhèngzài zhuóshí",
+          "english": "The poultry in the yard are pecking for food.",
+          "audio": "exam-l7-l50-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他摆出架势，假装懂行。",
+          "pinyin": "Tā bǎi chū jiàshi, jiǎzhuāng dǒng háng",
+          "english": "He struck a pose and pretended to be an expert.",
+          "audio": "exam-l7-l50-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这道佳肴的价位不高。",
+          "pinyin": "Zhè dào jiāyáo de jiàwèi bù gāo",
+          "english": "The price of this fine dish is not high.",
+          "audio": "exam-l7-l50-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "假使他愿意驾驭局面，计策还有用。",
+          "pinyin": "Jiǎshǐ tā yuànyì jiàyù júmiàn, jìcè hái yǒu yòng",
+          "english": "If he is willing to take control of the situation, the plan still has value.",
+          "audio": "exam-l7-l50-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "基层干部向专家请教基本功。",
+          "pinyin": "Jīcéng gànbù xiàng zhuānjiā qǐngjiào jīběngōng",
+          "english": "Grassroots officials asked the expert about fundamental skills.",
+          "audio": "exam-l7-l50-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "祭奠之后，积淀多年的情绪激荡起来。",
+          "pinyin": "Jìdiàn zhī hòu, jīdiàn duō nián de qíngxù jīdàng qǐlái",
+          "english": "After the memorial, emotions built up over many years surged.",
+          "audio": "exam-l7-l50-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

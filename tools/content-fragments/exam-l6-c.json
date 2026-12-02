@@ -1,0 +1,2036 @@
+{
+  "level": 6,
+  "unitId": "hsk6-u1",
+  "lessons": [
+    {
+      "id": "exam-l6-l11",
+      "title": "Setting, Place and Motion",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words about fixing and deciding. To set a price, set a time, fix a position, and give a definition all describe making something definite. Notice that several of these work as both a verb and a noun, so the surrounding words tell you which role a word plays. In business writing you will often see them before nouns like order, product, and system.",
+          "pinyin": "",
+          "translation": "",
+          "say": "This lesson gathers words about fixing and deciding. To set a price, set a time, fix a position, and give a definition all describe making something definite. Notice that several of these work as both a verb and a noun, so the surrounding words tell you which role a word plays. In business writing you will often see them before nouns like order, product, and system.",
+          "audio": "exam-l6-l11-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "订单和定价都定了，就等你们定制了。",
+          "pinyin": "dìng dān hé dìng jià dōu dìng le jiù děng nǐ men dìng zhì le",
+          "translation": "The order and the price are both settled; we are just waiting for you to customize it.",
+          "audio": "exam-l6-l11-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Place words here run from everyday to technical. The general word for a place is neutral in conversation, while terms for terrain, region, and geology belong in reports and science writing. Choose according to how formal your context is, because a technical term in casual speech sounds stiff.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Place words here run from everyday to technical. The general word for a place is neutral in conversation, while terms for terrain, region, and geology belong in reports and science writing. Choose according to how formal your context is, because a technical term in casual speech sounds stiff.",
+          "audio": "exam-l6-l11-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这部动漫很受欢迎，配乐也很动听。",
+          "pinyin": "zhè bù dòng màn hěn shòu huān yíng pèi yuè yě hěn dòng tīng",
+          "translation": "This animation is very popular and its soundtrack is pleasant to hear.",
+          "audio": "exam-l6-l11-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Motion and force repeat across this set: to fall or drop, to resist, to struggle, and to cross water. A productive pattern is a verb followed by a result complement, which says what the motion achieved. You will also see these verbs paired with abstract nouns like pressure, disease, and authority.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Motion and force repeat across this set: to fall or drop, to resist, to struggle, and to cross water. A productive pattern is a verb followed by a result complement, which says what the motion achieved. You will also see these verbs paired with abstract nouns like pressure, disease, and authority.",
+          "audio": "exam-l6-l11-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他做事的动机很单纯，动力也很足。",
+          "pinyin": "tā zuò shì de dòng jī hěn dān chún dòng lì yě hěn zú",
+          "translation": "His motive for working is simple and his drive is strong.",
+          "audio": "exam-l6-l11-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Appearance and sound words include symmetrical, pleasant to listen to, and the word for trends or dynamics. These commonly modify nouns such as layout, design, and music. In descriptive writing they help a reader picture a scene, so place them close to the noun they describe.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Appearance and sound words include symmetrical, pleasant to listen to, and the word for trends or dynamics. These commonly modify nouns such as layout, design, and music. In descriptive writing they help a reader picture a scene, so place them close to the noun they describe.",
+          "audio": "exam-l6-l11-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他喜欢逗孩子，面对对抗也敢于斗争。",
+          "pinyin": "tā xǐ huān dòu hái zi miàn duì duì kàng yě gǎn yú dòu zhēng",
+          "translation": "He likes to amuse children and dares to struggle even when facing opposition.",
+          "audio": "exam-l6-l11-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Two entries here carry a risky or negative sense: poison and shortage. They usually sit before the noun they affect and combine with quantity words. News reports tend to follow them with a number or a clause explaining what caused the problem.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Two entries here carry a risky or negative sense: poison and shortage. They usually sit before the noun they affect and combine with quantity words. News reports tend to follow them with a number or a clause explaining what caused the problem.",
+          "audio": "exam-l6-l11-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他端着杯子坐在渡口，看着河水。",
+          "pinyin": "tā duān zhe bēi zi zuò zài dù kǒu kàn zhe hé shuǐ",
+          "translation": "Holding a cup with both hands, he sat at the ferry crossing watching the river.",
+          "audio": "exam-l6-l11-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The last group covers modern planning: low-carbon living, custom orders, definitions, and connecting systems. These are frequent in technology and business prose, and they collocate with nouns like economy, software, and production. Treat them as neutral, professional vocabulary.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The last group covers modern planning: low-carbon living, custom orders, definitions, and connecting systems. These are frequent in technology and business prose, and they collocate with nouns like economy, software, and production. Treat them as neutral, professional vocabulary.",
+          "audio": "exam-l6-l11-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "货物短缺，双方需要对接，市场动态也要关注。",
+          "pinyin": "huò wù duǎn quē shuāng fāng xū yào duì jiē shì chǎng dòng tài yě yào guān zhù",
+          "translation": "Goods are in short supply; the two sides need to connect, and market trends also deserve attention.",
+          "audio": "exam-l6-l11-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "跌",
+          "pinyin": "diē",
+          "english": "to drop or fall, especially in price or level",
+          "audio": "exam-l6-l11-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "地方",
+          "pinyin": "dìfāng",
+          "english": "a place or area; local",
+          "audio": "exam-l6-l11-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "抵抗",
+          "pinyin": "dǐkàng",
+          "english": "to resist or stand against",
+          "audio": "exam-l6-l11-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "顶",
+          "pinyin": "dǐng",
+          "english": "the top; to prop up; a measure word for roofs or layers",
+          "audio": "exam-l6-l11-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "订单",
+          "pinyin": "dìngdān",
+          "english": "an order placed for goods or services",
+          "audio": "exam-l6-l11-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "订婚",
+          "pinyin": "dìnghūn",
+          "english": "to become engaged to be married",
+          "audio": "exam-l6-l11-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "定价",
+          "pinyin": "dìngjià",
+          "english": "to set a price; a fixed price",
+          "audio": "exam-l6-l11-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "定时",
+          "pinyin": "dìngshí",
+          "english": "set to run at a fixed time; to schedule",
+          "audio": "exam-l6-l11-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "定位",
+          "pinyin": "dìngwèi",
+          "english": "to position or locate; a place or role",
+          "audio": "exam-l6-l11-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "定义",
+          "pinyin": "dìngyì",
+          "english": "a definition; to define",
+          "audio": "exam-l6-l11-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "定制",
+          "pinyin": "dìngzhì",
+          "english": "to make to order; custom-made",
+          "audio": "exam-l6-l11-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "低碳",
+          "pinyin": "dītàn",
+          "english": "low-carbon",
+          "audio": "exam-l6-l11-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "地形",
+          "pinyin": "dìxíng",
+          "english": "terrain; the shape of the land",
+          "audio": "exam-l6-l11-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "地域",
+          "pinyin": "dìyù",
+          "english": "a region or area",
+          "audio": "exam-l6-l11-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "地质",
+          "pinyin": "dìzhì",
+          "english": "geology; the structure of the earth",
+          "audio": "exam-l6-l11-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "栋",
+          "pinyin": "dòng",
+          "english": "a measure word for buildings",
+          "audio": "exam-l6-l11-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "动机",
+          "pinyin": "dòngjī",
+          "english": "a motive or reason for acting",
+          "audio": "exam-l6-l11-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "动力",
+          "pinyin": "dònglì",
+          "english": "a driving force or power",
+          "audio": "exam-l6-l11-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "动漫",
+          "pinyin": "dòngmàn",
+          "english": "animation and comics",
+          "audio": "exam-l6-l11-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "动态",
+          "pinyin": "dòngtài",
+          "english": "dynamics; trends; movement",
+          "audio": "exam-l6-l11-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "动听",
+          "pinyin": "dòngtīng",
+          "english": "pleasant to hear; melodious",
+          "audio": "exam-l6-l11-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "逗",
+          "pinyin": "dòu",
+          "english": "to tease or amuse; funny",
+          "audio": "exam-l6-l11-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "斗争",
+          "pinyin": "dòuzhēng",
+          "english": "to struggle or fight against",
+          "audio": "exam-l6-l11-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "毒",
+          "pinyin": "dú",
+          "english": "poison; toxic; to poison",
+          "audio": "exam-l6-l11-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "渡",
+          "pinyin": "dù",
+          "english": "to cross a body of water; to ferry",
+          "audio": "exam-l6-l11-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "端",
+          "pinyin": "duān",
+          "english": "an end; to hold something with both hands",
+          "audio": "exam-l6-l11-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "短缺",
+          "pinyin": "duǎnquē",
+          "english": "a shortage or scarcity",
+          "audio": "exam-l6-l11-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "对称",
+          "pinyin": "duìchèn",
+          "english": "symmetrical; balanced on both sides",
+          "audio": "exam-l6-l11-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "对接",
+          "pinyin": "duìjiē",
+          "english": "to connect or link up; to dock",
+          "audio": "exam-l6-l11-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "对抗",
+          "pinyin": "duìkàng",
+          "english": "to oppose or confront; resistance",
+          "audio": "exam-l6-l11-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "最近菜价跌了不少。",
+          "pinyin": "zuì jìn cài jià diē le bù shǎo",
+          "english": "Vegetable prices have dropped quite a bit lately.",
+          "audio": "exam-l6-l11-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他在地方工作，学会抵抗压力。",
+          "pinyin": "tā zài dì fāng gōng zuò xué huì dǐ kàng yā lì",
+          "english": "He works in a local office and has learned to resist pressure.",
+          "audio": "exam-l6-l11-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这面墙歪了，快用木头顶住。",
+          "pinyin": "zhè miàn qiáng wāi le kuài yòng mù tou dǐng zhù",
+          "english": "This wall is leaning; prop it up with a beam quickly.",
+          "audio": "exam-l6-l11-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "工厂的订单越来越多。",
+          "pinyin": "gōng chǎng de dìng dān yuè lái yuè duō",
+          "english": "The factory is getting more and more orders.",
+          "audio": "exam-l6-l11-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他们订婚后搬到一起住了。",
+          "pinyin": "tā men dìng hūn hòu bān dào yì qǐ zhù le",
+          "english": "After they got engaged, they moved in together.",
+          "audio": "exam-l6-l11-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这家店的定价很合理。",
+          "pinyin": "zhè jiā diàn de dìng jià hěn hé lǐ",
+          "english": "The set prices in this shop are quite reasonable.",
+          "audio": "exam-l6-l11-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "洗衣机可以定时启动。",
+          "pinyin": "xǐ yī jī kě yǐ dìng shí qǐ dòng",
+          "english": "The washing machine can be set to start at a fixed time.",
+          "audio": "exam-l6-l11-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这款产品的定位很清楚。",
+          "pinyin": "zhè kuǎn chǎn pǐn de dìng wèi hěn qīng chǔ",
+          "english": "This product has a very clear positioning.",
+          "audio": "exam-l6-l11-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请先定义一下这个词。",
+          "pinyin": "qǐng xiān dìng yì yī xià zhè ge cí",
+          "english": "Please define this word first.",
+          "audio": "exam-l6-l11-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这家公司能定制各种软件。",
+          "pinyin": "zhè jiā gōng sī néng dìng zhì gè zhǒng ruǎn jiàn",
+          "english": "This company can custom-build all kinds of software.",
+          "audio": "exam-l6-l11-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我们要过低碳生活，也要了解不同地域的文化。",
+          "pinyin": "wǒ men yào guò dī tàn shēng huó yě yào liǎo jiě bù tóng dì yù de wén huà",
+          "english": "We should live a low-carbon life and also learn about the cultures of different regions.",
+          "audio": "exam-l6-l11-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "那栋楼所在的地方地形平坦，地质稳定。",
+          "pinyin": "nà dòng lóu suǒ zài de dì fāng dì xíng píng tǎn dì zhì wěn dìng",
+          "english": "The place where that building stands has flat terrain and stable geology.",
+          "audio": "exam-l6-l11-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l12",
+      "title": "Opposition, Health and Public Life",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Many words in this lesson describe standing against something. Opposition, resistance, and seizing all imply force or conflict. They often appear with prepositions that mark what is being opposed or taken, and they are common in news and political writing.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Many words in this lesson describe standing against something. Opposition, resistance, and seizing all imply force or conflict. They often appear with prepositions that mark what is being opposed or taken, and they are common in news and political writing.",
+          "audio": "exam-l6-l12-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这里气候恶劣，不适合居住。",
+          "pinyin": "zhè lǐ qì hòu è liè bú shì hé jū zhù",
+          "translation": "The climate here is harsh and not suitable for living.",
+          "audio": "exam-l6-l12-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A cluster here is about sudden or physical reactions: to crouch, to dodge, and the adverb for immediately. These are vivid, concrete verbs that work well in narration. Pair them with a following clause to show what prompted the quick movement.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A cluster here is about sudden or physical reactions: to crouch, to dodge, and the adverb for immediately. These are vivid, concrete verbs that work well in narration. Pair them with a following clause to show what prompted the quick movement.",
+          "audio": "exam-l6-l12-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "法官按法定程序办案，处处符合法规。",
+          "pinyin": "fǎ guān àn fǎ dìng chéng xù bàn àn chù chù fú hé fǎ guī",
+          "translation": "The judge handles the case according to legal procedure and meets the regulations in every respect.",
+          "audio": "exam-l6-l12-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Words built on being many or various are common in this set: multi-talented, multimedia, diverse, and the phrase meaning thanks to. They tend to modify nouns directly and are positive or appreciative in tone. Use them when you want to emphasize richness or good fortune.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Words built on being many or various are common in this set: multi-talented, multimedia, diverse, and the phrase meaning thanks to. They tend to modify nouns directly and are positive or appreciative in tone. Use them when you want to emphasize richness or good fortune.",
+          "audio": "exam-l6-l12-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "敌人发动进攻，政府发放了物资。",
+          "pinyin": "dí rén fā dòng jìn gōng zhèng fǔ fā fàng le wù zī",
+          "translation": "The enemy launched an attack and the government distributed supplies.",
+          "audio": "exam-l6-l12-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Several entries concern health and the environment: to fall ill, to worry, to generate power, and carbon dioxide. They belong in medical and environmental writing. Notice how a cause noun often follows the verb, and how these terms stay neutral and factual.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Several entries concern health and the environment: to fall ill, to worry, to generate power, and carbon dioxide. They belong in medical and environmental writing. Notice how a cause noun often follows the verb, and how these terms stay neutral and factual.",
+          "audio": "exam-l6-l12-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "孩子发病后，他一直在发愁。",
+          "pinyin": "hái zi fā bìng hòu tā yì zhí zài fā chóu",
+          "translation": "After the child fell ill, he kept worrying.",
+          "audio": "exam-l6-l12-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Legal and official words here include judge, statute, regulations, and the verb for committing an offense. These are formal terms found in reports and official documents. They usually appear in fixed phrases, so learning the phrase is more useful than learning the word alone.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Legal and official words here include judge, statute, regulations, and the verb for committing an offense. These are formal terms found in reports and official documents. They usually appear in fixed phrases, so learning the phrase is more useful than learning the word alone.",
+          "audio": "exam-l6-l12-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "工厂排放二氧化碳，气味让人恶心，也妨碍健康。",
+          "pinyin": "gōng chǎng pái fàng èr yǎng huà tàn qì wèi ràng rén ě xīn yě fáng ài jiàn kāng",
+          "translation": "The factory emits carbon dioxide; the smell is nauseating and also harms health.",
+          "audio": "exam-l6-l12-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The remaining items describe everyday annoyances and things that remain: an unpleasant odor, a hindrance, earrings, and the measure word for a turn or round. They are ordinary conversational words. A useful habit is to notice the measure word that goes with each noun.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The remaining items describe everyday annoyances and things that remain: an unpleasant odor, a hindrance, earrings, and the measure word for a turn or round. They are ordinary conversational words. A useful habit is to notice the measure word that goes with each noun.",
+          "audio": "exam-l6-l12-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "她戴着耳环带儿子去儿科，医生问了一番话。",
+          "pinyin": "tā dài zhe ěr huán dài ér zi qù ér kē yī shēng wèn le yī fān huà",
+          "translation": "Wearing earrings, she took her son to pediatrics, and the doctor asked him a round of questions.",
+          "audio": "exam-l6-l12-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "对立",
+          "pinyin": "duìlì",
+          "english": "to be opposed; opposition",
+          "audio": "exam-l6-l12-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "对应",
+          "pinyin": "duìyìng",
+          "english": "to correspond to; matching",
+          "audio": "exam-l6-l12-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "蹲",
+          "pinyin": "dūn",
+          "english": "to squat or crouch",
+          "audio": "exam-l6-l12-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "顿时",
+          "pinyin": "dùnshí",
+          "english": "immediately; at that moment",
+          "audio": "exam-l6-l12-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "夺",
+          "pinyin": "duó",
+          "english": "to seize or snatch",
+          "audio": "exam-l6-l12-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "躲避",
+          "pinyin": "duǒbì",
+          "english": "to dodge, avoid, or take shelter",
+          "audio": "exam-l6-l12-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "多才多艺",
+          "pinyin": "duōcái-duōyì",
+          "english": "multi-talented; gifted in many ways",
+          "audio": "exam-l6-l12-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "多亏",
+          "pinyin": "duōkuī",
+          "english": "thanks to; fortunately",
+          "audio": "exam-l6-l12-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "多媒体",
+          "pinyin": "duōméitǐ",
+          "english": "multimedia",
+          "audio": "exam-l6-l12-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "夺取",
+          "pinyin": "duóqǔ",
+          "english": "to seize or win by effort",
+          "audio": "exam-l6-l12-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "多余",
+          "pinyin": "duōyú",
+          "english": "surplus; unnecessary",
+          "audio": "exam-l6-l12-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "多元",
+          "pinyin": "duōyuán",
+          "english": "diverse; pluralistic",
+          "audio": "exam-l6-l12-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "都市",
+          "pinyin": "dūshì",
+          "english": "a city; metropolitan",
+          "audio": "exam-l6-l12-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "恶劣",
+          "pinyin": "èliè",
+          "english": "very bad; harsh",
+          "audio": "exam-l6-l12-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "耳环",
+          "pinyin": "ěrhuán",
+          "english": "an earring",
+          "audio": "exam-l6-l12-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "儿科",
+          "pinyin": "érkē",
+          "english": "pediatrics",
+          "audio": "exam-l6-l12-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "二氧化碳",
+          "pinyin": "èryǎnghuàtàn",
+          "english": "carbon dioxide",
+          "audio": "exam-l6-l12-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "恶心",
+          "pinyin": "ěxin",
+          "english": "nauseated; disgusting",
+          "audio": "exam-l6-l12-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "发病",
+          "pinyin": "fābìng",
+          "english": "to fall ill; the onset of a disease",
+          "audio": "exam-l6-l12-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "发愁",
+          "pinyin": "fāchóu",
+          "english": "to worry or feel anxious",
+          "audio": "exam-l6-l12-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "发电",
+          "pinyin": "fādiàn",
+          "english": "to generate electricity",
+          "audio": "exam-l6-l12-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "法定",
+          "pinyin": "fǎdìng",
+          "english": "legal; prescribed by law",
+          "audio": "exam-l6-l12-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "发动",
+          "pinyin": "fādòng",
+          "english": "to launch, start, or mobilize",
+          "audio": "exam-l6-l12-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "发放",
+          "pinyin": "fāfàng",
+          "english": "to distribute or issue",
+          "audio": "exam-l6-l12-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "法官",
+          "pinyin": "fǎguān",
+          "english": "a judge",
+          "audio": "exam-l6-l12-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "发光",
+          "pinyin": "fāguāng",
+          "english": "to give off light; to glow",
+          "audio": "exam-l6-l12-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "法规",
+          "pinyin": "fǎguī",
+          "english": "laws and regulations",
+          "audio": "exam-l6-l12-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "犯",
+          "pinyin": "fàn",
+          "english": "to commit a crime or error; to violate",
+          "audio": "exam-l6-l12-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "番",
+          "pinyin": "fān",
+          "english": "a measure word for a round, turn, or time",
+          "audio": "exam-l6-l12-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "妨碍",
+          "pinyin": "fáng'ài",
+          "english": "to hinder or obstruct",
+          "audio": "exam-l6-l12-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "两队立场对立，谁也不让步。",
+          "pinyin": "liǎng duì lì chǎng duì lì shuí yě bù ràng bù",
+          "english": "The two teams hold opposing positions and neither will give in.",
+          "audio": "exam-l6-l12-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这个英文词对应哪个中文词？",
+          "pinyin": "zhè ge yīng wén cí duì yìng nǎ ge zhōng wén cí",
+          "english": "Which Chinese word corresponds to this English word?",
+          "audio": "exam-l6-l12-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他蹲在地上找东西。",
+          "pinyin": "tā dūn zài dì shàng zhǎo dōng xī",
+          "english": "He is squatting on the ground looking for something.",
+          "audio": "exam-l6-l12-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "听到这个消息，他顿时愣住了。",
+          "pinyin": "tīng dào zhè ge xiāo xī tā dùn shí lèng zhù le",
+          "english": "On hearing the news, he was momentarily stunned.",
+          "audio": "exam-l6-l12-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "强盗夺走了行人的钱包。",
+          "pinyin": "qiáng dào duó zǒu le xíng rén de qián bāo",
+          "english": "The robber snatched the pedestrian's wallet.",
+          "audio": "exam-l6-l12-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "下雨了，我们赶紧躲避一下。",
+          "pinyin": "xià yǔ le wǒ men gǎn jǐn duǒ bì yī xià",
+          "english": "It is raining, so let us take shelter quickly.",
+          "audio": "exam-l6-l12-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "她多才多艺，又会唱歌又会跳舞。",
+          "pinyin": "tā duō cái duō yì yòu huì chàng gē yòu huì tiào wǔ",
+          "english": "She is multi-talented, able to both sing and dance.",
+          "audio": "exam-l6-l12-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "多亏了你帮忙，事情才办成。",
+          "pinyin": "duō kuī le nǐ bāng máng shì qíng cái bàn chéng",
+          "english": "Thanks to your help, the matter got done.",
+          "audio": "exam-l6-l12-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "教室里装了多媒体设备。",
+          "pinyin": "jiào shì lǐ zhuāng le duō méi tǐ shè bèi",
+          "english": "Multimedia equipment was installed in the classroom.",
+          "audio": "exam-l6-l12-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "运动员奋力夺取了冠军。",
+          "pinyin": "yùn dòng yuán fèn lì duó qǔ le guàn jūn",
+          "english": "The athlete strove hard and won the championship.",
+          "audio": "exam-l6-l12-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这段话有点多余，可以删掉。",
+          "pinyin": "zhè duàn huà yǒu diǎn duō yú kě yǐ shān diào",
+          "english": "This paragraph is a bit unnecessary and can be cut.",
+          "audio": "exam-l6-l12-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "都市生活节奏快，文化也很多元。",
+          "pinyin": "dū shì shēng huó jié zòu kuài wén huà yě hěn duō yuán",
+          "english": "City life moves fast and its culture is very diverse.",
+          "audio": "exam-l6-l12-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l13",
+      "title": "Growth, Land and Daily Work",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson is full of words for growth and change: to enlarge, to reproduce, to develop, and to release. They appear in both scientific and everyday writing. A common pattern is the verb followed by a noun describing what grows or is produced.",
+          "pinyin": "",
+          "translation": "",
+          "say": "This lesson is full of words for growth and change: to enlarge, to reproduce, to develop, and to release. They appear in both scientific and everyday writing. A common pattern is the verb followed by a noun describing what grows or is produced.",
+          "audio": "exam-l6-l13-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "农民施肥，土地肥沃，今年又是丰收。",
+          "pinyin": "nóng mín shī féi tǔ dì féi wò jīn nián yòu shì fēng shōu",
+          "translation": "The farmers fertilize the fields, the soil is fertile, and this year is another bumper harvest.",
+          "audio": "exam-l6-l13-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Numbers and money shape several entries: housing price, invoice, feedback, and the phrase for all aspects. These are practical words for daily life and business. They often sit before or after a noun that names the amount or the area.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Numbers and money shape several entries: housing price, invoice, feedback, and the phrase for all aspects. These are practical words for daily life and business. They often sit before or after a noun that names the amount or the area.",
+          "audio": "exam-l6-l13-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这种动物繁殖很快，幼崽发育也好，毛色是粉的。",
+          "pinyin": "zhè zhǒng dòng wù fán zhí hěn kuài yòu zǎi fā yù yě hǎo máo sè shì fěn de",
+          "translation": "This animal breeds quickly, its young develop well, and their coat is pink.",
+          "audio": "exam-l6-l13-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Health words here include lungs, inflammation, pneumonia, obesity, and the word for powder. They belong in medical contexts and are fairly neutral. Learn them together with the body part or substance they describe, since that pairing is very regular.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Health words here include lungs, inflammation, pneumonia, obesity, and the word for powder. They belong in medical contexts and are fairly neutral. Learn them together with the body part or substance they describe, since that pairing is very regular.",
+          "audio": "exam-l6-l13-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "新书发行后销量飞速增长，他还寄来了发票。",
+          "pinyin": "xīn shū fā xíng hòu xiāo liàng fēi sù zēng zhǎng tā hái jì lái le fā piào",
+          "translation": "After the new book was released, sales grew rapidly and he also mailed the invoice.",
+          "audio": "exam-l6-l13-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Land and farming contribute several terms: fertile soil, harvest, to fertilize, and rich ground. These are concrete and mostly positive. In writing about agriculture they frequently combine with nouns for land, crop, and yield.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Land and farming contribute several terms: fertile soil, harvest, to fertilize, and rich ground. These are concrete and mostly positive. In writing about agriculture they frequently combine with nouns for land, crop, and yield.",
+          "audio": "exam-l6-l13-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他身体肥胖，检查发现肺部发炎，确诊了肺炎。",
+          "pinyin": "tā shēn tǐ féi pàng jiǎn chá fā xiàn fèi bù fā yán què zhěn le fèi yán",
+          "translation": "He is overweight; an exam found inflammation in his lungs and pneumonia was confirmed.",
+          "audio": "exam-l6-l13-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Scenery and energy appear together here: beautiful scenery, wind power, and the word for closed or sealed. These describe places and resources. They are common in travel writing and in reports about energy, and they pair naturally with nouns like area and station.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Scenery and energy appear together here: beautiful scenery, wind power, and the word for closed or sealed. These describe places and resources. They are common in travel writing and in reports about energy, and they pair naturally with nouns like area and station.",
+          "audio": "exam-l6-l13-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这里风光秀丽，但道路封闭，风力资源没用上。",
+          "pinyin": "zhè lǐ fēng guāng xiù lì dàn dào lù fēng bì fēng lì zī yuán méi yòng shàng",
+          "translation": "The scenery here is lovely, but the road is closed and the wind resources go unused.",
+          "audio": "exam-l6-l13-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The final group covers cooperation and attitude: division of labor, selfless contribution, and the word for reflecting on oneself. These are slightly formal and often found in commentary about work or society. Use them when discussing how people work together or improve.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The final group covers cooperation and attitude: division of labor, selfless contribution, and the word for reflecting on oneself. These are slightly formal and often found in commentary about work or society. Use them when discussing how people work together or improve.",
+          "audio": "exam-l6-l13-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "大家分工合作，无私奉献，把工作做完了。",
+          "pinyin": "dà jiā fēn gōng hé zuò wú sī fèng xiàn bǎ gōng zuò zuò wán le",
+          "translation": "Everyone divided the work, cooperated, contributed selflessly, and finished the job.",
+          "audio": "exam-l6-l13-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "放大",
+          "pinyin": "fàngdà",
+          "english": "to enlarge or magnify",
+          "audio": "exam-l6-l13-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "方方面面",
+          "pinyin": "fāngfāngmiànmiàn",
+          "english": "every aspect; all sides",
+          "audio": "exam-l6-l13-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "放飞",
+          "pinyin": "fàngfēi",
+          "english": "to let fly, as a kite; to set free",
+          "audio": "exam-l6-l13-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "房价",
+          "pinyin": "fángjià",
+          "english": "housing prices",
+          "audio": "exam-l6-l13-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "访谈",
+          "pinyin": "fǎngtán",
+          "english": "an interview; to interview",
+          "audio": "exam-l6-l13-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "方位",
+          "pinyin": "fāngwèi",
+          "english": "a direction or position",
+          "audio": "exam-l6-l13-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "方言",
+          "pinyin": "fāngyán",
+          "english": "a dialect",
+          "audio": "exam-l6-l13-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "防治",
+          "pinyin": "fángzhì",
+          "english": "to prevent and control",
+          "audio": "exam-l6-l13-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "反馈",
+          "pinyin": "fǎnkuì",
+          "english": "feedback; to give feedback",
+          "audio": "exam-l6-l13-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "繁忙",
+          "pinyin": "fánmáng",
+          "english": "busy; bustling",
+          "audio": "exam-l6-l13-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "凡（是）",
+          "pinyin": "fán(shì)",
+          "english": "every; any; all who",
+          "audio": "exam-l6-l13-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "反思",
+          "pinyin": "fǎnsī",
+          "english": "to reflect; self-examination",
+          "audio": "exam-l6-l13-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "繁殖",
+          "pinyin": "fánzhí",
+          "english": "to reproduce or breed",
+          "audio": "exam-l6-l13-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "发票",
+          "pinyin": "fāpiào",
+          "english": "an invoice or receipt",
+          "audio": "exam-l6-l13-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "发行",
+          "pinyin": "fāxíng",
+          "english": "to issue, publish, or release",
+          "audio": "exam-l6-l13-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "发炎",
+          "pinyin": "fāyán",
+          "english": "to become inflamed",
+          "audio": "exam-l6-l13-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "发育",
+          "pinyin": "fāyù",
+          "english": "to develop or grow",
+          "audio": "exam-l6-l13-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "肥",
+          "pinyin": "féi",
+          "english": "fat; fertile; to fertilize",
+          "audio": "exam-l6-l13-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "肺",
+          "pinyin": "fèi",
+          "english": "the lung",
+          "audio": "exam-l6-l13-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "肥胖",
+          "pinyin": "féipàng",
+          "english": "obese; overweight",
+          "audio": "exam-l6-l13-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "飞速",
+          "pinyin": "fēisù",
+          "english": "at great speed; rapidly",
+          "audio": "exam-l6-l13-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "肥沃",
+          "pinyin": "féiwò",
+          "english": "fertile, rich soil",
+          "audio": "exam-l6-l13-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "肺炎",
+          "pinyin": "fèiyán",
+          "english": "pneumonia",
+          "audio": "exam-l6-l13-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "粉",
+          "pinyin": "fěn",
+          "english": "powder; pink; noodles",
+          "audio": "exam-l6-l13-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "封闭",
+          "pinyin": "fēngbì",
+          "english": "to seal off; closed",
+          "audio": "exam-l6-l13-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "风光",
+          "pinyin": "fēngguāng",
+          "english": "scenery; a view; splendid",
+          "audio": "exam-l6-l13-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "风力",
+          "pinyin": "fēnglì",
+          "english": "wind power; wind force",
+          "audio": "exam-l6-l13-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "分工",
+          "pinyin": "fēngōng",
+          "english": "division of labor",
+          "audio": "exam-l6-l13-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "丰收",
+          "pinyin": "fēngshōu",
+          "english": "a bumper harvest",
+          "audio": "exam-l6-l13-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "奉献",
+          "pinyin": "fèngxiàn",
+          "english": "to dedicate or contribute",
+          "audio": "exam-l6-l13-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "请把这张照片放大一点。",
+          "pinyin": "qǐng bǎ zhè zhāng zhào piān fàng dà yì diǎn",
+          "english": "Please enlarge this photo a little.",
+          "audio": "exam-l6-l13-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我们考虑问题要顾及方方面面。",
+          "pinyin": "wǒ men kǎo lǜ wèn tí yào gù jí fāng fāng miàn miàn",
+          "english": "When we think about a problem we must consider every aspect.",
+          "audio": "exam-l6-l13-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "春天来了，大家一起放飞风筝。",
+          "pinyin": "chūn tiān lái le dà jiā yì qǐ fàng fēi fēng zhēng",
+          "english": "Spring has come, so let us all fly kites.",
+          "audio": "exam-l6-l13-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这几年房价涨得很快。",
+          "pinyin": "zhè jǐ nián fáng jià zhǎng dé hěn kuài",
+          "english": "Housing prices have risen fast in recent years.",
+          "audio": "exam-l6-l13-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "记者采访他，做了一次访谈。",
+          "pinyin": "jì zhě cǎi fǎng tā zuò le yī cì fǎng tán",
+          "english": "The reporter interviewed him and produced one interview piece.",
+          "audio": "exam-l6-l13-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "请告诉我饭店的方位。",
+          "pinyin": "qǐng gào sù wǒ fàn diàn de fāng wèi",
+          "english": "Please tell me the direction of the restaurant.",
+          "audio": "exam-l6-l13-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他说话带点方言口音。",
+          "pinyin": "tā shuō huà dài diǎn fāng yán kǒu yīn",
+          "english": "He speaks with a bit of a dialect accent.",
+          "audio": "exam-l6-l13-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这种病要以防治为主。",
+          "pinyin": "zhè zhǒng bìng yào yǐ fáng zhì wéi zhǔ",
+          "english": "This illness should be dealt with mainly through prevention and control.",
+          "audio": "exam-l6-l13-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "用户的反馈对我们很重要。",
+          "pinyin": "yòng hù de fǎn kuì duì wǒ men hěn zhòng yào",
+          "english": "User feedback is very important to us.",
+          "audio": "exam-l6-l13-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "年底工作很繁忙。",
+          "pinyin": "nián dǐ gōng zuò hěn fán máng",
+          "english": "Work is very busy at the end of the year.",
+          "audio": "exam-l6-l13-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "凡是努力反思的人都有机会。",
+          "pinyin": "fán shì nǔ lì fǎn sī de rén dōu yǒu jī huì",
+          "english": "Whoever works hard and reflects has a chance.",
+          "audio": "exam-l6-l13-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我们要经常反思自己的行为。",
+          "pinyin": "wǒ men yào jīng cháng fǎn sī zì jǐ de xíng wéi",
+          "english": "We should often reflect on our own behavior.",
+          "audio": "exam-l6-l13-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l14",
+      "title": "Rules, Welfare and Character",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This set includes words for official and formal actions: to obey, to support or assist, to grant or entrust, and the word for should. They carry a serious register and appear in rules and commentary. Notice the fixed phrases they form with nouns like orders and duties.",
+          "pinyin": "",
+          "translation": "",
+          "say": "This set includes words for official and formal actions: to obey, to support or assist, to grant or entrust, and the word for should. They carry a serious register and appear in rules and commentary. Notice the fixed phrases they form with nouns like orders and duties.",
+          "audio": "exam-l6-l14-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "网络覆盖很广，邮件里的附件也发得出去。",
+          "pinyin": "wǎng luò fù gài hěn guǎng yóu jiàn lǐ de fù jiàn yě fā dé chū qù",
+          "translation": "Network coverage is wide and the attachment in the email can get through.",
+          "audio": "exam-l6-l14-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Money and welfare produce several entries: benefits, wealth, negative effects, and the word for deputy or secondary. These are common in discussions of policy and work. They often modify or follow nouns such as policy, effects, and manager.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Money and welfare produce several entries: benefits, wealth, negative effects, and the word for deputy or secondary. These are common in discussions of policy and work. They often modify or follow nouns such as policy, effects, and manager.",
+          "audio": "exam-l6-l14-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "公司福利好，员工生活富裕，夫人也来参加活动。",
+          "pinyin": "gōng sī fú lì hǎo yuán gōng shēng huó fù yù fū rén yě lái cān jiā huó dòng",
+          "translation": "The company has good benefits, employees live well, and the wife also came to the event.",
+          "audio": "exam-l6-l14-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Body and health words here include liver, to take medicine, and to cover or spread over. They are used in medical and factual writing. A helpful pattern to notice is the verb followed directly by the body part or the area affected.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Body and health words here include liver, to take medicine, and to cover or spread over. They are used in medical and factual writing. A helpful pattern to notice is the verb followed directly by the body part or the area affected.",
+          "audio": "exam-l6-l14-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他服用新药后，肝功能正常了。",
+          "pinyin": "tā fú yòng xīn yào hòu gān gōng néng zhèng cháng le",
+          "translation": "After he took the new medicine, his liver function returned to normal.",
+          "audio": "exam-l6-l14-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Several entries describe personal qualities and situations: noble, awkward, straightforward, and the word for a fountain pen. These are evaluative and appear in storytelling. Place them near the person or action they characterize.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Several entries describe personal qualities and situations: noble, awkward, straightforward, and the word for a fountain pen. These are evaluative and appear in storytelling. Place them near the person or action they characterize.",
+          "audio": "exam-l6-l14-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "情况有点尴尬，他干脆说实话。",
+          "pinyin": "qíng kuàng yǒu diǎn gān gà tā gān cuì shuō shí huà",
+          "translation": "The situation was a bit awkward, so he simply told the truth.",
+          "audio": "exam-l6-l14-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Change and chance show up in adapt, transform, probability, and the word for grades or levels. These are slightly abstract and belong in explanatory writing. They frequently combine with nouns like story, system, and risk.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Change and chance show up in adapt, transform, probability, and the word for grades or levels. These are slightly abstract and belong in explanatory writing. They frequently combine with nouns like story, system, and risk.",
+          "audio": "exam-l6-l14-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这件事该交给辅助团队，风险概率很低。",
+          "pinyin": "zhè jiàn shì gāi jiāo gěi fǔ zhù tuán duì fēng xiǎn gài lǜ hěn dī",
+          "translation": "This matter should be handed to the support team; the risk probability is very low.",
+          "audio": "exam-l6-l14-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Weather and mood words close the lesson: wind and rain, anger, atmosphere, and scattered or dispersed. They work in both literal and figurative descriptions. Pair them with a noun or clause that explains the cause or the feeling.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Weather and mood words close the lesson: wind and rain, anger, atmosphere, and scattered or dispersed. They work in both literal and figurative descriptions. Pair them with a noun or clause that explains the cause or the feeling.",
+          "audio": "exam-l6-l14-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他用钢笔改写剧本，还做了改编和改造。",
+          "pinyin": "tā yòng gāng bǐ gǎi xiě jù běn hái zuò le gǎi biān hé gǎi zào",
+          "translation": "He rewrote the script with a fountain pen and also did an adaptation and a renovation.",
+          "audio": "exam-l6-l14-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "风雨",
+          "pinyin": "fēngyǔ",
+          "english": "wind and rain; hardship",
+          "audio": "exam-l6-l14-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "分级",
+          "pinyin": "fēnjí",
+          "english": "to grade or rank by level",
+          "audio": "exam-l6-l14-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "愤怒",
+          "pinyin": "fènnù",
+          "english": "angry; furious",
+          "audio": "exam-l6-l14-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "分期",
+          "pinyin": "fēnqī",
+          "english": "in installments; in stages",
+          "audio": "exam-l6-l14-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "分散",
+          "pinyin": "fēnsàn",
+          "english": "to scatter or disperse",
+          "audio": "exam-l6-l14-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "氛围",
+          "pinyin": "fēnwéi",
+          "english": "an atmosphere or mood",
+          "audio": "exam-l6-l14-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "服",
+          "pinyin": "fú",
+          "english": "to serve; to obey; to take medicine; clothing",
+          "audio": "exam-l6-l14-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "浮",
+          "pinyin": "fú",
+          "english": "to float; superficial",
+          "audio": "exam-l6-l14-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "副",
+          "pinyin": "fù",
+          "english": "deputy; secondary; a measure word for pairs",
+          "audio": "exam-l6-l14-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "服从",
+          "pinyin": "fúcóng",
+          "english": "to obey or submit to",
+          "audio": "exam-l6-l14-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "辅导",
+          "pinyin": "fǔdǎo",
+          "english": "to coach or tutor; guidance",
+          "audio": "exam-l6-l14-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "幅度",
+          "pinyin": "fúdù",
+          "english": "range; extent; amplitude",
+          "audio": "exam-l6-l14-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "覆盖",
+          "pinyin": "fùgài",
+          "english": "to cover; to span an area",
+          "audio": "exam-l6-l14-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "符号",
+          "pinyin": "fúhào",
+          "english": "a symbol or sign",
+          "audio": "exam-l6-l14-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "附件",
+          "pinyin": "fùjiàn",
+          "english": "an attachment or appendix",
+          "audio": "exam-l6-l14-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "福利",
+          "pinyin": "fúlì",
+          "english": "welfare; benefits",
+          "audio": "exam-l6-l14-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "负面",
+          "pinyin": "fùmiàn",
+          "english": "negative",
+          "audio": "exam-l6-l14-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "夫人",
+          "pinyin": "fūrén",
+          "english": "a wife; Mrs.; a lady",
+          "audio": "exam-l6-l14-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "服用",
+          "pinyin": "fúyòng",
+          "english": "to take medicine or a supplement",
+          "audio": "exam-l6-l14-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "富裕",
+          "pinyin": "fùyù",
+          "english": "wealthy; well-off",
+          "audio": "exam-l6-l14-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "赋予",
+          "pinyin": "fùyǔ",
+          "english": "to grant, endow, or entrust",
+          "audio": "exam-l6-l14-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "辅助",
+          "pinyin": "fǔzhù",
+          "english": "to assist; auxiliary; supportive",
+          "audio": "exam-l6-l14-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "该",
+          "pinyin": "gāi",
+          "english": "should; ought to; this or that",
+          "audio": "exam-l6-l14-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "改编",
+          "pinyin": "gǎibiān",
+          "english": "to adapt or rewrite",
+          "audio": "exam-l6-l14-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "概率",
+          "pinyin": "gàilǜ",
+          "english": "probability",
+          "audio": "exam-l6-l14-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "改造",
+          "pinyin": "gǎizào",
+          "english": "to transform or renovate",
+          "audio": "exam-l6-l14-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "肝",
+          "pinyin": "gān",
+          "english": "the liver",
+          "audio": "exam-l6-l14-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "干脆",
+          "pinyin": "gāncuì",
+          "english": "simply; straightforward; decisive",
+          "audio": "exam-l6-l14-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "尴尬",
+          "pinyin": "gāngà",
+          "english": "awkward; embarrassed",
+          "audio": "exam-l6-l14-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "钢笔",
+          "pinyin": "gāngbǐ",
+          "english": "a fountain pen",
+          "audio": "exam-l6-l14-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "经过风雨，他们终于成功了。",
+          "pinyin": "jīng guò fēng yǔ tā men zhōng yú chéng gōng le",
+          "english": "After going through many hardships, they finally succeeded.",
+          "audio": "exam-l6-l14-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这些产品按质量分级。",
+          "pinyin": "zhè xiē chǎn pǐn àn zhì liàng fēn jí",
+          "english": "These products are graded by quality.",
+          "audio": "exam-l6-l14-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "听到这个消息，他很愤怒。",
+          "pinyin": "tīng dào zhè ge xiāo xī tā hěn fèn nù",
+          "english": "He was furious when he heard the news.",
+          "audio": "exam-l6-l14-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这件衣服可以分期付款。",
+          "pinyin": "zhè jiàn yī fú kě yǐ fēn qī fù kuǎn",
+          "english": "You can pay for this coat in installments.",
+          "audio": "exam-l6-l14-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "人群渐渐分散了。",
+          "pinyin": "rén qún jiàn jiàn fēn sàn le",
+          "english": "The crowd gradually dispersed.",
+          "audio": "exam-l6-l14-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "节日的氛围很浓。",
+          "pinyin": "jié rì de fēn wéi hěn nóng",
+          "english": "The festive atmosphere is very strong.",
+          "audio": "exam-l6-l14-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他生病了，要按时服药。",
+          "pinyin": "tā shēng bìng le yào àn shí fú yào",
+          "english": "He is ill and must take his medicine on time.",
+          "audio": "exam-l6-l14-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "水面浮着一层油。",
+          "pinyin": "shuǐ miàn fú zhe yī céng yóu",
+          "english": "A layer of oil is floating on the water.",
+          "audio": "exam-l6-l14-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他是公司的副总经理。",
+          "pinyin": "tā shì gōng sī de fù zǒng jīng lǐ",
+          "english": "He is the deputy manager of the company.",
+          "audio": "exam-l6-l14-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "军人要服从命令。",
+          "pinyin": "jūn rén yào fú cóng mìng lìng",
+          "english": "Soldiers must obey orders.",
+          "audio": "exam-l6-l14-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "老师耐心辅导学生。",
+          "pinyin": "lǎo shī nài xīn fǔ dǎo xué shēng",
+          "english": "The teacher patiently tutors the students.",
+          "audio": "exam-l6-l14-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "价格调整的幅度不大。",
+          "pinyin": "jià gé tiáo zhěng de fú dù bù dà",
+          "english": "The range of the price adjustment is not large.",
+          "audio": "exam-l6-l14-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l15",
+      "title": "Work, Recognition and the Countryside",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Work and position dominate this lesson: port, post, high-level, and expert or master. These are neutral professional words found in news and business writing. They commonly appear before or after nouns like city, company, and field.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Work and position dominate this lesson: port, post, high-level, and expert or master. These are neutral professional words found in news and business writing. They commonly appear before or after nouns like city, company, and field.",
+          "audio": "exam-l6-l15-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他受过高等教育，在高端企业研发高新技术。",
+          "pinyin": "tā shòu guò gāo děng jiào yù zài gāo duān qǐ yè yán fā gāo xīn jì shù",
+          "translation": "He received higher education and develops advanced technology at a high-end firm.",
+          "audio": "exam-l6-l15-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Feelings and reactions here include gratitude, to be moved or infected, and the word for hurriedly. They describe how people respond to events. In narration they are often followed by a clause that gives the reason for the feeling.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Feelings and reactions here include gratitude, to be moved or infected, and the word for hurriedly. They describe how people respond to events. In narration they are often followed by a clause that gives the reason for the feeling.",
+          "audio": "exam-l6-l15-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我很感激他，他的乐观感染了大家。",
+          "pinyin": "wǒ hěn gǎn jī tā tā de lè guān gǎn rǎn le dà jiā",
+          "translation": "I am very grateful to him; his optimism moved everyone.",
+          "audio": "exam-l6-l15-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Daily disruption appears in interference, drought, and dryness. These are factual and mostly neutral terms. They are typical of reports about weather, health, and equipment, and they pair with nouns like weather, skin, and signal.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Daily disruption appears in interference, drought, and dryness. These are factual and mostly neutral terms. They are typical of reports about weather, health, and equipment, and they pair with nouns like weather, skin, and signal.",
+          "audio": "exam-l6-l15-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "天气干燥又干旱，噪音还干扰了工作。",
+          "pinyin": "tiān qì gān zào yòu gān hàn zào yīn hái gān rǎo le gōng zuò",
+          "translation": "The weather is dry and drought-stricken, and noise also interfered with the work.",
+          "audio": "exam-l6-l15-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The natural world and travel give us plateau, cutting or reaping, and the word for harvesting. These are concrete words. They show up in descriptions of geography and rural life, often beside nouns for land and crops.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The natural world and travel give us plateau, cutting or reaping, and the word for harvesting. These are concrete words. They show up in descriptions of geography and rural life, often beside nouns for land and crops.",
+          "audio": "exam-l6-l15-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "个体户在高原割麦子，还谈起了革命。",
+          "pinyin": "gè tǐ hù zài gāo yuán gē mài zi hái tán qǐ le gé mìng",
+          "translation": "The individual farmer reaps wheat on the plateau and also talks about revolution.",
+          "audio": "exam-l6-l15-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Following and tracking close the set: to follow, to track, and the word for something right in front of one. These verbs describe movement and attention. They are common in storytelling and combine with nouns like car, person, and clue.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Following and tracking close the set: to follow, to track, and the word for something right in front of one. These verbs describe movement and attention. They are common in storytelling and combine with nouns like car, person, and clue.",
+          "audio": "exam-l6-l15-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "车跟前有人跟随，后面还有人跟踪。",
+          "pinyin": "chē gēn qián yǒu rén gēn suí hòu miàn hái yǒu rén gēn zōng",
+          "translation": "Right in front of the car someone is following, and behind there is someone tracking.",
+          "audio": "exam-l6-l15-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Community and words for public life finish the lesson: a palace, a public space, singing, and next door. These are everyday nouns and verbs. They appear in stories about neighborhoods and shared places, and they combine easily with verbs of meeting and gathering.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Community and words for public life finish the lesson: a palace, a public space, singing, and next door. These are everyday nouns and verbs. They appear in stories about neighborhoods and shared places, and they combine easily with verbs of meeting and gathering.",
+          "audio": "exam-l6-l15-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "隔壁的人爱歌唱，常去公园和宫前广场。",
+          "pinyin": "gé bì de rén ài gē chàng cháng qù gōng yuán hé gōng qián guǎng chǎng",
+          "translation": "The neighbors love to sing and often go to the park and the square in front of the palace.",
+          "audio": "exam-l6-l15-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "港口",
+          "pinyin": "gǎngkǒu",
+          "english": "a port or harbor",
+          "audio": "exam-l6-l15-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "岗位",
+          "pinyin": "gǎngwèi",
+          "english": "a post or position",
+          "audio": "exam-l6-l15-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "干旱",
+          "pinyin": "gānhàn",
+          "english": "drought; arid",
+          "audio": "exam-l6-l15-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "感激",
+          "pinyin": "gǎnjī",
+          "english": "to be grateful; to appreciate",
+          "audio": "exam-l6-l15-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "赶忙",
+          "pinyin": "gǎnmáng",
+          "english": "hurriedly; quickly",
+          "audio": "exam-l6-l15-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "感染",
+          "pinyin": "gǎnrǎn",
+          "english": "to infect; to be moved or influenced",
+          "audio": "exam-l6-l15-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "干扰",
+          "pinyin": "gānrǎo",
+          "english": "to interfere; disturbance",
+          "audio": "exam-l6-l15-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "感想",
+          "pinyin": "gǎnxiǎng",
+          "english": "impressions or reflections",
+          "audio": "exam-l6-l15-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "干燥",
+          "pinyin": "gānzào",
+          "english": "dry",
+          "audio": "exam-l6-l15-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "高层",
+          "pinyin": "gāocéng",
+          "english": "high-level; upper management",
+          "audio": "exam-l6-l15-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "高超",
+          "pinyin": "gāochāo",
+          "english": "superb; highly skilled",
+          "audio": "exam-l6-l15-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "高等",
+          "pinyin": "gāoděng",
+          "english": "higher; advanced",
+          "audio": "exam-l6-l15-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "高端",
+          "pinyin": "gāoduān",
+          "english": "high-end; top-tier",
+          "audio": "exam-l6-l15-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "高峰",
+          "pinyin": "gāofēng",
+          "english": "a peak; rush hour",
+          "audio": "exam-l6-l15-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "稿件",
+          "pinyin": "gǎojiàn",
+          "english": "a manuscript or submitted piece",
+          "audio": "exam-l6-l15-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "高尚",
+          "pinyin": "gāoshàng",
+          "english": "noble; lofty",
+          "audio": "exam-l6-l15-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "高手",
+          "pinyin": "gāoshǒu",
+          "english": "an expert or master",
+          "audio": "exam-l6-l15-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "高新技术",
+          "pinyin": "gāoxīn-jìshù",
+          "english": "high and new technology",
+          "audio": "exam-l6-l15-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "高原",
+          "pinyin": "gāoyuán",
+          "english": "a plateau",
+          "audio": "exam-l6-l15-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "稿子",
+          "pinyin": "gǎozi",
+          "english": "a draft or manuscript",
+          "audio": "exam-l6-l15-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "割",
+          "pinyin": "gē",
+          "english": "to cut or reap",
+          "audio": "exam-l6-l15-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "隔壁",
+          "pinyin": "gébì",
+          "english": "next door; neighboring",
+          "audio": "exam-l6-l15-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "歌唱",
+          "pinyin": "gēchàng",
+          "english": "to sing; singing",
+          "audio": "exam-l6-l15-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "革命",
+          "pinyin": "gémìng",
+          "english": "a revolution; to revolutionize",
+          "audio": "exam-l6-l15-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "跟前",
+          "pinyin": "gēnqián",
+          "english": "in front of; close by",
+          "audio": "exam-l6-l15-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "跟随",
+          "pinyin": "gēnsuí",
+          "english": "to follow or accompany",
+          "audio": "exam-l6-l15-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "跟踪",
+          "pinyin": "gēnzōng",
+          "english": "to track or follow the trail",
+          "audio": "exam-l6-l15-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "个体",
+          "pinyin": "gètǐ",
+          "english": "an individual; a sole proprietor",
+          "audio": "exam-l6-l15-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "公",
+          "pinyin": "gōng",
+          "english": "public; male; fair; communal",
+          "audio": "exam-l6-l15-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "宫",
+          "pinyin": "gōng",
+          "english": "a palace",
+          "audio": "exam-l6-l15-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "货轮停靠在港口。",
+          "pinyin": "huò lún tíng kào zài gǎng kǒu",
+          "english": "The freighter is docked at the port.",
+          "audio": "exam-l6-l15-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他在自己的岗位上认真负责。",
+          "pinyin": "tā zài zì jǐ de gǎng wèi shàng rèn zhēn fù zé",
+          "english": "He is conscientious in his own post.",
+          "audio": "exam-l6-l15-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "今年干旱，庄稼缺水。",
+          "pinyin": "jīn nián gān hàn zhuāng jià quē shuǐ",
+          "english": "There is a drought this year and the crops lack water.",
+          "audio": "exam-l6-l15-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我很感激你的帮助。",
+          "pinyin": "wǒ hěn gǎn jī nǐ de bāng zhù",
+          "english": "I am very grateful for your help.",
+          "audio": "exam-l6-l15-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "听到动静，他赶忙跑出去。",
+          "pinyin": "tīng dào dòng jìng tā gǎn máng pǎo chū qù",
+          "english": "Hearing the noise, he hurried outside.",
+          "audio": "exam-l6-l15-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他的乐观感染了大家。",
+          "pinyin": "tā de lè guān gǎn rǎn le dà jiā",
+          "english": "His optimism moved everyone.",
+          "audio": "exam-l6-l15-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "噪音干扰了工作。",
+          "pinyin": "zào yīn gān rǎo le gōng zuò",
+          "english": "The noise interfered with the work.",
+          "audio": "exam-l6-l15-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "读完后，他写了几点感想。",
+          "pinyin": "dú wán hòu tā xiě le jǐ diǎn gǎn xiǎng",
+          "english": "After reading it, he wrote down a few reflections.",
+          "audio": "exam-l6-l15-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "天气干燥，要多喝水。",
+          "pinyin": "tiān qì gān zào yào duō hē shuǐ",
+          "english": "The weather is dry, so drink more water.",
+          "audio": "exam-l6-l15-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "公司高层做出了决定。",
+          "pinyin": "gōng sī gāo céng zuò chū le jué dìng",
+          "english": "The company's high-level management made the decision.",
+          "audio": "exam-l6-l15-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这位医生医术高超。",
+          "pinyin": "zhè wèi yī shēng yī shù gāo chāo",
+          "english": "This doctor's medical skill is superb.",
+          "audio": "exam-l6-l15-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他很有商业头脑，是个高手。",
+          "pinyin": "tā hěn yǒu shāng yè tóu nǎo shì gè gāo shǒu",
+          "english": "He has a sharp business mind and is an expert at it.",
+          "audio": "exam-l6-l15-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

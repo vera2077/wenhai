@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l111",
+      "title": "Closeness, Response and Appearance",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words built around the idea of being close or connected. One describes things that resemble each other, while another says that two places or systems link up. Both are neutral in register and work equally well in conversation and in essays.",
+          "say": "This lesson gathers words built around the idea of being close or connected. One describes things that resemble each other, while another says that two places or systems link up. Both are neutral in register and work equally well in conversation and in essays.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l111-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他们两家住得很相近，平时常来往。",
+          "pinyin": "Tāmen liǎng jiā zhù de hěn xiāngjìn, píngshí cháng láiwǎng.",
+          "translation": "The two families live quite close and often visit each other.",
+          "audio": "exam-l7-l111-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Words for reacting to calls and invitations appear here too. One means to respond to a call, another means to enjoy something, and a third means to enjoy a right or status. The pattern with a noun after the verb is very common.",
+          "say": "Words for reacting to calls and invitations appear here too. One means to respond to a call, another means to enjoy something, and a third means to enjoy a right or status. The pattern with a noun after the verb is very common.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l111-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "大家响应号召，一起享用准备好的饭菜。",
+          "pinyin": "Dàjiā xiǎngyìng hàozhào, yìqǐ xiǎngyòng zhǔnbèi hǎo de fàncài.",
+          "translation": "Everyone answered the call and enjoyed the prepared meal together.",
+          "audio": "exam-l7-l111-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Descriptions of appearance and presentation are useful in writing. One word covers a person's looks, and another says that something is presentable or decent. Collocation note: the looks word is often modified by an adjective such as ordinary or pleasant.",
+          "say": "Descriptions of appearance and presentation are useful in writing. One word covers a person's looks, and another says that something is presentable or decent. Collocation note: the looks word is often modified by an adjective such as ordinary or pleasant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l111-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他相貌普通，但打扮得很像样。",
+          "pinyin": "Tā xiàngmào pǔtōng, dàn dǎban de hěn xiàngyàng.",
+          "translation": "He looks ordinary, but he is dressed quite presentably.",
+          "audio": "exam-l7-l111-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The set includes verbs for chance meetings and planned ones. One describes running into someone unexpectedly, while another describes agreeing in advance to meet. Speakers choose between them based on whether the meeting was arranged.",
+          "say": "The set includes verbs for chance meetings and planned ones. One describes running into someone unexpectedly, while another describes agreeing in advance to meet. Speakers choose between them based on whether the meeting was arranged.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l111-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我们在街上相遇，又相约下周再聚。",
+          "pinyin": "Wǒmen zài jiēshàng xiāngyù, yòu xiāngyuē xià zhōu zài jù.",
+          "translation": "We met on the street and agreed to get together again next week.",
+          "audio": "exam-l7-l111-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Be careful with words that carry a negative tone. One means to frame someone, and an idiom says that two things cannot be mentioned in the same breath. These appear in serious or argumentative contexts, not in casual chat.",
+          "say": "Be careful with words that carry a negative tone. One means to frame someone, and an idiom says that two things cannot be mentioned in the same breath. These appear in serious or argumentative contexts, not in casual chat.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l111-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他被人陷害，这两件事不能相提并论。",
+          "pinyin": "Tā bèi rén xiànhài, zhè liǎng jiàn shì bùnéng xiāngtí-bìnglùn.",
+          "translation": "He was framed; the two matters cannot be compared on equal terms.",
+          "audio": "exam-l7-l111-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Country and village vocabulary is grouped here. One word means the countryside as a place, and another refers to fellow villagers or people from one's hometown. Usage note: the villagers word often takes a plural-like suffix when talking about a group.",
+          "say": "Country and village vocabulary is grouped here. One word means the countryside as a place, and another refers to fellow villagers or people from one's hometown. Usage note: the villagers word often takes a plural-like suffix when talking about a group.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l111-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "乡下的乡亲们都很热情。",
+          "pinyin": "Xiāngxia de xiāngqīnmen dōu hěn rèqíng.",
+          "translation": "The villagers in the countryside are all very warm.",
+          "audio": "exam-l7-l111-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "相近",
+          "pinyin": "xiāngjìn",
+          "english": "close; near in degree or resemblance",
+          "audio": "exam-l7-l111-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "向来",
+          "pinyin": "xiànglái",
+          "english": "always; consistently in the past",
+          "audio": "exam-l7-l111-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "响亮",
+          "pinyin": "xiǎngliàng",
+          "english": "loud and clear; resonant",
+          "audio": "exam-l7-l111-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "香料",
+          "pinyin": "xiāngliào",
+          "english": "spice; aromatic seasoning",
+          "audio": "exam-l7-l111-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "相貌",
+          "pinyin": "xiàngmào",
+          "english": "facial appearance; looks",
+          "audio": "exam-l7-l111-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "镶嵌",
+          "pinyin": "xiāngqiàn",
+          "english": "to inlay; set into a surface",
+          "audio": "exam-l7-l111-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "乡亲",
+          "pinyin": "xiāngqīn",
+          "english": "fellow villager; hometown people",
+          "audio": "exam-l7-l111-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "相识",
+          "pinyin": "xiāngshí",
+          "english": "to be acquainted; an acquaintance",
+          "audio": "exam-l7-l111-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "相提并论",
+          "pinyin": "xiāngtí-bìnglùn",
+          "english": "to mention in the same breath; compare on equal terms",
+          "audio": "exam-l7-l111-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "相通",
+          "pinyin": "xiāngtōng",
+          "english": "to be connected; mutually accessible",
+          "audio": "exam-l7-l111-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "乡下",
+          "pinyin": "xiāngxia",
+          "english": "the countryside; rural area",
+          "audio": "exam-l7-l111-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "像样",
+          "pinyin": "xiàngyàng",
+          "english": "presentable; decent-looking",
+          "audio": "exam-l7-l111-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "响应",
+          "pinyin": "xiǎngyìng",
+          "english": "to respond; answer a call",
+          "audio": "exam-l7-l111-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "享用",
+          "pinyin": "xiǎngyòng",
+          "english": "to enjoy using or consuming",
+          "audio": "exam-l7-l111-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "享有",
+          "pinyin": "xiǎngyǒu",
+          "english": "to enjoy (rights, prestige)",
+          "audio": "exam-l7-l111-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "香油",
+          "pinyin": "xiāngyóu",
+          "english": "sesame oil",
+          "audio": "exam-l7-l111-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "相遇",
+          "pinyin": "xiāngyù",
+          "english": "to meet by chance",
+          "audio": "exam-l7-l111-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "相约",
+          "pinyin": "xiāngyuē",
+          "english": "to agree to meet; make a date",
+          "audio": "exam-l7-l111-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "陷害",
+          "pinyin": "xiànhài",
+          "english": "to frame; maliciously harm",
+          "audio": "exam-l7-l111-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "显赫",
+          "pinyin": "xiǎnhè",
+          "english": "illustrious; prominent",
+          "audio": "exam-l7-l111-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "仙鹤",
+          "pinyin": "xiānhè",
+          "english": "crane (the bird)",
+          "audio": "exam-l7-l111-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "闲话",
+          "pinyin": "xiánhuà",
+          "english": "idle talk; gossip",
+          "audio": "exam-l7-l111-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "鲜活",
+          "pinyin": "xiānhuó",
+          "english": "fresh and lively",
+          "audio": "exam-l7-l111-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "衔接",
+          "pinyin": "xiánjiē",
+          "english": "to link up; connect smoothly",
+          "audio": "exam-l7-l111-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "陷阱",
+          "pinyin": "xiànjǐng",
+          "english": "trap; pitfall",
+          "audio": "exam-l7-l111-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "先例",
+          "pinyin": "xiānlì",
+          "english": "precedent; earlier example",
+          "audio": "exam-l7-l111-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "显露",
+          "pinyin": "xiǎnlù",
+          "english": "to reveal; become visible",
+          "audio": "exam-l7-l111-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "鲜美",
+          "pinyin": "xiānměi",
+          "english": "deliciously fresh",
+          "audio": "exam-l7-l111-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "仙女",
+          "pinyin": "xiānnǚ",
+          "english": "fairy maiden",
+          "audio": "exam-l7-l111-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "嫌弃",
+          "pinyin": "xiánqì",
+          "english": "to dislike; reject as undesirable",
+          "audio": "exam-l7-l111-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "掀起",
+          "pinyin": "xiānqǐ",
+          "english": "to lift up; stir up a wave",
+          "audio": "exam-l7-l111-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "现任",
+          "pinyin": "xiànrèn",
+          "english": "current holder; presently in office",
+          "audio": "exam-l7-l111-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "显示器",
+          "pinyin": "xiǎnshìqì",
+          "english": "display screen; monitor",
+          "audio": "exam-l7-l111-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "先天",
+          "pinyin": "xiāntiān",
+          "english": "congenital; inborn",
+          "audio": "exam-l7-l111-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "线条",
+          "pinyin": "xiàntiáo",
+          "english": "line; contour",
+          "audio": "exam-l7-l111-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "纤维",
+          "pinyin": "xiānwéi",
+          "english": "fiber",
+          "audio": "exam-l7-l111-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "显微镜",
+          "pinyin": "xiǎnwēijìng",
+          "english": "microscope",
+          "audio": "exam-l7-l111-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "鲜为人知",
+          "pinyin": "xiǎnwéirénzhī",
+          "english": "little known to the public",
+          "audio": "exam-l7-l111-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "显现",
+          "pinyin": "xiǎnxiàn",
+          "english": "to appear; manifest",
+          "audio": "exam-l7-l111-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "现行",
+          "pinyin": "xiànxíng",
+          "english": "currently in effect; existing",
+          "audio": "exam-l7-l111-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他们两家住得很相近。",
+          "pinyin": "Tāmen liǎng jiā zhù de hěn xiāngjìn.",
+          "english": "The two families live quite close to each other.",
+          "audio": "exam-l7-l111-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他向来早起，从来不迟到。",
+          "pinyin": "Tā xiànglái zǎoqǐ, cónglái bù chídào.",
+          "english": "He has always gotten up early and is never late.",
+          "audio": "exam-l7-l111-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "播音员的声音响亮又清楚。",
+          "pinyin": "Bōyīnyuán de shēngyīn xiǎngliàng yòu qīngchu.",
+          "english": "The announcers voice is loud and clear.",
+          "audio": "exam-l7-l111-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这道菜放了几种香料。",
+          "pinyin": "Zhè dào cài fàngle jǐ zhǒng xiāngliào.",
+          "english": "Several spices go into this dish.",
+          "audio": "exam-l7-l111-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "他相貌平平，却很有才华。",
+          "pinyin": "Tā xiàngmào píngpíng, què hěn yǒu cáihuá.",
+          "english": "He looks ordinary but is very talented.",
+          "audio": "exam-l7-l111-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "宝石被镶嵌在戒指中央。",
+          "pinyin": "Bǎoshí bèi xiāngqiàn zài jièzhi zhōngyāng.",
+          "english": "The gemstone is inlaid in the center of the ring.",
+          "audio": "exam-l7-l111-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "乡亲们热情地招待了我们。",
+          "pinyin": "Xiāngqīnmen rèqíng de zhāodài le wǒmen.",
+          "english": "The villagers warmly hosted us.",
+          "audio": "exam-l7-l111-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他们俩是多年相识的老朋友。",
+          "pinyin": "Tāmen liǎ shì duōnián xiāngshí de lǎo péngyou.",
+          "english": "The two are old friends who have known each other for years.",
+          "audio": "exam-l7-l111-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这两种情况不能相提并论。",
+          "pinyin": "Zhè liǎng zhǒng qíngkuàng bùnéng xiāngtí-bìnglùn.",
+          "english": "These two situations cannot be compared on equal terms.",
+          "audio": "exam-l7-l111-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "两条河在这里相通。",
+          "pinyin": "Liǎng tiáo hé zài zhèlǐ xiāngtōng.",
+          "english": "The two rivers connect here.",
+          "audio": "exam-l7-l111-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "爷爷在乡下有一座小院。",
+          "pinyin": "Yéye zài xiāngxia yǒu yí zuò xiǎoyuàn.",
+          "english": "Grandpa has a small courtyard in the countryside.",
+          "audio": "exam-l7-l111-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他穿得很像样去参加面试。",
+          "pinyin": "Tā chuān de hěn xiàngyàng qù cānjiā miànshì.",
+          "english": "He dressed presentably for the interview.",
+          "audio": "exam-l7-l111-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l112",
+      "title": "Visibility, Leisure and Modesty",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson focuses on words for visibility, suspicion, and idle states. One word means eye-catching, another means under suspicion, and a third means left unused. All are common in news reporting and in everyday description.",
+          "say": "This lesson focuses on words for visibility, suspicion, and idle states. One word means eye-catching, another means under suspicion, and a third means left unused. All are common in news reporting and in everyday description.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l112-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "那面旗子很显眼，但他没有嫌疑。",
+          "pinyin": "Nà miàn qízi hěn xiǎnyǎn, dàn tā méiyǒu xiányí.",
+          "translation": "That flag is eye-catching, but he is not under suspicion.",
+          "audio": "exam-l7-l112-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Verbs for removing and destroying are grouped together. One means to destroy or dispose of, another means to unload, and a third means to peel. Collocation note: each takes a direct object, and the destroy word often appears with documents or evidence.",
+          "say": "Verbs for removing and destroying are grouped together. One means to destroy or dispose of, another means to unload, and a third means to peel. Collocation note: each takes a direct object, and the destroy word often appears with documents or evidence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l112-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "工人把货物卸下，又销毁了旧文件。",
+          "pinyin": "Gōngrén bǎ huòwù xièxià, yòu xiāohuǐle jiù wénjiàn.",
+          "translation": "The workers unloaded the goods and destroyed the old documents.",
+          "audio": "exam-l7-l112-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Family respect and modesty are recurring themes. One word means to show filial respect, another means to look down on someone, and a phrase means a piece of cake. Register note: the respect word is formal and warm, while the underestimate word is usually critical.",
+          "say": "Family respect and modesty are recurring themes. One word means to show filial respect, another means to look down on someone, and a phrase means a piece of cake. Register note: the respect word is formal and warm, while the underestimate word is usually critical.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l112-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我们孝敬长辈，也别小看年轻人。",
+          "pinyin": "Wǒmen xiàojìng zhǎngbèi, yě bié xiǎokàn niánqīngrén.",
+          "translation": "We respect our elders, and we should not underestimate young people either.",
+          "audio": "exam-l7-l112-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Leisure and performance words appear here. One means a pastime, another is a short comic sketch, and a third means to follow an example. Usage note: the pastime word is often used with a verb phrase describing the activity.",
+          "say": "Leisure and performance words appear here. One means a pastime, another is a short comic sketch, and a third means to follow an example. Usage note: the pastime word is often used with a verb phrase describing the activity.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l112-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他看小品消遣，还效仿老师画画。",
+          "pinyin": "Tā kàn xiǎopǐn xiāoqiǎn, hái xiàofǎng lǎoshī huàhuà.",
+          "translation": "He watches skits for fun and also imitates his teacher's painting.",
+          "audio": "exam-l7-l112-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Words about small and modest things are common in daily speech. One means a tip, one refers to a modest but comfortable life, and a word means a mean or petty person. Be aware that the last one is clearly disapproving.",
+          "say": "Words about small and modest things are common in daily speech. One means a tip, one refers to a modest but comfortable life, and a word means a mean or petty person. Be aware that the last one is clearly disapproving.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l112-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他给了小费，过了小康日子，从不理那些小人。",
+          "pinyin": "Tā gěile xiǎofèi, guòle xiǎokāng rìzi, cóng bù lǐ nàxiē xiǎorén.",
+          "translation": "He left a tip, lived a comfortably off life, and ignored those petty people.",
+          "audio": "exam-l7-l112-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Manners and movement round out the lesson. One phrase means to do something very carefully, another means free and easy in style, and a word describes a subordinate. Collocation note: the careful phrase usually comes just before the verb.",
+          "say": "Manners and movement round out the lesson. One phrase means to do something very carefully, another means free and easy in style, and a word describes a subordinate. Collocation note: the careful phrase usually comes just before the verb.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l112-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "下属小心翼翼地走进来，举止很潇洒。",
+          "pinyin": "Xiàshǔ xiǎoxīn-yìyì de zǒu jìnlái, jǔzhǐ hěn xiāosǎ.",
+          "translation": "The subordinate walked in very cautiously, carrying himself with ease.",
+          "audio": "exam-l7-l112-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "显性",
+          "pinyin": "xiǎnxìng",
+          "english": "dominant; explicit",
+          "audio": "exam-l7-l112-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "鲜血",
+          "pinyin": "xiānxuè",
+          "english": "fresh blood",
+          "audio": "exam-l7-l112-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "显眼",
+          "pinyin": "xiǎnyǎn",
+          "english": "eye-catching; conspicuous",
+          "audio": "exam-l7-l112-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "嫌疑",
+          "pinyin": "xiányí",
+          "english": "suspicion; suspect status",
+          "audio": "exam-l7-l112-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "闲置",
+          "pinyin": "xiánzhì",
+          "english": "idle; left unused",
+          "audio": "exam-l7-l112-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "消",
+          "pinyin": "xiāo",
+          "english": "to disappear; to consume",
+          "audio": "exam-l7-l112-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "销",
+          "pinyin": "xiāo",
+          "english": "to sell; to cancel",
+          "audio": "exam-l7-l112-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "削",
+          "pinyin": "xiāo",
+          "english": "to peel; whittle",
+          "audio": "exam-l7-l112-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "小菜一碟",
+          "pinyin": "xiǎocài-yìdié",
+          "english": "a piece of cake; a trivial task",
+          "audio": "exam-l7-l112-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "消沉",
+          "pinyin": "xiāochén",
+          "english": "dejected; low-spirited",
+          "audio": "exam-l7-l112-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "小丑",
+          "pinyin": "xiǎochǒu",
+          "english": "clown",
+          "audio": "exam-l7-l112-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "效仿",
+          "pinyin": "xiàofǎng",
+          "english": "to follow the example of",
+          "audio": "exam-l7-l112-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "小费",
+          "pinyin": "xiǎofèi",
+          "english": "tip; gratuity",
+          "audio": "exam-l7-l112-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "销毁",
+          "pinyin": "xiāohuǐ",
+          "english": "to destroy; dispose of",
+          "audio": "exam-l7-l112-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "孝敬",
+          "pinyin": "xiàojìng",
+          "english": "to show filial respect",
+          "audio": "exam-l7-l112-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "小看",
+          "pinyin": "xiǎokàn",
+          "english": "to look down on; underestimate",
+          "audio": "exam-l7-l112-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "小康",
+          "pinyin": "xiǎokāng",
+          "english": "moderately prosperous; comfortably off",
+          "audio": "exam-l7-l112-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "效力",
+          "pinyin": "xiàolì",
+          "english": "to serve; effectiveness",
+          "audio": "exam-l7-l112-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "消磨",
+          "pinyin": "xiāomó",
+          "english": "to while away; wear down",
+          "audio": "exam-l7-l112-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "小品",
+          "pinyin": "xiǎopǐn",
+          "english": "short comic sketch",
+          "audio": "exam-l7-l112-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "消遣",
+          "pinyin": "xiāoqiǎn",
+          "english": "pastime; diversion",
+          "audio": "exam-l7-l112-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "小人",
+          "pinyin": "xiǎorén",
+          "english": "mean person; petty fellow",
+          "audio": "exam-l7-l112-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "潇洒",
+          "pinyin": "xiāosǎ",
+          "english": "free and easy; stylish",
+          "audio": "exam-l7-l112-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "孝顺",
+          "pinyin": "xiàoshùn",
+          "english": "filial; dutiful to parents",
+          "audio": "exam-l7-l112-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "萧条",
+          "pinyin": "xiāotiáo",
+          "english": "depressed; sluggish",
+          "audio": "exam-l7-l112-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "小提琴",
+          "pinyin": "xiǎotíqín",
+          "english": "violin",
+          "audio": "exam-l7-l112-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "肖像",
+          "pinyin": "xiàoxiàng",
+          "english": "portrait; likeness",
+          "audio": "exam-l7-l112-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "小心翼翼",
+          "pinyin": "xiǎoxīn-yìyì",
+          "english": "very carefully; with great caution",
+          "audio": "exam-l7-l112-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "效益",
+          "pinyin": "xiàoyì",
+          "english": "benefit; returns",
+          "audio": "exam-l7-l112-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "嚣张",
+          "pinyin": "xiāozhāng",
+          "english": "arrogant; rampant",
+          "audio": "exam-l7-l112-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "辖区",
+          "pinyin": "xiáqū",
+          "english": "jurisdiction; area under control",
+          "audio": "exam-l7-l112-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "吓人",
+          "pinyin": "xiàrén",
+          "english": "frightening; startling",
+          "audio": "exam-l7-l112-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "下手",
+          "pinyin": "xiàshǒu",
+          "english": "to start doing; to lay hands on",
+          "audio": "exam-l7-l112-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "下属",
+          "pinyin": "xiàshǔ",
+          "english": "subordinate; underling",
+          "audio": "exam-l7-l112-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "下台",
+          "pinyin": "xiàtái",
+          "english": "to step down; leave office",
+          "audio": "exam-l7-l112-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "下调",
+          "pinyin": "xiàtiáo",
+          "english": "to lower; adjust downward",
+          "audio": "exam-l7-l112-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "狭小",
+          "pinyin": "xiáxiǎo",
+          "english": "narrow and small; cramped",
+          "audio": "exam-l7-l112-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "下行",
+          "pinyin": "xiàxíng",
+          "english": "to go downward; descend",
+          "audio": "exam-l7-l112-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "狭义",
+          "pinyin": "xiáyì",
+          "english": "narrow sense of a term",
+          "audio": "exam-l7-l112-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "下意识",
+          "pinyin": "xiàyìshí",
+          "english": "subconscious; involuntary",
+          "audio": "exam-l7-l112-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "那面旗子很显眼，但他没有嫌疑。",
+          "pinyin": "Nà miàn qízi hěn xiǎnyǎn, dàn tā méiyǒu xiányí.",
+          "english": "That flag is eye-catching, but he is not under suspicion.",
+          "audio": "exam-l7-l112-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "伤员流了很多鲜血。",
+          "pinyin": "Shāngyuán liúle hěn duō xiānxuè.",
+          "english": "The injured person lost a lot of fresh blood.",
+          "audio": "exam-l7-l112-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这个基因是显性的。",
+          "pinyin": "Zhège jīyīn shì xiǎnxìng de.",
+          "english": "This gene is dominant.",
+          "audio": "exam-l7-l112-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "那间房一直闲置着。",
+          "pinyin": "Nà jiān fáng yìzhí xiánzhì zhe.",
+          "english": "That room has been left unused.",
+          "audio": "exam-l7-l112-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "工人把货物卸下，又销毁了旧文件。",
+          "pinyin": "Gōngrén bǎ huòwù xièxià, yòu xiāohuǐle jiù wénjiàn.",
+          "english": "The workers unloaded the goods and destroyed the old documents.",
+          "audio": "exam-l7-l112-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这点困难对他只是小菜一碟。",
+          "pinyin": "Zhè diǎn kùnnan duì tā zhǐshì xiǎocài-yìdié.",
+          "english": "This difficulty is a piece of cake for him.",
+          "audio": "exam-l7-l112-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他最近有些消沉。",
+          "pinyin": "Tā zuìjìn yǒuxiē xiāochén.",
+          "english": "He has been a bit low-spirited lately.",
+          "audio": "exam-l7-l112-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我们应该孝敬父母。",
+          "pinyin": "Wǒmen yīnggāi xiàojìng fùmǔ.",
+          "english": "We should show respect to our parents.",
+          "audio": "exam-l7-l112-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "别小看这件小事。",
+          "pinyin": "Bié xiǎokàn zhè jiàn xiǎoshì.",
+          "english": "Don't underestimate this small matter.",
+          "audio": "exam-l7-l112-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他靠拉小提琴消遣。",
+          "pinyin": "Tā kào lā xiǎotíqín xiāoqiǎn.",
+          "english": "He amuses himself by playing the violin.",
+          "audio": "exam-l7-l112-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "她小心翼翼地端着杯子。",
+          "pinyin": "Tā xiǎoxīn-yìyì de duānzhe bēizi.",
+          "english": "She held the cup very carefully.",
+          "audio": "exam-l7-l112-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "下属走进来，举止很潇洒。",
+          "pinyin": "Xiàshǔ zǒu jìnlái, jǔzhǐ hěn xiāosǎ.",
+          "english": "The subordinate walked in, carrying himself with ease.",
+          "audio": "exam-l7-l112-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l113",
+      "title": "Flow, Secrecy and Cooperation",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson covers downward motion and water imagery. One word means downstream, another means to drop or fall, and a third means to wash. These are concrete verbs and nouns, used across both speech and writing.",
+          "say": "This lesson covers downward motion and water imagery. One word means downstream, another means to drop or fall, and a third means to wash. These are concrete verbs and nouns, used across both speech and writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l113-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "船到了下游，水位开始下坠。",
+          "pinyin": "Chuán dàole xiàyóu, shuǐwèi kāishǐ xiàzhuì.",
+          "translation": "The boat reached the lower reaches, and the water level began to drop.",
+          "audio": "exam-l7-l113-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Emotions and surprises are expressed with set phrases. One means to be overjoyed, another means to be discouraged, and a third means to feel at ease with a clear conscience. Register note: these are idiomatic and add color to narration.",
+          "say": "Emotions and surprises are expressed with set phrases. One means to be overjoyed, another means to be discouraged, and a third means to feel at ease with a clear conscience. Register note: these are idiomatic and add color to narration.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l113-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他喜出望外，不再泄气，心里也心安理得。",
+          "pinyin": "Tā xǐchūwàngwài, bú zài xièqì, xīnlǐ yě xīn'ān-lǐdé.",
+          "translation": "He was overjoyed, no longer discouraged, and felt at ease.",
+          "audio": "exam-l7-l113-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Leaks and secrets form a cluster here. One verb means to leak gas, another means to divulge a secret, and a third means to leak confidential information. Usage note: choose the word based on what is leaking, since speakers keep them distinct.",
+          "say": "Leaks and secrets form a cluster here. One verb means to leak gas, another means to divulge a secret, and a third means to leak confidential information. Usage note: choose the word based on what is leaking, since speakers keep them distinct.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l113-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "管道泄漏，消息泄露，他却守住了秘密。",
+          "pinyin": "Guǎndào xièlòu, xiāoxi xièlù, tā què shǒuzhule mìmì.",
+          "translation": "The pipe leaked and the news got out, but he kept the secret.",
+          "audio": "exam-l7-l113-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Cooperation vocabulary is practical in business contexts. One means to consult, another means to coordinate, and a third means to collaborate. Collocation note: these verbs often appear with a partner or a project as the object.",
+          "say": "Cooperation vocabulary is practical in business contexts. One means to consult, another means to coordinate, and a third means to collaborate. Collocation note: these verbs often appear with a partner or a project as the object.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l113-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "双方协商后携手协作，共同完成任务。",
+          "pinyin": "Shuāngfāng xiéshāng hòu xiéshǒu xiézuò, gòngtóng wánchéng rènwu.",
+          "translation": "After consulting, the two sides joined hands and cooperated to finish the task.",
+          "audio": "exam-l7-l113-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Body parts and personal tastes are included too. One word is the knee, another means a preference, and a phrase means to agree to meet. Usage note: the knee word is concrete, while the preference word is often abstract.",
+          "say": "Body parts and personal tastes are included too. One word is the knee, another means a preference, and a phrase means to agree to meet. Usage note: the knee word is concrete, while the preference word is often abstract.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l113-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他膝盖疼，却仍喜好运动，还相约去爬山。",
+          "pinyin": "Tā xīgài téng, què réng xǐhào yùndòng, hái xiāngyuē qù páshān.",
+          "translation": "His knee hurts, but he still likes sports and has agreed to go hiking.",
+          "audio": "exam-l7-l113-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Words for stopping and starting appear in this set. One means to stall an engine, another means to extinguish a light, and a third means to unload. Be careful: the stall word is used for motors, not for people.",
+          "say": "Words for stopping and starting appear in this set. One means to stall an engine, another means to extinguish a light, and a third means to unload. Be careful: the stall word is used for motors, not for people.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l113-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "车熄了火，灯也熄灭了，他们才卸下行李。",
+          "pinyin": "Chē xīle huǒ, dēng yě xīmièle, tāmen cái xièxià xíngli.",
+          "translation": "The car stalled and the light went out before they unloaded the luggage.",
+          "audio": "exam-l7-l113-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "下游",
+          "pinyin": "xiàyóu",
+          "english": "downstream; lower reaches",
+          "audio": "exam-l7-l113-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "狭窄",
+          "pinyin": "xiázhǎi",
+          "english": "narrow; cramped",
+          "audio": "exam-l7-l113-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "下坠",
+          "pinyin": "xiàzhuì",
+          "english": "to fall; drop downward",
+          "audio": "exam-l7-l113-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "喜出望外",
+          "pinyin": "xǐchūwàngwài",
+          "english": "overjoyed; pleasantly surprised",
+          "audio": "exam-l7-l113-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "洗涤",
+          "pinyin": "xǐdí",
+          "english": "to wash; cleanse",
+          "audio": "exam-l7-l113-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "吸毒",
+          "pinyin": "xīdú",
+          "english": "to take drugs",
+          "audio": "exam-l7-l113-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "邪",
+          "pinyin": "xié",
+          "english": "evil; crooked",
+          "audio": "exam-l7-l113-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "泄",
+          "pinyin": "xiè",
+          "english": "to leak; release",
+          "audio": "exam-l7-l113-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "泻",
+          "pinyin": "xiè",
+          "english": "to flow down; have diarrhea",
+          "audio": "exam-l7-l113-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "卸",
+          "pinyin": "xiè",
+          "english": "to unload; remove",
+          "audio": "exam-l7-l113-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "挟持",
+          "pinyin": "xiéchí",
+          "english": "to hold under duress; abduct",
+          "audio": "exam-l7-l113-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "协定",
+          "pinyin": "xiédìng",
+          "english": "agreement; accord",
+          "audio": "exam-l7-l113-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "邪恶",
+          "pinyin": "xié'è",
+          "english": "wicked; evil",
+          "audio": "exam-l7-l113-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "谢绝",
+          "pinyin": "xièjué",
+          "english": "to politely decline",
+          "audio": "exam-l7-l113-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "泄漏",
+          "pinyin": "xièlòu",
+          "english": "to leak gas or liquid",
+          "audio": "exam-l7-l113-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "泄露",
+          "pinyin": "xièlòu",
+          "english": "to divulge; leak secrets",
+          "audio": "exam-l7-l113-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "泄密",
+          "pinyin": "xièmì",
+          "english": "to leak confidential information",
+          "audio": "exam-l7-l113-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "泄气",
+          "pinyin": "xièqì",
+          "english": "to lose heart; be discouraged",
+          "audio": "exam-l7-l113-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "卸任",
+          "pinyin": "xièrèn",
+          "english": "to step down from office",
+          "audio": "exam-l7-l113-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "协商",
+          "pinyin": "xiéshāng",
+          "english": "to consult; negotiate",
+          "audio": "exam-l7-l113-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "携手",
+          "pinyin": "xiéshǒu",
+          "english": "hand in hand; join hands",
+          "audio": "exam-l7-l113-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "协同",
+          "pinyin": "xiétóng",
+          "english": "to coordinate; work together",
+          "audio": "exam-l7-l113-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "卸载",
+          "pinyin": "xièzài",
+          "english": "to unload; uninstall",
+          "audio": "exam-l7-l113-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "写照",
+          "pinyin": "xiězhào",
+          "english": "portrayal; true picture",
+          "audio": "exam-l7-l113-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "协作",
+          "pinyin": "xiézuò",
+          "english": "to collaborate; cooperate",
+          "audio": "exam-l7-l113-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "膝盖",
+          "pinyin": "xīgài",
+          "english": "knee",
+          "audio": "exam-l7-l113-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "稀罕",
+          "pinyin": "xīhan",
+          "english": "rare; to cherish",
+          "audio": "exam-l7-l113-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "喜好",
+          "pinyin": "xǐhào",
+          "english": "preference; to like",
+          "audio": "exam-l7-l113-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "熄火",
+          "pinyin": "xīhuǒ",
+          "english": "to stall; extinguish fire",
+          "audio": "exam-l7-l113-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "袭击",
+          "pinyin": "xíjī",
+          "english": "to attack; raid",
+          "audio": "exam-l7-l113-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "喜酒",
+          "pinyin": "xǐjiǔ",
+          "english": "wedding banquet wine",
+          "audio": "exam-l7-l113-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "洗礼",
+          "pinyin": "xǐlǐ",
+          "english": "baptism; a testing trial",
+          "audio": "exam-l7-l113-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "犀利",
+          "pinyin": "xīlì",
+          "english": "sharp; incisive",
+          "audio": "exam-l7-l113-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "奚落",
+          "pinyin": "xīluò",
+          "english": "to mock; ridicule",
+          "audio": "exam-l7-l113-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "熄灭",
+          "pinyin": "xīmiè",
+          "english": "to extinguish; go out",
+          "audio": "exam-l7-l113-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "吸纳",
+          "pinyin": "xīnà",
+          "english": "to absorb; take in",
+          "audio": "exam-l7-l113-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "心安理得",
+          "pinyin": "xīn'ān-lǐdé",
+          "english": "to feel at ease; conscience clear",
+          "audio": "exam-l7-l113-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "心病",
+          "pinyin": "xīnbìng",
+          "english": "a secret worry; heart ailment",
+          "audio": "exam-l7-l113-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "心肠",
+          "pinyin": "xīncháng",
+          "english": "heart; nature",
+          "audio": "exam-l7-l113-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "新潮",
+          "pinyin": "xīncháo",
+          "english": "trendy; new fashion",
+          "audio": "exam-l7-l113-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "船到了下游，水位开始下坠。",
+          "pinyin": "Chuán dàole xiàyóu, shuǐwèi kāishǐ xiàzhuì.",
+          "english": "The boat reached the lower reaches, and the water level began to drop.",
+          "audio": "exam-l7-l113-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这条巷子太狭窄了。",
+          "pinyin": "Zhè tiáo xiàngzi tài xiázhǎi le.",
+          "english": "This alley is too narrow.",
+          "audio": "exam-l7-l113-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "听到消息他喜出望外。",
+          "pinyin": "Tīngdào xiāoxi tā xǐchūwàngwài.",
+          "english": "He was overjoyed at the news.",
+          "audio": "exam-l7-l113-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "把衣服洗涤干净再收起来。",
+          "pinyin": "Bǎ yīfu xǐdí gānjìng zài shōuqilái.",
+          "english": "Wash the clothes clean before putting them away.",
+          "audio": "exam-l7-l113-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "双方终于签订了协定。",
+          "pinyin": "Shuāngfāng zhōngyú qiāndingle xiédìng.",
+          "english": "The two sides finally signed an agreement.",
+          "audio": "exam-l7-l113-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他谢绝了朋友的邀请。",
+          "pinyin": "Tā xièjuéle péngyou de yāoqǐng.",
+          "english": "He politely declined his friend's invitation.",
+          "audio": "exam-l7-l113-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "管道泄漏了煤气。",
+          "pinyin": "Guǎndào xièlòule méiqì.",
+          "english": "The pipe leaked gas.",
+          "audio": "exam-l7-l113-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "两人携手走过漫长的路。",
+          "pinyin": "Liǎng rén xiéshǒu zǒuguò màncháng de lù.",
+          "english": "The two walked hand in hand along the long road.",
+          "audio": "exam-l7-l113-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他的膝盖在比赛中受伤了。",
+          "pinyin": "Tā de xīgài zài bǐsài zhōng shòushāng le.",
+          "english": "His knee was injured in the match.",
+          "audio": "exam-l7-l113-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "汽车的引擎熄火了。",
+          "pinyin": "Qìchē de yǐnqíng xīhuǒ le.",
+          "english": "The car engine stalled.",
+          "audio": "exam-l7-l113-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他生活节俭，心安理得。",
+          "pinyin": "Tā shēnghuó jiéjiǎn, xīn'ān-lǐdé.",
+          "english": "He lives simply and has a clear conscience.",
+          "audio": "exam-l7-l113-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "消息泄露后，他并不泄气。",
+          "pinyin": "Xiāoxi xièlù hòu, tā bìng bú xièqì.",
+          "english": "After the news leaked, he was not discouraged.",
+          "audio": "exam-l7-l113-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l114",
+      "title": "New Life, Fortune and the Stars",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson groups words about new life and natural cycles. One phrase means metabolism, another means the new spring festival, and a word means new life or a freshman. These appear in both scientific and everyday writing.",
+          "say": "This lesson groups words about new life and natural cycles. One phrase means metabolism, another means the new spring festival, and a word means new life or a freshman. These appear in both scientific and everyday writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l114-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "新春时节，新陈代谢旺盛，校园迎来新生。",
+          "pinyin": "Xīnchūn shíjié, xīnchén-dàixiè wàngshèng, xiàoyuán yíngláile xīnshēng.",
+          "translation": "In the new spring season, metabolism is vigorous and the campus welcomes freshmen.",
+          "audio": "exam-l7-l114-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Money and work terms are covered here. One means salary, another means credit or loans, and a word means what one has learned. Collocation note: the salary word often appears with a monthly or yearly modifier.",
+          "say": "Money and work terms are covered here. One means salary, another means credit or loans, and a word means what one has learned. Collocation note: the salary word often appears with a monthly or yearly modifier.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l114-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他的薪酬不错，信贷也方便，工作心得很多。",
+          "pinyin": "Tā de xīnchóu búcuò, xìndài yě fāngbiàn, gōngzuò xīndé hěn duō.",
+          "translation": "His salary is good, credit is convenient, and he has gained much work experience.",
+          "audio": "exam-l7-l114-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Good fortune and celebration words share a positive tone. One means fortunately, another means to be spared, and a phrase means in high spirits. Register note: these are warm and are common in stories about lucky outcomes.",
+          "say": "Good fortune and celebration words share a positive tone. One means fortunately, another means to be spared, and a phrase means in high spirits. Register note: these are warm and are common in stories about lucky outcomes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l114-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "幸亏他幸免于难，孩子们兴高采烈地庆祝。",
+          "pinyin": "Xìngkuī tā xìngmiǎn yú nàn, háizimen xìnggāo-cǎiliè de qìngzhù.",
+          "translation": "Fortunately he was spared, and the children celebrated in high spirits.",
+          "audio": "exam-l7-l114-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Law and administration provide several terms. One means criminal law, another means criminal matters, and a word means to exercise a right. Usage note: the law words appear in formal and official texts.",
+          "say": "Law and administration provide several terms. One means criminal law, another means criminal matters, and a word means to exercise a right. Usage note: the law words appear in formal and official texts.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l114-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "刑法和刑事案都由法院依法行使职权处理。",
+          "pinyin": "Xíngfǎ hé xíngshì àn dōu yóu fǎyuàn yīfǎ xíngshǐ zhíquán chǔlǐ.",
+          "translation": "Criminal law and criminal cases are handled by the courts exercising their authority.",
+          "audio": "exam-l7-l114-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Celestial and character words round out the list. One means planet, another means temperament, and a third means to wake up to a realization. Collocation note: the planet word takes a measure word much like a star does.",
+          "say": "Celestial and character words round out the list. One means planet, another means temperament, and a third means to wake up to a realization. Collocation note: the planet word takes a measure word much like a star does.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l114-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他性情温和，看星星时忽然醒悟。",
+          "pinyin": "Tā xìngqíng wēnhé, kàn xīngxing shí hūrán xǐngwù.",
+          "translation": "He has a gentle temperament and suddenly realized something while watching the stars.",
+          "audio": "exam-l7-l114-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Descriptive adjectives are useful for vivid writing. One means eye-catching, another means flourishing, and a third means fine and smooth. These are safe choices when you want to add detail without being informal.",
+          "say": "Descriptive adjectives are useful for vivid writing. One means eye-catching, another means flourishing, and a third means fine and smooth. These are safe choices when you want to add detail without being informal.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l114-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "海报很醒目，生意兴隆，布料也很细腻。",
+          "pinyin": "Hǎibào hěn xǐngmù, shēngyì xīnglóng, bùliào yě hěn xìnì.",
+          "translation": "The poster is striking, business is booming, and the fabric is very fine.",
+          "audio": "exam-l7-l114-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "新陈代谢",
+          "pinyin": "xīnchén-dàixiè",
+          "english": "metabolism; constant renewal",
+          "audio": "exam-l7-l114-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "薪酬",
+          "pinyin": "xīnchóu",
+          "english": "salary; remuneration",
+          "audio": "exam-l7-l114-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "新春",
+          "pinyin": "xīnchūn",
+          "english": "new spring; Lunar New Year",
+          "audio": "exam-l7-l114-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "信贷",
+          "pinyin": "xìndài",
+          "english": "credit; loan",
+          "audio": "exam-l7-l114-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "心得",
+          "pinyin": "xīndé",
+          "english": "what one has learned; insight",
+          "audio": "exam-l7-l114-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "腥",
+          "pinyin": "xīng",
+          "english": "fishy; raw smell",
+          "audio": "exam-l7-l114-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "心甘情愿",
+          "pinyin": "xīngān-qíngyuàn",
+          "english": "willingly; of one's own accord",
+          "audio": "exam-l7-l114-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "幸存",
+          "pinyin": "xìngcún",
+          "english": "to survive",
+          "audio": "exam-l7-l114-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "刑法",
+          "pinyin": "xíngfǎ",
+          "english": "criminal law",
+          "audio": "exam-l7-l114-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "兴奋剂",
+          "pinyin": "xīngfènjì",
+          "english": "stimulant; doping agent",
+          "audio": "exam-l7-l114-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "性感",
+          "pinyin": "xìnggǎn",
+          "english": "sexy; sensual",
+          "audio": "exam-l7-l114-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "兴高采烈",
+          "pinyin": "xìnggāo-cǎiliè",
+          "english": "in high spirits; jubilant",
+          "audio": "exam-l7-l114-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "幸好",
+          "pinyin": "xìnghǎo",
+          "english": "fortunately; luckily",
+          "audio": "exam-l7-l114-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "星级",
+          "pinyin": "xīngjí",
+          "english": "star rating; star-level",
+          "audio": "exam-l7-l114-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "兴建",
+          "pinyin": "xīngjiàn",
+          "english": "to build; construct",
+          "audio": "exam-l7-l114-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "幸亏",
+          "pinyin": "xìngkuī",
+          "english": "fortunately; thanks to",
+          "audio": "exam-l7-l114-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "兴隆",
+          "pinyin": "xīnglóng",
+          "english": "prosperous; flourishing",
+          "audio": "exam-l7-l114-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "幸免",
+          "pinyin": "xìngmiǎn",
+          "english": "to escape; be spared",
+          "audio": "exam-l7-l114-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "性命",
+          "pinyin": "xìngmìng",
+          "english": "life; existence",
+          "audio": "exam-l7-l114-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "醒目",
+          "pinyin": "xǐngmù",
+          "english": "eye-catching; striking",
+          "audio": "exam-l7-l114-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "性情",
+          "pinyin": "xìngqíng",
+          "english": "temperament; disposition",
+          "audio": "exam-l7-l114-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "星球",
+          "pinyin": "xīngqiú",
+          "english": "planet; celestial sphere",
+          "audio": "exam-l7-l114-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "兴盛",
+          "pinyin": "xīngshèng",
+          "english": "prosperous; thriving",
+          "audio": "exam-l7-l114-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "刑事",
+          "pinyin": "xíngshì",
+          "english": "criminal matters",
+          "audio": "exam-l7-l114-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "行使",
+          "pinyin": "xíngshǐ",
+          "english": "to exercise rights or power",
+          "audio": "exam-l7-l114-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "姓氏",
+          "pinyin": "xìngshì",
+          "english": "surname; family name",
+          "audio": "exam-l7-l114-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "兴旺",
+          "pinyin": "xīngwàng",
+          "english": "prosperous; booming",
+          "audio": "exam-l7-l114-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "醒悟",
+          "pinyin": "xǐngwù",
+          "english": "to wake up to; realize",
+          "audio": "exam-l7-l114-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "星系",
+          "pinyin": "xīngxì",
+          "english": "galaxy; star system",
+          "audio": "exam-l7-l114-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "行星",
+          "pinyin": "xíngxīng",
+          "english": "planet",
+          "audio": "exam-l7-l114-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "猩猩",
+          "pinyin": "xīngxing",
+          "english": "orangutan; ape",
+          "audio": "exam-l7-l114-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "形形色色",
+          "pinyin": "xíngxíngsèsè",
+          "english": "all kinds of; diverse",
+          "audio": "exam-l7-l114-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "形影不离",
+          "pinyin": "xíngyǐng-bùlí",
+          "english": "inseparable; always together",
+          "audio": "exam-l7-l114-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "行政",
+          "pinyin": "xíngzhèng",
+          "english": "administration; executive",
+          "audio": "exam-l7-l114-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "兴致",
+          "pinyin": "xìngzhì",
+          "english": "interest; enthusiasm",
+          "audio": "exam-l7-l114-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "星座",
+          "pinyin": "xīngzuò",
+          "english": "constellation; star sign",
+          "audio": "exam-l7-l114-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "心慌",
+          "pinyin": "xīnhuāng",
+          "english": "flustered; panicky",
+          "audio": "exam-l7-l114-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "细腻",
+          "pinyin": "xìnì",
+          "english": "fine and smooth; delicate",
+          "audio": "exam-l7-l114-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "信件",
+          "pinyin": "xìnjiàn",
+          "english": "letter; mail",
+          "audio": "exam-l7-l114-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "心急如焚",
+          "pinyin": "xīnjí-rúfén",
+          "english": "extremely anxious; burning with worry",
+          "audio": "exam-l7-l114-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "新春时节，新陈代谢旺盛。",
+          "pinyin": "Xīnchūn shíjié, xīnchén-dàixiè wàngshèng.",
+          "english": "In the new spring season, metabolism is vigorous.",
+          "audio": "exam-l7-l114-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这份工作薪酬不错。",
+          "pinyin": "Zhè fèn gōngzuò xīnchóu búcuò.",
+          "english": "This job pays well.",
+          "audio": "exam-l7-l114-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "银行放宽了信贷政策。",
+          "pinyin": "Yínháng fàngkuānle xìndài zhèngcè.",
+          "english": "The bank relaxed its credit policy.",
+          "audio": "exam-l7-l114-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他把学习心得写了下来。",
+          "pinyin": "Tā bǎ xuéxí xīndé xiěle xiàlái.",
+          "english": "He wrote down what he had learned.",
+          "audio": "exam-l7-l114-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这条鱼有点腥。",
+          "pinyin": "Zhè tiáo yú yǒudiǎn xīng.",
+          "english": "This fish smells a bit fishy.",
+          "audio": "exam-l7-l114-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他心甘情愿帮助别人。",
+          "pinyin": "Tā xīngān-qíngyuàn bāngzhù biérén.",
+          "english": "He willingly helps others.",
+          "audio": "exam-l7-l114-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "地震中只有少数人幸存。",
+          "pinyin": "Dìzhèn zhōng zhǐyǒu shǎoshù rén xìngcún.",
+          "english": "Only a few people survived the earthquake.",
+          "audio": "exam-l7-l114-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这部法律规定了刑法。",
+          "pinyin": "Zhè bù fǎlǜ guīdìngle xíngfǎ.",
+          "english": "This law sets out the criminal code.",
+          "audio": "exam-l7-l114-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "孩子们兴高采烈地去春游。",
+          "pinyin": "Háizimen xìnggāo-cǎiliè de qù chūnyóu.",
+          "english": "The children went on the spring outing in high spirits.",
+          "audio": "exam-l7-l114-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "幸好我们带了伞。",
+          "pinyin": "Xìnghǎo wǒmen dàile sǎn.",
+          "english": "Fortunately we brought an umbrella.",
+          "audio": "exam-l7-l114-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "那颗星球离我们很远。",
+          "pinyin": "Nà kē xīngqiú lí wǒmen hěn yuǎn.",
+          "english": "That planet is far from us.",
+          "audio": "exam-l7-l114-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他性情温和，看星星时忽然醒悟。",
+          "pinyin": "Tā xìngqíng wēnhé, kàn xīngxing shí hūrán xǐngwù.",
+          "english": "He has a gentle temperament and suddenly realized something while watching the stars.",
+          "audio": "exam-l7-l114-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l115",
+      "title": "Skill, Emotion and Strength",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson brings together words about skill, effort, and emotion. One phrase means clever and skillful, another means diligent, and a word means heartfelt words. These are complimentary and appear in descriptions of people.",
+          "say": "This lesson brings together words about skill, effort, and emotion. One phrase means clever and skillful, another means diligent, and a word means heartfelt words. These are complimentary and appear in descriptions of people.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l115-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "她心灵手巧又辛勤，唱出了自己的心声。",
+          "pinyin": "Tā xīnlíng-shǒuqiǎo yòu xīnqín, chàngchūle zìjǐ de xīnshēng.",
+          "translation": "She is clever, skillful and hardworking, and sang her heartfelt feelings.",
+          "audio": "exam-l7-l115-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "New and modern concepts are represented here. One means novel, another means new style, and a word means a beginner. Collocation note: the beginner word often appears with a word meaning still or not yet.",
+          "say": "New and modern concepts are represented here. One means novel, another means new style, and a word means a beginner. Collocation note: the beginner word often appears with a word meaning still or not yet.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l115-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "新手也能设计新式又新奇的图案。",
+          "pinyin": "Xīnshǒu yě néng shèjì xīnshì yòu xīnqí de tú'àn.",
+          "translation": "Even a beginner can design patterns that are modern and novel.",
+          "audio": "exam-l7-l115-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Feelings and attitudes are expressed with fixed phrases. One means may wishes come true, another means flourishing, and a third means all kinds of joys and sorrows. Register note: these are idiomatic and suit congratulatory writing.",
+          "say": "Feelings and attitudes are expressed with fixed phrases. One means may wishes come true, another means flourishing, and a third means all kinds of joys and sorrows. Register note: these are idiomatic and suit congratulatory writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l115-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "祝你心想事成，事业欣欣向荣，尝尽喜怒哀乐。",
+          "pinyin": "Zhù nǐ xīnxiǎng-shìchéng, shìyè xīnxīn-xiàngróng, chángjìn xǐ-nù-āi-lè.",
+          "translation": "Wishing your wishes come true, your career flourish, and that you taste all of life's joys and sorrows.",
+          "audio": "exam-l7-l115-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Belief and trust form a small cluster. One means faith or belief, another means reputation or credibility, and a word means intention or regards. Usage note: the trust word is often paired with a word for a company or a person.",
+          "say": "Belief and trust form a small cluster. One means faith or belief, another means reputation or credibility, and a word means intention or regards. Usage note: the trust word is often paired with a word for a company or a person.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l115-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他有坚定的信仰，店铺也讲信誉。",
+          "pinyin": "Tā yǒu jiāndìng de xìnyǎng, diànpù yě jiǎng xìnyù.",
+          "translation": "He has firm beliefs, and the shop values its credibility.",
+          "audio": "exam-l7-l115-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Words for fierceness and strength appear together. Several describe a fierce or cruel person, while one means substantial or rich and powerful. Be aware that the fierce words are strongly negative, unlike the positive strength word.",
+          "say": "Words for fierceness and strength appear together. Several describe a fierce or cruel person, while one means substantial or rich and powerful. Be aware that the fierce words are strongly negative, unlike the positive strength word.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l115-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "凶手很凶残，但公司资金雄厚。",
+          "pinyin": "Xiōngshǒu hěn xiōngcán, dàn gōngsī zījīn xiónghòu.",
+          "translation": "The murderer is cruel, but the company has substantial capital.",
+          "audio": "exam-l7-l115-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "A final group covers the past and rare things. One word means former days, another means scarce, and a third describes a grand or majestic sight. Collocation note: the past word often sets a contrast with the present.",
+          "say": "A final group covers the past and rare things. One word means former days, another means scarce, and a third describes a grand or majestic sight. Collocation note: the past word often sets a contrast with the present.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l115-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "昔日这里人稀少，如今却建起雄伟的大桥。",
+          "pinyin": "Xīrì zhèlǐ rén xīshǎo, rújīn què jiànqǐ xióngwěi de dàqiáo.",
+          "translation": "In the past few people were here, but now a majestic bridge has been built.",
+          "audio": "exam-l7-l115-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "心灵手巧",
+          "pinyin": "xīnlíng-shǒuqiǎo",
+          "english": "clever and skillful",
+          "audio": "exam-l7-l115-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "芯片",
+          "pinyin": "xīnpiàn",
+          "english": "chip; microchip",
+          "audio": "exam-l7-l115-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "新奇",
+          "pinyin": "xīnqí",
+          "english": "novel; strange and new",
+          "audio": "exam-l7-l115-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "辛勤",
+          "pinyin": "xīnqín",
+          "english": "diligent; hardworking",
+          "audio": "exam-l7-l115-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "心声",
+          "pinyin": "xīnshēng",
+          "english": "heartfelt words; inner voice",
+          "audio": "exam-l7-l115-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "新生",
+          "pinyin": "xīnshēng",
+          "english": "new life; freshman; newborn",
+          "audio": "exam-l7-l115-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "心事",
+          "pinyin": "xīnshì",
+          "english": "a worry on one's mind",
+          "audio": "exam-l7-l115-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "新式",
+          "pinyin": "xīnshì",
+          "english": "new style; modern type",
+          "audio": "exam-l7-l115-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "新手",
+          "pinyin": "xīnshǒu",
+          "english": "beginner; novice",
+          "audio": "exam-l7-l115-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "心思",
+          "pinyin": "xīnsi",
+          "english": "mind; thoughts; intention",
+          "audio": "exam-l7-l115-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "心酸",
+          "pinyin": "xīnsuān",
+          "english": "heartbroken; saddened",
+          "audio": "exam-l7-l115-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "辛酸",
+          "pinyin": "xīnsuān",
+          "english": "hardships; bitter experiences",
+          "audio": "exam-l7-l115-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "喜怒哀乐",
+          "pinyin": "xǐ-nù-āi-lè",
+          "english": "joys and sorrows; all emotions",
+          "audio": "exam-l7-l115-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "欣慰",
+          "pinyin": "xīnwèi",
+          "english": "comforted; gratified",
+          "audio": "exam-l7-l115-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "欣喜",
+          "pinyin": "xīnxǐ",
+          "english": "delighted; joyful",
+          "audio": "exam-l7-l115-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "心想事成",
+          "pinyin": "xīnxiǎng-shìchéng",
+          "english": "may wishes come true",
+          "audio": "exam-l7-l115-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "欣欣向荣",
+          "pinyin": "xīnxīn-xiàngróng",
+          "english": "flourishing; thriving",
+          "audio": "exam-l7-l115-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "心胸",
+          "pinyin": "xīnxiōng",
+          "english": "breadth of mind; heart",
+          "audio": "exam-l7-l115-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "心血",
+          "pinyin": "xīnxuè",
+          "english": "painstaking effort; heart's blood",
+          "audio": "exam-l7-l115-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "信仰",
+          "pinyin": "xìnyǎng",
+          "english": "belief; faith",
+          "audio": "exam-l7-l115-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "心眼儿",
+          "pinyin": "xīnyǎnr",
+          "english": "mind; cunning; narrow-mindedness",
+          "audio": "exam-l7-l115-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "心意",
+          "pinyin": "xīnyì",
+          "english": "intention; regards",
+          "audio": "exam-l7-l115-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "信誉",
+          "pinyin": "xìnyù",
+          "english": "credibility; reputation",
+          "audio": "exam-l7-l115-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "凶",
+          "pinyin": "xiōng",
+          "english": "fierce; violent; ominous",
+          "audio": "exam-l7-l115-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "凶残",
+          "pinyin": "xiōngcán",
+          "english": "fierce and cruel",
+          "audio": "exam-l7-l115-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "凶恶",
+          "pinyin": "xiōng'è",
+          "english": "ferocious; villainous",
+          "audio": "exam-l7-l115-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "凶狠",
+          "pinyin": "xiōnghěn",
+          "english": "fierce and ruthless",
+          "audio": "exam-l7-l115-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "雄厚",
+          "pinyin": "xiónghòu",
+          "english": "rich and powerful; substantial",
+          "audio": "exam-l7-l115-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "胸怀",
+          "pinyin": "xiōnghuái",
+          "english": "to cherish; breadth of mind",
+          "audio": "exam-l7-l115-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "凶猛",
+          "pinyin": "xiōngměng",
+          "english": "fierce; violent",
+          "audio": "exam-l7-l115-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "凶手",
+          "pinyin": "xiōngshǒu",
+          "english": "murderer; culprit",
+          "audio": "exam-l7-l115-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "胸膛",
+          "pinyin": "xiōngtáng",
+          "english": "chest; breast",
+          "audio": "exam-l7-l115-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "雄伟",
+          "pinyin": "xióngwěi",
+          "english": "majestic; grand",
+          "audio": "exam-l7-l115-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "雄性",
+          "pinyin": "xióngxìng",
+          "english": "male of animals or plants",
+          "audio": "exam-l7-l115-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "汹涌",
+          "pinyin": "xiōngyǒng",
+          "english": "surging; turbulent",
+          "audio": "exam-l7-l115-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "胸有成竹",
+          "pinyin": "xiōngyǒuchéngzhú",
+          "english": "to have a plan in mind; confident",
+          "audio": "exam-l7-l115-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "稀奇",
+          "pinyin": "xīqí",
+          "english": "rare and strange; curious",
+          "audio": "exam-l7-l115-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "喜庆",
+          "pinyin": "xǐqìng",
+          "english": "joyous; festive",
+          "audio": "exam-l7-l115-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "昔日",
+          "pinyin": "xīrì",
+          "english": "former days; in the past",
+          "audio": "exam-l7-l115-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "稀少",
+          "pinyin": "xīshǎo",
+          "english": "scarce; rare",
+          "audio": "exam-l7-l115-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "她心灵手巧，会做很多手工。",
+          "pinyin": "Tā xīnlíng-shǒuqiǎo, huì zuò hěn duō shǒugōng.",
+          "english": "She is clever and skillful at many crafts.",
+          "audio": "exam-l7-l115-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这部手机用的是国产芯片。",
+          "pinyin": "Zhè bù shǒujī yòng de shì guóchǎn xīnpiàn.",
+          "english": "This phone uses a domestically made chip.",
+          "audio": "exam-l7-l115-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这个设计很新奇。",
+          "pinyin": "Zhège shèjì hěn xīnqí.",
+          "english": "This design is quite novel.",
+          "audio": "exam-l7-l115-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "老师辛勤地培育学生。",
+          "pinyin": "Lǎoshī xīnqín de péiyù xuésheng.",
+          "english": "The teacher diligently nurtures students.",
+          "audio": "exam-l7-l115-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这首歌表达了他的心声。",
+          "pinyin": "Zhè shǒu gē biǎodále tā de xīnshēng.",
+          "english": "This song expresses his heartfelt feelings.",
+          "audio": "exam-l7-l115-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "大学迎来了一批新生。",
+          "pinyin": "Dàxué yíngláile yì pī xīnshēng.",
+          "english": "The university welcomed a batch of freshmen.",
+          "audio": "exam-l7-l115-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他有心事，整晚没睡好。",
+          "pinyin": "Tā yǒu xīnshì, zhěng wǎn méi shuì hǎo.",
+          "english": "He had something on his mind and slept badly.",
+          "audio": "exam-l7-l115-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他是个新手，还不太熟练。",
+          "pinyin": "Tā shì ge xīnshǒu, hái bú tài shúliàn.",
+          "english": "He is a beginner and not very skilled yet.",
+          "audio": "exam-l7-l115-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "听了这话他心里一阵心酸。",
+          "pinyin": "Tīngle zhè huà tā xīnlǐ yí zhèn xīnsuān.",
+          "english": "Hearing this, he felt a surge of sadness.",
+          "audio": "exam-l7-l115-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他胸怀宽广，从不记仇。",
+          "pinyin": "Tā xiōnghuái kuānguǎng, cóng bú jìchóu.",
+          "english": "He is broad-minded and never holds grudges.",
+          "audio": "exam-l7-l115-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "警方终于抓到了凶手。",
+          "pinyin": "Jǐngfāng zhōngyú zhuādàole xiōngshǒu.",
+          "english": "The police finally caught the murderer.",
+          "audio": "exam-l7-l115-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "昔日这里人稀少。",
+          "pinyin": "Xīrì zhèlǐ rén xīshǎo.",
+          "english": "In the past few people were here.",
+          "audio": "exam-l7-l115-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

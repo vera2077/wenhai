@@ -1,0 +1,87 @@
+<UserControl FontFamily="{StaticResource AppFontFamily}"
+    x:Class="ChineseLearningApp.Views.PathPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer VerticalScrollBarVisibility="Visible">
+        <Grid Padding="16">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="Your path" FontSize="30" FontWeight="SemiBold" />
+            <StackPanel Grid.Row="1" Margin="0,8,0,20" Spacing="6">
+                <TextBlock Text="{Binding SummaryText}" TextWrapping="Wrap" Opacity="0.75" />
+                <TextBlock
+                    Text="{Binding NoticeText}"
+                    TextWrapping="Wrap"
+                    FontSize="13"
+                    Foreground="{ThemeResource SystemFillColorCautionBrush}" />
+                <StackPanel
+                    x:Name="CompactActions"
+                    Orientation="Horizontal"
+                    Spacing="8"
+                    Margin="0,6,0,0">
+                    <Button Content="Open lecture" Command="{Binding OpenLessonCommand}" />
+                    <Button Content="Practice" Command="{Binding PracticeCommand}" />
+                </StackPanel>
+            </StackPanel>
+
+            <Grid Grid.Row="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*" MinWidth="120" />
+                    <ColumnDefinition Width="3*" MinWidth="160" />
+                </Grid.ColumnDefinitions>
+
+                <Border
+                    Grid.Column="0"
+                    Padding="18"
+                    CornerRadius="8"
+                    Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    Margin="0,0,16,0">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="LEVEL" FontSize="12" Opacity="0.6" />
+                        <ComboBox
+                            ItemsSource="{Binding Levels}"
+                            SelectedItem="{Binding SelectedLevel, Mode=TwoWay}"
+                            DisplayMemberPath="Title"
+                            HorizontalAlignment="Stretch" />
+                        <TextBlock Text="MASTERY" FontSize="12" Opacity="0.6" Margin="0,18,0,0" />
+                        <TextBlock Text="{Binding MasteryText}" FontSize="20" FontWeight="SemiBold" TextWrapping="Wrap" />
+                        <TextBlock Text="{Binding DueText}" TextWrapping="Wrap" Opacity="0.75" />
+                    </StackPanel>
+                </Border>
+
+                <Border
+                    Grid.Column="1"
+                    Padding="18"
+                    CornerRadius="8"
+                    Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="LESSONS" FontSize="12" Opacity="0.6" Margin="0,0,0,10" />
+                        <ListView
+                            Grid.Row="1"
+                            ItemsSource="{Binding Lessons}"
+                            SelectedItem="{Binding SelectedLesson, Mode=TwoWay}"
+                            ScrollViewer.VerticalScrollBarVisibility="Disabled">
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Padding="10" CornerRadius="6">
+                                        <TextBlock Text="{Binding Title}" FontSize="16" TextWrapping="Wrap" VerticalAlignment="Center" />
+                                    </Border>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

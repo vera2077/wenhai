@@ -1,0 +1,85 @@
+<UserControl FontFamily="{StaticResource AppFontFamily}"
+    x:Class="ChineseLearningApp.Views.ProgressPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer VerticalScrollBarVisibility="Visible">
+        <Grid Padding="16">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid>
+                <TextBlock Text="Progress" FontSize="30" FontWeight="SemiBold" VerticalAlignment="Center" />
+                <Button
+                    Content="{Binding ResetLabel}"
+                    Command="{Binding ResetCommand}"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Center" />
+            </Grid>
+            <StackPanel Grid.Row="1" Spacing="4" Margin="0,6,0,18">
+                <TextBlock Text="Based on what you have mastered, never on days visited." Opacity="0.7" TextWrapping="Wrap" />
+                <TextBlock Text="{Binding StatusText}" FontSize="12" Opacity="0.7" TextWrapping="Wrap" />
+            </StackPanel>
+
+            <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="20">
+                <TextBlock Text="{Binding MasteryText}" FontSize="56" FontWeight="SemiBold" VerticalAlignment="Center" />
+                <StackPanel Spacing="4" VerticalAlignment="Center">
+                    <TextBlock Text="{Binding LevelText}" />
+                    <TextBlock Text="{Binding DueText}" Opacity="0.75" />
+                </StackPanel>
+            </StackPanel>
+
+            <Border
+                Grid.Row="3"
+                Padding="18"
+                Margin="0,20,0,0"
+                CornerRadius="8"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                <StackPanel Spacing="8">
+                    <TextBlock Text="SKILLS" FontSize="12" Opacity="0.6" />
+                    <TextBlock Text="{Binding SkillText}" TextWrapping="Wrap" FontSize="16" />
+                </StackPanel>
+            </Border>
+
+            <TextBlock Grid.Row="4" Text="BY HSK LEVEL" FontSize="12" Opacity="0.6" Margin="0,20,0,8" />
+            <ListView
+                Grid.Row="5"
+                ItemsSource="{Binding Levels}"
+                ScrollViewer.VerticalScrollBarVisibility="Disabled">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid ColumnSpacing="16">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="110" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{Binding Label}" FontWeight="SemiBold" VerticalAlignment="Center" TextWrapping="Wrap" />
+                            <TextBlock Grid.Column="1" Text="{Binding Text}" Opacity="0.75" VerticalAlignment="Center" TextWrapping="Wrap" />
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <TextBlock Grid.Row="6" Text="RECENT" FontSize="12" Opacity="0.6" Margin="0,20,0,8" />
+            <ListView
+                Grid.Row="7"
+                ItemsSource="{Binding Recent}"
+                ScrollViewer.VerticalScrollBarVisibility="Disabled"
+                Visibility="{Binding HasRecent, Converter={StaticResource BoolToVisibility}}">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" TextWrapping="Wrap" />
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

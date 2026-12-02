@@ -1,0 +1,826 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l106",
+      "title": "Hopes, Walls, and Small Details",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word wàngxiǎng describes hoping for something with no real basis. It carries a critical tone, so avoid it for ordinary ambition.",
+          "say": "The word wong shyang describes hoping for something with no real basis. It carries a critical tone, so avoid it for ordinary ambition.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l106-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "别妄想了，那只是玩具。",
+          "pinyin": "Bié wàngxiǎng le, nà zhǐ shì wánjù.",
+          "translation": "Stop fantasizing; it is only a toy.",
+          "audio": "exam-l7-l106-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Wǎnxiá refers to the colored sky just after sunset. It is a gentle, literary word, common in descriptions of scenery rather than casual talk.",
+          "say": "Wan shya refers to the colored sky just after sunset. It is a gentle, literary word, common in descriptions of scenery rather than casual talk.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l106-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "晚霞很美，我们用望远镜看。",
+          "pinyin": "Wǎnxiá hěn měi, wǒmen yòng wàngyuǎnjìng kàn.",
+          "translation": "The sunset glow is lovely; let us look through the telescope.",
+          "audio": "exam-l7-l106-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Wéiguān means to stand around and watch an event you are not part of. It often suggests idle curiosity, so use it with a slightly detached tone.",
+          "say": "Way gwan means to stand around and watch an event you are not part of. It often suggests idle curiosity, so use it with a slightly detached tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l106-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "围墙修好了，一切完好。",
+          "pinyin": "Wéiqiáng xiūhǎo le, yíqiè wánhǎo.",
+          "translation": "The wall is repaired; everything is in good shape.",
+          "audio": "exam-l7-l106-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Wēijí combines danger and urgency. It describes a moment that demands immediate action, and it sounds stronger than simply saying something is bad.",
+          "say": "Way jee combines danger and urgency. It describes a moment that demands immediate action, and it sounds stronger than simply saying something is bad.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l106-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "情况危急，我们必须挽回局面。",
+          "pinyin": "Qíngkuàng wēijí, wǒmen bìxū wǎnhuí júmiàn.",
+          "translation": "The situation is critical; we have to turn it around.",
+          "audio": "exam-l7-l106-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Wēibùzúdào is a set phrase for anything too small to matter. It is a useful way to downplay a mistake without sounding dismissive.",
+          "say": "Way boo zoo dow is a set phrase for anything too small to matter. It is a useful way to downplay a mistake without sounding dismissive.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l106-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他微不足道的建议，竟然万无一失。",
+          "pinyin": "Tā wēibùzúdào de jiànyì, jìngrán wànwú-yìshī.",
+          "translation": "His seemingly minor advice turned out to be flawless.",
+          "audio": "exam-l7-l106-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Wéiqiáng is a boundary wall around a yard or compound. Pair it with verbs of repair or climbing when describing what happens at the edge of a property.",
+          "say": "Way chyong is a boundary wall around a yard or compound. Pair it with verbs of repair or climbing when describing what happens at the edge of a property.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l106-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别围观了，尾气太重。",
+          "pinyin": "Bié wéiguān le, wěiqì tài zhòng.",
+          "translation": "Do not gather around; the exhaust is too strong.",
+          "audio": "exam-l7-l106-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "妄想", "pinyin": "wàngxiǎng", "english": "to indulge in unrealistic hopes; a baseless fancy", "audio": "exam-l7-l106-v1.mp3" },
+        { "id": "v2", "hanzi": "汪洋", "pinyin": "wāngyáng", "english": "vast and boundless, like open water", "audio": "exam-l7-l106-v2.mp3" },
+        { "id": "v3", "hanzi": "亡羊补牢", "pinyin": "wángyáng-bǔláo", "english": "to repair the damage after a loss, so it does not happen again", "audio": "exam-l7-l106-v3.mp3" },
+        { "id": "v4", "hanzi": "望远镜", "pinyin": "wàngyuǎnjìng", "english": "an instrument that makes faraway things appear close", "audio": "exam-l7-l106-v4.mp3" },
+        { "id": "v5", "hanzi": "完好", "pinyin": "wánhǎo", "english": "still in perfect condition; undamaged", "audio": "exam-l7-l106-v5.mp3" },
+        { "id": "v6", "hanzi": "挽回", "pinyin": "wǎnhuí", "english": "to win back or set right something already lost", "audio": "exam-l7-l106-v6.mp3" },
+        { "id": "v7", "hanzi": "挽救", "pinyin": "wǎnjiù", "english": "to rescue someone from a dangerous or hopeless situation", "audio": "exam-l7-l106-v7.mp3" },
+        { "id": "v8", "hanzi": "万能", "pinyin": "wànnéng", "english": "able to do almost anything; all-purpose", "audio": "exam-l7-l106-v8.mp3" },
+        { "id": "v9", "hanzi": "晚年", "pinyin": "wǎnnián", "english": "the later years of a person's life", "audio": "exam-l7-l106-v9.mp3" },
+        { "id": "v10", "hanzi": "玩弄", "pinyin": "wánnòng", "english": "to toy with; to handle carelessly or with hidden motive", "audio": "exam-l7-l106-v10.mp3" },
+        { "id": "v11", "hanzi": "顽皮", "pinyin": "wánpí", "english": "mischievous; playfully naughty", "audio": "exam-l7-l106-v11.mp3" },
+        { "id": "v12", "hanzi": "晚期", "pinyin": "wǎnqī", "english": "a late stage, especially of an illness or a process", "audio": "exam-l7-l106-v12.mp3" },
+        { "id": "v13", "hanzi": "玩耍", "pinyin": "wánshuǎ", "english": "to play and amuse oneself", "audio": "exam-l7-l106-v13.mp3" },
+        { "id": "v14", "hanzi": "万万", "pinyin": "wànwàn", "english": "absolutely; under no circumstances", "audio": "exam-l7-l106-v14.mp3" },
+        { "id": "v15", "hanzi": "万无一失", "pinyin": "wànwú-yìshī", "english": "entirely safe, with no chance of going wrong", "audio": "exam-l7-l106-v15.mp3" },
+        { "id": "v16", "hanzi": "惋惜", "pinyin": "wǎnxī", "english": "to feel regret or pity over a missed chance", "audio": "exam-l7-l106-v16.mp3" },
+        { "id": "v17", "hanzi": "晚霞", "pinyin": "wǎnxiá", "english": "the colored sky at sunset", "audio": "exam-l7-l106-v17.mp3" },
+        { "id": "v18", "hanzi": "玩意儿", "pinyin": "wányìr", "english": "a small object or gadget; a trifle", "audio": "exam-l7-l106-v18.mp3" },
+        { "id": "v19", "hanzi": "丸子", "pinyin": "wánzi", "english": "a small round ball of minced or mashed food", "audio": "exam-l7-l106-v19.mp3" },
+        { "id": "v20", "hanzi": "唯", "pinyin": "wéi", "english": "only; alone", "audio": "exam-l7-l106-v20.mp3" },
+        { "id": "v21", "hanzi": "微", "pinyin": "wēi", "english": "slight; tiny in amount or degree", "audio": "exam-l7-l106-v21.mp3" },
+        { "id": "v22", "hanzi": "违背", "pinyin": "wéibèi", "english": "to go against a promise, rule, or principle", "audio": "exam-l7-l106-v22.mp3" },
+        { "id": "v23", "hanzi": "微波炉", "pinyin": "wēibōlú", "english": "an oven that heats food with microwave energy", "audio": "exam-l7-l106-v23.mp3" },
+        { "id": "v24", "hanzi": "微不足道", "pinyin": "wēibùzúdào", "english": "too slight or trivial to be worth mentioning", "audio": "exam-l7-l106-v24.mp3" },
+        { "id": "v25", "hanzi": "唯独", "pinyin": "wéidú", "english": "only; to the exclusion of everyone else", "audio": "exam-l7-l106-v25.mp3" },
+        { "id": "v26", "hanzi": "纬度", "pinyin": "wěidù", "english": "distance north or south of the equator", "audio": "exam-l7-l106-v26.mp3" },
+        { "id": "v27", "hanzi": "威风", "pinyin": "wēifēng", "english": "an imposing air of authority; commanding presence", "audio": "exam-l7-l106-v27.mp3" },
+        { "id": "v28", "hanzi": "围观", "pinyin": "wéiguān", "english": "to gather around and watch something as an onlooker", "audio": "exam-l7-l106-v28.mp3" },
+        { "id": "v29", "hanzi": "微观", "pinyin": "wēiguān", "english": "concerned with very small scales or details", "audio": "exam-l7-l106-v29.mp3" },
+        { "id": "v30", "hanzi": "危及", "pinyin": "wēijí", "english": "to put something at risk; to threaten", "audio": "exam-l7-l106-v30.mp3" },
+        { "id": "v31", "hanzi": "危急", "pinyin": "wēijí", "english": "dangerous and urgent; calling for quick action", "audio": "exam-l7-l106-v31.mp3" },
+        { "id": "v32", "hanzi": "味精", "pinyin": "wèijīng", "english": "a seasoning added to sharpen savory flavor", "audio": "exam-l7-l106-v32.mp3" },
+        { "id": "v33", "hanzi": "畏惧", "pinyin": "wèijù", "english": "to feel fear or respectful caution", "audio": "exam-l7-l106-v33.mp3" },
+        { "id": "v34", "hanzi": "蔚蓝", "pinyin": "wèilán", "english": "a deep, clear shade of sky blue", "audio": "exam-l7-l106-v34.mp3" },
+        { "id": "v35", "hanzi": "慰劳", "pinyin": "wèiláo", "english": "to thank and comfort someone for their hard work", "audio": "exam-l7-l106-v35.mp3" },
+        { "id": "v36", "hanzi": "威力", "pinyin": "wēilì", "english": "force or power that commands respect", "audio": "exam-l7-l106-v36.mp3" },
+        { "id": "v37", "hanzi": "未免", "pinyin": "wèimiǎn", "english": "rather; somewhat, with a touch of criticism", "audio": "exam-l7-l106-v37.mp3" },
+        { "id": "v38", "hanzi": "微妙", "pinyin": "wēimiào", "english": "subtle and difficult to describe precisely", "audio": "exam-l7-l106-v38.mp3" },
+        { "id": "v39", "hanzi": "尾气", "pinyin": "wěiqì", "english": "gases released by an engine, especially in traffic", "audio": "exam-l7-l106-v39.mp3" },
+        { "id": "v40", "hanzi": "围墙", "pinyin": "wéiqiáng", "english": "a wall that encloses a yard or piece of land", "audio": "exam-l7-l106-v40.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "别妄想一夜之间学会一切。", "pinyin": "Bié wàngxiǎng yí yè zhī jiān xuéhuì yíqiè.", "english": "Do not fancy that you can learn everything in one night.", "audio": "exam-l7-l106-s1.mp3" },
+        { "id": "s2", "hanzi": "望远镜里，晚霞把湖面染成金色。", "pinyin": "Wàngyuǎnjìng lǐ, wǎnxiá bǎ húmiàn rǎnchéng jīnsè.", "english": "Through the telescope, the sunset glow turned the lake gold.", "audio": "exam-l7-l106-s2.mp3" },
+        { "id": "s3", "hanzi": "发现围墙有个缺口后，他们马上亡羊补牢。", "pinyin": "Fāxiàn wéiqiáng yǒu ge quēkǒu hòu, tāmen mǎshàng wángyáng-bǔláo.", "english": "After spotting a gap in the wall, they patched it before any harm was done.", "audio": "exam-l7-l106-s3.mp3" },
+        { "id": "s4", "hanzi": "这台微波炉看似万能，其实只能加热食物。", "pinyin": "Zhè tái wēibōlú kànsì wànnéng, qíshí zhǐ néng jiārè shíwù.", "english": "This microwave seems all-purpose, but it really only heats food.", "audio": "exam-l7-l106-s4.mp3" },
+        { "id": "s5", "hanzi": "玩弄工具很危险，哪怕只是个小玩意儿。", "pinyin": "Wánnòng gōngjù hěn wēixiǎn, nǎpà zhǐ shì ge xiǎo wányìr.", "english": "Fooling with tools is risky, even when it is just a small gadget.", "audio": "exam-l7-l106-s5.mp3" },
+        { "id": "s6", "hanzi": "奶奶晚年住在海边，每天看晚霞。", "pinyin": "Nǎinai wǎnnián zhù zài hǎibiān, měitiān kàn wǎnxiá.", "english": "In her later years Grandma lived by the sea and watched the evening glow.", "audio": "exam-l7-l106-s6.mp3" },
+        { "id": "s7", "hanzi": "他顽皮，却把丸子分给伙伴。", "pinyin": "Tā wánpí, què bǎ wánzi fēn gěi huǒbàn.", "english": "He was mischievous, yet he shared his meatballs with his friends.", "audio": "exam-l7-l106-s7.mp3" },
+        { "id": "s8", "hanzi": "那点差别微不足道，不会危及实验结果。", "pinyin": "Nà diǎn chābié wēibùzúdào, bú huì wēijí shíyàn jiéguǒ.", "english": "That tiny difference is negligible and will not endanger the results.", "audio": "exam-l7-l106-s8.mp3" },
+        { "id": "s9", "hanzi": "情况危急，救援队尽全力挽救遇险的人。", "pinyin": "Qíngkuàng wēijí, jiùyuán duì jìn quánlì wǎnjiù yùxiǎn de rén.", "english": "The situation was critical, and the rescue team did all it could to save those in danger.", "audio": "exam-l7-l106-s9.mp3" },
+        { "id": "s10", "hanzi": "他对失败惋惜，但很快挽回局面。", "pinyin": "Tā duì shībài wǎnxī, dàn hěn kuài wǎnhuí júmiàn.", "english": "He regretted the failure but soon turned the situation around.", "audio": "exam-l7-l106-s10.mp3" },
+        { "id": "s11", "hanzi": "大家围观了很久，谁也不肯先走。", "pinyin": "Dàjiā wéiguān le hěn jiǔ, shuí yě bù kěn xiān zǒu.", "english": "The crowd watched for a long time, and no one would leave first.", "audio": "exam-l7-l106-s11.mp3" },
+        { "id": "s12", "hanzi": "蔚蓝的天空下，微风吹过围墙边的草地。", "pinyin": "Wèilán de tiānkōng xià, wēifēng chuī guò wéiqiáng biān de cǎodì.", "english": "Under the azure sky, a light breeze swept across the grass by the wall.", "audio": "exam-l7-l106-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l7-l107",
+      "title": "Rights, Signals, and Warm Springs",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Wéiquán means defending one's lawful rights. It is common in news reports and formal advice, and it sounds more serious than a general complaint.",
+          "say": "Way chwen means defending one's lawful rights. It is common in news reports and formal advice, and it sounds more serious than a general complaint.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l107-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我们要依法维权。",
+          "pinyin": "Wǒmen yào yīfǎ wéiquán.",
+          "translation": "We should protect our rights according to the law.",
+          "audio": "exam-l7-l107-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Wēiruò describes something faint in volume, light, or strength. It works well for a whisper, a dim lamp, or a fragile signal.",
+          "say": "Way rwoh describes something faint in volume, light, or strength. It works well for a whisper, a dim lamp, or a fragile signal.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l107-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他的声音很微弱，但很坚定。",
+          "pinyin": "Tā de shēngyīn hěn wēiruò, dàn hěn jiāndìng.",
+          "translation": "His voice was faint, but very firm.",
+          "audio": "exam-l7-l107-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Wěiyuánhuì is a formal group set up to handle a particular area of work. Use it for official bodies rather than a casual gathering of friends.",
+          "say": "Way ywen hway is a formal group set up to handle a particular area of work. Use it for official bodies rather than a casual gathering of friends.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l107-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "委员会明天召开会议。",
+          "pinyin": "Wěiyuánhuì míngtiān zhāokāi huìyì.",
+          "translation": "The committee holds a meeting tomorrow.",
+          "audio": "exam-l7-l107-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Wēnchà is the gap between two temperature readings. It collocates naturally with words for large, small, or sudden.",
+          "say": "Wen cha is the gap between two temperature readings. It collocates naturally with words for large, small, or sudden.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l107-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "温差大，记得看温度计。",
+          "pinyin": "Wēnchà dà, jìde kàn wēndùjì.",
+          "translation": "The temperature difference is large; remember to check the thermometer.",
+          "audio": "exam-l7-l107-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Wènhòu means to send greetings, often through another person. It is polite and slightly formal, so it fits letters and careful introductions.",
+          "say": "Wen hoe means to send greetings, often through another person. It is polite and slightly formal, so it fits letters and careful introductions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l107-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "请代为问候你的老师。",
+          "pinyin": "Qǐng dàiwéi wènhòu nǐ de lǎoshī.",
+          "translation": "Please pass on my greetings to your teacher.",
+          "audio": "exam-l7-l107-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Wēnquán is a warm spring used for bathing. In travel writing it often appears with words for soaking, relaxation, and mountain scenery.",
+          "say": "Wen chwen is a warm spring used for bathing. In travel writing it often appears with words for soaking, relaxation, and mountain scenery.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l107-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "泡温泉时屋里很温馨。",
+          "pinyin": "Pào wēnquán shí wūlǐ hěn wēnxīn.",
+          "translation": "The room felt cozy while we soaked in the hot spring.",
+          "audio": "exam-l7-l107-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "维权", "pinyin": "wéiquán", "english": "to defend one's legal rights", "audio": "exam-l7-l107-v1.mp3" },
+        { "id": "v2", "hanzi": "为人", "pinyin": "wéirén", "english": "the way a person behaves toward other people", "audio": "exam-l7-l107-v2.mp3" },
+        { "id": "v3", "hanzi": "微弱", "pinyin": "wēiruò", "english": "faint in strength, sound, or light", "audio": "exam-l7-l107-v3.mp3" },
+        { "id": "v4", "hanzi": "威慑", "pinyin": "wēishè", "english": "to discourage action through a show of power", "audio": "exam-l7-l107-v4.mp3" },
+        { "id": "v5", "hanzi": "尾声", "pinyin": "wěishēng", "english": "the closing section of an event or a piece of music", "audio": "exam-l7-l107-v5.mp3" },
+        { "id": "v6", "hanzi": "微生物", "pinyin": "wēishēngwù", "english": "a living thing too small to see without aid", "audio": "exam-l7-l107-v6.mp3" },
+        { "id": "v7", "hanzi": "卫视", "pinyin": "wèishì", "english": "a satellite television channel", "audio": "exam-l7-l107-v7.mp3" },
+        { "id": "v8", "hanzi": "畏缩", "pinyin": "wèisuō", "english": "to shrink back because of fear", "audio": "exam-l7-l107-v8.mp3" },
+        { "id": "v9", "hanzi": "萎缩", "pinyin": "wěisuō", "english": "to shrink or waste away over time", "audio": "exam-l7-l107-v9.mp3" },
+        { "id": "v10", "hanzi": "委婉", "pinyin": "wěiwǎn", "english": "gentle and indirect in wording", "audio": "exam-l7-l107-v10.mp3" },
+        { "id": "v11", "hanzi": "威望", "pinyin": "wēiwàng", "english": "prestige earned through respect", "audio": "exam-l7-l107-v11.mp3" },
+        { "id": "v12", "hanzi": "微微", "pinyin": "wēiwēi", "english": "slightly; to a small degree", "audio": "exam-l7-l107-v12.mp3" },
+        { "id": "v13", "hanzi": "慰问", "pinyin": "wèiwèn", "english": "to offer comfort and good wishes to someone", "audio": "exam-l7-l107-v13.mp3" },
+        { "id": "v14", "hanzi": "威信", "pinyin": "wēixìn", "english": "credibility that makes other people listen", "audio": "exam-l7-l107-v14.mp3" },
+        { "id": "v15", "hanzi": "卫星", "pinyin": "wèixīng", "english": "a body orbiting a planet, or a broadcast satellite", "audio": "exam-l7-l107-v15.mp3" },
+        { "id": "v16", "hanzi": "微型", "pinyin": "wēixíng", "english": "very small of its kind", "audio": "exam-l7-l107-v16.mp3" },
+        { "id": "v17", "hanzi": "喂养", "pinyin": "wèiyǎng", "english": "to feed and care for a child or an animal", "audio": "exam-l7-l107-v17.mp3" },
+        { "id": "v18", "hanzi": "唯有", "pinyin": "wéiyǒu", "english": "only; there is no other", "audio": "exam-l7-l107-v18.mp3" },
+        { "id": "v19", "hanzi": "委员", "pinyin": "wěiyuán", "english": "a member of a committee", "audio": "exam-l7-l107-v19.mp3" },
+        { "id": "v20", "hanzi": "委员会", "pinyin": "wěiyuánhuì", "english": "a group formed to oversee a specific area of work", "audio": "exam-l7-l107-v20.mp3" },
+        { "id": "v21", "hanzi": "违约", "pinyin": "wéiyuē", "english": "to break the terms of an agreement", "audio": "exam-l7-l107-v21.mp3" },
+        { "id": "v22", "hanzi": "伪造", "pinyin": "wěizào", "english": "to make a deceptive copy of something", "audio": "exam-l7-l107-v22.mp3" },
+        { "id": "v23", "hanzi": "违章", "pinyin": "wéizhāng", "english": "to break a rule or regulation", "audio": "exam-l7-l107-v23.mp3" },
+        { "id": "v24", "hanzi": "未知数", "pinyin": "wèizhīshù", "english": "an unknown quantity; an unpredictable result", "audio": "exam-l7-l107-v24.mp3" },
+        { "id": "v25", "hanzi": "伪装", "pinyin": "wěizhuāng", "english": "a false outward appearance; to disguise", "audio": "exam-l7-l107-v25.mp3" },
+        { "id": "v26", "hanzi": "位子", "pinyin": "wèizi", "english": "a seat or a place assigned to someone", "audio": "exam-l7-l107-v26.mp3" },
+        { "id": "v27", "hanzi": "文", "pinyin": "wén", "english": "writing; a literary form or style", "audio": "exam-l7-l107-v27.mp3" },
+        { "id": "v28", "hanzi": "吻", "pinyin": "wěn", "english": "a kiss; to kiss", "audio": "exam-l7-l107-v28.mp3" },
+        { "id": "v29", "hanzi": "稳", "pinyin": "wěn", "english": "steady; not likely to shift", "audio": "exam-l7-l107-v29.mp3" },
+        { "id": "v30", "hanzi": "温差", "pinyin": "wēnchà", "english": "the difference between two temperatures", "audio": "exam-l7-l107-v30.mp3" },
+        { "id": "v31", "hanzi": "温带", "pinyin": "wēndài", "english": "a climate zone between the tropics and the polar regions", "audio": "exam-l7-l107-v31.mp3" },
+        { "id": "v32", "hanzi": "温度计", "pinyin": "wēndùjì", "english": "an instrument used to measure temperature", "audio": "exam-l7-l107-v32.mp3" },
+        { "id": "v33", "hanzi": "稳固", "pinyin": "wěngù", "english": "firm and unlikely to give way", "audio": "exam-l7-l107-v33.mp3" },
+        { "id": "v34", "hanzi": "吻合", "pinyin": "wěnhé", "english": "to match closely; to coincide", "audio": "exam-l7-l107-v34.mp3" },
+        { "id": "v35", "hanzi": "问候", "pinyin": "wènhòu", "english": "to send greetings to someone", "audio": "exam-l7-l107-v35.mp3" },
+        { "id": "v36", "hanzi": "稳健", "pinyin": "wěnjiàn", "english": "steady and careful; dependable", "audio": "exam-l7-l107-v36.mp3" },
+        { "id": "v37", "hanzi": "紊乱", "pinyin": "wěnluàn", "english": "disordered; thrown into confusion", "audio": "exam-l7-l107-v37.mp3" },
+        { "id": "v38", "hanzi": "文盲", "pinyin": "wénmáng", "english": "a person who cannot read or write", "audio": "exam-l7-l107-v38.mp3" },
+        { "id": "v39", "hanzi": "文凭", "pinyin": "wénpíng", "english": "a document certifying completed study", "audio": "exam-l7-l107-v39.mp3" },
+        { "id": "v40", "hanzi": "温泉", "pinyin": "wēnquán", "english": "a naturally warm spring used for bathing", "audio": "exam-l7-l107-v40.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "他决定维权，讨回公道。", "pinyin": "Tā juédìng wéiquán, tǎohuí gōngdào.", "english": "He decided to defend his rights and seek justice.", "audio": "exam-l7-l107-s1.mp3" },
+        { "id": "s2", "hanzi": "婴儿的声音很微弱，却让全家安静下来。", "pinyin": "Yīng'ér de shēngyīn hěn wēiruò, què ràng quánjiā ānjìng xiàlai.", "english": "The baby's faint cry made the whole household fall quiet.", "audio": "exam-l7-l107-s2.mp3" },
+        { "id": "s3", "hanzi": "尾声响起时，观众还不肯离开。", "pinyin": "Wěishēng xiǎngqǐ shí, guānzhòng hái bù kěn líkāi.", "english": "When the closing music played, the audience still would not leave.", "audio": "exam-l7-l107-s3.mp3" },
+        { "id": "s4", "hanzi": "微生物太小，肉眼根本看不见。", "pinyin": "Wēishēngwù tài xiǎo, ròu yǎn gēnběn kàn bu jiàn.", "english": "Microorganisms are so small that the naked eye cannot see them.", "audio": "exam-l7-l107-s4.mp3" },
+        { "id": "s5", "hanzi": "他说话委婉，不想让人难堪。", "pinyin": "Tā shuōhuà wěiwǎn, bù xiǎng ràng rén nánkān.", "english": "He spoke indirectly because he did not want to embarrass anyone.", "audio": "exam-l7-l107-s5.mp3" },
+        { "id": "s6", "hanzi": "老人威望高，大家都听他的。", "pinyin": "Lǎorén wēiwàng gāo, dàjiā dōu tīng tā de.", "english": "The old man had great prestige, so everyone listened to him.", "audio": "exam-l7-l107-s6.mp3" },
+        { "id": "s7", "hanzi": "领导亲自慰问受灾的居民。", "pinyin": "Lǐngdǎo qīnzì wèiwèn shòuzāi de jūmín.", "english": "The leader personally offered comfort to the affected residents.", "audio": "exam-l7-l107-s7.mp3" },
+        { "id": "s8", "hanzi": "这颗卫星让天气预报更准确。", "pinyin": "Zhè kē wèixīng ràng tiānqì yùbào gèng zhǔnquè.", "english": "This satellite made weather forecasts more accurate.", "audio": "exam-l7-l107-s8.mp3" },
+        { "id": "s9", "hanzi": "这种微型相机可以藏在笔里。", "pinyin": "Zhè zhǒng wēixíng xiàngjī kěyǐ cáng zài bǐ lǐ.", "english": "This miniature camera can be hidden inside a pen.", "audio": "exam-l7-l107-s9.mp3" },
+        { "id": "s10", "hanzi": "他喂养的小动物都很健康。", "pinyin": "Tā wèiyǎng de xiǎo dòngwù dōu hěn jiànkāng.", "english": "The small animals he feeds are all healthy.", "audio": "exam-l7-l107-s10.mp3" },
+        { "id": "s11", "hanzi": "既然违约，就要承担损失。", "pinyin": "Jìrán wéiyuē, jiù yào chéngdān sǔnshī.", "english": "Since he broke the agreement, he must bear the loss.", "audio": "exam-l7-l107-s11.mp3" },
+        { "id": "s12", "hanzi": "这里温差大，温度计显示得很清楚。", "pinyin": "Zhèlǐ wēnchà dà, wēndùjì xiǎnshì de hěn qīngchu.", "english": "The temperature variation here is large, and the thermometer shows it clearly.", "audio": "exam-l7-l107-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l7-l108",
+      "title": "Cozy Rooms and Boundless Places",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Wénrén refers to a cultivated writer or scholar. The term can be mildly ironic, so read the surrounding tone before taking it as pure praise.",
+          "say": "Wen ren refers to a cultivated writer or scholar. The term can be mildly ironic, so read the surrounding tone before taking it as pure praise.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l108-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这位文人写的书终于问世了。",
+          "pinyin": "Zhè wèi wénrén xiě de shū zhōngyú wènshì le.",
+          "translation": "The scholar's book is finally published.",
+          "audio": "exam-l7-l108-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Wēnxīn describes a warm, welcoming atmosphere. It is most often used of a home, a room, or a small gathering rather than a grand event.",
+          "say": "Wen shin describes a warm, welcoming atmosphere. It is most often used of a home, a room, or a small gathering rather than a grand event.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l108-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "屋里很温馨，文雅的摆设让人放松。",
+          "pinyin": "Wūlǐ hěn wēnxīn, wényǎ de bǎishè ràng rén fàngsōng.",
+          "translation": "The room was cozy, and the tasteful decor put people at ease.",
+          "audio": "exam-l7-l108-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Wúbiān-wújì paints a picture with no visible edge. Use it for oceans, deserts, or plains, and avoid it for small enclosed spaces.",
+          "say": "Woo byen woo jee paints a picture with no visible edge. Use it for oceans, deserts, or plains, and avoid it for small enclosed spaces.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l108-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "沙漠无边无际，看不到尽头。",
+          "pinyin": "Shāmò wúbiān-wújì, kàn bu dào jìntóu.",
+          "translation": "The desert stretches without end; you cannot see its limit.",
+          "audio": "exam-l7-l108-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Wúgū means not guilty of any fault. In everyday speech it can also describe someone who suffers through no fault of their own.",
+          "say": "Woo goo means not guilty of any fault. In everyday speech it can also describe someone who suffers through no fault of their own.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l108-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他是无辜的，别误导大家。",
+          "pinyin": "Tā shì wúgū de, bié wùdǎo dàjiā.",
+          "translation": "He is innocent; do not mislead everyone.",
+          "audio": "exam-l7-l108-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Wújiàzhībǎo is a treasure so precious that money cannot measure it. It appears in literal descriptions of heirlooms and in metaphorical praise.",
+          "say": "Woo jya jr bao is a treasure so precious that money cannot measure it. It appears in literal descriptions of heirlooms and in metaphorical praise.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l108-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这件无价之宝终于找到了。",
+          "pinyin": "Zhè jiàn wújiàzhībǎo zhōngyú zhǎodào le.",
+          "translation": "This priceless treasure was finally found.",
+          "audio": "exam-l7-l108-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Wǔhú-sìhǎi evokes people from every part of the country. It is a warm, inclusive phrase suited to introductions and welcomes.",
+          "say": "Woo hoo sy hy evokes people from every part of the country. It is a warm, inclusive phrase suited to introductions and welcomes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l108-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "五湖四海的朋友相聚一堂。",
+          "pinyin": "Wǔhú-sìhǎi de péngyou xiāngjù yì táng.",
+          "translation": "Friends from all corners gathered in one hall.",
+          "audio": "exam-l7-l108-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "文人", "pinyin": "wénrén", "english": "a person of letters; a writer or scholar", "audio": "exam-l7-l108-v1.mp3" },
+        { "id": "v2", "hanzi": "问世", "pinyin": "wènshì", "english": "to come out; to be published or released", "audio": "exam-l7-l108-v2.mp3" },
+        { "id": "v3", "hanzi": "温室", "pinyin": "wēnshì", "english": "a warm glass structure for growing plants", "audio": "exam-l7-l108-v3.mp3" },
+        { "id": "v4", "hanzi": "稳妥", "pinyin": "wěntuǒ", "english": "safe and dependable; handled with care", "audio": "exam-l7-l108-v4.mp3" },
+        { "id": "v5", "hanzi": "温习", "pinyin": "wēnxí", "english": "to go over material already learned", "audio": "exam-l7-l108-v5.mp3" },
+        { "id": "v6", "hanzi": "温馨", "pinyin": "wēnxīn", "english": "warm and cozy in feeling", "audio": "exam-l7-l108-v6.mp3" },
+        { "id": "v7", "hanzi": "文雅", "pinyin": "wényǎ", "english": "refined and graceful in manner", "audio": "exam-l7-l108-v7.mp3" },
+        { "id": "v8", "hanzi": "瘟疫", "pinyin": "wēnyì", "english": "a contagious disease that spreads widely", "audio": "exam-l7-l108-v8.mp3" },
+        { "id": "v9", "hanzi": "蚊帐", "pinyin": "wénzhàng", "english": "a net hung over a bed to keep mosquitoes out", "audio": "exam-l7-l108-v9.mp3" },
+        { "id": "v10", "hanzi": "稳重", "pinyin": "wěnzhòng", "english": "calm and serious; not flighty", "audio": "exam-l7-l108-v10.mp3" },
+        { "id": "v11", "hanzi": "蚊子", "pinyin": "wénzi", "english": "a small flying insect that bites", "audio": "exam-l7-l108-v11.mp3" },
+        { "id": "v12", "hanzi": "卧", "pinyin": "wò", "english": "to lie down", "audio": "exam-l7-l108-v12.mp3" },
+        { "id": "v13", "hanzi": "窝", "pinyin": "wō", "english": "a nest or den; to curl up in one spot", "audio": "exam-l7-l108-v13.mp3" },
+        { "id": "v14", "hanzi": "卧铺", "pinyin": "wòpù", "english": "a sleeping berth on a train", "audio": "exam-l7-l108-v14.mp3" },
+        { "id": "v15", "hanzi": "勿", "pinyin": "wù", "english": "do not; must not", "audio": "exam-l7-l108-v15.mp3" },
+        { "id": "v16", "hanzi": "捂", "pinyin": "wǔ", "english": "to cover something with the hand", "audio": "exam-l7-l108-v16.mp3" },
+        { "id": "v17", "hanzi": "舞", "pinyin": "wǔ", "english": "to dance; a dance", "audio": "exam-l7-l108-v17.mp3" },
+        { "id": "v18", "hanzi": "无比", "pinyin": "wúbǐ", "english": "beyond compare; extremely", "audio": "exam-l7-l108-v18.mp3" },
+        { "id": "v19", "hanzi": "务必", "pinyin": "wùbì", "english": "be certain to; it is essential to", "audio": "exam-l7-l108-v19.mp3" },
+        { "id": "v20", "hanzi": "无边无际", "pinyin": "wúbiān-wújì", "english": "boundless; stretching as far as the eye can see", "audio": "exam-l7-l108-v20.mp3" },
+        { "id": "v21", "hanzi": "无不", "pinyin": "wúbù", "english": "there is no one who does not; universally", "audio": "exam-l7-l108-v21.mp3" },
+        { "id": "v22", "hanzi": "误差", "pinyin": "wùchā", "english": "the amount by which a value differs from the correct one", "audio": "exam-l7-l108-v22.mp3" },
+        { "id": "v23", "hanzi": "无偿", "pinyin": "wúcháng", "english": "provided without payment", "audio": "exam-l7-l108-v23.mp3" },
+        { "id": "v24", "hanzi": "无耻", "pinyin": "wúchǐ", "english": "shameless; lacking any sense of decency", "audio": "exam-l7-l108-v24.mp3" },
+        { "id": "v25", "hanzi": "无从", "pinyin": "wúcóng", "english": "with no way to begin; no means of doing so", "audio": "exam-l7-l108-v25.mp3" },
+        { "id": "v26", "hanzi": "误导", "pinyin": "wùdǎo", "english": "to lead someone toward a wrong belief", "audio": "exam-l7-l108-v26.mp3" },
+        { "id": "v27", "hanzi": "无敌", "pinyin": "wúdí", "english": "without an equal; unmatched", "audio": "exam-l7-l108-v27.mp3" },
+        { "id": "v28", "hanzi": "无动于衷", "pinyin": "wúdòngyúzhōng", "english": "to stay completely unmoved or indifferent", "audio": "exam-l7-l108-v28.mp3" },
+        { "id": "v29", "hanzi": "无非", "pinyin": "wúfēi", "english": "nothing more than; simply", "audio": "exam-l7-l108-v29.mp3" },
+        { "id": "v30", "hanzi": "务工", "pinyin": "wùgōng", "english": "to work away from home for wages", "audio": "exam-l7-l108-v30.mp3" },
+        { "id": "v31", "hanzi": "无故", "pinyin": "wúgù", "english": "without any reason at all", "audio": "exam-l7-l108-v31.mp3" },
+        { "id": "v32", "hanzi": "无辜", "pinyin": "wúgū", "english": "innocent; not to blame", "audio": "exam-l7-l108-v32.mp3" },
+        { "id": "v33", "hanzi": "五官", "pinyin": "wǔguān", "english": "the five features of the face", "audio": "exam-l7-l108-v33.mp3" },
+        { "id": "v34", "hanzi": "无关紧要", "pinyin": "wúguān-jǐnyào", "english": "of no real importance", "audio": "exam-l7-l108-v34.mp3" },
+        { "id": "v35", "hanzi": "五花八门", "pinyin": "wǔhuā-bāmén", "english": "a colorful variety of many different kinds", "audio": "exam-l7-l108-v35.mp3" },
+        { "id": "v36", "hanzi": "无话可说", "pinyin": "wúhuà-kěshuō", "english": "to have nothing at all to say", "audio": "exam-l7-l108-v36.mp3" },
+        { "id": "v37", "hanzi": "污秽", "pinyin": "wūhuì", "english": "filthy; dirty in a physical or moral sense", "audio": "exam-l7-l108-v37.mp3" },
+        { "id": "v38", "hanzi": "五湖四海", "pinyin": "wǔhú-sìhǎi", "english": "people drawn from every corner of the land", "audio": "exam-l7-l108-v38.mp3" },
+        { "id": "v39", "hanzi": "无家可归", "pinyin": "wújiā-kěguī", "english": "having nowhere that can be called home", "audio": "exam-l7-l108-v39.mp3" },
+        { "id": "v40", "hanzi": "无价之宝", "pinyin": "wújiàzhībǎo", "english": "a treasure too precious to price", "audio": "exam-l7-l108-v40.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "那位文人新书问世，朋友都来祝贺。", "pinyin": "Nà wèi wénrén xīn shū wènshì, péngyou dōu lái zhùhè.", "english": "The scholar's new book came out, and friends came to congratulate him.", "audio": "exam-l7-l108-s1.mp3" },
+        { "id": "s2", "hanzi": "温室里的花在冬天也开得很好。", "pinyin": "Wēnshì lǐ de huā zài dōngtiān yě kāi de hěn hǎo.", "english": "The flowers in the greenhouse bloom well even in winter.", "audio": "exam-l7-l108-s2.mp3" },
+        { "id": "s3", "hanzi": "他把计划想得很稳妥，大家放心了。", "pinyin": "Tā bǎ jìhuà xiǎng de hěn wěntuǒ, dàjiā fàngxīn le.", "english": "He worked out a very sound plan, and everyone relaxed.", "audio": "exam-l7-l108-s3.mp3" },
+        { "id": "s4", "hanzi": "睡前温习功课，第二天记得更牢。", "pinyin": "Shuìqián wēnxí gōngkè, dì-èr tiān jì de gèng láo.", "english": "Reviewing lessons before sleep makes them stick better the next day.", "audio": "exam-l7-l108-s4.mp3" },
+        { "id": "s5", "hanzi": "屋子布置得温馨，客人不愿走。", "pinyin": "Wūzi bùzhì de wēnxīn, kèrén bù yuàn zǒu.", "english": "The room was arranged so cozily that the guests did not want to leave.", "audio": "exam-l7-l108-s5.mp3" },
+        { "id": "s6", "hanzi": "蚊帐挡住了蚊子，夜里睡得安稳。", "pinyin": "Wénzhàng dǎngzhù le wénzi, yèlǐ shuì de ānwěn.", "english": "The mosquito net kept the insects out, so she slept soundly.", "audio": "exam-l7-l108-s6.mp3" },
+        { "id": "s7", "hanzi": "他在卧铺上躺下，翻开一本书。", "pinyin": "Tā zài wòpù shàng tǎngxià, fānkāi yì běn shū.", "english": "He lay down on the sleeping berth and opened a book.", "audio": "exam-l7-l108-s7.mp3" },
+        { "id": "s8", "hanzi": "请勿用手捂住镜头。", "pinyin": "Qǐng wù yòng shǒu wǔzhù jìngtóu.", "english": "Please do not cover the lens with your hand.", "audio": "exam-l7-l108-s8.mp3" },
+        { "id": "s9", "hanzi": "她随着音乐起舞，姿态优美。", "pinyin": "Tā suízhe yīnyuè qǐwǔ, zītài yōuměi.", "english": "She danced to the music with graceful movements.", "audio": "exam-l7-l108-s9.mp3" },
+        { "id": "s10", "hanzi": "沙漠无边无际，走不到头。", "pinyin": "Shāmò wúbiān-wújì, zǒu bu dào tóu.", "english": "The desert is boundless; you cannot walk to its end.", "audio": "exam-l7-l108-s10.mp3" },
+        { "id": "s11", "hanzi": "误差无法避免，但不能误导读者。", "pinyin": "Wùchā wúfǎ bìmiǎn, dàn bùnéng wùdǎo dúzhě.", "english": "Some error cannot be avoided, but it must not mislead readers.", "audio": "exam-l7-l108-s11.mp3" },
+        { "id": "s12", "hanzi": "他说无辜的人不该受罚。", "pinyin": "Tā shuō wúgū de rén bù gāi shòu fá.", "english": "He said that an innocent person should not be punished.", "audio": "exam-l7-l108-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l7-l109",
+      "title": "Limits, Evidence, and Quiet Care",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Wújīng-dǎcǎi describes a lackluster mood, with the spirit visibly low. It is gentler than outright despair and often points to tiredness.",
+          "say": "Woo jing da tsai describes a lackluster mood, with the spirit visibly low. It is gentler than outright despair and often points to tiredness.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l109-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他今天无精打采，一句话也不说。",
+          "pinyin": "Tā jīntiān wújīng-dǎcǎi, yí jù huà yě bù shuō.",
+          "translation": "He is listless today and does not say a word.",
+          "audio": "exam-l7-l109-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Wúkěnàihé is the resigned acceptance of a situation you cannot change. It sounds passive, so pair it carefully with decisive verbs.",
+          "say": "Woo ke na heh is the resigned acceptance of a situation you cannot change. It sounds passive, so pair it carefully with decisive verbs.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l109-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "再争也无济于事，不如算了。",
+          "pinyin": "Zài zhēng yě wújìyúshì, bùrú suàn le.",
+          "translation": "More arguing will not help; let it go.",
+          "audio": "exam-l7-l109-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Wùliú covers the movement and storage of goods from producer to buyer. It is a neutral technical term common in business writing.",
+          "say": "Woo lyoo covers the movement and storage of goods from producer to buyer. It is a neutral technical term common in business writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l109-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "物流减轻了人力物力的负担。",
+          "pinyin": "Wùliú jiǎnqīng le rénlì wùlì de fùdān.",
+          "translation": "Logistics eased the burden on labor and materials.",
+          "audio": "exam-l7-l109-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Wúsī means thinking of others ahead of oneself. It is a complimentary word, usually applied to dedication, service, or generosity.",
+          "say": "Woo sy means thinking of others ahead of oneself. It is a complimentary word, usually applied to dedication, service, or generosity.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l109-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "无私奉献的人值得尊敬。",
+          "pinyin": "Wúsī fèngxiàn de rén zhídé zūnjìng.",
+          "translation": "People who give selflessly deserve respect.",
+          "audio": "exam-l7-l109-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Wúwēi-búzhì praises care that reaches even the tiniest detail. It is strongly positive and typically describes attention to someone's comfort.",
+          "say": "Woo way boo jr praises care that reaches even the tiniest detail. It is strongly positive and typically describes attention to someone's comfort.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l109-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "护士无微不至地照顾病人。",
+          "pinyin": "Hùshi wúwēi-búzhì de zhàogù bìngrén.",
+          "translation": "The nurse cares for the patient in every small way.",
+          "audio": "exam-l7-l109-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Wúzhī means simply not knowing. Keep it distinct from carelessness: it is about missing knowledge, not a bad choice made on purpose.",
+          "say": "Woo jr means simply not knowing. Keep it distinct from carelessness: it is about missing knowledge, not a bad choice made on purpose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l109-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "对无知的人也要耐心解释。",
+          "pinyin": "Duì wúzhī de rén yě yào nàixīn jiěshì.",
+          "translation": "Even with someone who does not know, explain patiently.",
+          "audio": "exam-l7-l109-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "无精打采", "pinyin": "wújīng-dǎcǎi", "english": "listless, with spirits visibly low", "audio": "exam-l7-l109-v1.mp3" },
+        { "id": "v2", "hanzi": "无济于事", "pinyin": "wújìyúshì", "english": "of no help in settling the matter", "audio": "exam-l7-l109-v2.mp3" },
+        { "id": "v3", "hanzi": "无可厚非", "pinyin": "wúkěhòufēi", "english": "not open to serious criticism", "audio": "exam-l7-l109-v3.mp3" },
+        { "id": "v4", "hanzi": "无可奈何", "pinyin": "wúkěnàihé", "english": "with no choice but to accept things as they are", "audio": "exam-l7-l109-v4.mp3" },
+        { "id": "v5", "hanzi": "无赖", "pinyin": "wúlài", "english": "a scoundrel; shameless and unreasonable", "audio": "exam-l7-l109-v5.mp3" },
+        { "id": "v6", "hanzi": "无力", "pinyin": "wúlì", "english": "lacking strength or the means to act", "audio": "exam-l7-l109-v6.mp3" },
+        { "id": "v7", "hanzi": "无理", "pinyin": "wúlǐ", "english": "unreasonable; without justification", "audio": "exam-l7-l109-v7.mp3" },
+        { "id": "v8", "hanzi": "物力", "pinyin": "wùlì", "english": "material resources and equipment", "audio": "exam-l7-l109-v8.mp3" },
+        { "id": "v9", "hanzi": "武力", "pinyin": "wǔlì", "english": "military or physical force", "audio": "exam-l7-l109-v9.mp3" },
+        { "id": "v10", "hanzi": "物流", "pinyin": "wùliú", "english": "the movement and handling of goods", "audio": "exam-l7-l109-v10.mp3" },
+        { "id": "v11", "hanzi": "无论如何", "pinyin": "wúlùn-rúhé", "english": "no matter what; in any case", "audio": "exam-l7-l109-v11.mp3" },
+        { "id": "v12", "hanzi": "物美价廉", "pinyin": "wùměi-jiàlián", "english": "good quality at a low price", "audio": "exam-l7-l109-v12.mp3" },
+        { "id": "v13", "hanzi": "污蔑", "pinyin": "wūmiè", "english": "to smear someone with false claims", "audio": "exam-l7-l109-v13.mp3" },
+        { "id": "v14", "hanzi": "无能", "pinyin": "wúnéng", "english": "lacking the necessary ability", "audio": "exam-l7-l109-v14.mp3" },
+        { "id": "v15", "hanzi": "无能为力", "pinyin": "wúnéngwéilì", "english": "powerless to help or change anything", "audio": "exam-l7-l109-v15.mp3" },
+        { "id": "v16", "hanzi": "无情", "pinyin": "wúqíng", "english": "showing no affection or pity", "audio": "exam-l7-l109-v16.mp3" },
+        { "id": "v17", "hanzi": "无穷", "pinyin": "wúqióng", "english": "endless; without any limit", "audio": "exam-l7-l109-v17.mp3" },
+        { "id": "v18", "hanzi": "误区", "pinyin": "wùqū", "english": "a widely held but mistaken belief", "audio": "exam-l7-l109-v18.mp3" },
+        { "id": "v19", "hanzi": "侮辱", "pinyin": "wǔrǔ", "english": "to insult or humiliate a person", "audio": "exam-l7-l109-v19.mp3" },
+        { "id": "v20", "hanzi": "物色", "pinyin": "wùsè", "english": "to look over and select someone or something", "audio": "exam-l7-l109-v20.mp3" },
+        { "id": "v21", "hanzi": "务实", "pinyin": "wùshí", "english": "practical and down-to-earth", "audio": "exam-l7-l109-v21.mp3" },
+        { "id": "v22", "hanzi": "无私", "pinyin": "wúsī", "english": "selfless; putting others first", "audio": "exam-l7-l109-v22.mp3" },
+        { "id": "v23", "hanzi": "无所事事", "pinyin": "wúsuǒshìshì", "english": "to be idle with nothing to occupy oneself", "audio": "exam-l7-l109-v23.mp3" },
+        { "id": "v24", "hanzi": "无所作为", "pinyin": "wúsuǒzuòwéi", "english": "to accomplish nothing at all", "audio": "exam-l7-l109-v24.mp3" },
+        { "id": "v25", "hanzi": "无条件", "pinyin": "wútiáojiàn", "english": "without any attached conditions", "audio": "exam-l7-l109-v25.mp3" },
+        { "id": "v26", "hanzi": "无微不至", "pinyin": "wúwēi-búzhì", "english": "attentive to even the smallest detail", "audio": "exam-l7-l109-v26.mp3" },
+        { "id": "v27", "hanzi": "武侠", "pinyin": "wǔxiá", "english": "martial-arts chivalric fiction", "audio": "exam-l7-l109-v27.mp3" },
+        { "id": "v28", "hanzi": "无线", "pinyin": "wúxiàn", "english": "wireless; operating without cables", "audio": "exam-l7-l109-v28.mp3" },
+        { "id": "v29", "hanzi": "诬陷", "pinyin": "wūxiàn", "english": "to frame someone with a false accusation", "audio": "exam-l7-l109-v29.mp3" },
+        { "id": "v30", "hanzi": "无形", "pinyin": "wúxíng", "english": "without visible form; intangible", "audio": "exam-l7-l109-v30.mp3" },
+        { "id": "v31", "hanzi": "无须", "pinyin": "wúxū", "english": "there is no need to", "audio": "exam-l7-l109-v31.mp3" },
+        { "id": "v32", "hanzi": "屋檐", "pinyin": "wūyán", "english": "the projecting edge of a roof", "audio": "exam-l7-l109-v32.mp3" },
+        { "id": "v33", "hanzi": "呜咽", "pinyin": "wūyè", "english": "to sob quietly", "audio": "exam-l7-l109-v33.mp3" },
+        { "id": "v34", "hanzi": "无意", "pinyin": "wúyì", "english": "not intentional; having no interest", "audio": "exam-l7-l109-v34.mp3" },
+        { "id": "v35", "hanzi": "无忧无虑", "pinyin": "wúyōu-wúlǜ", "english": "free from worry and care", "audio": "exam-l7-l109-v35.mp3" },
+        { "id": "v36", "hanzi": "无缘", "pinyin": "wúyuán", "english": "to have no affinity or chance with something", "audio": "exam-l7-l109-v36.mp3" },
+        { "id": "v37", "hanzi": "乌云", "pinyin": "wūyún", "english": "dark clouds in the sky", "audio": "exam-l7-l109-v37.mp3" },
+        { "id": "v38", "hanzi": "物证", "pinyin": "wùzhèng", "english": "physical evidence in an investigation", "audio": "exam-l7-l109-v38.mp3" },
+        { "id": "v39", "hanzi": "无知", "pinyin": "wúzhī", "english": "lacking knowledge or awareness", "audio": "exam-l7-l109-v39.mp3" },
+        { "id": "v40", "hanzi": "物种", "pinyin": "wùzhǒng", "english": "a biological species", "audio": "exam-l7-l109-v40.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "他整天无精打采，连话都不想说。", "pinyin": "Tā zhěngtiān wújīng-dǎcǎi, lián huà dōu bù xiǎng shuō.", "english": "He looked listless all afternoon and did not even want to talk.", "audio": "exam-l7-l109-s1.mp3" },
+        { "id": "s2", "hanzi": "临时补救无济于事，损失已经造成。", "pinyin": "Línshí bǔjiù wújìyúshì, sǔnshī yǐjīng zàochéng.", "english": "A last-minute patch was of no use; the loss was already done.", "audio": "exam-l7-l109-s2.mp3" },
+        { "id": "s3", "hanzi": "他无可奈何地摇摇头，转身走了。", "pinyin": "Tā wúkěnàihé de yáoyáo tóu, zhuǎnshēn zǒu le.", "english": "He shook his head resignedly and turned away.", "audio": "exam-l7-l109-s3.mp3" },
+        { "id": "s4", "hanzi": "对方无理取闹，他保持沉默。", "pinyin": "Duìfāng wúlǐ qǔnào, tā bǎochí chénmò.", "english": "The other side was being unreasonable, so he stayed silent.", "audio": "exam-l7-l109-s4.mp3" },
+        { "id": "s5", "hanzi": "物流公司把货物送到偏远小镇。", "pinyin": "Wùliú gōngsī bǎ huòwù sòngdào piānyuǎn xiǎo zhèn.", "english": "The logistics company delivered the goods to a remote town.", "audio": "exam-l7-l109-s5.mp3" },
+        { "id": "s6", "hanzi": "无论如何，我们都要把真相说清楚。", "pinyin": "Wúlùn-rúhé, wǒmen dōu yào bǎ zhēnxiàng shuō qīngchu.", "english": "In any case, we need to make the truth clear.", "audio": "exam-l7-l109-s6.mp3" },
+        { "id": "s7", "hanzi": "这家店物美价廉，顾客很多。", "pinyin": "Zhè jiā diàn wùměi-jiàlián, gùkè hěn duō.", "english": "This shop offers good goods at fair prices, so it has many customers.", "audio": "exam-l7-l109-s7.mp3" },
+        { "id": "s8", "hanzi": "他的话污蔑了同事，必须道歉。", "pinyin": "Tā de huà wūmiè le tóngshì, bìxū dàoqiàn.", "english": "His remarks smeared a colleague and called for an apology.", "audio": "exam-l7-l109-s8.mp3" },
+        { "id": "s9", "hanzi": "面对困难，他承认自己无能为力。", "pinyin": "Miànduì kùnnán, tā chéngrèn zìjǐ wúnéngwéilì.", "english": "Faced with the difficulty, he admitted he was powerless.", "audio": "exam-l7-l109-s9.mp3" },
+        { "id": "s10", "hanzi": "她无私地帮助邻居，从不求回报。", "pinyin": "Tā wúsī de bāngzhù línjū, cóngbù qiú huíbào.", "english": "She helped her neighbors selflessly and never asked for anything back.", "audio": "exam-l7-l109-s10.mp3" },
+        { "id": "s11", "hanzi": "护士无微不至地照顾病人。", "pinyin": "Hùshi wúwēi-búzhì de zhàogù bìngrén.", "english": "The nurse looked after the patient with minute attention.", "audio": "exam-l7-l109-s11.mp3" },
+        { "id": "s12", "hanzi": "警方找到了关键物证，案件有了突破。", "pinyin": "Jǐngfāng zhǎodào le guānjiàn wùzhèng, ànjiàn yǒu le tūpò.", "english": "The police found key physical evidence, and the case broke open.", "audio": "exam-l7-l109-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l7-l110",
+      "title": "Supplies, Slopes, and Detailed Reports",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Wǔzhuāng describes people or forces equipped with weapons. In lighter contexts it can also mean gearing up with practical equipment for a task.",
+          "say": "Woo jwong describes people or forces equipped with weapons. In lighter contexts it can also mean gearing up with practical equipment for a task.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l110-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "物资已送到，武装人员护送。",
+          "pinyin": "Wùzī yǐ sòngdào, wǔzhuāng rényuán hùsòng.",
+          "translation": "The supplies have arrived, escorted by armed personnel.",
+          "audio": "exam-l7-l110-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Xiá'ài means narrow in outlook. It criticizes a closed mind, so reserve it for judgments about attitudes rather than simple mistakes.",
+          "say": "Sya ai means narrow in outlook. It criticizes a closed mind, so reserve it for judgments about attitudes rather than simple mistakes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l110-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他心胸狭隘，看问题不全面。",
+          "pinyin": "Tā xīnxiōng xiá'ài, kàn wèntí bù quánmiàn.",
+          "translation": "He is narrow-minded and does not see the whole picture.",
+          "audio": "exam-l7-l110-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Xiàdiē is a downward movement in price, level, or value. It is the standard partner for markets, temperatures, and figures on a chart.",
+          "say": "Shya dyeh is a downward movement in price, level, or value. It is the standard partner for markets, temperatures, and figures on a chart.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l110-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "价格下跌后，销量开始回升。",
+          "pinyin": "Jiàgé xiàdiē hòu, xiāoliàng kāishǐ huíshēng.",
+          "translation": "After prices fell, sales began to pick up again.",
+          "audio": "exam-l7-l110-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Xiànfǎ is the highest set of laws in a state. It appears in formal writing about rights, institutions, and the limits of government power.",
+          "say": "Syan fa is the highest set of laws in a state. It appears in formal writing about rights, institutions, and the limits of government power.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l110-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "宪法保障公民的基本权利。",
+          "pinyin": "Xiànfǎ bǎozhàng gōngmín de jīběn quánlì.",
+          "translation": "The constitution protects the basic rights of citizens.",
+          "audio": "exam-l7-l110-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Xiāngbàn means to accompany one another. It suggests an ongoing shared journey, so it suits descriptions of travel and long partnerships.",
+          "say": "Shyang ban means to accompany one another. It suggests an ongoing shared journey, so it suits descriptions of travel and long partnerships.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l110-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "旅途中有向导相伴，我们很安心。",
+          "pinyin": "Lǚtú zhōng yǒu xiàngdǎo xiāngbàn, wǒmen hěn ānxīn.",
+          "translation": "With a guide accompanying us on the journey, we felt at ease.",
+          "audio": "exam-l7-l110-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Xiángjìn means full of detail. Use it for reports, maps, and accounts that leave little out; it is more thorough than a simple summary.",
+          "say": "Shyang jin means full of detail. Use it for reports, maps, and accounts that leave little out; it is more thorough than a simple summary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l7-l110-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "报告内容详尽，读者很容易明白。",
+          "pinyin": "Bàogào nèiróng xiángjìn, dúzhě hěn róngyì míngbai.",
+          "translation": "The report is detailed, so readers understand it easily.",
+          "audio": "exam-l7-l110-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "武装", "pinyin": "wǔzhuāng", "english": "armed; to equip with weapons or gear", "audio": "exam-l7-l110-v1.mp3" },
+        { "id": "v2", "hanzi": "物资", "pinyin": "wùzī", "english": "supplies and materials", "audio": "exam-l7-l110-v2.mp3" },
+        { "id": "v3", "hanzi": "席", "pinyin": "xí", "english": "a seat or place at a table; a mat", "audio": "exam-l7-l110-v3.mp3" },
+        { "id": "v4", "hanzi": "稀", "pinyin": "xī", "english": "scarce, or thin and sparse", "audio": "exam-l7-l110-v4.mp3" },
+        { "id": "v5", "hanzi": "溪", "pinyin": "xī", "english": "a small stream", "audio": "exam-l7-l110-v5.mp3" },
+        { "id": "v6", "hanzi": "虾", "pinyin": "xiā", "english": "a shrimp or prawn", "audio": "exam-l7-l110-v6.mp3" },
+        { "id": "v7", "hanzi": "瞎", "pinyin": "xiā", "english": "blind; to act without seeing clearly", "audio": "exam-l7-l110-v7.mp3" },
+        { "id": "v8", "hanzi": "狭隘", "pinyin": "xiá'ài", "english": "narrow-minded; limited in scope", "audio": "exam-l7-l110-v8.mp3" },
+        { "id": "v9", "hanzi": "下半场", "pinyin": "xiàbànchǎng", "english": "the second half of a game or performance", "audio": "exam-l7-l110-v9.mp3" },
+        { "id": "v10", "hanzi": "下场", "pinyin": "xiàchǎng", "english": "the way something ends; to leave the stage", "audio": "exam-l7-l110-v10.mp3" },
+        { "id": "v11", "hanzi": "瑕疵", "pinyin": "xiácī", "english": "a small flaw or blemish", "audio": "exam-l7-l110-v11.mp3" },
+        { "id": "v12", "hanzi": "下达", "pinyin": "xiàdá", "english": "to issue an order from a higher level", "audio": "exam-l7-l110-v12.mp3" },
+        { "id": "v13", "hanzi": "下跌", "pinyin": "xiàdiē", "english": "to fall in price, level, or value", "audio": "exam-l7-l110-v13.mp3" },
+        { "id": "v14", "hanzi": "峡谷", "pinyin": "xiágǔ", "english": "a deep narrow valley with steep sides", "audio": "exam-l7-l110-v14.mp3" },
+        { "id": "v15", "hanzi": "吓唬", "pinyin": "xiàhu", "english": "to frighten or intimidate someone", "audio": "exam-l7-l110-v15.mp3" },
+        { "id": "v16", "hanzi": "下滑", "pinyin": "xiàhuá", "english": "to slide downward; to decline", "audio": "exam-l7-l110-v16.mp3" },
+        { "id": "v17", "hanzi": "下级", "pinyin": "xiàjí", "english": "a lower rank, or a person of lower rank", "audio": "exam-l7-l110-v17.mp3" },
+        { "id": "v18", "hanzi": "下令", "pinyin": "xiàlìng", "english": "to give a command", "audio": "exam-l7-l110-v18.mp3" },
+        { "id": "v19", "hanzi": "下落", "pinyin": "xiàluò", "english": "whereabouts; a downward fall", "audio": "exam-l7-l110-v19.mp3" },
+        { "id": "v20", "hanzi": "弦", "pinyin": "xián", "english": "a string of a musical instrument", "audio": "exam-l7-l110-v20.mp3" },
+        { "id": "v21", "hanzi": "陷", "pinyin": "xiàn", "english": "to sink in; to fall into a trap", "audio": "exam-l7-l110-v21.mp3" },
+        { "id": "v22", "hanzi": "馅", "pinyin": "xiàn", "english": "the filling inside dumplings or pastry", "audio": "exam-l7-l110-v22.mp3" },
+        { "id": "v23", "hanzi": "献", "pinyin": "xiàn", "english": "to offer or present with respect", "audio": "exam-l7-l110-v23.mp3" },
+        { "id": "v24", "hanzi": "掀", "pinyin": "xiān", "english": "to lift up or turn back a covering", "audio": "exam-l7-l110-v24.mp3" },
+        { "id": "v25", "hanzi": "显而易见", "pinyin": "xiǎn’éryìjiàn", "english": "obvious at a single glance", "audio": "exam-l7-l110-v25.mp3" },
+        { "id": "v26", "hanzi": "现成", "pinyin": "xiànchéng", "english": "ready-made; already on hand", "audio": "exam-l7-l110-v26.mp3" },
+        { "id": "v27", "hanzi": "限定", "pinyin": "xiàndìng", "english": "to set a limit or boundary on something", "audio": "exam-l7-l110-v27.mp3" },
+        { "id": "v28", "hanzi": "宪法", "pinyin": "xiànfǎ", "english": "the constitution of a state", "audio": "exam-l7-l110-v28.mp3" },
+        { "id": "v29", "hanzi": "先锋", "pinyin": "xiānfēng", "english": "a pioneer; someone who leads the way", "audio": "exam-l7-l110-v29.mp3" },
+        { "id": "v30", "hanzi": "巷", "pinyin": "xiàng", "english": "a narrow street or alley", "audio": "exam-l7-l110-v30.mp3" },
+        { "id": "v31", "hanzi": "享", "pinyin": "xiǎng", "english": "to enjoy; to benefit from", "audio": "exam-l7-l110-v31.mp3" },
+        { "id": "v32", "hanzi": "镶", "pinyin": "xiāng", "english": "to set or inlay something as a border", "audio": "exam-l7-l110-v32.mp3" },
+        { "id": "v33", "hanzi": "相伴", "pinyin": "xiāngbàn", "english": "to keep one another company", "audio": "exam-l7-l110-v33.mp3" },
+        { "id": "v34", "hanzi": "向导", "pinyin": "xiàngdǎo", "english": "a guide who shows the way", "audio": "exam-l7-l110-v34.mp3" },
+        { "id": "v35", "hanzi": "想方设法", "pinyin": "xiǎngfāng-shèfǎ", "english": "to try every possible approach", "audio": "exam-l7-l110-v35.mp3" },
+        { "id": "v36", "hanzi": "相辅相成", "pinyin": "xiāngfǔ-xiāngchéng", "english": "to complement and reinforce one another", "audio": "exam-l7-l110-v36.mp3" },
+        { "id": "v37", "hanzi": "祥和", "pinyin": "xiánghé", "english": "auspicious and peaceful", "audio": "exam-l7-l110-v37.mp3" },
+        { "id": "v38", "hanzi": "相继", "pinyin": "xiāngjì", "english": "one after another; in succession", "audio": "exam-l7-l110-v38.mp3" },
+        { "id": "v39", "hanzi": "橡胶", "pinyin": "xiàngjiāo", "english": "rubber", "audio": "exam-l7-l110-v39.mp3" },
+        { "id": "v40", "hanzi": "详尽", "pinyin": "xiángjìn", "english": "detailed and thorough", "audio": "exam-l7-l110-v40.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "物资由武装车队护送到山区。", "pinyin": "Wùzī yóu wǔzhuāng chēduì hùsòng dào shānqū.", "english": "The supplies were escorted to the mountain area by an armed convoy.", "audio": "exam-l7-l110-s1.mp3" },
+        { "id": "s2", "hanzi": "小溪里的虾和鱼都很多。", "pinyin": "Xiǎo xī lǐ de xiā hé yú dōu hěn duō.", "english": "The little stream has plenty of shrimp and fish.", "audio": "exam-l7-l110-s2.mp3" },
+        { "id": "s3", "hanzi": "别瞎猜，先看清事实。", "pinyin": "Bié xiā cāi, xiān kàn qīng shìshí.", "english": "Do not guess blindly; look at the facts first.", "audio": "exam-l7-l110-s3.mp3" },
+        { "id": "s4", "hanzi": "他的视野狭隘，看不到长远利益。", "pinyin": "Tā de shìyě xiá'ài, kàn bu dào chángyuǎn lìyì.", "english": "His outlook is narrow, so he cannot see long-term gains.", "audio": "exam-l7-l110-s4.mp3" },
+        { "id": "s5", "hanzi": "下半场客队开始反攻。", "pinyin": "Xiàbànchǎng kèduì kāishǐ fǎngōng.", "english": "In the second half, the visiting team began to attack.", "audio": "exam-l7-l110-s5.mp3" },
+        { "id": "s6", "hanzi": "价格突然下跌，买家变得谨慎。", "pinyin": "Jiàgé tūrán xiàdiē, mǎijiā biàn de jǐnshèn.", "english": "Prices suddenly fell, and buyers became cautious.", "audio": "exam-l7-l110-s6.mp3" },
+        { "id": "s7", "hanzi": "峡谷很深，水流很急。", "pinyin": "Xiágǔ hěn shēn, shuǐliú hěn jí.", "english": "The gorge is deep and the current is swift.", "audio": "exam-l7-l110-s7.mp3" },
+        { "id": "s8", "hanzi": "上级下令，下级立即执行。", "pinyin": "Shàngjí xiàlìng, xiàjí lìjí zhíxíng.", "english": "The higher level gave the order, and the lower level carried it out at once.", "audio": "exam-l7-l110-s8.mp3" },
+        { "id": "s9", "hanzi": "琴弦断了，声音突然停了。", "pinyin": "Qín xián duàn le, shēngyīn tūrán tíng le.", "english": "The string snapped and the sound stopped abruptly.", "audio": "exam-l7-l110-s9.mp3" },
+        { "id": "s10", "hanzi": "饺子的馅儿是白菜和猪肉。", "pinyin": "Jiǎozi de xiànr shì báicài hé zhūròu.", "english": "The dumpling filling is cabbage and pork.", "audio": "exam-l7-l110-s10.mp3" },
+        { "id": "s11", "hanzi": "他把鲜花献给老师。", "pinyin": "Tā bǎ xiānhuā xiàn gěi lǎoshī.", "english": "He presented flowers to his teacher.", "audio": "exam-l7-l110-s11.mp3" },
+        { "id": "s12", "hanzi": "报告写得详尽，读者一目了然。", "pinyin": "Bàogào xiě de xiángjìn, dúzhě yí mù liǎorán.", "english": "The report is written in such detail that readers grasp it at once.", "audio": "exam-l7-l110-s12.mp3" }
+      ]
+    }
+  ]
+}

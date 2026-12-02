@@ -1,0 +1,1490 @@
+{
+  "level": 5,
+  "unitId": "hsk5-u1",
+  "lessons": [
+    {
+      "id": "exam-l5-l51",
+      "title": "Care, Plans and Culture",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson we meet zhì, a verb that can mean 'to treat' or 'to put in order.' You will also meet zhìliáo, the everyday word for medical treatment.",
+          "say": "In this lesson we meet jih, a verb that can mean 'to treat' or 'to put in order.' You will also meet jih-lee-ow, the everyday word for medical treatment.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l51-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这种药能治疗感冒。",
+          "pinyin": "Zhè zhǒng yào néng zhìliáo gǎnmào.",
+          "translation": "This medicine can treat a cold.",
+          "audio": "exam-l5-l51-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The two verbs zhìdìng and zhìdìng look identical in pinyin. One often means drawing up a draft plan; the other means officially setting a rule. Context decides which is meant.",
+          "say": "The two verbs jih-ding and jih-ding look identical in pinyin. One often means drawing up a draft plan; the other means officially setting a rule. Context decides which is meant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l51-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我们先制订计划，再执行它。",
+          "pinyin": "Wǒmen xiān zhìdìng jìhuà, zài zhíxíng tā.",
+          "translation": "We first draw up a plan, then carry it out.",
+          "audio": "exam-l5-l51-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "A zhìdù is a system or an institution. It usually follows a noun, as in a school system or a health system, and it sounds neutral or formal.",
+          "say": "A jih-doo is a system or an institution. It usually follows a noun, as in a school system or a health system, and it sounds neutral or formal.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l51-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "公司的制度很严格。",
+          "pinyin": "Gōngsī de zhìdù hěn yángé.",
+          "translation": "The company's rules are very strict.",
+          "audio": "exam-l5-l51-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zhìhuì means wisdom, while zhìnéng, written 智能, describes smart technology. Phones and homes can both be called zhìnéng.",
+          "say": "Jih-hway means wisdom, while jih-nuhng, written 智能, describes smart technology. Phones and homes can both be called jih-nuhng.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l51-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "真正的智慧需要时间。",
+          "pinyin": "Zhēnzhèng de zhìhuì xūyào shíjiān.",
+          "translation": "Real wisdom takes time.",
+          "audio": "exam-l5-l51-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "A zhíbō is a live broadcast and is common with shopping and sports. Zhòngduō means numerous and tends to appear in news reports or formal writing.",
+          "say": "A jih-boh is a live broadcast and is common with shopping and sports. Johng-dwoh means numerous and tends to appear in news reports or formal writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l51-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "直播卖的东西种类很多。",
+          "pinyin": "Zhíbō mài de dōngxi zhǒnglèi hěn duō.",
+          "translation": "The goods sold in the live stream come in many varieties.",
+          "audio": "exam-l5-l51-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zhōnghuá points to Chinese civilization, and Zhōnghuá Mínzú is the formal name for the Chinese nation. Both terms feel respectful in a talk about culture.",
+          "say": "Jong-hwah points to Chinese civilization, and Jong-hwah Min-dzoo is the formal name for the Chinese nation. Both terms feel respectful in a talk about culture.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l51-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我们研究中华民族的历史。",
+          "pinyin": "Wǒmen yánjiū Zhōnghuá Mínzú de lìshǐ.",
+          "translation": "We study the history of the Chinese nation.",
+          "audio": "exam-l5-l51-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "治",
+          "pinyin": "zhì",
+          "english": "to treat an illness; to put in order",
+          "audio": "exam-l5-l51-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "止",
+          "pinyin": "zhǐ",
+          "english": "to stop or halt",
+          "audio": "exam-l5-l51-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "支",
+          "pinyin": "zhī",
+          "english": "a measure word for branches, teams or tunes",
+          "audio": "exam-l5-l51-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "直播",
+          "pinyin": "zhíbō",
+          "english": "a live broadcast",
+          "audio": "exam-l5-l51-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "职场",
+          "pinyin": "zhíchǎng",
+          "english": "the working world; workplace",
+          "audio": "exam-l5-l51-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "指导",
+          "pinyin": "zhǐdǎo",
+          "english": "to guide or give instructions",
+          "audio": "exam-l5-l51-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "制订",
+          "pinyin": "zhìdìng",
+          "english": "to draw up a plan",
+          "audio": "exam-l5-l51-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "制定",
+          "pinyin": "zhìdìng",
+          "english": "to establish a rule or law",
+          "audio": "exam-l5-l51-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "制度",
+          "pinyin": "zhìdù",
+          "english": "a system or set of rules",
+          "audio": "exam-l5-l51-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "职工",
+          "pinyin": "zhígōng",
+          "english": "a worker or staff member",
+          "audio": "exam-l5-l51-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "智慧",
+          "pinyin": "zhìhuì",
+          "english": "wisdom; deep insight",
+          "audio": "exam-l5-l51-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "至今",
+          "pinyin": "zhìjīn",
+          "english": "up to now; still",
+          "audio": "exam-l5-l51-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "治疗",
+          "pinyin": "zhìliáo",
+          "english": "medical treatment",
+          "audio": "exam-l5-l51-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "知名",
+          "pinyin": "zhīmíng",
+          "english": "well known; famous",
+          "audio": "exam-l5-l51-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "智能",
+          "pinyin": "zhìnéng",
+          "english": "smart; intelligent",
+          "audio": "exam-l5-l51-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "执行",
+          "pinyin": "zhíxíng",
+          "english": "to carry out; to implement",
+          "audio": "exam-l5-l51-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "志愿者",
+          "pinyin": "zhìyuànzhě",
+          "english": "a volunteer",
+          "audio": "exam-l5-l51-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "制造",
+          "pinyin": "zhìzào",
+          "english": "to manufacture",
+          "audio": "exam-l5-l51-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "制作",
+          "pinyin": "zhìzuò",
+          "english": "to make or produce",
+          "audio": "exam-l5-l51-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "重大",
+          "pinyin": "zhòngdà",
+          "english": "major; of great importance",
+          "audio": "exam-l5-l51-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "众多",
+          "pinyin": "zhòngduō",
+          "english": "numerous; many",
+          "audio": "exam-l5-l51-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "中华",
+          "pinyin": "Zhōnghuá",
+          "english": "China; Chinese civilization",
+          "audio": "exam-l5-l51-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "中华民族",
+          "pinyin": "Zhōnghuá Mínzú",
+          "english": "the Chinese nation",
+          "audio": "exam-l5-l51-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "中级",
+          "pinyin": "zhōngjí",
+          "english": "intermediate level",
+          "audio": "exam-l5-l51-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "中介",
+          "pinyin": "zhōngjiè",
+          "english": "an intermediary or agent",
+          "audio": "exam-l5-l51-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "种类",
+          "pinyin": "zhǒnglèi",
+          "english": "a kind or category",
+          "audio": "exam-l5-l51-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "重量",
+          "pinyin": "zhòngliàng",
+          "english": "weight",
+          "audio": "exam-l5-l51-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "中期",
+          "pinyin": "zhōngqī",
+          "english": "a middle period; mid-term",
+          "audio": "exam-l5-l51-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "中外",
+          "pinyin": "zhōngwài",
+          "english": "China and abroad",
+          "audio": "exam-l5-l51-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "中心",
+          "pinyin": "zhōngxīn",
+          "english": "a center or core",
+          "audio": "exam-l5-l51-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这家医院用新方法来治疗病人。",
+          "pinyin": "Zhè jiā yīyuàn yòng xīn fāngfǎ lái zhìliáo bìngrén.",
+          "english": "This hospital uses new methods to treat patients.",
+          "audio": "exam-l5-l51-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "智慧来自经验，也来自思考。",
+          "pinyin": "Zhìhuì láizì jīngyàn, yě láizì sīkǎo.",
+          "english": "Wisdom comes from experience and also from thinking.",
+          "audio": "exam-l5-l51-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "公司正在制订下个季度的计划。",
+          "pinyin": "Gōngsī zhèngzài zhìdìng xià ge jìdù de jìhuà.",
+          "english": "The company is drawing up next quarter's plan.",
+          "audio": "exam-l5-l51-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "新制度将在下个月执行。",
+          "pinyin": "Xīn zhìdù jiāng zài xià ge yuè zhíxíng.",
+          "english": "The new system will be put into effect next month.",
+          "audio": "exam-l5-l51-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "每位职工都可以参加培训。",
+          "pinyin": "Měi wèi zhígōng dōu kěyǐ cānjiā péixùn.",
+          "english": "Every staff member can take part in the training.",
+          "audio": "exam-l5-l51-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这场直播吸引了众多观众。",
+          "pinyin": "Zhè chǎng zhíbō xīyǐn le zhòngduō guānzhòng.",
+          "english": "This live broadcast drew a large audience.",
+          "audio": "exam-l5-l51-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "专家会指导我们完成这个项目。",
+          "pinyin": "Zhuānjiā huì zhǐdǎo wǒmen wánchéng zhège xiàngmù.",
+          "english": "An expert will guide us through this project.",
+          "audio": "exam-l5-l51-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "智能手表可以测量你的重量吗？",
+          "pinyin": "Zhìnéng shǒubiǎo kěyǐ cèliáng nǐ de zhòngliàng ma?",
+          "english": "Can a smart watch measure your weight?",
+          "audio": "exam-l5-l51-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这家工厂制造各种零件。",
+          "pinyin": "Zhè jiā gōngchǎng zhìzào gè zhǒng língjiàn.",
+          "english": "This factory manufactures all kinds of parts.",
+          "audio": "exam-l5-l51-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这部电影制作得很认真。",
+          "pinyin": "Zhè bù diànyǐng zhìzuò de hěn rènzhēn.",
+          "english": "This film was made with real care.",
+          "audio": "exam-l5-l51-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "中华传统文化吸引了很多外国学生。",
+          "pinyin": "Zhōnghuá chuántǒng wénhuà xīyǐn le hěn duō wàiguó xuésheng.",
+          "english": "Traditional Chinese culture attracts many foreign students.",
+          "audio": "exam-l5-l51-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他在职场工作了十年，至今还很努力。",
+          "pinyin": "Tā zài zhíchǎng gōngzuò le shí nián, zhìjīn hái hěn nǔlì.",
+          "english": "He has worked in the workplace for ten years and still works hard today.",
+          "audio": "exam-l5-l51-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l52",
+      "title": "Home, Health and Habits",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Zhōngyào is herbal medicine and zhōngyī is the traditional medical system, or a doctor who practices it. Both come up often in everyday talk about health.",
+          "say": "Jong-yow is herbal medicine and jong-yee is the traditional medical system, or a doctor who practices it. Both come up often in everyday talk about health.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l52-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "中医和中药都要慢慢学。",
+          "pinyin": "Zhōngyī hé zhōngyào dōu yào mànmàn xué.",
+          "translation": "Both Chinese medicine and herbal medicine take time to learn.",
+          "audio": "exam-l5-l52-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zhuāngxiū means to renovate a space, while zhuāngshì means to decorate it with ornaments. Use the first for a kitchen, the second for a tree at a festival.",
+          "say": "Jwang-shoo means to renovate a space, while jwang-shih means to decorate it with ornaments. Use the first for a kitchen, the second for a tree at a festival.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l52-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "房子装修好了，还买了装饰。",
+          "pinyin": "Fángzi zhuāngxiū hǎo le, hái mǎi le zhuāngshì.",
+          "translation": "The renovation is done, and we also bought some ornaments.",
+          "audio": "exam-l5-l52-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zhuā is to grab, and zhuājǐn adds the idea of holding tight or using time well. Zhuājǐn shíjiān is a fixed way to say make the most of your time.",
+          "say": "Jwa is to grab, and jwa-jin adds the idea of holding tight or using time well. Jwa-jin shih-jen is a fixed way to say make the most of your time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l52-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "请大家抓紧时间。",
+          "pinyin": "Qǐng dàjiā zhuājǐn shíjiān.",
+          "translation": "Please everyone make good use of the time.",
+          "audio": "exam-l5-l52-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zhuàngkuàng and zhuàngtài are close cousins. One is the overall situation; the other is a person's current condition. Both sound neutral in conversation.",
+          "say": "Jwang-kwang and jwang-tie are close cousins. One is the overall situation; the other is a person's current condition. Both sound neutral in conversation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l52-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他的身体状况怎么样？",
+          "pinyin": "Tā de shēntǐ zhuàngkuàng zěnmeyàng?",
+          "translation": "How is his physical condition?",
+          "audio": "exam-l5-l52-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zhújiàn and zhúbù both mean gradually, but zhúbù stresses doing something step by step. In casual speech many people simply say mànmàn.",
+          "say": "Joo-jen and joo-boo both mean gradually, but joo-boo stresses doing something step by step. In casual speech many people simply say man-man.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l52-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "天气逐渐变冷了。",
+          "pinyin": "Tiānqì zhújiàn biàn lěng le.",
+          "translation": "The weather is gradually getting cold.",
+          "audio": "exam-l5-l52-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zhǔchí is to host a show or chair a meeting. Zhǔrèn is the title of the person who heads an office, and a zhǔrèn often zhǔchí the meeting.",
+          "say": "Joo-chih is to host a show or chair a meeting. Joo-ren is the title of the person who heads an office, and a joo-ren often joo-chih the meeting.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l52-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "主任明天主持会议。",
+          "pinyin": "Zhǔrèn míngtiān zhǔchí huìyì.",
+          "translation": "The director will chair the meeting tomorrow.",
+          "audio": "exam-l5-l52-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "中药",
+          "pinyin": "zhōngyào",
+          "english": "herbal medicine used in Chinese tradition",
+          "audio": "exam-l5-l52-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "中医",
+          "pinyin": "zhōngyī",
+          "english": "traditional Chinese medicine; a practitioner of it",
+          "audio": "exam-l5-l52-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "种植",
+          "pinyin": "zhòngzhí",
+          "english": "to plant or cultivate crops",
+          "audio": "exam-l5-l52-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "种子",
+          "pinyin": "zhǒngzi",
+          "english": "a seed",
+          "audio": "exam-l5-l52-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "周年",
+          "pinyin": "zhōunián",
+          "english": "an anniversary",
+          "audio": "exam-l5-l52-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "煮",
+          "pinyin": "zhǔ",
+          "english": "to boil or cook in water",
+          "audio": "exam-l5-l52-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "猪",
+          "pinyin": "zhū",
+          "english": "pig; pork",
+          "audio": "exam-l5-l52-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "抓",
+          "pinyin": "zhuā",
+          "english": "to grab or catch hold of",
+          "audio": "exam-l5-l52-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "抓紧",
+          "pinyin": "zhuājǐn",
+          "english": "to hold tight; to make the most of time",
+          "audio": "exam-l5-l52-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "转变",
+          "pinyin": "zhuǎnbiàn",
+          "english": "to change or shift direction",
+          "audio": "exam-l5-l52-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "撞",
+          "pinyin": "zhuàng",
+          "english": "to bump into or collide with",
+          "audio": "exam-l5-l52-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "转告",
+          "pinyin": "zhuǎngào",
+          "english": "to relay a message to someone",
+          "audio": "exam-l5-l52-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "状况",
+          "pinyin": "zhuàngkuàng",
+          "english": "a condition or state of affairs",
+          "audio": "exam-l5-l52-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "装饰",
+          "pinyin": "zhuāngshì",
+          "english": "to decorate; an ornament",
+          "audio": "exam-l5-l52-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "状态",
+          "pinyin": "zhuàngtài",
+          "english": "a state or condition",
+          "audio": "exam-l5-l52-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "装修",
+          "pinyin": "zhuāngxiū",
+          "english": "to renovate or fit out a home",
+          "audio": "exam-l5-l52-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "专家",
+          "pinyin": "zhuānjiā",
+          "english": "an expert or specialist",
+          "audio": "exam-l5-l52-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "专心",
+          "pinyin": "zhuānxīn",
+          "english": "concentrated; giving full attention",
+          "audio": "exam-l5-l52-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "逐步",
+          "pinyin": "zhúbù",
+          "english": "step by step",
+          "audio": "exam-l5-l52-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "注册",
+          "pinyin": "zhùcè",
+          "english": "to register or sign up",
+          "audio": "exam-l5-l52-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "主持",
+          "pinyin": "zhǔchí",
+          "english": "to host a show or chair a meeting",
+          "audio": "exam-l5-l52-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "主动",
+          "pinyin": "zhǔdòng",
+          "english": "taking the initiative; on one's own accord",
+          "audio": "exam-l5-l52-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "住房",
+          "pinyin": "zhùfáng",
+          "english": "housing; a place to live",
+          "audio": "exam-l5-l52-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "主观",
+          "pinyin": "zhǔguān",
+          "english": "subjective; based on personal view",
+          "audio": "exam-l5-l52-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "追",
+          "pinyin": "zhuī",
+          "english": "to chase or run after",
+          "audio": "exam-l5-l52-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "追求",
+          "pinyin": "zhuīqiú",
+          "english": "to pursue a goal",
+          "audio": "exam-l5-l52-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "逐渐",
+          "pinyin": "zhújiàn",
+          "english": "gradually",
+          "audio": "exam-l5-l52-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "主人",
+          "pinyin": "zhǔrén",
+          "english": "host or owner",
+          "audio": "exam-l5-l52-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "主任",
+          "pinyin": "zhǔrèn",
+          "english": "director or department head",
+          "audio": "exam-l5-l52-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "主食",
+          "pinyin": "zhǔshí",
+          "english": "staple food such as rice or noodles",
+          "audio": "exam-l5-l52-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "爷爷用中药治好了咳嗽。",
+          "pinyin": "Yéye yòng zhōngyào zhìhǎo le késou.",
+          "english": "Grandpa cured his cough with Chinese herbal medicine.",
+          "audio": "exam-l5-l52-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这位老中医很有经验。",
+          "pinyin": "Zhè wèi lǎo zhōngyī hěn yǒu jīngyàn.",
+          "english": "This experienced doctor of Chinese medicine knows a lot.",
+          "audio": "exam-l5-l52-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "农民在春天种植水稻。",
+          "pinyin": "Nóngmín zài chūntiān zhòngzhí shuǐdào.",
+          "english": "Farmers plant rice in spring.",
+          "audio": "exam-l5-l52-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这些种子要放在干燥的地方。",
+          "pinyin": "Zhè xiē zhǒngzi yào fàng zài gānzào de dìfang.",
+          "english": "These seeds should be kept in a dry place.",
+          "audio": "exam-l5-l52-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我们结婚十周年了。",
+          "pinyin": "Wǒmen jiéhūn shí zhōunián le.",
+          "english": "We have been married ten years.",
+          "audio": "exam-l5-l52-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "先把水煮开，再放面条。",
+          "pinyin": "Xiān bǎ shuǐ zhǔ kāi, zài fàng miàntiáo.",
+          "english": "First bring the water to a boil, then add the noodles.",
+          "audio": "exam-l5-l52-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他抓紧时间注册了课程。",
+          "pinyin": "Tā zhuājǐn shíjiān zhùcè le kèchéng.",
+          "english": "He made the most of his time and registered for the course.",
+          "audio": "exam-l5-l52-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "两辆车在路口撞上了。",
+          "pinyin": "Liǎng liàng chē zài lùkǒu zhuàng shàng le.",
+          "english": "Two cars collided at the intersection.",
+          "audio": "exam-l5-l52-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请把这个消息转告给小王。",
+          "pinyin": "Qǐng bǎ zhège xiāoxi zhuǎngào gěi Xiǎo Wáng.",
+          "english": "Please pass this news on to Little Wang.",
+          "audio": "exam-l5-l52-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "搬家以后，我们要装修厨房。",
+          "pinyin": "Bān jiā yǐhòu, wǒmen yào zhuāngxiū chúfáng.",
+          "english": "After moving, we are going to renovate the kitchen.",
+          "audio": "exam-l5-l52-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他的状态不好，说话有点主观。",
+          "pinyin": "Tā de zhuàngtài bù hǎo, shuōhuà yǒudiǎn zhǔguān.",
+          "english": "He is not in a good state, and his remarks are rather subjective.",
+          "audio": "exam-l5-l52-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "主任主持了今天的会议。",
+          "pinyin": "Zhǔrèn zhǔchí le jīntiān de huìyì.",
+          "english": "The director chaired today's meeting.",
+          "audio": "exam-l5-l52-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l53",
+      "title": "From Self to Summary",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Zìcóng marks the starting point of a time span and pairs naturally with a later result. Unlike cóng, it already carries the idea of ever since.",
+          "say": "Zih-tsong marks the starting point of a time span and pairs naturally with a later result. Unlike tsong, it already carries the idea of ever since.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l53-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "自从认识她，我开心多了。",
+          "pinyin": "Zìcóng rènshi tā, wǒ kāixīn duō le.",
+          "translation": "Ever since I met her, I have been much happier.",
+          "audio": "exam-l5-l53-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The zì- prefix in zìdòng, zìjué and zìyóu carries the sense of self. Spotting it helps you guess the meaning: automatic, self-aware, free.",
+          "say": "The zih- prefix in zih-dong, zih-jew and zih-yo carries the sense of self. Spotting it helps you guess the meaning: automatic, self-aware, free.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l53-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "灯会自动打开。",
+          "pinyin": "Dēng huì zìdòng dǎkāi.",
+          "translation": "The lights turn on automatically.",
+          "audio": "exam-l5-l53-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zīgé is eligibility, zījīn is money set aside for a purpose, and zīyuán means resources. They share the sound zī but belong to different fields.",
+          "say": "Zih-geh is eligibility, zih-jin is money set aside for a purpose, and zih-yen means resources. They share the sound zih but belong to different fields.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l53-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我们有资金，也有资源。",
+          "pinyin": "Wǒmen yǒu zījīn, yě yǒu zīyuán.",
+          "translation": "We have funding and resources.",
+          "audio": "exam-l5-l53-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zǒng- builds a useful family: zǒngbù is headquarters, zǒngshù is a total number, zǒngtǐ is overall, and zǒngzhī wraps up a point.",
+          "say": "Jong- builds a useful family: jong-boo is headquarters, jong-shu is a total number, jong-tee is overall, and jong-jih wraps up a point.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l53-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "总之，这个总数是对的。",
+          "pinyin": "Zǒngzhī, zhège zǒngshù shì duì de.",
+          "translation": "In short, this total is correct.",
+          "audio": "exam-l5-l53-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zǔchéng means to be composed of, while zǔhé is a combination. Use zǔchéng for parts that form a whole and zǔhé for things put together on purpose.",
+          "say": "Zoo-cheng means to be composed of, while zoo-heh is a combination. Use zoo-cheng for parts that form a whole and zoo-heh for things put together on purpose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l53-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这个组合由三个人组成。",
+          "pinyin": "Zhège zǔhé yóu sān ge rén zǔchéng.",
+          "translation": "This group is made up of three people.",
+          "audio": "exam-l5-l53-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zú means enough in zúgòu and also names an ethnic group in words like mínzú. The sound is the same, but the grammar is completely different.",
+          "say": "Zoo means enough in zoo-gou and also names an ethnic group in words like min-dzoo. The sound is the same, but the grammar is completely different.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l53-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "时间足够了，我们慢慢来。",
+          "pinyin": "Shíjiān zúgòu le, wǒmen mànmàn lái.",
+          "translation": "There is enough time, so let us take it slowly.",
+          "audio": "exam-l5-l53-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "住宿",
+          "pinyin": "zhùsù",
+          "english": "lodging or a place to stay",
+          "audio": "exam-l5-l53-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "主题",
+          "pinyin": "zhǔtí",
+          "english": "the theme or main topic",
+          "audio": "exam-l5-l53-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "主席",
+          "pinyin": "zhǔxí",
+          "english": "chairman or president",
+          "audio": "exam-l5-l53-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "住址",
+          "pinyin": "zhùzhǐ",
+          "english": "a residential address",
+          "audio": "exam-l5-l53-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "注重",
+          "pinyin": "zhùzhòng",
+          "english": "to pay attention to; to value",
+          "audio": "exam-l5-l53-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "竹子",
+          "pinyin": "zhúzi",
+          "english": "bamboo",
+          "audio": "exam-l5-l53-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "紫",
+          "pinyin": "zǐ",
+          "english": "purple",
+          "audio": "exam-l5-l53-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "自从",
+          "pinyin": "zìcóng",
+          "english": "since (a point in time)",
+          "audio": "exam-l5-l53-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "自动",
+          "pinyin": "zìdòng",
+          "english": "automatic; automatically",
+          "audio": "exam-l5-l53-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "资格",
+          "pinyin": "zīgé",
+          "english": "qualifications; eligibility",
+          "audio": "exam-l5-l53-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "资金",
+          "pinyin": "zījīn",
+          "english": "funds or capital",
+          "audio": "exam-l5-l53-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "自觉",
+          "pinyin": "zìjué",
+          "english": "self-conscious; done of one's own accord",
+          "audio": "exam-l5-l53-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "字母",
+          "pinyin": "zìmǔ",
+          "english": "a letter of an alphabet",
+          "audio": "exam-l5-l53-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "子女",
+          "pinyin": "zǐnǚ",
+          "english": "children; sons and daughters",
+          "audio": "exam-l5-l53-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "自身",
+          "pinyin": "zìshēn",
+          "english": "oneself; one's own person",
+          "audio": "exam-l5-l53-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "姿势",
+          "pinyin": "zīshì",
+          "english": "posture or gesture",
+          "audio": "exam-l5-l53-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "咨询",
+          "pinyin": "zīxún",
+          "english": "to consult or ask for advice",
+          "audio": "exam-l5-l53-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "自由",
+          "pinyin": "zìyóu",
+          "english": "free; freedom",
+          "audio": "exam-l5-l53-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "资源",
+          "pinyin": "zīyuán",
+          "english": "resources",
+          "audio": "exam-l5-l53-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "总部",
+          "pinyin": "zǒngbù",
+          "english": "headquarters",
+          "audio": "exam-l5-l53-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "总共",
+          "pinyin": "zǒnggòng",
+          "english": "altogether; in total",
+          "audio": "exam-l5-l53-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "综合",
+          "pinyin": "zōnghé",
+          "english": "comprehensive; to integrate",
+          "audio": "exam-l5-l53-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "总数",
+          "pinyin": "zǒngshù",
+          "english": "the total number",
+          "audio": "exam-l5-l53-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "总体",
+          "pinyin": "zǒngtǐ",
+          "english": "overall; in general",
+          "audio": "exam-l5-l53-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "总统",
+          "pinyin": "zǒngtǒng",
+          "english": "president",
+          "audio": "exam-l5-l53-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "总之",
+          "pinyin": "zǒngzhī",
+          "english": "in short; all in all",
+          "audio": "exam-l5-l53-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "族",
+          "pinyin": "zú",
+          "english": "ethnic group; clan",
+          "audio": "exam-l5-l53-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "组成",
+          "pinyin": "zǔchéng",
+          "english": "to make up; to be composed of",
+          "audio": "exam-l5-l53-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "足够",
+          "pinyin": "zúgòu",
+          "english": "enough; sufficient",
+          "audio": "exam-l5-l53-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "组合",
+          "pinyin": "zǔhé",
+          "english": "to combine; a combination",
+          "audio": "exam-l5-l53-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "学校为交换生安排了住宿。",
+          "pinyin": "Xuéxiào wèi jiāohuànshēng ānpái le zhùsù.",
+          "english": "The school arranged lodging for the exchange students.",
+          "audio": "exam-l5-l53-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这次会议的主题是环保。",
+          "pinyin": "Zhè cì huìyì de zhǔtí shì huánbǎo.",
+          "english": "The theme of this meeting is environmental protection.",
+          "audio": "exam-l5-l53-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "主席宣布会议开始。",
+          "pinyin": "Zhǔxí xuānbù huìyì kāishǐ.",
+          "english": "The chair announced the start of the meeting.",
+          "audio": "exam-l5-l53-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "请在表格上写清你的住址。",
+          "pinyin": "Qǐng zài biǎogé shàng xiě qīng nǐ de zhùzhǐ.",
+          "english": "Please write your address clearly on the form.",
+          "audio": "exam-l5-l53-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这家公司很注重产品质量。",
+          "pinyin": "Zhè jiā gōngsī hěn zhùzhòng chǎnpǐn zhìliàng.",
+          "english": "This company places great value on product quality.",
+          "audio": "exam-l5-l53-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "熊猫喜欢吃竹子。",
+          "pinyin": "Xióngmāo xǐhuan chī zhúzi.",
+          "english": "Pandas like to eat bamboo.",
+          "audio": "exam-l5-l53-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "自从搬到这里，我交了很多朋友。",
+          "pinyin": "Zìcóng bān dào zhèlǐ, wǒ jiāo le hěn duō péngyou.",
+          "english": "Since moving here, I have made many friends.",
+          "audio": "exam-l5-l53-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这个门是自动的。",
+          "pinyin": "Zhège mén shì zìdòng de.",
+          "english": "This door is automatic.",
+          "audio": "exam-l5-l53-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他有自己的网站，很自由。",
+          "pinyin": "Tā yǒu zìjǐ de wǎngzhàn, hěn zìyóu.",
+          "english": "He has his own website and feels free.",
+          "audio": "exam-l5-l53-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "公司总部设在北京。",
+          "pinyin": "Gōngsī zǒngbù shè zài Běijīng.",
+          "english": "The company's headquarters are in Beijing.",
+          "audio": "exam-l5-l53-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "一共二十人，总共需要三十张票。",
+          "pinyin": "Yígòng èrshí rén, zǒnggòng xūyào sānshí zhāng piào.",
+          "english": "There are twenty people altogether, so thirty tickets are needed in total.",
+          "audio": "exam-l5-l53-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这个小组由五个人组成。",
+          "pinyin": "Zhège xiǎozǔ yóu wǔ ge rén zǔchéng.",
+          "english": "This group is made up of five people.",
+          "audio": "exam-l5-l53-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l5-l54",
+      "title": "Choices and Respect",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Zuì means drunk, and it also builds superlatives: zuìchū is at first and zuìjiā is best. Context tells you which sense is meant.",
+          "say": "Zway means drunk, and it also builds superlatives: zway-choo is at first and zway-jia is best. Context tells you which sense is meant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l54-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "最初的选择不一定是最佳的。",
+          "pinyin": "Zuìchū de xuǎnzé bù yídìng shì zuìjiā de.",
+          "translation": "The first choice is not always the best one.",
+          "audio": "exam-l5-l54-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Zūnjìng is respect and zūnshǒu is obedience to rules. Both start with zūn, which suggests following something carefully, a person or a law.",
+          "say": "Zoon-jing is respect and zoon-shou is obedience to rules. Both start with zoon, which suggests following something carefully, a person or a law.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l54-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "尊敬老师，遵守纪律。",
+          "pinyin": "Zūnjìng lǎoshī, zūnshǒu jìlǜ.",
+          "translation": "Respect the teachers and observe discipline.",
+          "audio": "exam-l5-l54-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Zǔzhǐ means to stop or prevent someone from acting. A common pattern is zǔzhǐ tā zuò mǒu shì, meaning to stop a person from doing something.",
+          "say": "Zoo-jih means to stop or prevent someone from acting. A common pattern is zoo-jih tah dzo mo shih, meaning to stop a person from doing something.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l54-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "请阻止他开车。",
+          "pinyin": "Qǐng zǔzhǐ tā kāi chē.",
+          "translation": "Please stop him from driving.",
+          "audio": "exam-l5-l54-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Zǔzhī can be a verb meaning to organize or a noun meaning an organization. The words around it decide the part of speech; the spelling never changes.",
+          "say": "Zoo-jih can be a verb meaning to organize or a noun meaning an organization. The words around it decide the part of speech; the spelling never changes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l54-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这个组织想组织一次活动。",
+          "pinyin": "Zhège zǔzhī xiǎng zǔzhī yí cì huódòng.",
+          "translation": "This organization wants to organize an event.",
+          "audio": "exam-l5-l54-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Zuòchū is a tidy verb for make before abstract results such as a decision, an effort or a response. It sounds more formal than plain zuò.",
+          "say": "Dzo-choo is a tidy verb for make before abstract results such as a decision, an effort or a response. It sounds more formal than plain dzo.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l54-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他作出了很大的努力。",
+          "pinyin": "Tā zuòchū le hěn dà de nǔlì.",
+          "translation": "He made a great effort.",
+          "audio": "exam-l5-l54-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Zūjīn is the rent you pay and zuǐba is your mouth, both everyday nouns. Note that ba in zuǐba is pronounced with a neutral tone.",
+          "say": "Zoo-jin is the rent you pay and zway-bah is your mouth, both everyday nouns. Note that bah in zway-bah is pronounced with a neutral tone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l5-l54-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他付了租金，然后张开嘴巴吃饭。",
+          "pinyin": "Tā fù le zūjīn, ránhòu zhāngkāi zuǐba chī fàn.",
+          "translation": "He paid the rent, then opened his mouth to eat.",
+          "audio": "exam-l5-l54-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "醉",
+          "pinyin": "zuì",
+          "english": "drunk; intoxicated",
+          "audio": "exam-l5-l54-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "嘴巴",
+          "pinyin": "zuǐba",
+          "english": "mouth",
+          "audio": "exam-l5-l54-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "最初",
+          "pinyin": "zuìchū",
+          "english": "at first; the very beginning",
+          "audio": "exam-l5-l54-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "最佳",
+          "pinyin": "zuìjiā",
+          "english": "best; optimal",
+          "audio": "exam-l5-l54-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "租金",
+          "pinyin": "zūjīn",
+          "english": "rent; rental payment",
+          "audio": "exam-l5-l54-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "尊敬",
+          "pinyin": "zūnjìng",
+          "english": "to respect; respectful",
+          "audio": "exam-l5-l54-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "遵守",
+          "pinyin": "zūnshǒu",
+          "english": "to obey or abide by rules",
+          "audio": "exam-l5-l54-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "作出",
+          "pinyin": "zuòchū",
+          "english": "to make a decision or effort",
+          "audio": "exam-l5-l54-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "阻止",
+          "pinyin": "zǔzhǐ",
+          "english": "to prevent or stop someone",
+          "audio": "exam-l5-l54-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "组织",
+          "pinyin": "zǔzhī",
+          "english": "to organize; an organization",
+          "audio": "exam-l5-l54-v10.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他喝醉了，说话有点含糊。",
+          "pinyin": "Tā hē zuì le, shuōhuà yǒudiǎn hánhu.",
+          "english": "He is drunk and speaks a bit unclearly.",
+          "audio": "exam-l5-l54-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "她张开嘴巴，笑着说。",
+          "pinyin": "Tā zhāngkāi zuǐba, xiào zhe shuō.",
+          "english": "She opened her mouth and spoke with a smile.",
+          "audio": "exam-l5-l54-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "最初我不同意，后来改变了想法。",
+          "pinyin": "Zuìchū wǒ bù tóngyì, hòulái gǎibiàn le xiǎngfǎ.",
+          "english": "At first I disagreed, but later I changed my mind.",
+          "audio": "exam-l5-l54-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这是最佳的选择。",
+          "pinyin": "Zhè shì zuìjiā de xuǎnzé.",
+          "english": "This is the best choice.",
+          "audio": "exam-l5-l54-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "每个月的租金要交三千元。",
+          "pinyin": "Měi ge yuè de zūjīn yào jiāo sānqiān yuán.",
+          "english": "The monthly rent is three thousand yuan.",
+          "audio": "exam-l5-l54-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我们都很尊敬这位老师。",
+          "pinyin": "Wǒmen dōu hěn zūnjìng zhè wèi lǎoshī.",
+          "english": "We all respect this teacher deeply.",
+          "audio": "exam-l5-l54-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "开车要遵守交通规则。",
+          "pinyin": "Kāi chē yào zūnshǒu jiāotōng guīzé.",
+          "english": "When driving, obey the traffic rules.",
+          "audio": "exam-l5-l54-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "委员会作出了最后的决定。",
+          "pinyin": "Wěiyuánhuì zuòchū le zuìhòu de juédìng.",
+          "english": "The committee made the final decision.",
+          "audio": "exam-l5-l54-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "谁也阻止不了他。",
+          "pinyin": "Shéi yě zǔzhǐ bù liǎo tā.",
+          "english": "Nobody can stop him.",
+          "audio": "exam-l5-l54-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他们组织了一次郊游。",
+          "pinyin": "Tāmen zǔzhī le yí cì jiāoyóu.",
+          "english": "They organized an outing.",
+          "audio": "exam-l5-l54-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "遵守规则的人值得尊敬。",
+          "pinyin": "Zūnshǒu guīzé de rén zhídé zūnjìng.",
+          "english": "People who follow the rules deserve respect.",
+          "audio": "exam-l5-l54-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "最初大家想阻止这个计划，但最后还是作出了决定。",
+          "pinyin": "Zuìchū dàjiā xiǎng zǔzhǐ zhège jìhuà, dàn zuìhòu háishì zuòchū le juédìng.",
+          "english": "At first everyone wanted to block the plan, but in the end a decision was made.",
+          "audio": "exam-l5-l54-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

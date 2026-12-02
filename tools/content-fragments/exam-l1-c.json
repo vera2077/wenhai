@@ -1,0 +1,1686 @@
+{
+  "level": 1,
+  "unitId": "hsk1-u1",
+  "lessons": [
+    {
+      "id": "exam-l1-l11",
+      "title": "Voices, Weather, and Little Questions",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Three words share one sound: tā can point to a thing, to a woman, or to a man. The situation tells you which one is meant.",
+          "say": "Three words share one sound: tah can point to a thing, to a woman, or to a man. The situation tells you which one is meant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l11-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "她是我的同学，他也在我们班。",
+          "pinyin": "Tā shì wǒ de tóngxué, tā yě zài wǒmen bān.",
+          "translation": "She is my classmate; he is in our class too.",
+          "audio": "exam-l1-l11-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Add men to make a plural: tāmen can mean they for a male or mixed group, they for women, or they for things. The character changes while the sound stays put.",
+          "say": "Add men to make a plural: tah men can mean they for a male or mixed group, tah men for women, or tah men for things. The character changes while the sound stays put.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l11-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他们在外边玩，她们在教室里写字。",
+          "pinyin": "Tāmen zài wàibian wán, tāmen zài jiàoshì lǐ xiě zì.",
+          "translation": "They are playing outside; the women are writing characters in the classroom.",
+          "audio": "exam-l1-l11-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The word tài means too or overly. It often pairs with hǎo in the pattern tài hǎo le, a cheerful way to say something is simply wonderful.",
+          "say": "The word tie means too or overly. It often pairs with how in the pattern tie how leh, a cheerful way to say something is simply wonderful.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l11-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "今天太冷了，明天天气会好吗？",
+          "pinyin": "Jīntiān tài lěng le, míngtiān tiānqì huì hǎo ma?",
+          "translation": "It is too cold today; will the weather be better tomorrow?",
+          "audio": "exam-l1-l11-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The verb tīng is to listen, while tīngjiàn is to actually hear something. One names the effort and the other names the result.",
+          "say": "The verb ting is to listen, while ting jyan is to actually hear something. One names the effort and the other names the result.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l11-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我听，可是我什么也没听见。",
+          "pinyin": "Wǒ tīng, kěshì wǒ shénme yě méi tīngjiàn.",
+          "translation": "I listened, but I did not hear anything.",
+          "audio": "exam-l1-l11-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The everyday word for outside is wàibian. The shorter piece wài also appears in many place names, so you will meet it on signs and in addresses.",
+          "say": "The everyday word for outside is why byen. The shorter piece why also appears in many place names, so you will meet it on signs and in addresses.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l11-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "外边有人问你问题。",
+          "pinyin": "Wàibian yǒu rén wèn nǐ wèntí.",
+          "translation": "Someone outside is asking you a question.",
+          "audio": "exam-l1-l11-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Answer the phone with wèi, a small greeting much like hello. Later use wèn when you ask, and wèntí for the question itself.",
+          "say": "Answer the phone with way, a small greeting much like hello. Later use wen when you ask, and wen tee for the question itself.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l11-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "喂，晚上有时间吗？我想问你一个问题。",
+          "pinyin": "Wèi, wǎnshang yǒu shíjiān ma? Wǒ xiǎng wèn nǐ yí ge wèntí.",
+          "translation": "Hello, do you have time this evening? I would like to ask you a question.",
+          "audio": "exam-l1-l11-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "它",
+          "pinyin": "tā",
+          "english": "it, for a thing or animal",
+          "audio": "exam-l1-l11-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "她",
+          "pinyin": "tā",
+          "english": "she; her",
+          "audio": "exam-l1-l11-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "太",
+          "pinyin": "tài",
+          "english": "too; overly",
+          "audio": "exam-l1-l11-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "他们",
+          "pinyin": "tāmen",
+          "english": "they, a mixed or male group",
+          "audio": "exam-l1-l11-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "它们",
+          "pinyin": "tāmen",
+          "english": "they, for animals or things",
+          "audio": "exam-l1-l11-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "她们",
+          "pinyin": "tāmen",
+          "english": "they, an all-women group",
+          "audio": "exam-l1-l11-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "english": "a day; the sky",
+          "audio": "exam-l1-l11-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "english": "the weather",
+          "audio": "exam-l1-l11-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "english": "to listen",
+          "audio": "exam-l1-l11-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "听见",
+          "pinyin": "tīngjiàn",
+          "english": "to hear a sound",
+          "audio": "exam-l1-l11-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "english": "a person in your class",
+          "audio": "exam-l1-l11-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "外",
+          "pinyin": "wài",
+          "english": "outside; outer",
+          "audio": "exam-l1-l11-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "外边",
+          "pinyin": "wàibian",
+          "english": "outdoors; out there",
+          "audio": "exam-l1-l11-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "玩",
+          "pinyin": "wán",
+          "english": "to play; to have fun",
+          "audio": "exam-l1-l11-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "english": "late; evening",
+          "audio": "exam-l1-l11-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "晚饭",
+          "pinyin": "wǎnfàn",
+          "english": "the evening meal",
+          "audio": "exam-l1-l11-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "english": "the evening hours",
+          "audio": "exam-l1-l11-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "喂",
+          "pinyin": "wèi",
+          "english": "hello, when answering a call",
+          "audio": "exam-l1-l11-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "english": "to ask",
+          "audio": "exam-l1-l11-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "english": "a question; a problem",
+          "audio": "exam-l1-l11-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "她今天很忙。",
+          "pinyin": "Tā jīntiān hěn máng.",
+          "english": "She is very busy today.",
+          "audio": "exam-l1-l11-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他们都在外边玩。",
+          "pinyin": "Tāmen dōu zài wàibian wán.",
+          "english": "They are all playing outdoors.",
+          "audio": "exam-l1-l11-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "它们是我的猫。",
+          "pinyin": "Tāmen shì wǒ de māo.",
+          "english": "They are my cats.",
+          "audio": "exam-l1-l11-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "她们是我的同学。",
+          "pinyin": "Tāmen shì wǒ de tóngxué.",
+          "english": "They are my classmates.",
+          "audio": "exam-l1-l11-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "今天的天气太好了。",
+          "pinyin": "Jīntiān de tiānqì tài hǎo le.",
+          "english": "Today's weather is wonderful.",
+          "audio": "exam-l1-l11-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我听她说。",
+          "pinyin": "Wǒ tīng tā shuō.",
+          "english": "I listen while she speaks.",
+          "audio": "exam-l1-l11-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我听见你们说话。",
+          "pinyin": "Wǒ tīngjiàn nǐmen shuōhuà.",
+          "english": "I can hear you all talking.",
+          "audio": "exam-l1-l11-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "外边下雨了。",
+          "pinyin": "Wàibian xià yǔ le.",
+          "english": "It has started raining outside.",
+          "audio": "exam-l1-l11-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "晚上我们一起吃晚饭。",
+          "pinyin": "Wǎnshang wǒmen yìqǐ chī wǎnfàn.",
+          "english": "In the evening we have dinner together.",
+          "audio": "exam-l1-l11-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "喂，你是谁？",
+          "pinyin": "Wèi, nǐ shì shéi?",
+          "english": "Hello, who is this?",
+          "audio": "exam-l1-l11-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我有一个问题，可以问你吗？",
+          "pinyin": "Wǒ yǒu yí ge wèntí, kěyǐ wèn nǐ ma?",
+          "english": "I have a question; may I ask you?",
+          "audio": "exam-l1-l11-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "今天太晚了，明天再玩。",
+          "pinyin": "Jīntiān tài wǎn le, míngtiān zài wán.",
+          "english": "It is too late today, so let us play tomorrow.",
+          "audio": "exam-l1-l11-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l1-l12",
+      "title": "My Day, My Class, My Small Plans",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word wǒ is I or me. Add men and you get wǒmen, we. It is a small change that widens one person into a group.",
+          "say": "The word woh is I or me. Add men and you get woh men, we. It is a small change that widens one person into a group.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l12-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我今天很忙，我们下午见。",
+          "pinyin": "Wǒ jīntiān hěn máng, wǒmen xiàwǔ jiàn.",
+          "translation": "I am busy today; let us meet in the afternoon.",
+          "audio": "exam-l1-l12-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Use wǔ for the number five and wǔfàn for the noon meal. The numeral and the meal share a sound but not a meaning.",
+          "say": "Use woo for the number five and woo fahn for the noon meal. The numeral and the meal share a sound but not a meaning.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l12-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我们五个人吃午饭。",
+          "pinyin": "Wǒmen wǔ ge rén chī wǔfàn.",
+          "translation": "The five of us are eating lunch.",
+          "audio": "exam-l1-l12-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The word xià can mean down or below. In verbs it marks things winding down: xiàbān is leaving work, xiàkè is the end of class, and xià yǔ is rain coming down.",
+          "say": "The word shah can mean down or below. In verbs it marks things winding down: shah bahn is leaving work, shah keh is the end of class, and shah yoo is rain coming down.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l12-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "下课以后下雨了，我们下班晚。",
+          "pinyin": "Xiàkè yǐhòu xià yǔ le, wǒmen xiàbān wǎn.",
+          "translation": "It rained after class, and we finished work late.",
+          "audio": "exam-l1-l12-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The verb xiǎng covers both to think and to want. When you meet xiǎng in a sentence, decide whether it carries an idea or a wish.",
+          "say": "The verb shahng covers both to think and to want. When you meet shahng in a sentence, decide whether it carries an idea or a wish.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l12-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我想现在回家。",
+          "pinyin": "Wǒ xiǎng xiànzài huí jiā.",
+          "translation": "I want to go home now.",
+          "audio": "exam-l1-l12-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The word xiānsheng is a polite way to address a man, rather like Mr. or sir. Use it with a family name or on its own.",
+          "say": "The word shen seng is a polite way to address a man, rather like Mr. or sir. Use it with a family name or on its own.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l12-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "先生，谢谢您！",
+          "pinyin": "Xiānsheng, xièxie nín!",
+          "translation": "Sir, thank you!",
+          "audio": "exam-l1-l12-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The word xiǎo means small. Stack it with other words and you get xiǎopéngyǒu for a child, xiǎoshí for an hour, and xiǎoxué for primary school.",
+          "say": "The word shaow means small. Stack it with other words and you get shaow peng yo for a child, shaow shir for an hour, and shaow shweh for primary school.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l12-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "小朋友，你现在在小学学习，以后要写很多字。",
+          "pinyin": "Xiǎopéngyǒu, nǐ xiànzài zài xiǎoxué xuéxí, yǐhòu yào xiě hěn duō zì.",
+          "translation": "Child, you study at primary school now and will write many characters later.",
+          "audio": "exam-l1-l12-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "english": "I; me",
+          "audio": "exam-l1-l12-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "english": "we; us",
+          "audio": "exam-l1-l12-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "english": "the number five",
+          "audio": "exam-l1-l12-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "午饭",
+          "pinyin": "wǔfàn",
+          "english": "the midday meal",
+          "audio": "exam-l1-l12-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "下",
+          "pinyin": "xià",
+          "english": "down; below; to go down",
+          "audio": "exam-l1-l12-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "english": "to rain",
+          "audio": "exam-l1-l12-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "下班",
+          "pinyin": "xiàbān",
+          "english": "to finish work",
+          "audio": "exam-l1-l12-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "下课",
+          "pinyin": "xiàkè",
+          "english": "for class to end",
+          "audio": "exam-l1-l12-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "english": "to think; to want",
+          "audio": "exam-l1-l12-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "english": "Mr.; sir",
+          "audio": "exam-l1-l12-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "english": "now",
+          "audio": "exam-l1-l12-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "english": "small; little",
+          "audio": "exam-l1-l12-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "小朋友",
+          "pinyin": "xiǎopéngyǒu",
+          "english": "a small child; kid",
+          "audio": "exam-l1-l12-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "小时",
+          "pinyin": "xiǎoshí",
+          "english": "an hour",
+          "audio": "exam-l1-l12-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "小学",
+          "pinyin": "xiǎoxué",
+          "english": "primary school",
+          "audio": "exam-l1-l12-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "小学生",
+          "pinyin": "xiǎoxuéshēng",
+          "english": "a primary school pupil",
+          "audio": "exam-l1-l12-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "english": "afternoon",
+          "audio": "exam-l1-l12-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "english": "to write",
+          "audio": "exam-l1-l12-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "english": "some; a few",
+          "audio": "exam-l1-l12-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "english": "thank you",
+          "audio": "exam-l1-l12-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我今天很忙。",
+          "pinyin": "Wǒ jīntiān hěn máng.",
+          "english": "I am very busy today.",
+          "audio": "exam-l1-l12-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我们五个人一起吃午饭。",
+          "pinyin": "Wǒmen wǔ ge rén yìqǐ chī wǔfàn.",
+          "english": "The five of us have lunch together.",
+          "audio": "exam-l1-l12-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "下午下雨了。",
+          "pinyin": "Xiàwǔ xià yǔ le.",
+          "english": "It rained in the afternoon.",
+          "audio": "exam-l1-l12-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他六点下班。",
+          "pinyin": "Tā liù diǎn xiàbān.",
+          "english": "He leaves work at six.",
+          "audio": "exam-l1-l12-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "下课以后我想回家。",
+          "pinyin": "Xiàkè yǐhòu wǒ xiǎng huí jiā.",
+          "english": "After class I want to go home.",
+          "audio": "exam-l1-l12-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "先生，您叫什么名字？",
+          "pinyin": "Xiānsheng, nín jiào shénme míngzi?",
+          "english": "Sir, what is your name?",
+          "audio": "exam-l1-l12-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "english": "What time is it now?",
+          "audio": "exam-l1-l12-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "小朋友在写字。",
+          "pinyin": "Xiǎopéngyǒu zài xiě zì.",
+          "english": "The child is writing characters.",
+          "audio": "exam-l1-l12-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我等了一个小时。",
+          "pinyin": "Wǒ děng le yí ge xiǎoshí.",
+          "english": "I waited for one hour.",
+          "audio": "exam-l1-l12-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我的弟弟在小学读书，他是小学生。",
+          "pinyin": "Wǒ de dìdi zài xiǎoxué dúshū, tā shì xiǎoxuéshēng.",
+          "english": "My brother studies at primary school; he is a pupil there.",
+          "audio": "exam-l1-l12-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我写了一些字。",
+          "pinyin": "Wǒ xiě le yìxiē zì.",
+          "english": "I wrote a few characters.",
+          "audio": "exam-l1-l12-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "谢谢你们！",
+          "pinyin": "Xièxie nǐmen!",
+          "english": "Thank you all!",
+          "audio": "exam-l1-l12-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l1-l13",
+      "title": "Likes, Days, and New Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The verb xǐhuan means to like. Put it before the thing you enjoy, so wǒ xǐhuan is a simple way to say I like.",
+          "say": "The verb she hwan means to like. Put it before the thing you enjoy, so woh she hwan is a simple way to say I like.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l13-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我喜欢新衣服，你也喜欢。",
+          "pinyin": "Wǒ xǐhuan xīn yīfu, nǐ yě xǐhuan.",
+          "translation": "I like the new clothes, and you like them too.",
+          "audio": "exam-l1-l13-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The word xīngqī means week, and the names of the days build on it. Both xīngqīrì and xīngqītiān point to Sunday.",
+          "say": "The word shing chee means week, and the names of the days build on it. Both shing chee ree and shing chee tyan point to Sunday.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l13-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这个星期天休息，下个星期日学习。",
+          "pinyin": "Zhège xīngqītiān xiūxi, xià ge xīngqīrì xuéxí.",
+          "translation": "Rest this Sunday; study next Sunday.",
+          "audio": "exam-l1-l13-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The root xué means to learn, xuéxí names the activity of studying, and xuéshēng is the person who does it. One root, three jobs.",
+          "say": "The root shweh means to learn, shweh shee names the activity of studying, and shweh seng is the person who does it. One root, three jobs.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l13-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "学生喜欢在学校学习。",
+          "pinyin": "Xuéshēng xǐhuan zài xuéxiào xuéxí.",
+          "translation": "Students like to study at school.",
+          "audio": "exam-l1-l13-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The word xuě is snow. When the sky lets xuě fall, people say xià xuě, literally down snow.",
+          "say": "The word shweh is snow. When the sky lets shweh fall, people say shah shweh, literally down snow.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l13-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "今天下雪，天气很冷。",
+          "pinyin": "Jīntiān xià xuě, tiānqì hěn lěng.",
+          "translation": "It is snowing today and the weather is cold.",
+          "audio": "exam-l1-l13-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The numeral yī is one, and its tone shifts before other tones. From it come yíbàn, half, yìdiǎnr, a little bit, and yìxiē, some.",
+          "say": "The numeral ee is one, and its tone shifts before other tones. From it come ee bahn, half, ee dyanr, a little bit, and ee shyeh, some.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l13-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我要一点儿水，他喝一些茶。",
+          "pinyin": "Wǒ yào yìdiǎnr shuǐ, tā hē yìxiē chá.",
+          "translation": "I want a little water; he drinks some tea.",
+          "audio": "exam-l1-l13-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The word yīfu means clothes, yīshēng is a doctor, and yíxià is one small action. They open with the same sound but lead different lives.",
+          "say": "The word ee foo means clothes, ee seng is a doctor, and ee shah is one small action. They open with the same sound but lead different lives.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l13-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "医生，我穿新衣服，休息一下，好吗？",
+          "pinyin": "Yīshēng, wǒ chuān xīn yīfu, xiūxi yíxià, hǎo ma?",
+          "translation": "Doctor, I am wearing new clothes; may I rest a little?",
+          "audio": "exam-l1-l13-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "english": "to like",
+          "audio": "exam-l1-l13-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "english": "new",
+          "audio": "exam-l1-l13-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "english": "a week",
+          "audio": "exam-l1-l13-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "星期日",
+          "pinyin": "xīngqīrì",
+          "english": "Sunday",
+          "audio": "exam-l1-l13-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "星期天",
+          "pinyin": "xīngqītiān",
+          "english": "Sunday, the spoken form",
+          "audio": "exam-l1-l13-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "english": "to rest",
+          "audio": "exam-l1-l13-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "学",
+          "pinyin": "xué",
+          "english": "to learn; to study",
+          "audio": "exam-l1-l13-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "english": "snow",
+          "audio": "exam-l1-l13-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "学生",
+          "pinyin": "xuéshēng",
+          "english": "a student",
+          "audio": "exam-l1-l13-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "english": "to study; learning",
+          "audio": "exam-l1-l13-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "english": "school",
+          "audio": "exam-l1-l13-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "要",
+          "pinyin": "yào",
+          "english": "to want; to need",
+          "audio": "exam-l1-l13-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "也",
+          "pinyin": "yě",
+          "english": "also; too",
+          "audio": "exam-l1-l13-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "一",
+          "pinyin": "yī",
+          "english": "one",
+          "audio": "exam-l1-l13-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "一半",
+          "pinyin": "yíbàn",
+          "english": "half",
+          "audio": "exam-l1-l13-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "一点儿",
+          "pinyin": "yìdiǎnr",
+          "english": "a little bit",
+          "audio": "exam-l1-l13-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "english": "clothes",
+          "audio": "exam-l1-l13-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "english": "a doctor",
+          "audio": "exam-l1-l13-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "一下",
+          "pinyin": "yíxià",
+          "english": "one small action; briefly",
+          "audio": "exam-l1-l13-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "一些",
+          "pinyin": "yìxiē",
+          "english": "some; a few",
+          "audio": "exam-l1-l13-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我喜欢我的新衣服。",
+          "pinyin": "Wǒ xǐhuan wǒ de xīn yīfu.",
+          "english": "I like my new clothes.",
+          "audio": "exam-l1-l13-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "星期天我们休息。",
+          "pinyin": "Xīngqītiān wǒmen xiūxi.",
+          "english": "We rest on Sundays.",
+          "audio": "exam-l1-l13-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "星期日我去学校。",
+          "pinyin": "Xīngqīrì wǒ qù xuéxiào.",
+          "english": "On Sunday I go to school.",
+          "audio": "exam-l1-l13-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我学习中文，也学习写字。",
+          "pinyin": "Wǒ xuéxí Zhōngwén, yě xuéxí xiě zì.",
+          "english": "I study Chinese and also learn to write characters.",
+          "audio": "exam-l1-l13-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "学生今天在学新字。",
+          "pinyin": "Xuéshēng jīntiān zài xué xīn zì.",
+          "english": "The students are learning new characters today.",
+          "audio": "exam-l1-l13-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "外面下雪了。",
+          "pinyin": "Wàibian xià xuě le.",
+          "english": "It is snowing outside.",
+          "audio": "exam-l1-l13-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "医生，我想休息一下。",
+          "pinyin": "Yīshēng, wǒ xiǎng xiūxi yíxià.",
+          "english": "Doctor, I would like to rest a little.",
+          "audio": "exam-l1-l13-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我要一半。",
+          "pinyin": "Wǒ yào yíbàn.",
+          "english": "I want half.",
+          "audio": "exam-l1-l13-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请给我一些水。",
+          "pinyin": "Qǐng gěi wǒ yìxiē shuǐ.",
+          "english": "Please give me some water.",
+          "audio": "exam-l1-l13-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我会说一点儿中文。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Zhōngwén.",
+          "english": "I can speak a little Chinese.",
+          "audio": "exam-l1-l13-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "一个星期有七天。",
+          "pinyin": "Yí ge xīngqī yǒu qī tiān.",
+          "english": "A week has seven days.",
+          "audio": "exam-l1-l13-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "新学校很大。",
+          "pinyin": "Xīn xuéxiào hěn dà.",
+          "english": "The new school is very big.",
+          "audio": "exam-l1-l13-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l1-l14",
+      "title": "Having, Going, and Time Words",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word yǒu means to have and also there is. Before an adjective, yǒu yìdiǎnr softens the description, rather like a bit.",
+          "say": "The word yo means to have and also there is. Before an adjective, yo ee dyanr softens the description, rather like a bit.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l14-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我有一点儿累，椅子上有人吗？",
+          "pinyin": "Wǒ yǒu yìdiǎnr lèi, yǐzi shàng yǒu rén ma?",
+          "translation": "I am a bit tired; is anyone on the chair?",
+          "audio": "exam-l1-l14-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The word yīyuàn is a hospital and yīshēng is a doctor. Both begin with the same opening sound and often appear in the same conversation.",
+          "say": "The word ee ywan is a hospital and ee seng is a doctor. Both begin with the same opening sound and often appear in the same conversation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l14-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "医生在医院，我在家里。",
+          "pinyin": "Yīshēng zài yīyuàn, wǒ zài jiā lǐ.",
+          "translation": "The doctor is at the hospital; I am at home.",
+          "audio": "exam-l1-l14-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The word zài can be a verb meaning to be at, as in wǒ zài xuéxiào. It also means again in zàijiàn, the standard way to say goodbye.",
+          "say": "The word dzai can be a verb meaning to be at, as in woh dzai shweh shaow. It also means again in dzai jyan, the standard way to say goodbye.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l14-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "再见！我下个月再来看你。",
+          "pinyin": "Zàijiàn! Wǒ xià ge yuè zài lái kàn nǐ.",
+          "translation": "Goodbye! I will come see you again next month.",
+          "audio": "exam-l1-l14-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The word zǎo means early, and it also opens the words for breakfast and morning: zǎofàn and zǎoshang.",
+          "say": "The word dzaow means early, and it also opens the words for breakfast and morning: dzaow fahn and dzaow shahng.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l14-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "早上吃早饭，你今天很早。",
+          "pinyin": "Zǎoshang chī zǎofàn, nǐ jīntiān hěn zǎo.",
+          "translation": "You are eating breakfast in the morning; you are early today.",
+          "audio": "exam-l1-l14-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The word zěnme asks how, while zěnmeyàng asks how is it or what do you think. Both keep a conversation open and friendly.",
+          "say": "The word dzen meh asks how, while dzen meh yahng asks how is it or what do you think. Both keep a conversation open and friendly.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l14-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "你怎么找？这个学校怎么样？",
+          "pinyin": "Nǐ zěnme zhǎo? Zhège xuéxiào zěnmeyàng?",
+          "translation": "How do you look for it? How is this school?",
+          "audio": "exam-l1-l14-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The word zhè means this. Add biān and you get zhèbiān, over here, a handy way to point without raising your voice.",
+          "say": "The word jeh means this. Add byen and you get jeh byen, over here, a handy way to point without raising your voice.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l14-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这边下雨，那边下雪，你最喜欢哪边？",
+          "pinyin": "Zhèbiān xià yǔ, nàbiān xià xuě, nǐ zuì xǐhuan nǎ biān?",
+          "translation": "It is raining here and snowing there; which side do you like best?",
+          "audio": "exam-l1-l14-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "english": "a hospital",
+          "audio": "exam-l1-l14-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "english": "a chair",
+          "audio": "exam-l1-l14-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "english": "to have; there is",
+          "audio": "exam-l1-l14-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "有的",
+          "pinyin": "yǒude",
+          "english": "some; some ones",
+          "audio": "exam-l1-l14-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "有些",
+          "pinyin": "yǒuxiē",
+          "english": "some; a few",
+          "audio": "exam-l1-l14-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "有（一）点儿",
+          "pinyin": "yǒu(yì)diǎnr",
+          "english": "a little; somewhat",
+          "audio": "exam-l1-l14-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "english": "rain",
+          "audio": "exam-l1-l14-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "english": "a unit of money",
+          "audio": "exam-l1-l14-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "english": "a month; the moon",
+          "audio": "exam-l1-l14-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "再",
+          "pinyin": "zài",
+          "english": "again; then",
+          "audio": "exam-l1-l14-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "在",
+          "pinyin": "zài",
+          "english": "to be at; in",
+          "audio": "exam-l1-l14-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "english": "goodbye",
+          "audio": "exam-l1-l14-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "english": "early",
+          "audio": "exam-l1-l14-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "早饭",
+          "pinyin": "zǎofàn",
+          "english": "breakfast",
+          "audio": "exam-l1-l14-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "english": "morning",
+          "audio": "exam-l1-l14-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "english": "how; why",
+          "audio": "exam-l1-l14-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng",
+          "english": "how is it; what about",
+          "audio": "exam-l1-l14-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "english": "to look for",
+          "audio": "exam-l1-l14-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "english": "this",
+          "audio": "exam-l1-l14-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "这边",
+          "pinyin": "zhèbiān",
+          "english": "over here",
+          "audio": "exam-l1-l14-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "医院在那边。",
+          "pinyin": "Yīyuàn zài nàbiān.",
+          "english": "The hospital is over there.",
+          "audio": "exam-l1-l14-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "椅子上有一本书。",
+          "pinyin": "Yǐzi shàng yǒu yì běn shū.",
+          "english": "There is a book on the chair.",
+          "audio": "exam-l1-l14-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "有些人喜欢下雨，有的人喜欢雪。",
+          "pinyin": "Yǒuxiē rén xǐhuan xià yǔ, yǒude rén xǐhuan xuě.",
+          "english": "Some people like rain, and some like snow.",
+          "audio": "exam-l1-l14-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "今天有一点儿冷。",
+          "pinyin": "Jīntiān yǒu yìdiǎnr lěng.",
+          "english": "It is a little cold today.",
+          "audio": "exam-l1-l14-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这本书十元。",
+          "pinyin": "Zhè běn shū shí yuán.",
+          "english": "This book is ten yuan.",
+          "audio": "exam-l1-l14-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "下个月我去中国。",
+          "pinyin": "Xià ge yuè wǒ qù Zhōngguó.",
+          "english": "Next month I am going to China.",
+          "audio": "exam-l1-l14-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "明天再来。",
+          "pinyin": "Míngtiān zài lái.",
+          "english": "Come again tomorrow.",
+          "audio": "exam-l1-l14-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我在学校等你。",
+          "pinyin": "Wǒ zài xuéxiào děng nǐ.",
+          "english": "I will wait for you at school.",
+          "audio": "exam-l1-l14-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "早上我吃早饭。",
+          "pinyin": "Zǎoshang wǒ chī zǎofàn.",
+          "english": "In the morning I eat breakfast.",
+          "audio": "exam-l1-l14-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "你今天怎么这么早？",
+          "pinyin": "Nǐ jīntiān zěnme zhème zǎo?",
+          "english": "Why are you so early today?",
+          "audio": "exam-l1-l14-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "你的学校怎么样？",
+          "pinyin": "Nǐ de xuéxiào zěnmeyàng?",
+          "english": "How is your school?",
+          "audio": "exam-l1-l14-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我在找我的朋友，请你到这边来。",
+          "pinyin": "Wǒ zài zhǎo wǒ de péngyou, qǐng nǐ dào zhèbiān lái.",
+          "english": "I am looking for my friend; please come over here.",
+          "audio": "exam-l1-l14-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l1-l15",
+      "title": "Here, There, and Things We Do",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word zhè means this. Pair it with ge and you get zhège, this one, the most common way to point at a single thing.",
+          "say": "The word jeh means this. Pair it with geh and you get jeh geh, this one, the most common way to point at a single thing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l15-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这个是我的，那个是你的。",
+          "pinyin": "Zhège shì wǒ de, nàge shì nǐ de.",
+          "translation": "This one is mine; that one is yours.",
+          "audio": "exam-l1-l15-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Here comes in two flavors: zhèlǐ and zhèr mean the same thing. The short form zhèr is what you will hear in everyday conversation.",
+          "say": "Here comes in two flavors: jeh lee and jer mean the same thing. The short form jer is what you will hear in everyday conversation.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l15-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这里有人吗？没有，这儿很安静。",
+          "pinyin": "Zhèlǐ yǒu rén ma? Méiyǒu, zhèr hěn ānjìng.",
+          "translation": "Is anyone here? No, it is quiet here.",
+          "audio": "exam-l1-l15-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The word zhēn means really. It sits in front of an adjective to add emphasis, as in zhēn hǎokàn, really good-looking.",
+          "say": "The word jen means really. It sits in front of an adjective to add emphasis, as in jen how kahn, really good-looking.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l15-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这件衣服真好看！",
+          "pinyin": "Zhè jiàn yīfu zhēn hǎokàn!",
+          "translation": "This piece of clothing is really nice!",
+          "audio": "exam-l1-l15-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The word zhèngzài marks an action happening right now. Put it before the verb: tā zhèngzài zuò fàn means she is cooking at this moment.",
+          "say": "The word jeng dzai marks an action happening right now. Put it before the verb: tah jeng dzai dwoh fahn means she is cooking at this moment.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l15-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我正在写字，他正在做饭。",
+          "pinyin": "Wǒ zhèngzài xiě zì, tā zhèngzài zuò fàn.",
+          "translation": "I am writing characters; he is cooking.",
+          "audio": "exam-l1-l15-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "These two sound alike but do different jobs: zhī means only, while zhīdào means to know. Listen for the second syllable to tell them apart.",
+          "say": "These two sound alike but do different jobs: jr means only, while jr daow means to know. Listen for the second syllable to tell them apart.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l15-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我只知道一点，你知道多少？",
+          "pinyin": "Wǒ zhǐ zhīdào yìdiǎn, nǐ zhīdào duōshao?",
+          "translation": "I only know a little; how much do you know?",
+          "audio": "exam-l1-l15-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "The word Zhōngguó is China and Zhōngwén is the Chinese language. Two more useful neighbors are zhōngwǔ for noon and zhōngxué for middle school.",
+          "say": "The word jong gwoh is China and jong wen is the Chinese language. Two more useful neighbors are jong woo for noon and jong shweh for middle school.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l1-l15-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "中国中学生中午坐在桌子旁边写字。",
+          "pinyin": "Zhōngguó zhōngxuéshēng zhōngwǔ zuò zài zhuōzi pángbiān xiě zì.",
+          "translation": "The Chinese middle school student sits at the table at noon writing characters.",
+          "audio": "exam-l1-l15-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "这个",
+          "pinyin": "zhège",
+          "english": "this one; this",
+          "audio": "exam-l1-l15-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "这里",
+          "pinyin": "zhèlǐ",
+          "english": "here",
+          "audio": "exam-l1-l15-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "english": "really; truly",
+          "audio": "exam-l1-l15-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "english": "in the middle of doing",
+          "audio": "exam-l1-l15-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "这儿",
+          "pinyin": "zhèr",
+          "english": "here, the spoken form",
+          "audio": "exam-l1-l15-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "这些",
+          "pinyin": "zhèxiē",
+          "english": "these",
+          "audio": "exam-l1-l15-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "只",
+          "pinyin": "zhī",
+          "english": "only; just",
+          "audio": "exam-l1-l15-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "english": "to know",
+          "audio": "exam-l1-l15-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "english": "China",
+          "audio": "exam-l1-l15-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "中文",
+          "pinyin": "Zhōngwén",
+          "english": "the Chinese language",
+          "audio": "exam-l1-l15-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "english": "noon; midday",
+          "audio": "exam-l1-l15-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "中学",
+          "pinyin": "zhōngxué",
+          "english": "middle school",
+          "audio": "exam-l1-l15-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "中学生",
+          "pinyin": "zhōngxuéshēng",
+          "english": "a middle school student",
+          "audio": "exam-l1-l15-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "english": "to live; to stay",
+          "audio": "exam-l1-l15-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "english": "a table",
+          "audio": "exam-l1-l15-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "字",
+          "pinyin": "zì",
+          "english": "a character; a word",
+          "audio": "exam-l1-l15-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "english": "to sit",
+          "audio": "exam-l1-l15-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "english": "to do; to make",
+          "audio": "exam-l1-l15-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "做饭",
+          "pinyin": "zuò fàn",
+          "english": "to cook",
+          "audio": "exam-l1-l15-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "english": "yesterday",
+          "audio": "exam-l1-l15-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这个字真好看。",
+          "pinyin": "Zhège zì zhēn hǎokàn.",
+          "english": "This character is really beautiful.",
+          "audio": "exam-l1-l15-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这里很安静。",
+          "pinyin": "Zhèlǐ hěn ānjìng.",
+          "english": "It is very quiet here.",
+          "audio": "exam-l1-l15-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他正在做饭。",
+          "pinyin": "Tā zhèngzài zuò fàn.",
+          "english": "He is cooking right now.",
+          "audio": "exam-l1-l15-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我的书在桌子上。",
+          "pinyin": "Wǒ de shū zài zhuōzi shàng.",
+          "english": "My book is on the table.",
+          "audio": "exam-l1-l15-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "请坐，这儿有椅子。",
+          "pinyin": "Qǐng zuò, zhèr yǒu yǐzi.",
+          "english": "Please sit; there is a chair here.",
+          "audio": "exam-l1-l15-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这些学生都在中学学习。",
+          "pinyin": "Zhèxiē xuéshēng dōu zài zhōngxué xuéxí.",
+          "english": "These students all study at middle school.",
+          "audio": "exam-l1-l15-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我只知道他的名字。",
+          "pinyin": "Wǒ zhǐ zhīdào tā de míngzi.",
+          "english": "I only know his name.",
+          "audio": "exam-l1-l15-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我在中国学习中文。",
+          "pinyin": "Wǒ zài Zhōngguó xuéxí Zhōngwén.",
+          "english": "I study Chinese in China.",
+          "audio": "exam-l1-l15-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "中午我和同学吃饭。",
+          "pinyin": "Zhōngwǔ wǒ hé tóngxué chī fàn.",
+          "english": "At noon I eat with my classmates.",
+          "audio": "exam-l1-l15-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我住在学校附近。",
+          "pinyin": "Wǒ zhù zài xuéxiào fùjìn.",
+          "english": "I live near the school.",
+          "audio": "exam-l1-l15-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "昨天我做了一件事。",
+          "pinyin": "Zuótiān wǒ zuò le yí jiàn shì.",
+          "english": "Yesterday I did something.",
+          "audio": "exam-l1-l15-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "中学生正在写字。",
+          "pinyin": "Zhōngxuéshēng zhèngzài xiě zì.",
+          "english": "The middle school student is writing characters.",
+          "audio": "exam-l1-l15-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

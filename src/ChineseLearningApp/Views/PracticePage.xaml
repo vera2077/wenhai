@@ -1,0 +1,84 @@
+<UserControl FontFamily="{StaticResource AppFontFamily}"
+    x:Class="ChineseLearningApp.Views.PracticePage"
+    x:Name="PracticeRoot"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid x:Name="PracticeGrid" Padding="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Practice" FontSize="28" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="1" Text="{Binding ProgressText}" Opacity="0.7" Margin="0,6,0,16" />
+
+        <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Visible">
+            <Border
+                Padding="12"
+                CornerRadius="8"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                <StackPanel Spacing="8">
+                    <TextBlock Text="{Binding Current.Prompt}" FontSize="20" TextWrapping="Wrap" />
+                    <TextBlock Text="{Binding Current.Subtext}" FontSize="14" Opacity="0.7" TextWrapping="Wrap" />
+                    <ItemsControl ItemsSource="{Binding Current.Options}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel Spacing="8" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button
+                                    Content="{Binding}"
+                                    HorizontalAlignment="Stretch"
+                                    HorizontalContentAlignment="Left"
+                                    Command="{Binding ElementName=PracticeRoot, Path=DataContext.SelectOptionCommand}"
+                                    CommandParameter="{Binding}"
+                                    IsEnabled="{Binding ElementName=PracticeRoot, Path=DataContext.CanSelectOption}" />
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <Button
+                        Content="Listen"
+                        Command="{Binding PlayAudioCommand}"
+                        IsEnabled="{Binding CanListen}"
+                        HorizontalAlignment="Left" />
+                </StackPanel>
+            </Border>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="3" Margin="0,8,0,0">
+            <TextBlock Text="{Binding Feedback}" TextWrapping="Wrap" MinHeight="24" />
+            <TextBlock Text="{Binding NoticeText}" FontSize="13" Opacity="0.7" TextWrapping="Wrap" />
+        </StackPanel>
+
+        <Grid Grid.Row="4" ColumnSpacing="12" Margin="0,8,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Button
+                Content="Next question"
+                Command="{Binding NextCommand}"
+                IsEnabled="{Binding CanAdvance}"
+                VerticalAlignment="Center" />
+            <TextBlock
+                Grid.Column="1"
+                Text="{Binding CompletionText}"
+                TextWrapping="Wrap"
+                VerticalAlignment="Center"
+                Visibility="{Binding IsComplete, Converter={StaticResource BoolToVisibility}}" />
+            <Button
+                Grid.Column="2"
+                Content="Back to path"
+                Command="{Binding ElementName=PracticeRoot, Path=DataContext.NavigatePathCommand}"
+                Visibility="{Binding IsComplete, Converter={StaticResource BoolToVisibility}}"
+                VerticalAlignment="Center" />
+        </Grid>
+    </Grid>
+</UserControl>

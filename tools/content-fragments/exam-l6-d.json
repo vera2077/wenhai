@@ -1,0 +1,776 @@
+{
+  "level": 6,
+  "unitId": "hsk6-u1",
+  "lessons": [
+    {
+      "id": "exam-l6-l16",
+      "title": "Public Life and Shared Work",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words built around public life and shared work. Several terms begin with a syllable meaning public or work, so listen closely to the tone differences between the verbs for supplying and the nouns for official matters.",
+          "say": "This lesson gathers words built around public life and shared work. Several terms begin with a syllable meaning public or work, so listen closely to the tone differences between the verbs for supplying and the nouns for official matters.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l16-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "公告贴出来了，工地要停工一天。",
+          "pinyin": "Gōnggào tiē chūlái le, gōngdì yào tínggōng yì tiān.",
+          "translation": "The notice is posted; the construction site will stop work for one day.",
+          "audio": "exam-l6-l16-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "One verb here means to attack, while a near neighbor means to supply. They sound similar but belong to very different contexts: one describes force, the other describes resources. The word for goods supplied usually carries a falling tone where the word for provisions carries a rising one.",
+          "say": "One verb here means to attack, while a near neighbor means to supply. They sound similar but belong to very different contexts: one describes force, the other describes resources. The word for goods supplied usually carries a falling tone where the word for provisions carries a rising one.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l16-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "供给跟不上，供应就紧张了。",
+          "pinyin": "Gōngjǐ gēn bu shàng, gōngyìng jiù jǐnzhāng le.",
+          "translation": "When provision cannot keep up, supply becomes tight.",
+          "audio": "exam-l6-l16-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Fairness and public recognition are frequent partners. The word for citizen often stands beside the word meaning impartial, and official statements are usually addressed to the whole public rather than to one person. This is the register of news reports and civic writing.",
+          "say": "Fairness and public recognition are frequent partners. The word for citizen often stands beside the word meaning impartial, and official statements are usually addressed to the whole public rather than to one person. This is the register of news reports and civic writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l16-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "公民们都说这个办法公正。",
+          "pinyin": "Gōngmín men dōu shuō zhège bànfǎ gōngzhèng.",
+          "translation": "The citizens all say this method is fair.",
+          "audio": "exam-l6-l16-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Effort and result form another cluster. One noun refers to time and energy spent, another names the effect a medicine or method produces, and a third identifies one step in a sequence of work. They are not interchangeable, even when an English translation seems close.",
+          "say": "Effort and result form another cluster. One noun refers to time and energy spent, another names the effect a medicine or method produces, and a third identifies one step in a sequence of work. They are not interchangeable, even when an English translation seems close.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l16-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "花了工夫，功效才明显。",
+          "pinyin": "Huā le gōngfu, gōngxiào cái míngxiǎn.",
+          "translation": "Only after the effort was the effect clear.",
+          "audio": "exam-l6-l16-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Direction words also appear here. One verb means to turn, and its companion describes going around a corner. A related noun names a narrow channel dug into the ground, while a larger term describes an immense stretch of land. Each suits a different scale of description.",
+          "say": "Direction words also appear here. One verb means to turn, and its companion describes going around a corner. A related noun names a narrow channel dug into the ground, while a larger term describes an immense stretch of land. Each suits a different scale of description.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l16-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他拐弯时掉进了沟里。",
+          "pinyin": "Tā guǎiwān shí diào jìn le gōu lǐ.",
+          "translation": "He fell into the ditch while turning the corner.",
+          "audio": "exam-l6-l16-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Care and authority close the set. A formal word for care combines concern with affection, while the term for authorities marks information released by an office. The plain word for an official appears often in older stories and in compounds, not usually as a form of address.",
+          "say": "Care and authority close the set. A formal word for care combines concern with affection, while the term for authorities marks information released by an office. The plain word for an official appears often in older stories and in compounds, not usually as a form of address.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l16-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "官方很关爱这些孩子。",
+          "pinyin": "Guānfāng hěn guān'ài zhèxiē háizi.",
+          "translation": "The authorities care deeply about these children.",
+          "audio": "exam-l6-l16-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "公安", "pinyin": "gōng'ān", "english": "public security affairs; the police service", "audio": "exam-l6-l16-v1.mp3" },
+        { "id": "v2", "hanzi": "工地", "pinyin": "gōngdì", "english": "a construction site", "audio": "exam-l6-l16-v2.mp3" },
+        { "id": "v3", "hanzi": "工夫", "pinyin": "gōngfu", "english": "time and effort spent on something", "audio": "exam-l6-l16-v3.mp3" },
+        { "id": "v4", "hanzi": "公告", "pinyin": "gōnggào", "english": "a public notice; to announce publicly", "audio": "exam-l6-l16-v4.mp3" },
+        { "id": "v5", "hanzi": "巩固", "pinyin": "gǒnggù", "english": "to strengthen; made firm", "audio": "exam-l6-l16-v5.mp3" },
+        { "id": "v6", "hanzi": "共计", "pinyin": "gòngjì", "english": "to add up to; in total", "audio": "exam-l6-l16-v6.mp3" },
+        { "id": "v7", "hanzi": "供给", "pinyin": "gōngjǐ", "english": "to provide what is needed; provisions", "audio": "exam-l6-l16-v7.mp3" },
+        { "id": "v8", "hanzi": "攻击", "pinyin": "gōngjī", "english": "to attack with force or words", "audio": "exam-l6-l16-v8.mp3" },
+        { "id": "v9", "hanzi": "公开", "pinyin": "gōngkāi", "english": "open to everyone; to make known", "audio": "exam-l6-l16-v9.mp3" },
+        { "id": "v10", "hanzi": "公民", "pinyin": "gōngmín", "english": "a member of a state with rights", "audio": "exam-l6-l16-v10.mp3" },
+        { "id": "v11", "hanzi": "公认", "pinyin": "gōngrèn", "english": "widely acknowledged as true", "audio": "exam-l6-l16-v11.mp3" },
+        { "id": "v12", "hanzi": "功效", "pinyin": "gōngxiào", "english": "the useful effect of a method or drug", "audio": "exam-l6-l16-v12.mp3" },
+        { "id": "v13", "hanzi": "工序", "pinyin": "gōngxù", "english": "one stage in a manufacturing sequence", "audio": "exam-l6-l16-v13.mp3" },
+        { "id": "v14", "hanzi": "公益", "pinyin": "gōngyì", "english": "work done for the common good", "audio": "exam-l6-l16-v14.mp3" },
+        { "id": "v15", "hanzi": "供应", "pinyin": "gōngyìng", "english": "to keep goods or services available", "audio": "exam-l6-l16-v15.mp3" },
+        { "id": "v16", "hanzi": "公元", "pinyin": "gōngyuán", "english": "the common era; year numbering", "audio": "exam-l6-l16-v16.mp3" },
+        { "id": "v17", "hanzi": "公正", "pinyin": "gōngzhèng", "english": "fair and unbiased in judgment", "audio": "exam-l6-l16-v17.mp3" },
+        { "id": "v18", "hanzi": "公众", "pinyin": "gōngzhòng", "english": "the general body of people", "audio": "exam-l6-l16-v18.mp3" },
+        { "id": "v19", "hanzi": "公主", "pinyin": "gōngzhǔ", "english": "a king's daughter", "audio": "exam-l6-l16-v19.mp3" },
+        { "id": "v20", "hanzi": "沟", "pinyin": "gōu", "english": "a narrow ditch or trench", "audio": "exam-l6-l16-v20.mp3" },
+        { "id": "v21", "hanzi": "构造", "pinyin": "gòuzào", "english": "the way something is built; structure", "audio": "exam-l6-l16-v21.mp3" },
+        { "id": "v22", "hanzi": "顾", "pinyin": "gù", "english": "to look after; to pay attention to", "audio": "exam-l6-l16-v22.mp3" },
+        { "id": "v23", "hanzi": "拐", "pinyin": "guǎi", "english": "to turn off a path; to kidnap", "audio": "exam-l6-l16-v23.mp3" },
+        { "id": "v24", "hanzi": "拐弯", "pinyin": "guǎiwān", "english": "to go around a bend", "audio": "exam-l6-l16-v24.mp3" },
+        { "id": "v25", "hanzi": "罐", "pinyin": "guàn", "english": "a jar, can, or tank", "audio": "exam-l6-l16-v25.mp3" },
+        { "id": "v26", "hanzi": "官", "pinyin": "guān", "english": "an official; a government post", "audio": "exam-l6-l16-v26.mp3" },
+        { "id": "v27", "hanzi": "关爱", "pinyin": "guān’ài", "english": "to care for with affection", "audio": "exam-l6-l16-v27.mp3" },
+        { "id": "v28", "hanzi": "管道", "pinyin": "guǎndào", "english": "a pipe or pipeline", "audio": "exam-l6-l16-v28.mp3" },
+        { "id": "v29", "hanzi": "官方", "pinyin": "guānfāng", "english": "coming from the authorities", "audio": "exam-l6-l16-v29.mp3" },
+        { "id": "v30", "hanzi": "广阔", "pinyin": "guǎngkuò", "english": "vast and open in extent", "audio": "exam-l6-l16-v30.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "公安人员在学校门口维持秩序。", "pinyin": "Gōng'ān rényuán zài xuéxiào ménkǒu wéichí zhìxù.", "english": "Public security officers keep order at the school gate.", "audio": "exam-l6-l16-s1.mp3" },
+        { "id": "s2", "hanzi": "工地的工人正在挖一条沟。", "pinyin": "Gōngdì de gōngrén zhèngzài wā yì tiáo gōu.", "english": "Workers at the construction site are digging a ditch.", "audio": "exam-l6-l16-s2.mp3" },
+        { "id": "s3", "hanzi": "他花了不少工夫才学会这道工序。", "pinyin": "Tā huā le bù shǎo gōngfu cái xuéhuì zhè dào gōngxù.", "english": "It took him quite a bit of effort to learn this production step.", "audio": "exam-l6-l16-s3.mp3" },
+        { "id": "s4", "hanzi": "公告说，明天的活动向公众公开。", "pinyin": "Gōnggào shuō, míngtiān de huódòng xiàng gōngzhòng gōngkāi.", "english": "The notice says tomorrow's event is open to the public.", "audio": "exam-l6-l16-s4.mp3" },
+        { "id": "s5", "hanzi": "这次维修巩固了桥梁的构造。", "pinyin": "Zhè cì wéixiū gǒnggù le qiáoliáng de gòuzào.", "english": "This repair strengthened the structure of the bridge.", "audio": "exam-l6-l16-s5.mp3" },
+        { "id": "s6", "hanzi": "费用共计三千元，由公益基金供给。", "pinyin": "Fèiyòng gòngjì sānqiān yuán, yóu gōngyì jījīn gōngjǐ.", "english": "The costs total three thousand yuan, supplied by a public welfare fund.", "audio": "exam-l6-l16-s6.mp3" },
+        { "id": "s7", "hanzi": "攻击别人解决不了问题。", "pinyin": "Gōngjī biérén jiějué bu liǎo wèntí.", "english": "Attacking other people does not solve the problem.", "audio": "exam-l6-l16-s7.mp3" },
+        { "id": "s8", "hanzi": "每位公民都希望得到公正的对待。", "pinyin": "Měi wèi gōngmín dōu xīwàng dédào gōngzhèng de duìdài.", "english": "Every citizen hopes to be treated fairly.", "audio": "exam-l6-l16-s8.mp3" },
+        { "id": "s9", "hanzi": "这种药的公认功效还需要验证。", "pinyin": "Zhè zhǒng yào de gōngrèn gōngxiào hái xūyào yànzhèng.", "english": "The widely acknowledged efficacy of this medicine still needs verification.", "audio": "exam-l6-l16-s9.mp3" },
+        { "id": "s10", "hanzi": "供应紧张时，管道和罐都要检查。", "pinyin": "Gōngyìng jǐnzhāng shí, guǎndào hé guàn dōu yào jiǎnchá.", "english": "When supply is tight, both pipelines and tanks must be checked.", "audio": "exam-l6-l16-s10.mp3" },
+        { "id": "s11", "hanzi": "公元八世纪，公主来到这片广阔的土地。", "pinyin": "Gōngyuán bā shìjì, gōngzhǔ láidào zhè piàn guǎngkuò de tǔdì.", "english": "In the eighth century of the common era, a princess came to this vast land.", "audio": "exam-l6-l16-s11.mp3" },
+        { "id": "s12", "hanzi": "他顾着拐弯，没注意官方人员的关爱。", "pinyin": "Tā gù zhe guǎiwān, méi zhùyì guānfāng rényuán de guān'ài.", "english": "He was busy turning and missed the care shown by the official staff.", "audio": "exam-l6-l16-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l6-l17",
+      "title": "Looking Back, Moving Forward",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Several words in this set combine the idea of looking with different purposes: touring a place, admiring a view, and showing concern for a person. The shared first syllable does not make them interchangeable, and context decides which one fits.",
+          "say": "Several words in this set combine the idea of looking with different purposes: touring a place, admiring a view, and showing concern for a person. The shared first syllable does not make them interchangeable, and context decides which one fits.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l17-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "观光过后，大家去观赏古迹。",
+          "pinyin": "Guānguāng guòhòu, dàjiā qù guānshǎng gǔjì.",
+          "translation": "After the tour, everyone went to appreciate the historic sites.",
+          "audio": "exam-l6-l17-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Rules and planning form a close group. One noun names an accepted standard, another names the plan itself, and a third refers to the unwritten rules of proper behavior. A formal register is expected when officials are involved.",
+          "say": "Rules and planning form a close group. One noun names an accepted standard, another names the plan itself, and a third refers to the unwritten rules of proper behavior. A formal register is expected when officials are involved.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l17-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "官员按规矩办事，规划很清楚。",
+          "pinyin": "Guānyuán àn guīju bànshì, guīhuà hěn qīngchu.",
+          "translation": "The officials handle matters by the rules, and the plan is clear.",
+          "audio": "exam-l6-l17-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Returning has two faces here. One verb is broad and can mean to go back or to belong to a group, while a more specific verb is reserved for giving borrowed things back. The noun for a track or orbit sits in the same sound family but describes a path.",
+          "say": "Returning has two faces here. One verb is broad and can mean to go back or to belong to a group, while a more specific verb is reserved for giving borrowed things back. The noun for a track or orbit sits in the same sound family but describes a path.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l17-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "借的东西要归还，大家游玩后要归队。",
+          "pinyin": "Jiè de dōngxi yào guīhuán, dàjiā yóuwán hòu yào guīduì.",
+          "translation": "Borrowed things must be returned, and everyone must rejoin the group after the outing.",
+          "audio": "exam-l6-l17-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Family and feeling appear together. The word for a paternal aunt is warm and informal, while the term for loneliness describes a state of being alone. A formal verb for care is often used by institutions rather than by close friends.",
+          "say": "Family and feeling appear together. The word for a paternal aunt is warm and informal, while the term for loneliness describes a state of being alone. A formal verb for care is often used by institutions rather than by close friends.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l17-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "姑姑的关怀让我不再孤独。",
+          "pinyin": "Gūgu de guānhuái ràng wǒ bú zài gūdú.",
+          "translation": "My aunt's care keeps me from being lonely.",
+          "audio": "exam-l6-l17-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "National vocabulary is very productive here. The words for flag, anthem, treasure, and conditions all share a root meaning country or state. A related term describes goods made at home, and another marks a stage of transition.",
+          "say": "National vocabulary is very productive here. The words for flag, anthem, treasure, and conditions all share a root meaning country or state. A related term describes goods made at home, and another marks a stage of transition.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l17-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "国宝和国旗都代表国家。",
+          "pinyin": "Guóbǎo hé guóqí dōu dàibiǎo guójiā.",
+          "translation": "The national treasure and the flag both represent the country.",
+          "audio": "exam-l6-l17-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Objects and markets round out the lesson. A plain noun for a stick can be literal or figurative, while the words for stock and stock market belong to finance. An adjective for old-fashioned style often describes ideas or clothes that are no longer current.",
+          "say": "Objects and markets round out the lesson. A plain noun for a stick can be literal or figurative, while the words for stock and stock market belong to finance. An adjective for old-fashioned style often describes ideas or clothes that are no longer current.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l17-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别用过时的想法去看股市和股票。",
+          "pinyin": "Bié yòng guòshí de xiǎngfǎ qù kàn gǔshì hé gǔpiào.",
+          "translation": "Do not look at the stock market and shares with outdated ideas.",
+          "audio": "exam-l6-l17-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "观光", "pinyin": "guānguāng", "english": "to tour a place as a visitor", "audio": "exam-l6-l17-v1.mp3" },
+        { "id": "v2", "hanzi": "关怀", "pinyin": "guānhuái", "english": "to show thoughtful concern for", "audio": "exam-l6-l17-v2.mp3" },
+        { "id": "v3", "hanzi": "关联", "pinyin": "guānlián", "english": "to be connected; a relation", "audio": "exam-l6-l17-v3.mp3" },
+        { "id": "v4", "hanzi": "观赏", "pinyin": "guānshǎng", "english": "to watch and appreciate", "audio": "exam-l6-l17-v4.mp3" },
+        { "id": "v5", "hanzi": "官员", "pinyin": "guānyuán", "english": "a person holding public office", "audio": "exam-l6-l17-v5.mp3" },
+        { "id": "v6", "hanzi": "古典", "pinyin": "gǔdiǎn", "english": "classical in style or era", "audio": "exam-l6-l17-v6.mp3" },
+        { "id": "v7", "hanzi": "孤独", "pinyin": "gūdú", "english": "alone and feeling lonely", "audio": "exam-l6-l17-v7.mp3" },
+        { "id": "v8", "hanzi": "姑姑", "pinyin": "gūgu", "english": "father's sister; paternal aunt", "audio": "exam-l6-l17-v8.mp3" },
+        { "id": "v9", "hanzi": "跪", "pinyin": "guì", "english": "to get down on one's knees", "audio": "exam-l6-l17-v9.mp3" },
+        { "id": "v10", "hanzi": "归", "pinyin": "guī", "english": "to return; to belong to", "audio": "exam-l6-l17-v10.mp3" },
+        { "id": "v11", "hanzi": "轨道", "pinyin": "guǐdào", "english": "a rail track or a path in space", "audio": "exam-l6-l17-v11.mp3" },
+        { "id": "v12", "hanzi": "规范", "pinyin": "guīfàn", "english": "a standard; to regulate conduct", "audio": "exam-l6-l17-v12.mp3" },
+        { "id": "v13", "hanzi": "规划", "pinyin": "guīhuà", "english": "a plan for future development", "audio": "exam-l6-l17-v13.mp3" },
+        { "id": "v14", "hanzi": "归还", "pinyin": "guīhuán", "english": "to give something back", "audio": "exam-l6-l17-v14.mp3" },
+        { "id": "v15", "hanzi": "规矩", "pinyin": "guīju", "english": "customary rules of behavior", "audio": "exam-l6-l17-v15.mp3" },
+        { "id": "v16", "hanzi": "贵重", "pinyin": "guìzhòng", "english": "worth a great deal", "audio": "exam-l6-l17-v16.mp3" },
+        { "id": "v17", "hanzi": "古迹", "pinyin": "gǔjì", "english": "a site left from ancient times", "audio": "exam-l6-l17-v17.mp3" },
+        { "id": "v18", "hanzi": "棍", "pinyin": "gùn", "english": "a thick round stick", "audio": "exam-l6-l17-v18.mp3" },
+        { "id": "v19", "hanzi": "国宝", "pinyin": "guóbǎo", "english": "a treasure prized by a nation", "audio": "exam-l6-l17-v19.mp3" },
+        { "id": "v20", "hanzi": "国产", "pinyin": "guóchǎn", "english": "made within the country", "audio": "exam-l6-l17-v20.mp3" },
+        { "id": "v21", "hanzi": "过渡", "pinyin": "guòdù", "english": "a passage from one state to another", "audio": "exam-l6-l17-v21.mp3" },
+        { "id": "v22", "hanzi": "国歌", "pinyin": "guógē", "english": "the official song of a state", "audio": "exam-l6-l17-v22.mp3" },
+        { "id": "v23", "hanzi": "过后", "pinyin": "guòhòu", "english": "at a time afterward", "audio": "exam-l6-l17-v23.mp3" },
+        { "id": "v24", "hanzi": "国旗", "pinyin": "guóqí", "english": "the flag of a country", "audio": "exam-l6-l17-v24.mp3" },
+        { "id": "v25", "hanzi": "国情", "pinyin": "guóqíng", "english": "the particular conditions of a country", "audio": "exam-l6-l17-v25.mp3" },
+        { "id": "v26", "hanzi": "过时", "pinyin": "guòshí", "english": "no longer current or fashionable", "audio": "exam-l6-l17-v26.mp3" },
+        { "id": "v27", "hanzi": "国王", "pinyin": "guówáng", "english": "a male monarch", "audio": "exam-l6-l17-v27.mp3" },
+        { "id": "v28", "hanzi": "股票", "pinyin": "gǔpiào", "english": "a share in a company", "audio": "exam-l6-l17-v28.mp3" },
+        { "id": "v29", "hanzi": "古人", "pinyin": "gǔrén", "english": "people of ancient times", "audio": "exam-l6-l17-v29.mp3" },
+        { "id": "v30", "hanzi": "股市", "pinyin": "gǔshì", "english": "the market where shares are traded", "audio": "exam-l6-l17-v30.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "观光过后，我们观赏了古迹。", "pinyin": "Guānguāng guòhòu, wǒmen guānshǎng le gǔjì.", "english": "After the tour, we viewed the historic sites.", "audio": "exam-l6-l17-s1.mp3" },
+        { "id": "s2", "hanzi": "姑姑很关怀我，总问我孤不孤独。", "pinyin": "Gūgu hěn guānhuái wǒ, zǒng wèn wǒ gū bu gūdú.", "english": "My aunt cares about me a lot and always asks whether I am lonely.", "audio": "exam-l6-l17-s2.mp3" },
+        { "id": "s3", "hanzi": "这两件事其实有关联。", "pinyin": "Zhè liǎng jiàn shì qíshí yǒu guānlián.", "english": "These two matters are actually related.", "audio": "exam-l6-l17-s3.mp3" },
+        { "id": "s4", "hanzi": "官员们按规范做事，不违反规矩。", "pinyin": "Guānyuán men àn guīfàn zuòshì, bù wéifǎn guīju.", "english": "The officials act according to the standards and do not break the rules.", "audio": "exam-l6-l17-s4.mp3" },
+        { "id": "s5", "hanzi": "古典音乐让我想起古人。", "pinyin": "Gǔdiǎn yīnyuè ràng wǒ xiǎngqǐ gǔrén.", "english": "Classical music reminds me of the ancients.", "audio": "exam-l6-l17-s5.mp3" },
+        { "id": "s6", "hanzi": "他跪在地上，把贵重的国宝交给国王。", "pinyin": "Tā guì zài dìshàng, bǎ guìzhòng de guóbǎo jiāo gěi guówáng.", "english": "He knelt on the ground and handed the precious national treasure to the king.", "audio": "exam-l6-l17-s6.mp3" },
+        { "id": "s7", "hanzi": "列车驶出轨道后，大家才归队。", "pinyin": "Lièchē shǐ chū guǐdào hòu, dàjiā cái guīduì.", "english": "After the train left the track, everyone returned to the group.", "audio": "exam-l6-l17-s7.mp3" },
+        { "id": "s8", "hanzi": "新规划要求按时归还这本书。", "pinyin": "Xīn guīhuà yāoqiú ànshí guīhuán zhè běn shū.", "english": "The new plan requires returning this book on time.", "audio": "exam-l6-l17-s8.mp3" },
+        { "id": "s9", "hanzi": "那根棍是国产的，已经过时了。", "pinyin": "Nà gēn gùn shì guóchǎn de, yǐjīng guòshí le.", "english": "That stick is domestically made and already outdated.", "audio": "exam-l6-l17-s9.mp3" },
+        { "id": "s10", "hanzi": "国旗升起时，国歌响起。", "pinyin": "Guóqí shēngqǐ shí, guógē xiǎngqǐ.", "english": "As the national flag rose, the national anthem played.", "audio": "exam-l6-l17-s10.mp3" },
+        { "id": "s11", "hanzi": "了解国情之后，过渡时期的问题就好懂了。", "pinyin": "Liǎojiě guóqíng zhīhòu, guòdù shíqī de wèntí jiù hǎodǒng le.", "english": "After understanding the national conditions, the issues of the transition period make more sense.", "audio": "exam-l6-l17-s11.mp3" },
+        { "id": "s12", "hanzi": "股市变化时，股票价格也跟着变。", "pinyin": "Gǔshì biànhuà shí, gǔpiào jiàgé yě gēnzhe biàn.", "english": "When the stock market changes, share prices change with it.", "audio": "exam-l6-l17-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l6-l18",
+      "title": "Sea, Measure, and Merger",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson moves from solid matter and bones to the sounds of the sea coast. Note that one adjective describes something seldom seen, while another noun names the height of a place above sea level. The plain word for harm is common in warnings.",
+          "say": "This lesson moves from solid matter and bones to the sounds of the sea coast. Note that one adjective describes something seldom seen, while another noun names the height of a place above sea level. The plain word for harm is common in warnings.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l18-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "固体变硬，骨头却很轻。",
+          "pinyin": "Gùtǐ biàn yìng, gǔtou què hěn qīng.",
+          "translation": "The solid becomes hard, but the bone is light.",
+          "audio": "exam-l6-l18-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Numbers of measurement appear in tiny units. One measures length in thousandths of a meter, another measures volume in thousandths of a liter. An expression built from the words for good and easy means that something was achieved only after real effort.",
+          "say": "Numbers of measurement appear in tiny units. One measures length in thousandths of a meter, another measures volume in thousandths of a liter. An expression built from the words for good and easy means that something was achieved only after real effort.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l18-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "好容易才量出五毫米和五毫升。",
+          "pinyin": "Hǎoróngyì cái liáng chū wǔ háomǐ hé wǔ háoshēng.",
+          "translation": "Only with effort did we measure five millimeters and five milliliters.",
+          "audio": "exam-l6-l18-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Two emphatic expressions deserve attention. One means not even a little, and the other means absolutely none. Both are formal and sit directly before a verb or noun. A third expression built with the words for good and not actually means very, not the opposite.",
+          "say": "Two emphatic expressions deserve attention. One means not even a little, and the other means absolutely none. Both are formal and sit directly before a verb or noun. A third expression built with the words for good and not actually means very, not the opposite.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l18-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他毫不害怕，也毫无怨言。",
+          "pinyin": "Tā háo bù hàipà, yě háo wú yuànyán.",
+          "translation": "He is not afraid at all and has no complaints whatsoever.",
+          "audio": "exam-l6-l18-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Weather and travel share a section here. A cold winter, a drought, and aviation all belong to practical reporting. The word for meaning is common in language study, since speakers ask what a phrase really implies.",
+          "say": "Weather and travel share a section here. A cold winter, a drought, and aviation all belong to practical reporting. The word for meaning is common in language study, since speakers ask what a phrase really implies.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l18-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "寒冬和旱灾都有它们自己的含义。",
+          "pinyin": "Hándōng hé hànzāi dōu yǒu tāmen zìjǐ de hányì.",
+          "translation": "Cold winter and drought each have their own meaning.",
+          "audio": "exam-l6-l18-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Hospitality and study form a positive cluster. One adjective describes a host who welcomes guests, and another describes a person eager to learn. A favorable impression is something a guest carries away, while a call to action can bring people together.",
+          "say": "Hospitality and study form a positive cluster. One adjective describes a host who welcomes guests, and another describes a person eager to learn. A favorable impression is something a guest carries away, while a call to action can bring people together.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l18-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "主人好客，客人自然有好感。",
+          "pinyin": "Zhǔrén hàokè, kèrén zìrán yǒu hǎogǎn.",
+          "translation": "When the host is hospitable, the guest naturally feels favorable.",
+          "audio": "exam-l6-l18-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Verbs of joining and a sharp interjection end the set. To merge is to combine two things into one, and to synthesize is to build something new from parts. The short interjection is informal and is often heard at the start of a surprised remark.",
+          "say": "Verbs of joining and a sharp interjection end the set. To merge is to combine two things into one, and to synthesize is to build something new from parts. The short interjection is informal and is often heard at the start of a surprised remark.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l18-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "嘿，合并以后不再黑暗。",
+          "pinyin": "Hēi, hébìng yǐhòu bú zài hēi'àn.",
+          "translation": "Hey, after the merger there is no more darkness.",
+          "audio": "exam-l6-l18-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "固体", "pinyin": "gùtǐ", "english": "a solid, as opposed to a liquid or gas", "audio": "exam-l6-l18-v1.mp3" },
+        { "id": "v2", "hanzi": "骨头", "pinyin": "gǔtou", "english": "a bone of the body", "audio": "exam-l6-l18-v2.mp3" },
+        { "id": "v3", "hanzi": "顾问", "pinyin": "gùwèn", "english": "a person giving expert advice", "audio": "exam-l6-l18-v3.mp3" },
+        { "id": "v4", "hanzi": "鼓舞", "pinyin": "gǔwǔ", "english": "to cheer and inspire", "audio": "exam-l6-l18-v4.mp3" },
+        { "id": "v5", "hanzi": "故障", "pinyin": "gùzhàng", "english": "a breakdown or defect in a machine", "audio": "exam-l6-l18-v5.mp3" },
+        { "id": "v6", "hanzi": "害", "pinyin": "hài", "english": "harm; to cause damage to", "audio": "exam-l6-l18-v6.mp3" },
+        { "id": "v7", "hanzi": "海内外", "pinyin": "hǎi nèiwài", "english": "both at home and overseas", "audio": "exam-l6-l18-v7.mp3" },
+        { "id": "v8", "hanzi": "海岸", "pinyin": "hǎi'àn", "english": "the land along a sea", "audio": "exam-l6-l18-v8.mp3" },
+        { "id": "v9", "hanzi": "海拔", "pinyin": "hǎibá", "english": "height above sea level", "audio": "exam-l6-l18-v9.mp3" },
+        { "id": "v10", "hanzi": "海面", "pinyin": "hǎimiàn", "english": "the surface of the sea", "audio": "exam-l6-l18-v10.mp3" },
+        { "id": "v11", "hanzi": "海域", "pinyin": "hǎiyù", "english": "a defined area of sea", "audio": "exam-l6-l18-v11.mp3" },
+        { "id": "v12", "hanzi": "寒冬", "pinyin": "hándōng", "english": "a cold winter", "audio": "exam-l6-l18-v12.mp3" },
+        { "id": "v13", "hanzi": "航空", "pinyin": "hángkōng", "english": "air travel and aviation", "audio": "exam-l6-l18-v13.mp3" },
+        { "id": "v14", "hanzi": "罕见", "pinyin": "hǎnjiàn", "english": "seldom seen; unusual", "audio": "exam-l6-l18-v14.mp3" },
+        { "id": "v15", "hanzi": "含义", "pinyin": "hányì", "english": "the meaning behind an expression", "audio": "exam-l6-l18-v15.mp3" },
+        { "id": "v16", "hanzi": "旱灾", "pinyin": "hànzāi", "english": "a disaster caused by drought", "audio": "exam-l6-l18-v16.mp3" },
+        { "id": "v17", "hanzi": "毫不", "pinyin": "háo bù", "english": "not even slightly; absolutely not", "audio": "exam-l6-l18-v17.mp3" },
+        { "id": "v18", "hanzi": "毫无", "pinyin": "háo wú", "english": "with not a trace of", "audio": "exam-l6-l18-v18.mp3" },
+        { "id": "v19", "hanzi": "好不", "pinyin": "hǎobù", "english": "quite; really, in emphatic exclamations", "audio": "exam-l6-l18-v19.mp3" },
+        { "id": "v20", "hanzi": "好感", "pinyin": "hǎogǎn", "english": "a favorable impression", "audio": "exam-l6-l18-v20.mp3" },
+        { "id": "v21", "hanzi": "好客", "pinyin": "hàokè", "english": "welcoming toward guests", "audio": "exam-l6-l18-v21.mp3" },
+        { "id": "v22", "hanzi": "毫米", "pinyin": "háomǐ", "english": "a millimeter", "audio": "exam-l6-l18-v22.mp3" },
+        { "id": "v23", "hanzi": "好容易", "pinyin": "hǎoróngyì", "english": "only with great effort; finally", "audio": "exam-l6-l18-v23.mp3" },
+        { "id": "v24", "hanzi": "毫升", "pinyin": "háoshēng", "english": "a milliliter", "audio": "exam-l6-l18-v24.mp3" },
+        { "id": "v25", "hanzi": "好学", "pinyin": "hàoxué", "english": "eager to study", "audio": "exam-l6-l18-v25.mp3" },
+        { "id": "v26", "hanzi": "号召", "pinyin": "hàozhào", "english": "to call on people to act", "audio": "exam-l6-l18-v26.mp3" },
+        { "id": "v27", "hanzi": "合并", "pinyin": "hébìng", "english": "to combine into one", "audio": "exam-l6-l18-v27.mp3" },
+        { "id": "v28", "hanzi": "合成", "pinyin": "héchéng", "english": "to synthesize from parts", "audio": "exam-l6-l18-v28.mp3" },
+        { "id": "v29", "hanzi": "嘿", "pinyin": "hēi", "english": "hey; an informal exclamation", "audio": "exam-l6-l18-v29.mp3" },
+        { "id": "v30", "hanzi": "黑暗", "pinyin": "hēi'àn", "english": "darkness; without light", "audio": "exam-l6-l18-v30.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "这台机器出了故障，固体原料没合成。", "pinyin": "Zhè tái jīqì chū le gùzhàng, gùtǐ yuánliào méi héchéng.", "english": "This machine broke down, so the solid raw materials were not combined.", "audio": "exam-l6-l18-s1.mp3" },
+        { "id": "s2", "hanzi": "顾问提醒，这种药不会害骨头。", "pinyin": "Gùwèn tíxǐng, zhè zhǒng yào bú huì hài gǔtou.", "english": "The adviser warns that this medicine will not harm the bones.", "audio": "exam-l6-l18-s2.mp3" },
+        { "id": "s3", "hanzi": "他的话鼓舞了海内外的人。", "pinyin": "Tā de huà gǔwǔ le hǎi nèiwài de rén.", "english": "His words inspired people at home and abroad.", "audio": "exam-l6-l18-s3.mp3" },
+        { "id": "s4", "hanzi": "海岸海拔不高，海面很宽。", "pinyin": "Hǎi'àn hǎibá bù gāo, hǎimiàn hěn kuān.", "english": "The coast is not high above sea level, and the sea surface is broad.", "audio": "exam-l6-l18-s4.mp3" },
+        { "id": "s5", "hanzi": "这片海域的寒冬罕见有船。", "pinyin": "Zhè piàn hǎiyù de hándōng hǎnjiàn yǒu chuán.", "english": "In this sea area, ships are rarely seen in cold winter.", "audio": "exam-l6-l18-s5.mp3" },
+        { "id": "s6", "hanzi": "航空公司的好客让旅客有好感。", "pinyin": "Hángkōng gōngsī de hàokè ràng lǚkè yǒu hǎogǎn.", "english": "The airline's hospitality gives travelers a favorable impression.", "audio": "exam-l6-l18-s6.mp3" },
+        { "id": "s7", "hanzi": "旱灾过后，人们毫不灰心。", "pinyin": "Hànzāi guòhòu, rénmen háo bù huīxīn.", "english": "After the drought, people were not discouraged at all.", "audio": "exam-l6-l18-s7.mp3" },
+        { "id": "s8", "hanzi": "他毫无保留地说出这句话的含义。", "pinyin": "Tā háo wú bǎoliú de shuō chū zhè jù huà de hányì.", "english": "He told the meaning of this sentence without any reservation.", "audio": "exam-l6-l18-s8.mp3" },
+        { "id": "s9", "hanzi": "好容易才把二十五毫升药水倒进高一毫米的杯子。", "pinyin": "Hǎoróngyì cái bǎ èrshíwǔ háoshēng yàoshuǐ dào jìn gāo yì háomǐ de bēizi.", "english": "It took real effort to pour twenty-five milliliters of liquid into a cup just one millimeter taller.", "audio": "exam-l6-l18-s9.mp3" },
+        { "id": "s10", "hanzi": "他很好学，号召大家合并两个班。", "pinyin": "Tā hěn hàoxué, hàozhào dàjiā hébìng liǎng ge bān.", "english": "He is studious and calls on everyone to merge the two classes.", "audio": "exam-l6-l18-s10.mp3" },
+        { "id": "s11", "hanzi": "嘿，黑暗中好不热闹。", "pinyin": "Hēi, hēi'àn zhōng hǎobù rènao.", "english": "Hey, it is quite lively in the dark.", "audio": "exam-l6-l18-s11.mp3" },
+        { "id": "s12", "hanzi": "顾问合成的新材料没有固体那么硬。", "pinyin": "Gùwèn héchéng de xīn cáiliào méiyǒu gùtǐ nàme yìng.", "english": "The new material the adviser synthesized is not as hard as the solid.", "audio": "exam-l6-l18-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l6-l19",
+      "title": "Traces of a Grand Past",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Emotion words open the lesson. One verb names deep dislike, while an adjective can describe either a harsh person or a severe action. A calm noun for peace stands against these, and harmony is the adjective often paired with it in social writing.",
+          "say": "Emotion words open the lesson. One verb names deep dislike, while an adjective can describe either a harsh person or a severe action. A calm noun for peace stands against these, and harmony is the adjective often paired with it in social writing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l19-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "别恨他，说话也别太狠。",
+          "pinyin": "Bié hèn tā, shuōhuà yě bié tài hěn.",
+          "translation": "Do not hate him, and do not speak too harshly.",
+          "audio": "exam-l6-l19-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Measuring and marking come next. The verb for weighing an abstract value also suits a physical object, while a crosswise line leaves a visible trace. These words tend to appear in reports and descriptions rather than in casual chat.",
+          "say": "Measuring and marking come next. The verb for weighing an abstract value also suits a physical object, while a crosswise line leaves a visible trace. These words tend to appear in reports and descriptions rather than in casual chat.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l19-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "横着划线，衡量结果。",
+          "pinyin": "Héng zhe huà xiàn, héngliáng jiéguǒ.",
+          "translation": "Draw the line crosswise and weigh the result.",
+          "audio": "exam-l6-l19-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Scale and time form a contrast. A grand building and a flood both suggest great force, but one is admired and the other feared. Words for descendants, later periods, and the latter of two choices all point forward in time.",
+          "say": "Scale and time form a contrast. A grand building and a flood both suggest great force, but one is admired and the other feared. Words for descendants, later periods, and the latter of two choices all point forward in time.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l19-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "宏大的城被洪水改变了。",
+          "pinyin": "Hóngdà de chéng bèi hóngshuǐ gǎibiàn le.",
+          "translation": "The grand city was changed by the flood.",
+          "audio": "exam-l6-l19-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Small household objects keep the tone domestic. The plain word for a pot or kettle appears beside a measure word for households. A cheerful adjective and an ice-skating verb show everyday life in motion.",
+          "say": "Small household objects keep the tone domestic. The plain word for a pot or kettle appears beside a measure word for households. A cheerful adjective and an ice-skating verb show everyday life in motion.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l19-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "一户人在家，壶里水热，大家欢乐。",
+          "pinyin": "Yí hù rén zài jiā, hú lǐ shuǐ rè, dàjiā huānlè.",
+          "translation": "One household at home, the kettle hot, everyone joyful.",
+          "audio": "exam-l6-l19-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Inner feelings have their own vocabulary. To harbor a thought differs from to long for someone, though both share a root. A fantasy can be pleasant or unrealistic, and the verb for suffering from an illness is formal in medical reports.",
+          "say": "Inner feelings have their own vocabulary. To harbor a thought differs from to long for someone, though both share a root. A fantasy can be pleasant or unrealistic, and the verb for suffering from an illness is formal in medical reports.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l19-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "怀着幻想，他怀念过去的欢乐。",
+          "pinyin": "Huái zhe huànxiǎng, tā huáiniàn guòqù de huānlè.",
+          "translation": "With a fantasy in mind, he longs for past joy.",
+          "audio": "exam-l6-l19-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Color and rank close the group. The basic color word for yellow also appears in names, while the word for emperor belongs to historical narrative. A ring can be jewelry or a link in a chain, depending on the context.",
+          "say": "Color and rank close the group. The basic color word for yellow also appears in names, while the word for emperor belongs to historical narrative. A ring can be jewelry or a link in a chain, depending on the context.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l19-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "皇帝戴着黄色的环。",
+          "pinyin": "Huángdì dài zhe huángsè de huán.",
+          "translation": "The emperor wears a yellow ring.",
+          "audio": "exam-l6-l19-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "恨", "pinyin": "hèn", "english": "to feel deep dislike; hatred", "audio": "exam-l6-l19-v1.mp3" },
+        { "id": "v2", "hanzi": "狠", "pinyin": "hěn", "english": "fierce, harsh, or severe", "audio": "exam-l6-l19-v2.mp3" },
+        { "id": "v3", "hanzi": "横", "pinyin": "héng", "english": "crosswise; horizontal", "audio": "exam-l6-l19-v3.mp3" },
+        { "id": "v4", "hanzi": "衡量", "pinyin": "héngliáng", "english": "to weigh a value or importance", "audio": "exam-l6-l19-v4.mp3" },
+        { "id": "v5", "hanzi": "痕迹", "pinyin": "hénjì", "english": "a mark or trace left behind", "audio": "exam-l6-l19-v5.mp3" },
+        { "id": "v6", "hanzi": "和平", "pinyin": "hépíng", "english": "a state of peace", "audio": "exam-l6-l19-v6.mp3" },
+        { "id": "v7", "hanzi": "和谐", "pinyin": "héxié", "english": "in harmonious balance", "audio": "exam-l6-l19-v7.mp3" },
+        { "id": "v8", "hanzi": "核心", "pinyin": "héxīn", "english": "the central and most vital part", "audio": "exam-l6-l19-v8.mp3" },
+        { "id": "v9", "hanzi": "宏大", "pinyin": "hóngdà", "english": "grand and impressive in scale", "audio": "exam-l6-l19-v9.mp3" },
+        { "id": "v10", "hanzi": "洪水", "pinyin": "hóngshuǐ", "english": "a flood of rising water", "audio": "exam-l6-l19-v10.mp3" },
+        { "id": "v11", "hanzi": "后代", "pinyin": "hòudài", "english": "descendants; later generations", "audio": "exam-l6-l19-v11.mp3" },
+        { "id": "v12", "hanzi": "后期", "pinyin": "hòuqī", "english": "a later stage or period", "audio": "exam-l6-l19-v12.mp3" },
+        { "id": "v13", "hanzi": "后人", "pinyin": "hòurén", "english": "people who come afterward", "audio": "exam-l6-l19-v13.mp3" },
+        { "id": "v14", "hanzi": "后退", "pinyin": "hòutuì", "english": "to move backward or give ground", "audio": "exam-l6-l19-v14.mp3" },
+        { "id": "v15", "hanzi": "后者", "pinyin": "hòuzhě", "english": "the second of two just mentioned", "audio": "exam-l6-l19-v15.mp3" },
+        { "id": "v16", "hanzi": "壶", "pinyin": "hú", "english": "a kettle or pot with a spout", "audio": "exam-l6-l19-v16.mp3" },
+        { "id": "v17", "hanzi": "户", "pinyin": "hù", "english": "a household; a door", "audio": "exam-l6-l19-v17.mp3" },
+        { "id": "v18", "hanzi": "划", "pinyin": "huà", "english": "to draw a line; to plan", "audio": "exam-l6-l19-v18.mp3" },
+        { "id": "v19", "hanzi": "滑冰", "pinyin": "huábīng", "english": "to skate on ice", "audio": "exam-l6-l19-v19.mp3" },
+        { "id": "v20", "hanzi": "花朵", "pinyin": "huāduǒ", "english": "a flower or blossom", "audio": "exam-l6-l19-v20.mp3" },
+        { "id": "v21", "hanzi": "划分", "pinyin": "huàfēn", "english": "to divide into sections", "audio": "exam-l6-l19-v21.mp3" },
+        { "id": "v22", "hanzi": "怀", "pinyin": "huái", "english": "to hold in the mind; the bosom", "audio": "exam-l6-l19-v22.mp3" },
+        { "id": "v23", "hanzi": "怀念", "pinyin": "huáiniàn", "english": "to remember with affection", "audio": "exam-l6-l19-v23.mp3" },
+        { "id": "v24", "hanzi": "怀孕", "pinyin": "huáiyùn", "english": "to be expecting a child", "audio": "exam-l6-l19-v24.mp3" },
+        { "id": "v25", "hanzi": "环", "pinyin": "huán", "english": "a ring or a surrounding link", "audio": "exam-l6-l19-v25.mp3" },
+        { "id": "v26", "hanzi": "患", "pinyin": "huàn", "english": "to suffer from an illness", "audio": "exam-l6-l19-v26.mp3" },
+        { "id": "v27", "hanzi": "黄", "pinyin": "huáng", "english": "the color yellow", "audio": "exam-l6-l19-v27.mp3" },
+        { "id": "v28", "hanzi": "皇帝", "pinyin": "huángdì", "english": "an emperor", "audio": "exam-l6-l19-v28.mp3" },
+        { "id": "v29", "hanzi": "欢乐", "pinyin": "huānlè", "english": "full of joy and mirth", "audio": "exam-l6-l19-v29.mp3" },
+        { "id": "v30", "hanzi": "幻想", "pinyin": "huànxiǎng", "english": "a fantasy; to imagine freely", "audio": "exam-l6-l19-v30.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "他不恨人，也不把话说得很狠。", "pinyin": "Tā bú hèn rén, yě bù bǎ huà shuō de hěn hěn.", "english": "He does not hate anyone, nor does he speak harshly.", "audio": "exam-l6-l19-s1.mp3" },
+        { "id": "s2", "hanzi": "把线横着划，痕迹就很清楚。", "pinyin": "Bǎ xiàn héng zhe huà, hénjì jiù hěn qīngchu.", "english": "Draw the line crosswise and the mark will be clear.", "audio": "exam-l6-l19-s2.mp3" },
+        { "id": "s3", "hanzi": "衡量和平的价值不能只看表面。", "pinyin": "Héngliáng hépíng de jiàzhí bùnéng zhǐ kàn biǎomiàn.", "english": "To measure the value of peace, one must look beyond the surface.", "audio": "exam-l6-l19-s3.mp3" },
+        { "id": "s4", "hanzi": "这个核心方案让社会更和谐。", "pinyin": "Zhège héxīn fāng'àn ràng shèhuì gèng héxié.", "english": "This core plan makes society more harmonious.", "audio": "exam-l6-l19-s4.mp3" },
+        { "id": "s5", "hanzi": "洪水冲走了黄色的花朵。", "pinyin": "Hóngshuǐ chōng zǒu le huángsè de huāduǒ.", "english": "The flood washed away the yellow flowers.", "audio": "exam-l6-l19-s5.mp3" },
+        { "id": "s6", "hanzi": "后代会记住这位皇帝。", "pinyin": "Hòudài huì jìzhù zhè wèi huángdì.", "english": "Later generations will remember this emperor.", "audio": "exam-l6-l19-s6.mp3" },
+        { "id": "s7", "hanzi": "后期的划分让前者和后者都满意。", "pinyin": "Hòuqī de huàfēn ràng qiánzhě hé hòuzhě dōu mǎnyì.", "english": "The later division satisfied both the former and the latter.", "audio": "exam-l6-l19-s7.mp3" },
+        { "id": "s8", "hanzi": "他后退一步，把壶放在地上。", "pinyin": "Tā hòutuì yí bù, bǎ hú fàng zài dìshàng.", "english": "He stepped back and put the kettle on the ground.", "audio": "exam-l6-l19-s8.mp3" },
+        { "id": "s9", "hanzi": "一户人家在滑冰，欢乐的声音不断。", "pinyin": "Yí hù rénjiā zài huábīng, huānlè de shēngyīn búduàn.", "english": "A household is skating, with sounds of joy continuing.", "audio": "exam-l6-l19-s9.mp3" },
+        { "id": "s10", "hanzi": "他怀着幻想怀念故乡。", "pinyin": "Tā huái zhe huànxiǎng huáiniàn gùxiāng.", "english": "He remembers his hometown with fond fantasies.", "audio": "exam-l6-l19-s10.mp3" },
+        { "id": "s11", "hanzi": "她怀孕后仍然戴着那个环。", "pinyin": "Tā huáiyùn hòu réngrán dài zhe nàge huán.", "english": "Even after becoming pregnant, she still wears that ring.", "audio": "exam-l6-l19-s11.mp3" },
+        { "id": "s12", "hanzi": "他患过重病，如今只求后人平安。", "pinyin": "Tā huàn guò zhòng bìng, rújīn zhǐ qiú hòurén píng'ān.", "english": "He once suffered a serious illness; now he only asks for peace for posterity.", "audio": "exam-l6-l19-s12.mp3" }
+      ]
+    },
+    {
+      "id": "exam-l6-l20",
+      "title": "Restoring, Mixing, and Helping",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Restoration and recovery open this set. The verb for restoring something is common with photos and old buildings, while the noun for a patient belongs to a clinic. A small round food and a prehistoric remnant may sit side by side in a museum display.",
+          "say": "Restoration and recovery open this set. The verb for restoring something is common with photos and old buildings, while the noun for a patient belongs to a clinic. A small round food and a prehistoric remnant may sit side by side in a museum display.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l20-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "患者看到化石，笑了。",
+          "pinyin": "Huànzhě kàn dào huàshí, xiào le.",
+          "translation": "The patient saw the fossil and smiled.",
+          "audio": "exam-l6-l20-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Movement on snow has two labels. One verb describes smooth gliding on any surface, and the other names the sport of skiing. A third verb refers to applying makeup, and a noun for painting names both an art and the act of making it.",
+          "say": "Movement on snow has two labels. One verb describes smooth gliding on any surface, and the other names the sport of skiing. A third verb refers to applying makeup, and a noun for painting names both an art and the act of making it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l20-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "滑行以后，他去滑雪和绘画。",
+          "pinyin": "Huáxíng yǐhòu, tā qù huáxuě hé huìhuà.",
+          "translation": "After gliding, he went skiing and painting.",
+          "audio": "exam-l6-l20-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Sending money and giving news share a sound. One verb means to converge or to send funds, while a related noun names the money sent. Another verb means to report upward to a manager. The verb for repaying a favor looks similar but takes a different tone on its second syllable.",
+          "say": "Sending money and giving news share a sound. One verb means to converge or to send funds, while a related noun names the money sent. Another verb means to report upward to a manager. The verb for repaying a favor looks similar but takes a different tone on its second syllable.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l20-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "汇款以后，他向经理汇报。",
+          "pinyin": "Huìkuǎn yǐhòu, tā xiàng jīnglǐ huìbào.",
+          "translation": "After the remittance, he reported to the manager.",
+          "audio": "exam-l6-l20-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Looking backward can mean either reviewing the past or turning your head. The dust on a shelf and a discouraged feeling are both everyday images. A formal verb for overlooking something often appears in accounts of mistakes.",
+          "say": "Looking backward can mean either reviewing the past or turning your head. The dust on a shelf and a discouraged feeling are both everyday images. A formal verb for overlooking something often appears in accounts of mistakes.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l20-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "回顾过去，别忘记灰尘里的事。",
+          "pinyin": "Huígù guòqù, bié wàngjì huīchén lǐ de shì.",
+          "translation": "Look back; do not forget the things hidden in the dust.",
+          "audio": "exam-l6-l20-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Meetings and mixing belong to social life. A formal verb is used when one person meets another by arrangement, and an adjective for chaotic describes a room after a rush. Marriage and currency both appear in serious discussion, while matches and a truck belong to practical errands.",
+          "say": "Meetings and mixing belong to social life. A formal verb is used when one person meets another by arrangement, and an adjective for chaotic describes a room after a rush. Marriage and currency both appear in serious discussion, while matches and a truck belong to practical errands.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l20-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "会见后，屋子里有些混乱。",
+          "pinyin": "Huìjiàn hòu, wūzi lǐ yǒuxiē hùnluàn.",
+          "translation": "After the meeting, the room was somewhat chaotic.",
+          "audio": "exam-l6-l20-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Energy words finish the lesson. The plain verb for mixing also means to muddle along, and its compound is the neutral word for a mixture. Vitality describes a lively force, and mutual aid describes people helping one another instead of competing.",
+          "say": "Energy words finish the lesson. The plain verb for mixing also means to muddle along, and its compound is the neutral word for a mixture. Vitality describes a lively force, and mutual aid describes people helping one another instead of competing.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l20-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "互助让大家都活跃，有活力。",
+          "pinyin": "Hùzhù ràng dàjiā dōu huóyuè, yǒu huólì.",
+          "translation": "Mutual aid makes everyone active and full of energy.",
+          "audio": "exam-l6-l20-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        { "id": "v1", "hanzi": "还原", "pinyin": "huányuán", "english": "to restore to an original state", "audio": "exam-l6-l20-v1.mp3" },
+        { "id": "v2", "hanzi": "患者", "pinyin": "huànzhě", "english": "a person receiving medical care", "audio": "exam-l6-l20-v2.mp3" },
+        { "id": "v3", "hanzi": "花生", "pinyin": "huāshēng", "english": "the peanut and its seed", "audio": "exam-l6-l20-v3.mp3" },
+        { "id": "v4", "hanzi": "化石", "pinyin": "huàshí", "english": "the fossilized remains of ancient life", "audio": "exam-l6-l20-v4.mp3" },
+        { "id": "v5", "hanzi": "话筒", "pinyin": "huàtǒng", "english": "a microphone or telephone handset", "audio": "exam-l6-l20-v5.mp3" },
+        { "id": "v6", "hanzi": "滑行", "pinyin": "huáxíng", "english": "to glide smoothly along a surface", "audio": "exam-l6-l20-v6.mp3" },
+        { "id": "v7", "hanzi": "滑雪", "pinyin": "huáxuě", "english": "to ski over snow", "audio": "exam-l6-l20-v7.mp3" },
+        { "id": "v8", "hanzi": "化妆", "pinyin": "huàzhuāng", "english": "to put on makeup", "audio": "exam-l6-l20-v8.mp3" },
+        { "id": "v9", "hanzi": "汇", "pinyin": "huì", "english": "to gather; to send money", "audio": "exam-l6-l20-v9.mp3" },
+        { "id": "v10", "hanzi": "回报", "pinyin": "huíbào", "english": "to repay a kindness or give a return", "audio": "exam-l6-l20-v10.mp3" },
+        { "id": "v11", "hanzi": "汇报", "pinyin": "huìbào", "english": "to report back to a superior", "audio": "exam-l6-l20-v11.mp3" },
+        { "id": "v12", "hanzi": "灰尘", "pinyin": "huīchén", "english": "fine dust that settles on things", "audio": "exam-l6-l20-v12.mp3" },
+        { "id": "v13", "hanzi": "回顾", "pinyin": "huígù", "english": "to look back over past events", "audio": "exam-l6-l20-v13.mp3" },
+        { "id": "v14", "hanzi": "绘画", "pinyin": "huìhuà", "english": "the art of painting; to paint", "audio": "exam-l6-l20-v14.mp3" },
+        { "id": "v15", "hanzi": "会见", "pinyin": "huìjiàn", "english": "to meet with someone formally", "audio": "exam-l6-l20-v15.mp3" },
+        { "id": "v16", "hanzi": "汇款", "pinyin": "huìkuǎn", "english": "to remit money; a remittance", "audio": "exam-l6-l20-v16.mp3" },
+        { "id": "v17", "hanzi": "回头", "pinyin": "huítóu", "english": "to turn around; at a later time", "audio": "exam-l6-l20-v17.mp3" },
+        { "id": "v18", "hanzi": "灰心", "pinyin": "huīxīn", "english": "to become discouraged", "audio": "exam-l6-l20-v18.mp3" },
+        { "id": "v19", "hanzi": "忽略", "pinyin": "hūlüè", "english": "to fail to notice; to overlook", "audio": "exam-l6-l20-v19.mp3" },
+        { "id": "v20", "hanzi": "混", "pinyin": "hùn", "english": "to blend; to muddle through", "audio": "exam-l6-l20-v20.mp3" },
+        { "id": "v21", "hanzi": "混合", "pinyin": "hùnhé", "english": "to mix into a single mass", "audio": "exam-l6-l20-v21.mp3" },
+        { "id": "v22", "hanzi": "混乱", "pinyin": "hùnluàn", "english": "in a state of disorder", "audio": "exam-l6-l20-v22.mp3" },
+        { "id": "v23", "hanzi": "婚姻", "pinyin": "hūnyīn", "english": "the state of being married", "audio": "exam-l6-l20-v23.mp3" },
+        { "id": "v24", "hanzi": "货币", "pinyin": "huòbì", "english": "money in the form of notes and coins", "audio": "exam-l6-l20-v24.mp3" },
+        { "id": "v25", "hanzi": "火柴", "pinyin": "huǒchái", "english": "a small stick for striking a light", "audio": "exam-l6-l20-v25.mp3" },
+        { "id": "v26", "hanzi": "货车", "pinyin": "huòchē", "english": "a vehicle built to carry goods", "audio": "exam-l6-l20-v26.mp3" },
+        { "id": "v27", "hanzi": "活力", "pinyin": "huólì", "english": "lively energy and vigor", "audio": "exam-l6-l20-v27.mp3" },
+        { "id": "v28", "hanzi": "活跃", "pinyin": "huóyuè", "english": "active and spirited", "audio": "exam-l6-l20-v28.mp3" },
+        { "id": "v29", "hanzi": "火灾", "pinyin": "huǒzāi", "english": "a destructive fire", "audio": "exam-l6-l20-v29.mp3" },
+        { "id": "v30", "hanzi": "互助", "pinyin": "hùzhù", "english": "helping one another", "audio": "exam-l6-l20-v30.mp3" }
+      ],
+      "sentences": [
+        { "id": "s1", "hanzi": "患者的照片被还原成原来的样子。", "pinyin": "Huànzhě de zhàopiàn bèi huányuán chéng yuánlái de yàngzi.", "english": "The patient's photo was restored to its original look.", "audio": "exam-l6-l20-s1.mp3" },
+        { "id": "s2", "hanzi": "他把花生放在话筒旁，旁边还有化石。", "pinyin": "Tā bǎ huāshēng fàng zài huàtǒng páng, pángbiān hái yǒu huàshí.", "english": "He put the peanut beside the microphone; a fossil was there too.", "audio": "exam-l6-l20-s2.mp3" },
+        { "id": "s3", "hanzi": "雪地上滑行比滑雪难。", "pinyin": "Xuědì shàng huáxíng bǐ huáxuě nán.", "english": "Gliding on snow is harder than skiing.", "audio": "exam-l6-l20-s3.mp3" },
+        { "id": "s4", "hanzi": "她化妆后去绘画班。", "pinyin": "Tā huàzhuāng hòu qù huìhuà bān.", "english": "After putting on makeup, she goes to the painting class.", "audio": "exam-l6-l20-s4.mp3" },
+        { "id": "s5", "hanzi": "他把钱汇出去后，向经理汇报。", "pinyin": "Tā bǎ qián huì chūqù hòu, xiàng jīnglǐ huìbào.", "english": "After remitting the money, he reported to the manager.", "audio": "exam-l6-l20-s5.mp3" },
+        { "id": "s6", "hanzi": "回报大家的帮助，他擦掉了灰尘。", "pinyin": "Huíbào dàjiā de bāngzhù, tā cā diào le huīchén.", "english": "To return the favor, he wiped away the dust.", "audio": "exam-l6-l20-s6.mp3" },
+        { "id": "s7", "hanzi": "回顾婚姻时，他没有灰心。", "pinyin": "Huígù hūnyīn shí, tā méi yǒu huīxīn.", "english": "Looking back on his marriage, he did not become discouraged.", "audio": "exam-l6-l20-s7.mp3" },
+        { "id": "s8", "hanzi": "会见客人时，他忽略了货币的问题。", "pinyin": "Huìjiàn kèrén shí, tā hūlüè le huòbì de wèntí.", "english": "While meeting the guests, he overlooked the currency issue.", "audio": "exam-l6-l20-s8.mp3" },
+        { "id": "s9", "hanzi": "货车上装着火柴和汇款的单据。", "pinyin": "Huòchē shàng zhuāng zhe huǒchái hé huìkuǎn de dānjù.", "english": "The truck carries matches and remittance slips.", "audio": "exam-l6-l20-s9.mp3" },
+        { "id": "s10", "hanzi": "回头一看，火灾旁边很混乱。", "pinyin": "Huítóu yí kàn, huǒzāi pángbiān hěn hùnluàn.", "english": "Looking back, the area near the fire was chaotic.", "audio": "exam-l6-l20-s10.mp3" },
+        { "id": "s11", "hanzi": "大家把两种颜料混合，气氛很活跃。", "pinyin": "Dàjiā bǎ liǎng zhǒng yánliào hùnhé, qìfēn hěn huóyuè.", "english": "Everyone mixed two paints, and the mood was lively.", "audio": "exam-l6-l20-s11.mp3" },
+        { "id": "s12", "hanzi": "虽然混在一起，互助让生活有活力。", "pinyin": "Suīrán hùn zài yìqǐ, hùzhù ràng shēnghuó yǒu huólì.", "english": "Though mixed together, mutual aid gives life its energy.", "audio": "exam-l6-l20-s12.mp3" }
+      ]
+    }
+  ]
+}

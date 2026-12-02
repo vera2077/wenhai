@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l31",
+      "title": "Wind, Division and New Growth",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson gathers words built on wind and division. The set phrase fēngyǔ-wúzǔ means undeterred by wind or rain, and it describes someone who keeps going whatever the weather. It normally sits before another verb or after a subject, and it carries a mildly admiring tone.",
+          "pinyin": "",
+          "translation": "",
+          "say": "This lesson gathers words built on wind and division. The set phrase fung yoo woo zoo means undeterred by wind or rain, and it describes someone who keeps going whatever the weather. It normally sits before another verb or after a subject, and it carries a mildly admiring tone.",
+          "audio": "exam-l7-l31-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "大家风雨无阻地去放风筝。",
+          "pinyin": "Dàjiā fēngyǔ-wúzǔ de qù fàng fēngzheng.",
+          "translation": "Everyone went to fly kites regardless of the weather.",
+          "audio": "exam-l7-l31-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Several verbs here describe taking things apart. 分化 is to split into opposing groups, 分解 is to break a whole into components, and 分裂 is stronger, often carrying a political or emotional sense of breaking away.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Several verbs here describe taking things apart. 分化 is to split into opposing groups, 分解 is to break a whole into components, and 分裂 is stronger, often carrying a political or emotional sense of breaking away.",
+          "audio": "exam-l7-l31-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "请把这个问题分解成几个部分。",
+          "pinyin": "Qǐng bǎ zhège wèntí fēnjiě chéng jǐ ge bùfen.",
+          "translation": "Please break this problem into several parts.",
+          "audio": "exam-l7-l31-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The character 分 also appears in 分红, meaning to share profits, in 分歧, a difference of opinion, and in 分外, meaning especially. As a rule of thumb, 分外 is an adverb and is followed by an adjective or a verb rather than a noun.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The character 分 also appears in 分红, meaning to share profits, in 分歧, a difference of opinion, and in 分外, meaning especially. As a rule of thumb, 分外 is an adverb and is followed by an adjective or a verb rather than a noun.",
+          "audio": "exam-l7-l31-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "公司的分红方案被董事会否决了。",
+          "pinyin": "Gōngsī de fēnhóng fāng'àn bèi dǒngshìhuì fǒujué le.",
+          "translation": "The board vetoed the company's profit-sharing plan.",
+          "audio": "exam-l7-l31-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Words for very small things include 粉末, fine powder, and 粉碎, smashed to bits. 粉碎 is often figurative, as when a plot is crushed, and in that use it sounds much stronger than a plain verb for destroy.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Words for very small things include 粉末, fine powder, and 粉碎, smashed to bits. 粉碎 is often figurative, as when a plot is crushed, and in that use it sounds much stronger than a plain verb for destroy.",
+          "audio": "exam-l7-l31-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "焚烧之后，灰烬一碰就粉碎。",
+          "pinyin": "Fénshāo zhīhòu, huījìn yī pèng jiù fěnsuì.",
+          "translation": "After burning, the ashes crumble at a touch.",
+          "audio": "exam-l7-l31-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The single-syllable entries 负, 附, 赴, 腹 and 敷 share almost the same sound but differ in tone and meaning. 负 means to bear, 附 to attach, 赴 to go to, 腹 the belly, and 敷 to spread on. Context sorts them out in speech.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The single-syllable entries 负, 附, 赴, 腹 and 敷 share almost the same sound but differ in tone and meaning. 负 means to bear, 附 to attach, 赴 to go to, 腹 the belly, and 敷 to spread on. Context sorts them out in speech.",
+          "audio": "exam-l7-l31-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "小鸡孵化出来后，需要人扶持。",
+          "pinyin": "Xiǎojī fūhuà chūlái hòu, xūyào rén fúchí.",
+          "translation": "After chicks hatch, they need people's support.",
+          "audio": "exam-l7-l31-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For describing people, 粉丝 is the everyday word for a fan, 疯子 is a blunt term for a madman, and 富豪 is a wealthy tycoon. 粉丝 is neutral and casual, whereas 疯子 can sound rude, so choose it with care.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For describing people, 粉丝 is the everyday word for a fan, 疯子 is a blunt term for a madman, and 富豪 is a wealthy tycoon. 粉丝 is neutral and casual, whereas 疯子 can sound rude, so choose it with care.",
+          "audio": "exam-l7-l31-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这种水果富含维生素，粉丝们分外喜欢。",
+          "pinyin": "Zhè zhǒng shuǐguǒ fùhán wéishēngsù, fěnsīmen fènwài xǐhuan.",
+          "translation": "This fruit is rich in vitamins, and fans like it especially.",
+          "audio": "exam-l7-l31-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "风雨无阻",
+          "pinyin": "fēngyǔ-wúzǔ",
+          "english": "undeterred by wind or rain; whatever the weather",
+          "audio": "exam-l7-l31-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "风筝",
+          "pinyin": "fēngzheng",
+          "english": "a kite flown on a string",
+          "audio": "exam-l7-l31-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "疯子",
+          "pinyin": "fēngzi",
+          "english": "a madman; a lunatic",
+          "audio": "exam-l7-l31-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "分红",
+          "pinyin": "fēnhóng",
+          "english": "to share profits; to pay a dividend",
+          "audio": "exam-l7-l31-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "分化",
+          "pinyin": "fēnhuà",
+          "english": "to split into opposing groups; to differentiate",
+          "audio": "exam-l7-l31-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "分解",
+          "pinyin": "fēnjiě",
+          "english": "to break a whole into its parts; to decompose",
+          "audio": "exam-l7-l31-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "奋力",
+          "pinyin": "fènlì",
+          "english": "with all one's strength; strenuously",
+          "audio": "exam-l7-l31-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "分量",
+          "pinyin": "fènliàng",
+          "english": "weight; importance; substance",
+          "audio": "exam-l7-l31-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "分裂",
+          "pinyin": "fēnliè",
+          "english": "to split apart; to break away",
+          "audio": "exam-l7-l31-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "分泌",
+          "pinyin": "fēnmì",
+          "english": "to secrete a fluid",
+          "audio": "exam-l7-l31-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "分明",
+          "pinyin": "fēnmíng",
+          "english": "clearly marked; distinct",
+          "audio": "exam-l7-l31-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "粉末",
+          "pinyin": "fěnmò",
+          "english": "a fine powder",
+          "audio": "exam-l7-l31-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "坟墓",
+          "pinyin": "fénmù",
+          "english": "a grave; a tomb",
+          "audio": "exam-l7-l31-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "分歧",
+          "pinyin": "fēnqí",
+          "english": "a difference of opinion; a divergence",
+          "audio": "exam-l7-l31-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "焚烧",
+          "pinyin": "fénshāo",
+          "english": "to burn; to incinerate",
+          "audio": "exam-l7-l31-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "粉丝",
+          "pinyin": "fěnsī",
+          "english": "a fan; an enthusiast",
+          "audio": "exam-l7-l31-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "粉丝",
+          "pinyin": "fěnsī",
+          "english": "an admiring follower of a celebrity",
+          "audio": "exam-l7-l31-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "粉碎",
+          "pinyin": "fěnsuì",
+          "english": "smashed to bits; pulverized",
+          "audio": "exam-l7-l31-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "分外",
+          "pinyin": "fènwài",
+          "english": "especially; beyond the ordinary",
+          "audio": "exam-l7-l31-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "奋勇",
+          "pinyin": "fènyǒng",
+          "english": "valiantly; to summon up courage",
+          "audio": "exam-l7-l31-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "分支",
+          "pinyin": "fēnzhī",
+          "english": "a branch; an offshoot",
+          "audio": "exam-l7-l31-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "佛",
+          "pinyin": "fó",
+          "english": "Buddha",
+          "audio": "exam-l7-l31-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "否决",
+          "pinyin": "fǒujué",
+          "english": "to veto; to reject a proposal",
+          "audio": "exam-l7-l31-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "负",
+          "pinyin": "fù",
+          "english": "to bear; to carry; to be responsible for",
+          "audio": "exam-l7-l31-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "附",
+          "pinyin": "fù",
+          "english": "to attach; to append",
+          "audio": "exam-l7-l31-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "赴",
+          "pinyin": "fù",
+          "english": "to go to; to attend",
+          "audio": "exam-l7-l31-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "腹",
+          "pinyin": "fù",
+          "english": "the belly; the abdomen",
+          "audio": "exam-l7-l31-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "敷",
+          "pinyin": "fū",
+          "english": "to spread or apply on a surface",
+          "audio": "exam-l7-l31-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "腐败",
+          "pinyin": "fǔbài",
+          "english": "corrupt; decayed",
+          "audio": "exam-l7-l31-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "副本",
+          "pinyin": "fùběn",
+          "english": "a duplicate copy; a replica",
+          "audio": "exam-l7-l31-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "复查",
+          "pinyin": "fùchá",
+          "english": "to examine again; to review",
+          "audio": "exam-l7-l31-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "扶持",
+          "pinyin": "fúchí",
+          "english": "to support; to help along",
+          "audio": "exam-l7-l31-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "附带",
+          "pinyin": "fùdài",
+          "english": "to include as an extra; incidentally",
+          "audio": "exam-l7-l31-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "浮动",
+          "pinyin": "fúdòng",
+          "english": "to float; to fluctuate",
+          "audio": "exam-l7-l31-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "复发",
+          "pinyin": "fùfā",
+          "english": "to relapse; to recur",
+          "audio": "exam-l7-l31-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "富含",
+          "pinyin": "fùhán",
+          "english": "to be rich in; to contain abundantly",
+          "audio": "exam-l7-l31-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "富豪",
+          "pinyin": "fùháo",
+          "english": "a wealthy person; a tycoon",
+          "audio": "exam-l7-l31-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "复合",
+          "pinyin": "fùhé",
+          "english": "compound; composed of several parts",
+          "audio": "exam-l7-l31-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "附和",
+          "pinyin": "fùhè",
+          "english": "to echo; to agree with others",
+          "audio": "exam-l7-l31-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "孵化",
+          "pinyin": "fūhuà",
+          "english": "to hatch; to incubate",
+          "audio": "exam-l7-l31-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "大家风雨无阻地去放风筝。",
+          "pinyin": "Dàjiā fēngyǔ-wúzǔ de qù fàng fēngzheng.",
+          "english": "Everyone went to fly kites regardless of the weather.",
+          "audio": "exam-l7-l31-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "公司的分红方案被董事会否决了。",
+          "pinyin": "Gōngsī de fēnhóng fāng'àn bèi dǒngshìhuì fǒujué le.",
+          "english": "The board vetoed the company's profit-sharing plan.",
+          "audio": "exam-l7-l31-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "请把这个复杂的问题分解成几个部分。",
+          "pinyin": "Qǐng bǎ zhège fùzá de wèntí fēnjiě chéng jǐ ge bùfen.",
+          "english": "Please break this complicated problem into several parts.",
+          "audio": "exam-l7-l31-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "两队奋勇拼搏，谁也不肯分裂出去。",
+          "pinyin": "Liǎng duì fènyǒng pīnbó, shuí yě bù kěn fēnliè chūqù.",
+          "english": "Both teams fought valiantly, and neither would break away.",
+          "audio": "exam-l7-l31-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这种植物奋力生长，分泌出一种黏液。",
+          "pinyin": "Zhè zhǒng zhíwù fènlì shēngzhǎng, fēnmì chū yī zhǒng niányè.",
+          "english": "This plant grows vigorously and secretes a sticky fluid.",
+          "audio": "exam-l7-l31-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "粉末撒在地上，界限依然分明。",
+          "pinyin": "Fěnmò sǎ zài dìshàng, jièxiàn yīrán fēnmíng.",
+          "english": "Powder was scattered on the ground, yet the boundary stayed distinct.",
+          "audio": "exam-l7-l31-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "焚烧之后，灰烬一碰就粉碎。",
+          "pinyin": "Fénshāo zhīhòu, huījìn yī pèng jiù fěnsuì.",
+          "english": "After burning, the ashes crumble at a touch.",
+          "audio": "exam-l7-l31-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他跟别人有分歧，却还是附和了。",
+          "pinyin": "Tā gēn biérén yǒu fēnqí, què háishì fùhè le.",
+          "english": "He disagreed with the others but still went along with them.",
+          "audio": "exam-l7-l31-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这家公司的业务分成五个分支。",
+          "pinyin": "Zhè jiā gōngsī de yèwù fēnchéng wǔ ge fēnzhī.",
+          "english": "The company's operations are divided into five branches.",
+          "audio": "exam-l7-l31-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "富豪把副本交给秘书复查。",
+          "pinyin": "Fùháo bǎ fùběn jiāo gěi mìshū fùchá.",
+          "english": "The tycoon handed a duplicate copy to his secretary for review.",
+          "audio": "exam-l7-l31-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这种水果富含维生素，粉丝们分外喜欢。",
+          "pinyin": "Zhè zhǒng shuǐguǒ fùhán wéishēngsù, fěnsīmen fènwài xǐhuan.",
+          "english": "This fruit is rich in vitamins, and fans like it especially.",
+          "audio": "exam-l7-l31-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "小鸡孵化出来后，需要人扶持。",
+          "pinyin": "Xiǎojī fūhuà chūlái hòu, xūyào rén fúchí.",
+          "english": "After chicks hatch, they need people's support.",
+          "audio": "exam-l7-l31-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l32",
+      "title": "Renewal, Decay and Everyday Forces",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Many words in this group begin with 复 or 浮. 复活 means to come back to life, 复苏 to recover, 复兴 to revive an institution, and 复原 to return to an original state. They sound formal and are common in writing.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Many words in this group begin with 复 or 浮. 复活 means to come back to life, 复苏 to recover, 复兴 to revive an institution, and 复原 to return to an original state. They sound formal and are common in writing.",
+          "audio": "exam-l7-l32-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "春天的雨让枯木复活，大地重新复苏。",
+          "pinyin": "Chūntiān de yǔ ràng kūmù fùhuó, dàdì chóngxīn fùsū.",
+          "translation": "Spring rain brings dead wood back to life, and the earth revives.",
+          "audio": "exam-l7-l32-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The character 腐 appears in 腐烂, to rot, in 腐蚀, to corrode, and in 腐朽, decayed. 腐蚀 is also used figuratively for ideas or morals, as when someone says a bad influence corrodes young people.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The character 腐 appears in 腐烂, to rot, in 腐蚀, to corrode, and in 腐朽, decayed. 腐蚀 is also used figuratively for ideas or morals, as when someone says a bad influence corrodes young people.",
+          "audio": "exam-l7-l32-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "强烈的辐射会腐蚀金属设备。",
+          "pinyin": "Qiángliè de fúshè huì fǔshí jīnshǔ shèbèi.",
+          "translation": "Strong radiation can corrode metal equipment.",
+          "audio": "exam-l7-l32-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Two words here sound similar but differ in tone: 福气 fúqi means good fortune, while 服气 fúqì means to be convinced. Listen for the fourth tone on the second word, and note that 福气 often takes a neutral second syllable.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Two words here sound similar but differ in tone: 福气 foo chee means good fortune, while 服气 foo chee means to be convinced. Listen for the fourth tone on the second word, and note that 福气 often takes a neutral second syllable.",
+          "audio": "exam-l7-l32-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "富翁觉得自己有福气，大家也很服气。",
+          "pinyin": "Fùwēng juéde zìjǐ yǒu fúqi, dàjiā yě hěn fúqì.",
+          "translation": "The rich man feels blessed, and everyone accepts it.",
+          "audio": "exam-l7-l32-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "For looking after people, 抚养 is to raise a child, 抚恤 is to compensate a bereaved family, and 敷衍 is to do something carelessly. All three are formal verbs, and 敷衍 in particular carries a critical judgement.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For looking after people, 抚养 is to raise a child, 抚恤 is to compensate a bereaved family, and 敷衍 is to do something carelessly. All three are formal verbs, and 敷衍 in particular carries a critical judgement.",
+          "audio": "exam-l7-l32-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "父母抚养孩子，不该敷衍了事。",
+          "pinyin": "Fùmǔ fǔyǎng háizi, bù gāi fūyǎn liǎoshì.",
+          "translation": "Parents raise their children and should not do it perfunctorily.",
+          "audio": "exam-l7-l32-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The word 服务器 is a modern technical term for a server, while 副作用 is the standard word for a side effect. 副作用 is often paired with 有 or 没有, so a natural question is whether a medicine has any side effects.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The word 服务器 is a modern technical term for a server, while 副作用 is the standard word for a side effect. 副作用 is often paired with 有 or 没有, so a natural question is whether a medicine has any side effects.",
+          "audio": "exam-l7-l32-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这种药有没有副作用，服务器上有说明。",
+          "pinyin": "Zhè zhǒng yào yǒu méiyǒu fùzuòyòng, fúwùqì shàng yǒu shuōmíng.",
+          "translation": "Whether this medicine has side effects is explained on the server.",
+          "audio": "exam-l7-l32-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Notice the near pairs 辐射 and 附属, and 俯视 and 俯首. The first word in each pair deals with spreading or looking down, while the second deals with belonging or bowing. The second syllable does most of the distinguishing work.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Notice the near pairs 辐射 and 附属, and 俯视 and 俯首. The first word in each pair deals with spreading or looking down, while the second deals with belonging or bowing. The second syllable does most of the distinguishing work.",
+          "audio": "exam-l7-l32-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "从楼上俯视，花园尽收眼底。",
+          "pinyin": "Cóng lóushàng fǔshì, huāyuán jìn shōu yǎndǐ.",
+          "translation": "Looking down from upstairs, the whole garden is in view.",
+          "audio": "exam-l7-l32-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "俘获",
+          "pinyin": "fúhuò",
+          "english": "to capture; to take prisoner",
+          "audio": "exam-l7-l32-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "复活",
+          "pinyin": "fùhuó",
+          "english": "to come back to life; to revive",
+          "audio": "exam-l7-l32-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "附加",
+          "pinyin": "fùjiā",
+          "english": "to add on; to attach additionally",
+          "audio": "exam-l7-l32-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "腐烂",
+          "pinyin": "fǔlàn",
+          "english": "to rot; to decay",
+          "audio": "exam-l7-l32-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "浮力",
+          "pinyin": "fúlì",
+          "english": "buoyancy; an upward force in liquid",
+          "audio": "exam-l7-l32-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "俘虏",
+          "pinyin": "fúlǔ",
+          "english": "to capture; a captive",
+          "audio": "exam-l7-l32-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "抚摸",
+          "pinyin": "fǔmō",
+          "english": "to stroke; to caress gently",
+          "audio": "exam-l7-l32-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "福气",
+          "pinyin": "fúqi",
+          "english": "good fortune; a blessing",
+          "audio": "exam-l7-l32-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "服气",
+          "pinyin": "fúqì",
+          "english": "to be convinced; to accept willingly",
+          "audio": "exam-l7-l32-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "肤浅",
+          "pinyin": "fūqiǎn",
+          "english": "superficial; shallow",
+          "audio": "exam-l7-l32-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "富强",
+          "pinyin": "fùqiáng",
+          "english": "prosperous and strong",
+          "audio": "exam-l7-l32-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "辐射",
+          "pinyin": "fúshè",
+          "english": "radiation; to radiate outward",
+          "audio": "exam-l7-l32-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "服饰",
+          "pinyin": "fúshì",
+          "english": "clothing and accessories; attire",
+          "audio": "exam-l7-l32-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "腐蚀",
+          "pinyin": "fǔshí",
+          "english": "to corrode; to erode",
+          "audio": "exam-l7-l32-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "俯视",
+          "pinyin": "fǔshì",
+          "english": "to look down at; to overlook",
+          "audio": "exam-l7-l32-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "俯首",
+          "pinyin": "fǔshǒu",
+          "english": "to bow one's head",
+          "audio": "exam-l7-l32-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "附属",
+          "pinyin": "fùshǔ",
+          "english": "subsidiary; attached to a main body",
+          "audio": "exam-l7-l32-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "复苏",
+          "pinyin": "fùsū",
+          "english": "to recover; to revive",
+          "audio": "exam-l7-l32-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "富翁",
+          "pinyin": "fùwēng",
+          "english": "a rich man; a wealthy individual",
+          "audio": "exam-l7-l32-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "服务器",
+          "pinyin": "fúwùqì",
+          "english": "a computer server",
+          "audio": "exam-l7-l32-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "浮现",
+          "pinyin": "fúxiàn",
+          "english": "to emerge; to appear before the mind",
+          "audio": "exam-l7-l32-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "腹泻",
+          "pinyin": "fùxiè",
+          "english": "diarrhoea; loose bowels",
+          "audio": "exam-l7-l32-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "复兴",
+          "pinyin": "fùxīng",
+          "english": "to revive; to rejuvenate",
+          "audio": "exam-l7-l32-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "腐朽",
+          "pinyin": "fǔxiǔ",
+          "english": "decayed; rotten",
+          "audio": "exam-l7-l32-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "抚恤",
+          "pinyin": "fǔxù",
+          "english": "to comfort and compensate a bereaved family",
+          "audio": "exam-l7-l32-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "敷衍",
+          "pinyin": "fūyǎn",
+          "english": "to do something perfunctorily; to gloss over",
+          "audio": "exam-l7-l32-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "抚养",
+          "pinyin": "fǔyǎng",
+          "english": "to bring up; to raise a child",
+          "audio": "exam-l7-l32-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "复原",
+          "pinyin": "fùyuán",
+          "english": "to restore; to return to the original state",
+          "audio": "exam-l7-l32-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "浮躁",
+          "pinyin": "fúzào",
+          "english": "restless; impetuous",
+          "audio": "exam-l7-l32-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "负重",
+          "pinyin": "fùzhòng",
+          "english": "to carry a heavy load",
+          "audio": "exam-l7-l32-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "斧子",
+          "pinyin": "fǔzi",
+          "english": "an axe",
+          "audio": "exam-l7-l32-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "富足",
+          "pinyin": "fùzú",
+          "english": "affluent; well provided for",
+          "audio": "exam-l7-l32-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "副作用",
+          "pinyin": "fùzuòyòng",
+          "english": "a side effect",
+          "audio": "exam-l7-l32-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "钙",
+          "pinyin": "gài",
+          "english": "calcium",
+          "audio": "exam-l7-l32-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "概",
+          "pinyin": "gài",
+          "english": "generally; roughly",
+          "audio": "exam-l7-l32-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "改版",
+          "pinyin": "gǎibǎn",
+          "english": "to revise an edition; to revamp",
+          "audio": "exam-l7-l32-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "改动",
+          "pinyin": "gǎidòng",
+          "english": "to alter; to make changes",
+          "audio": "exam-l7-l32-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "改观",
+          "pinyin": "gǎiguān",
+          "english": "to take on a new look; to improve markedly",
+          "audio": "exam-l7-l32-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "概况",
+          "pinyin": "gàikuàng",
+          "english": "a general situation; an overview",
+          "audio": "exam-l7-l32-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "改良",
+          "pinyin": "gǎiliáng",
+          "english": "to improve; to reform",
+          "audio": "exam-l7-l32-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "士兵俘获了敌人，也俘虏了他们的将军。",
+          "pinyin": "Shìbīng fúhuò le dírén, yě fúlǔ le tāmen de jiāngjūn.",
+          "english": "The soldiers captured the enemy and took their general prisoner.",
+          "audio": "exam-l7-l32-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "春天的雨让枯木复活，大地重新复苏。",
+          "pinyin": "Chūntiān de yǔ ràng kūmù fùhuó, dàdì chóngxīn fùsū.",
+          "english": "Spring rain brings dead wood back to life, and the earth revives.",
+          "audio": "exam-l7-l32-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这份合同附加了三个条件，还附带一份说明。",
+          "pinyin": "Zhè fèn hétóng fùjiā le sān ge tiáojiàn, hái fùdài yī fèn shuōmíng.",
+          "english": "Three conditions were added to the contract, along with an explanation.",
+          "audio": "exam-l7-l32-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "水果腐烂腐朽得很快，因为天气太热。",
+          "pinyin": "Shuǐguǒ fǔlàn fǔxiǔ de hěn kuài, yīnwèi tiānqì tài rè.",
+          "english": "The fruit rotted and decayed quickly because the weather was so hot.",
+          "audio": "exam-l7-l32-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "木头有浮力，所以能漂在水上。",
+          "pinyin": "Mùtou yǒu fúlì, suǒyǐ néng piāo zài shuǐshàng.",
+          "english": "Wood has buoyancy, so it can float on water.",
+          "audio": "exam-l7-l32-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "母亲轻轻抚摸孩子的头。",
+          "pinyin": "Mǔqīn qīngqīng fǔmō háizi de tóu.",
+          "english": "The mother gently strokes her child's head.",
+          "audio": "exam-l7-l32-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "富翁觉得自己有福气，大家也很服气。",
+          "pinyin": "Fùwēng juéde zìjǐ yǒu fúqi, dàjiā yě hěn fúqì.",
+          "english": "The rich man feels blessed, and everyone accepts it.",
+          "audio": "exam-l7-l32-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这篇评论太肤浅，只谈了表面现象。",
+          "pinyin": "Zhè piān pínglùn tài fūqiǎn, zhǐ tán le biǎomiàn xiànxiàng.",
+          "english": "This review is too superficial, touching only the surface.",
+          "audio": "exam-l7-l32-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "国家富强了，人民的生活也变好了。",
+          "pinyin": "Guójiā fùqiáng le, rénmín de shēnghuó yě biàn hǎo le.",
+          "english": "As the country grew prosperous, people's lives improved.",
+          "audio": "exam-l7-l32-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "强烈的辐射会腐蚀金属设备。",
+          "pinyin": "Qiángliè de fúshè huì fǔshí jīnshǔ shèbèi.",
+          "english": "Strong radiation can corrode metal equipment.",
+          "audio": "exam-l7-l32-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "从楼上俯视，花园尽收眼底。",
+          "pinyin": "Cóng lóushàng fǔshì, huāyuán jìn shōu yǎndǐ.",
+          "english": "Looking down from upstairs, the whole garden is in view.",
+          "audio": "exam-l7-l32-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "服务器修好后，原来的数据又浮现出来。",
+          "pinyin": "Fúwùqì xiū hǎo hòu, yuánlái de shùjù yòu fúxiàn chūlái.",
+          "english": "After the server was fixed, the original data appeared again.",
+          "audio": "exam-l7-l32-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l33",
+      "title": "Changes, Feelings and High Words",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson centres on 改, to change, and 告, to tell. 改日 means some other day, 改装 means to refit, and 改邪归正 means to turn over a new leaf. The last one is a set phrase with a distinctly moral tone.",
+          "pinyin": "",
+          "translation": "",
+          "say": "This lesson centres on 改, to change, and 告, to tell. 改日 means some other day, 改装 means to refit, and 改邪归正 means to turn over a new leaf. The last one is a set phrase with a distinctly moral tone.",
+          "audio": "exam-l7-l33-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他改邪归正后，干部们都很高兴。",
+          "pinyin": "Tā gǎixié-guīzhèng hòu, gànbùmen dōu hěn gāoxìng.",
+          "translation": "After he turned over a new leaf, the cadres were pleased.",
+          "audio": "exam-l7-l33-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The character 干 has two readings here. In 干部, 干劲 and 干事 it is read gàn, but in 干枯 and 干涉 it is read gān. The tone tells you which meaning is intended, so it pays to listen closely.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The character 干 has two readings here. In 干部, 干劲 and 干事 it is read gahn, but in 干枯 and 干涉 it is read gahn. The tone tells you which meaning is intended, so it pays to listen closely.",
+          "audio": "exam-l7-l33-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "年轻人有干劲，看到变化会感慨。",
+          "pinyin": "Niánqīng rén yǒu gànjìn, kàndào biànhuà huì gǎnkǎi.",
+          "translation": "Young people have drive and feel moved by change.",
+          "audio": "exam-l7-l33-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Several words describe feeling: 感触 is an impression, 感慨 is emotion stirred by reflection, 感叹 is an exclamation, and 感悟 is a realization. 感悟 often takes 到, as when someone realizes the meaning of life.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Several words describe feeling: 感触 is an impression, 感慨 is emotion stirred by reflection, 感叹 is an exclamation, and 感悟 is a realization. 感悟 often takes 到, as when someone realizes the meaning of life.",
+          "audio": "exam-l7-l33-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他感叹人生无常，感悟到甘心平凡也不容易。",
+          "pinyin": "Tā gǎntàn rénshēng wúcháng, gǎnwù dào gānxīn píngfán yě bù róngyì.",
+          "translation": "He exclaimed at life's uncertainty and realized that contentment with ordinary life is not easy.",
+          "audio": "exam-l7-l33-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The prefix 高 appears in 高额, a large sum, 高昂, high-spirited, 高傲, haughty, and 高龄, advanced age. 高见 is a polite way to refer to someone else's opinion, so it is complimentary rather than descriptive of yourself.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The prefix 高 appears in 高额, a large sum, 高昂, high-spirited, 高傲, haughty, and 高龄, advanced age. 高见 is a polite way to refer to someone else's opinion, so it is complimentary rather than descriptive of yourself.",
+          "audio": "exam-l7-l33-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "老先生的高见让年轻人敬佩。",
+          "pinyin": "Lǎo xiānsheng de gāojiàn ràng niánqīngrén jìngpèi.",
+          "translation": "The old gentleman's wise opinion earned the young people's respect.",
+          "audio": "exam-l7-l33-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "For harbours, 港 is a port and 港湾 is a sheltered bay; both are concrete nouns. 干戈, by contrast, is a literary word for weapons and usually appears in the set phrase meaning to make a great show of force.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For harbours, 港 is a port and 港湾 is a sheltered bay; both are concrete nouns. 干戈, by contrast, is a literary word for weapons and usually appears in the set phrase meaning to make a great show of force.",
+          "audio": "exam-l7-l33-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "两国放下干戈，港口变成安宁的港湾。",
+          "pinyin": "Liǎng guó fàngxià gāngē, gǎngkǒu biànchéng ānníng de gǎngwān.",
+          "translation": "The two countries laid down arms, and the port became a peaceful harbour.",
+          "audio": "exam-l7-l33-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Usage note: 干涉 and 干预 both mean to interfere, but 干预 is more formal and common in news reports. 干涉 often appears in the phrase for interfering in internal affairs, while 干预 suits official decisions and policies.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Usage note: 干涉 and 干预 both mean to interfere, but 干预 is more formal and common in news reports. 干涉 often appears in the phrase for interfering in internal affairs, while 干预 suits official decisions and policies.",
+          "audio": "exam-l7-l33-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "农民不愿干涉邻居的事，也不干预孩子的选择。",
+          "pinyin": "Nóngmín bú yuàn gānshè línjū de shì, yě bù gānyù háizi de xuǎnzé.",
+          "translation": "The farmer is unwilling to interfere in neighbours' affairs or intervene in his child's choices.",
+          "audio": "exam-l7-l33-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "概论",
+          "pinyin": "gàilùn",
+          "english": "an introduction; a general survey",
+          "audio": "exam-l7-l33-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "改日",
+          "pinyin": "gǎirì",
+          "english": "some other day",
+          "audio": "exam-l7-l33-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "改邪归正",
+          "pinyin": "gǎixié-guīzhèng",
+          "english": "to turn over a new leaf; to reform",
+          "audio": "exam-l7-l33-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "改装",
+          "pinyin": "gǎizhuāng",
+          "english": "to refit; to modify equipment",
+          "audio": "exam-l7-l33-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "杆",
+          "pinyin": "gǎn",
+          "english": "a pole; a shaft; a rod",
+          "audio": "exam-l7-l33-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "干部",
+          "pinyin": "gànbù",
+          "english": "a cadre; an official",
+          "audio": "exam-l7-l33-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "感触",
+          "pinyin": "gǎnchù",
+          "english": "a feeling stirred by something",
+          "audio": "exam-l7-l33-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "感恩",
+          "pinyin": "gǎnēn",
+          "english": "to feel grateful; to give thanks",
+          "audio": "exam-l7-l33-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "赶赴",
+          "pinyin": "gǎnfù",
+          "english": "to hurry to; to rush to a place",
+          "audio": "exam-l7-l33-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "港",
+          "pinyin": "gǎng",
+          "english": "a harbour; a port",
+          "audio": "exam-l7-l33-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "缸",
+          "pinyin": "gāng",
+          "english": "a jar; a vat; a cylinder",
+          "audio": "exam-l7-l33-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "干戈",
+          "pinyin": "gāngē",
+          "english": "weapons; armed conflict",
+          "audio": "exam-l7-l33-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "杠杆",
+          "pinyin": "gànggǎn",
+          "english": "a lever",
+          "audio": "exam-l7-l33-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "纲领",
+          "pinyin": "gānglǐng",
+          "english": "a programme; guiding principles",
+          "audio": "exam-l7-l33-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "钢铁",
+          "pinyin": "gāngtiě",
+          "english": "steel; iron and steel",
+          "audio": "exam-l7-l33-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "港湾",
+          "pinyin": "gǎngwān",
+          "english": "a bay; a sheltered harbour",
+          "audio": "exam-l7-l33-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "纲要",
+          "pinyin": "gāngyào",
+          "english": "an outline; the key points",
+          "audio": "exam-l7-l33-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "干劲",
+          "pinyin": "gànjìn",
+          "english": "drive; enthusiasm for work",
+          "audio": "exam-l7-l33-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "感慨",
+          "pinyin": "gǎnkǎi",
+          "english": "to sigh with emotion; to reflect feelingly",
+          "audio": "exam-l7-l33-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "干枯",
+          "pinyin": "gānkū",
+          "english": "dried up; withered",
+          "audio": "exam-l7-l33-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "干涉",
+          "pinyin": "gānshè",
+          "english": "to interfere; to intervene",
+          "audio": "exam-l7-l33-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "干事",
+          "pinyin": "gànshi",
+          "english": "a handler; a staff member",
+          "audio": "exam-l7-l33-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "感叹",
+          "pinyin": "gǎntàn",
+          "english": "to exclaim; to sigh",
+          "audio": "exam-l7-l33-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "感悟",
+          "pinyin": "gǎnwù",
+          "english": "to realize through experience; an insight",
+          "audio": "exam-l7-l33-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "甘心",
+          "pinyin": "gānxīn",
+          "english": "to be willing; to be reconciled to",
+          "audio": "exam-l7-l33-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "感性",
+          "pinyin": "gǎnxìng",
+          "english": "emotional; perceptual",
+          "audio": "exam-l7-l33-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "干预",
+          "pinyin": "gānyù",
+          "english": "to intervene; interference",
+          "audio": "exam-l7-l33-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "告",
+          "pinyin": "gào",
+          "english": "to tell; to inform; to accuse",
+          "audio": "exam-l7-l33-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "高额",
+          "pinyin": "gāo’é",
+          "english": "a large amount; a high sum",
+          "audio": "exam-l7-l33-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "高昂",
+          "pinyin": "gāo'áng",
+          "english": "high; elevated; spirited",
+          "audio": "exam-l7-l33-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "高傲",
+          "pinyin": "gāo'ào",
+          "english": "arrogant; haughty",
+          "audio": "exam-l7-l33-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "高潮",
+          "pinyin": "gāocháo",
+          "english": "a climax; a high tide",
+          "audio": "exam-l7-l33-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "告辞",
+          "pinyin": "gàocí",
+          "english": "to take one's leave; to say goodbye",
+          "audio": "exam-l7-l33-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "高调",
+          "pinyin": "gāodiào",
+          "english": "high-profile; loudly announced",
+          "audio": "exam-l7-l33-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "搞鬼",
+          "pinyin": "gǎoguǐ",
+          "english": "to play tricks; to be up to no good",
+          "audio": "exam-l7-l33-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "高贵",
+          "pinyin": "gāoguì",
+          "english": "noble; dignified",
+          "audio": "exam-l7-l33-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "高见",
+          "pinyin": "gāojiàn",
+          "english": "your esteemed opinion",
+          "audio": "exam-l7-l33-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "告诫",
+          "pinyin": "gàojiè",
+          "english": "to warn; to admonish",
+          "audio": "exam-l7-l33-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "高空",
+          "pinyin": "gāokōng",
+          "english": "high altitude; the upper sky",
+          "audio": "exam-l7-l33-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "高龄",
+          "pinyin": "gāolíng",
+          "english": "advanced age; elderly",
+          "audio": "exam-l7-l33-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这门课的概论很简单，改日再细讲。",
+          "pinyin": "Zhè mén kè de gàilùn hěn jiǎndān, gǎirì zài xì jiǎng.",
+          "english": "The introduction to this course is simple; we'll go into detail another day.",
+          "audio": "exam-l7-l33-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他改邪归正后，干部们都很高兴。",
+          "pinyin": "Tā gǎixié-guīzhèng hòu, gànbùmen dōu hěn gāoxìng.",
+          "english": "After he turned over a new leaf, the cadres were all pleased.",
+          "audio": "exam-l7-l33-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "工人把铁杆改装成了杠杆。",
+          "pinyin": "Gōngrén bǎ tiěgǎn gǎizhuāng chéng le gànggǎn.",
+          "english": "The worker refitted the iron rod into a lever.",
+          "audio": "exam-l7-l33-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "读到那封信，他感触很深，也很感恩。",
+          "pinyin": "Dú dào nà fēng xìn, tā gǎnchù hěn shēn, yě hěn gǎn'ēn.",
+          "english": "Reading that letter, he was deeply moved and grateful.",
+          "audio": "exam-l7-l33-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "救援队连夜赶赴受灾的港口。",
+          "pinyin": "Jiùyuán duì liányè gǎnfù shòuzāi de gǎngkǒu.",
+          "english": "The rescue team hurried overnight to the stricken port.",
+          "audio": "exam-l7-l33-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "水缸里养着鱼，院子里还有一棵干枯的树。",
+          "pinyin": "Shuǐgāng lǐ yǎng zhe yú, yuànzi lǐ hái yǒu yī kē gānkū de shù.",
+          "english": "Fish are kept in the vat, and a withered tree stands in the yard.",
+          "audio": "exam-l7-l33-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "两国放下干戈，港口变成安宁的港湾。",
+          "pinyin": "Liǎng guó fàngxià gāngē, gǎngkǒu biànchéng ānníng de gǎngwān.",
+          "english": "The two countries laid down arms, and the port became a peaceful harbour.",
+          "audio": "exam-l7-l33-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这份纲领列出了钢铁产业的纲要。",
+          "pinyin": "Zhè fèn gānglǐng lièchū le gāngtiě chǎnyè de gāngyào.",
+          "english": "This programme sets out the outline for the steel industry.",
+          "audio": "exam-l7-l33-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "年轻人有干劲，看到变化会感慨。",
+          "pinyin": "Niánqīng rén yǒu gànjìn, kàndào biànhuà huì gǎnkǎi.",
+          "english": "Young people have drive and feel moved when they see change.",
+          "audio": "exam-l7-l33-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "农民不愿干涉邻居的事，也不干预孩子的选择。",
+          "pinyin": "Nóngmín bú yuàn gānshè línjū de shì, yě bù gānyù háizi de xuǎnzé.",
+          "english": "The farmer is unwilling to interfere in neighbours' affairs or intervene in his child's choices.",
+          "audio": "exam-l7-l33-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他感叹人生无常，感悟到甘心平凡也不容易。",
+          "pinyin": "Tā gǎntàn rénshēng wúcháng, gǎnwù dào gānxīn píngfán yě bù róngyì.",
+          "english": "He exclaimed at life's uncertainty and realized that contentment with ordinary life is not easy.",
+          "audio": "exam-l7-l33-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "天文学家在高空观测，向年轻人告诫别太感性。",
+          "pinyin": "Tiānwénxuéjiā zài gāokōng guāncè, xiàng niánqīngrén gàojiè bié tài gǎnxìng.",
+          "english": "The astronomer observes from high altitude and warns young people not to be too emotional.",
+          "audio": "exam-l7-l33-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l34",
+      "title": "Attics, Fields and Deep Roots",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The words here share the sounds ge, ge and geng. 阁楼 is an attic, 隔离 is to isolate, and 格局 is a pattern or overall vision. Register varies: 格局 is complimentary, 隔离 is neutral and clinical, and 阁楼 is simply a place.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The words here share the sounds ge, ge and geng. 阁楼 is an attic, 隔离 is to isolate, and 格局 is a pattern or overall vision. Register varies: 格局 is complimentary, 隔离 is neutral and clinical, and 阁楼 is simply a place.",
+          "audio": "exam-l7-l34-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他们被隔离在阁楼里，哽咽着听歌谣。",
+          "pinyin": "Tāmen bèi gélí zài gélóu lǐ, gěngyè zhe tīng gēyáo.",
+          "translation": "They were isolated in the attic, choking back sobs as they listened to a folk song.",
+          "audio": "exam-l7-l34-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "For farming, 耕 is to plough, 耕地 can be a verb or farmland, and 耕耘 means both working the soil and diligent effort. 耕耘 is frequently figurative, as when a teacher is said to labour tirelessly.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For farming, 耕 is to plough, 耕地 can be a verb or farmland, and 耕耘 means both working the soil and diligent effort. 耕耘 is frequently figurative, as when a teacher is said to labour tirelessly.",
+          "audio": "exam-l7-l34-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "农民在耕地耕耘，孩子们歌舞，老人哼歌谣。",
+          "pinyin": "Nóngmín zài gēngdì gēngyún, háizimen gēwǔ, lǎorén hēng gēyáo.",
+          "translation": "The farmer ploughs the land, children sing and dance, and an old man hums a folk song.",
+          "audio": "exam-l7-l34-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The character 更 has two readings: gēng in 更改, 更正 and 更衣室, but gèng in 更加. Confusing them is common even for learners, so it is worth listening for the tone in each word.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The character 更 has two readings: gung in 更改, 更正 and 更衣室, but gung in 更加. Confusing them is common even for learners, so it is worth listening for the tone in each word.",
+          "audio": "exam-l7-l34-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他更正并革新了格式，工作很耿直。",
+          "pinyin": "Tā gēngzhèng bìng géxīn le géshi, gōngzuò hěn gěngzhí.",
+          "translation": "He corrected and reformed the format, and worked with integrity.",
+          "audio": "exam-l7-l34-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Several expressions here are set phrases: 格格不入 means out of place, 根深蒂固 means deep-rooted, and 各抒己见 means each person airs their views. They are idiomatic units, so learn them as wholes rather than word by word.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Several expressions here are set phrases: 格格不入 means out of place, 根深蒂固 means deep-rooted, and 各抒己见 means each person airs their views. They are idiomatic units, so learn them as wholes rather than word by word.",
+          "audio": "exam-l7-l34-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "他脸上有疙瘩，说话时有些格格不入。",
+          "pinyin": "Tā liǎnshàng yǒu gēda, shuōhuà shí yǒuxiē gégé-búrù.",
+          "translation": "He has a lump on his face and feels somewhat out of place when speaking.",
+          "audio": "exam-l7-l34-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "For solving problems, 根源 is the root cause, 根治 is to cure completely, and 跟进 means to follow up. In business writing, to follow up a project with 跟进 is very common and sounds practical.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For solving problems, 根源 is the root cause, 根治 is to cure completely, and 跟进 means to follow up. In business writing, to follow up a project with 跟进 is very common and sounds practical.",
+          "audio": "exam-l7-l34-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "大家各抒己见，讨论问题的根源和根治办法。",
+          "pinyin": "Dàjiā gèshū-jǐjiàn, tǎolùn wèntí de gēnyuán hé gēnzhì bànfǎ.",
+          "translation": "Everyone aired their views, discussing the root cause and a permanent cure.",
+          "audio": "exam-l7-l34-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Note the collocation 告示 for a posted notice and 告状 for complaining to an authority. 搞笑 is casual and means funny, while 高雅 is formal praise for elegance. Mixing the two registers would sound odd.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Note the collocation 告示 for a posted notice and 告状 for complaining to an authority. 搞笑 is casual and means funny, while 高雅 is formal praise for elegance. Mixing the two registers would sound odd.",
+          "audio": "exam-l7-l34-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他的办法很高明，告示也写得很清楚。",
+          "pinyin": "Tā de bànfǎ hěn gāomíng, gàoshì yě xiě de hěn qīngchu.",
+          "translation": "His approach is clever, and the notice is written clearly.",
+          "audio": "exam-l7-l34-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "高明",
+          "pinyin": "gāomíng",
+          "english": "wise; clever; highly skilled",
+          "audio": "exam-l7-l34-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "告示",
+          "pinyin": "gàoshi",
+          "english": "a posted notice; an announcement",
+          "audio": "exam-l7-l34-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "搞笑",
+          "pinyin": "gǎoxiào",
+          "english": "funny; to amuse",
+          "audio": "exam-l7-l34-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "高血压",
+          "pinyin": "gāoxuèyā",
+          "english": "high blood pressure; hypertension",
+          "audio": "exam-l7-l34-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "高雅",
+          "pinyin": "gāoyǎ",
+          "english": "elegant; refined",
+          "audio": "exam-l7-l34-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "高压",
+          "pinyin": "gāoyā",
+          "english": "high pressure; high voltage",
+          "audio": "exam-l7-l34-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "高涨",
+          "pinyin": "gāozhǎng",
+          "english": "to surge; to rise high",
+          "audio": "exam-l7-l34-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "告知",
+          "pinyin": "gàozhī",
+          "english": "to inform; to notify",
+          "audio": "exam-l7-l34-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "告状",
+          "pinyin": "gàozhuàng",
+          "english": "to file a complaint; to tell on someone",
+          "audio": "exam-l7-l34-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "搁",
+          "pinyin": "gē",
+          "english": "to place; to put aside; to shelve",
+          "audio": "exam-l7-l34-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "个案",
+          "pinyin": "gè'àn",
+          "english": "an individual case",
+          "audio": "exam-l7-l34-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "戈壁",
+          "pinyin": "gēbì",
+          "english": "a gobi; a gravel desert",
+          "audio": "exam-l7-l34-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "疙瘩",
+          "pinyin": "gēda",
+          "english": "a lump; a pimple; a knob",
+          "audio": "exam-l7-l34-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "格格不入",
+          "pinyin": "gégé-búrù",
+          "english": "to be incompatible; to feel out of place",
+          "audio": "exam-l7-l34-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "隔阂",
+          "pinyin": "géhé",
+          "english": "a barrier; estrangement",
+          "audio": "exam-l7-l34-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "格局",
+          "pinyin": "géjú",
+          "english": "a pattern; an overall layout; vision",
+          "audio": "exam-l7-l34-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "歌剧",
+          "pinyin": "gējù",
+          "english": "an opera",
+          "audio": "exam-l7-l34-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "隔离",
+          "pinyin": "gélí",
+          "english": "to isolate; to quarantine",
+          "audio": "exam-l7-l34-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "阁楼",
+          "pinyin": "gélóu",
+          "english": "an attic; a loft",
+          "audio": "exam-l7-l34-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "耕",
+          "pinyin": "gēng",
+          "english": "to plough; to cultivate",
+          "audio": "exam-l7-l34-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "耕地",
+          "pinyin": "gēngdì",
+          "english": "to plough a field; cultivated land",
+          "audio": "exam-l7-l34-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "更改",
+          "pinyin": "gēnggǎi",
+          "english": "to change; to alter",
+          "audio": "exam-l7-l34-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "哽咽",
+          "pinyin": "gěngyè",
+          "english": "to choke with sobs",
+          "audio": "exam-l7-l34-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "更衣室",
+          "pinyin": "gēngyīshì",
+          "english": "a changing room; a locker room",
+          "audio": "exam-l7-l34-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "耕耘",
+          "pinyin": "gēngyún",
+          "english": "to plough and weed; diligent effort",
+          "audio": "exam-l7-l34-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "更正",
+          "pinyin": "gēngzhèng",
+          "english": "to correct; to rectify",
+          "audio": "exam-l7-l34-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "耿直",
+          "pinyin": "gěngzhí",
+          "english": "honest and straightforward",
+          "audio": "exam-l7-l34-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "根基",
+          "pinyin": "gēnjī",
+          "english": "a foundation; a base",
+          "audio": "exam-l7-l34-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "跟进",
+          "pinyin": "gēnjìn",
+          "english": "to follow up; to keep track of",
+          "audio": "exam-l7-l34-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "根深蒂固",
+          "pinyin": "gēnshēn-dìgù",
+          "english": "deep-rooted; firmly entrenched",
+          "audio": "exam-l7-l34-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "根源",
+          "pinyin": "gēnyuán",
+          "english": "a root cause; an origin",
+          "audio": "exam-l7-l34-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "根治",
+          "pinyin": "gēnzhì",
+          "english": "to cure completely; to eradicate",
+          "audio": "exam-l7-l34-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "搁浅",
+          "pinyin": "gēqiǎn",
+          "english": "to run aground; to be stalled",
+          "audio": "exam-l7-l34-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "格式",
+          "pinyin": "géshi",
+          "english": "a format; a pattern",
+          "audio": "exam-l7-l34-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "各抒己见",
+          "pinyin": "gèshū-jǐjiàn",
+          "english": "each person airs their own views",
+          "audio": "exam-l7-l34-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "歌颂",
+          "pinyin": "gēsòng",
+          "english": "to praise; to extol",
+          "audio": "exam-l7-l34-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "个头儿",
+          "pinyin": "gètóur",
+          "english": "size or build of a person or thing",
+          "audio": "exam-l7-l34-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "歌舞",
+          "pinyin": "gēwǔ",
+          "english": "song and dance",
+          "audio": "exam-l7-l34-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "革新",
+          "pinyin": "géxīn",
+          "english": "to innovate; to reform",
+          "audio": "exam-l7-l34-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "歌谣",
+          "pinyin": "gēyáo",
+          "english": "a folk song; a ballad",
+          "audio": "exam-l7-l34-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他的办法很高明，告示也写得很清楚。",
+          "pinyin": "Tā de bànfǎ hěn gāomíng, gàoshì yě xiě de hěn qīngchu.",
+          "english": "His approach is clever, and the notice is written clearly.",
+          "audio": "exam-l7-l34-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这部搞笑的歌剧高雅又不失趣味。",
+          "pinyin": "Zhè bù gǎoxiào de gējù gāoyǎ yòu bù shī qùwèi.",
+          "english": "This funny opera is elegant yet full of interest.",
+          "audio": "exam-l7-l34-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "医生说他有高血压，高压接近危险值。",
+          "pinyin": "Yīshēng shuō tā yǒu gāoxuèyā, gāoyā jiējìn wēixiǎn zhí.",
+          "english": "The doctor said he has high blood pressure, with the upper reading nearing a dangerous level.",
+          "audio": "exam-l7-l34-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "情绪高涨时，他告知大家好消息。",
+          "pinyin": "Qíngxù gāozhǎng shí, tā gàozhī dàjiā hǎoxiāoxi.",
+          "english": "In high spirits, he told everyone the good news.",
+          "audio": "exam-l7-l34-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "孩子去告状，说哥哥把书搁在桌上不归还。",
+          "pinyin": "Háizi qù gàozhuàng, shuō gēge bǎ shū gē zài zhuōshàng bù guīhuán.",
+          "english": "The child went to complain that his brother had left the book on the table.",
+          "audio": "exam-l7-l34-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这个个案很特殊，戈壁上的开发也搁浅了。",
+          "pinyin": "Zhège gè'àn hěn tèshū, gēbì shàng de kāifā yě gēqiǎn le.",
+          "english": "This case is special, and development on the gobi has stalled.",
+          "audio": "exam-l7-l34-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他脸上有疙瘩，说话时有些格格不入。",
+          "pinyin": "Tā liǎnshàng yǒu gēda, shuōhuà shí yǒuxiē gégé-búrù.",
+          "english": "He has a lump on his face and feels somewhat out of place when speaking.",
+          "audio": "exam-l7-l34-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "两人之间有隔阂，但格局很大，能一起工作。",
+          "pinyin": "Liǎng rén zhī jiān yǒu géhé, dàn géjú hěn dà, néng yīqǐ gōngzuò.",
+          "english": "There is estrangement between them, but their vision is broad enough to work together.",
+          "audio": "exam-l7-l34-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他们被隔离在阁楼里，却依然歌颂友谊。",
+          "pinyin": "Tāmen bèi gélí zài gélóu lǐ, què yīrán gēsòng yǒuyì.",
+          "english": "They were isolated in the attic, yet still sang praises of friendship.",
+          "audio": "exam-l7-l34-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "农民在耕地耕耘，孩子们歌舞，老人哼歌谣。",
+          "pinyin": "Nóngmín zài gēngdì gēngyún, háizimen gēwǔ, lǎorén hēng gēyáo.",
+          "english": "The farmer ploughs the land, children sing and dance, and an old man hums a folk song.",
+          "audio": "exam-l7-l34-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他更正并革新了格式，工作很耿直。",
+          "pinyin": "Tā gēngzhèng bìng géxīn le géshi, gōngzuò hěn gěngzhí.",
+          "english": "He corrected and reformed the format, and worked with integrity.",
+          "audio": "exam-l7-l34-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "大家各抒己见，讨论问题的根源和根治办法。",
+          "pinyin": "Dàjiā gèshū-jǐjiàn, tǎolùn wèntí de gēnyuán hé gēnzhì bànfǎ.",
+          "english": "Everyone aired their views, discussing the root cause and a permanent cure.",
+          "audio": "exam-l7-l34-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l35",
+      "title": "Public Life, Skill and Shared Views",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "This lesson circles around 公, public, and 功, merit. 公办 and 公立 both mean publicly run, while 功臣 and 功劳 refer to a contributor and to merit. The sounds are close, so the surrounding words usually decide the meaning.",
+          "pinyin": "",
+          "translation": "",
+          "say": "This lesson circles around 公, public, and 功, merit. 公办 and 公立 both mean publicly run, while 功臣 and 功劳 refer to a contributor and to merit. The sounds are close, so the surrounding words usually decide the meaning.",
+          "audio": "exam-l7-l35-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "公办学校由公费支持，公立医院也一样。",
+          "pinyin": "Gōngbàn xuéxiào yóu gōngfèi zhīchí, gōnglì yīyuàn yě yīyàng.",
+          "translation": "State-run schools are publicly funded, and public hospitals are the same.",
+          "audio": "exam-l7-l35-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "The word 供 has two common readings in this set: gōng in words for supplying and demand, and gòng in 供奉, to enshrine. 供不应求 means supply cannot meet demand and behaves as a fixed phrase.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The word 供 has two common readings in this set: gong in words for supplying and demand, and gong in 供奉, to enshrine. 供不应求 means supply cannot meet demand and behaves as a fixed phrase.",
+          "audio": "exam-l7-l35-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这款产品供不应求，供求关系很紧张。",
+          "pinyin": "Zhè kuǎn chǎnpǐn gōngbúyìngqiú, gōngqiú guānxì hěn jǐnzhāng.",
+          "translation": "This product is in short supply, and supply-demand relations are tight.",
+          "audio": "exam-l7-l35-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For skilled work, 工匠 is a craftsman, 功底 is a solid foundation in a skill, and 功利 means utilitarian or self-interested. 功底 is usually neutral or positive, while 功利 often carries a mild note of criticism.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For skilled work, 工匠 is a craftsman, 功底 is a solid foundation in a skill, and 功利 means utilitarian or self-interested. 功底 is usually neutral or positive, while 功利 often carries a mild note of criticism.",
+          "audio": "exam-l7-l35-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这位工匠功底深厚，做的弓很有名。",
+          "pinyin": "Zhè wèi gōngjiàng gōngdǐ shēnhòu, zuò de gōng hěn yǒumíng.",
+          "translation": "This craftsman has a solid foundation, and the bows he makes are famous.",
+          "audio": "exam-l7-l35-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Public life gives us 共和国, a republic, 工会, a trade union, 公仆, a public servant, and 公示, a public announcement. These are formal institutional terms and appear often in news reports.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Public life gives us 共和国, a republic, 工会, a trade union, 公仆, a public servant, and 公示, a public announcement. These are formal institutional terms and appear often in news reports.",
+          "audio": "exam-l7-l35-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "工会保护工人的公道，不许挪用公款。",
+          "pinyin": "Gōnghuì bǎohù gōngrén de gōngdao, bùxǔ nuóyòng gōngkuǎn.",
+          "translation": "The union protects workers' fairness and forbids misuse of public funds.",
+          "audio": "exam-l7-l35-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "The adverb 公然 means openly and usually describes something disapproved of. 公示 is the formal act of making information public, while 共识 is a consensus reached through discussion. Keep the two nouns distinct.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The adverb 公然 means openly and usually describes something disapproved of. 公示 is the formal act of making information public, while 共识 is a consensus reached through discussion. Keep the two nouns distinct.",
+          "audio": "exam-l7-l35-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "公示之后达成共识，没人公然反对。",
+          "pinyin": "Gōngshì zhīhòu dáchéng gòngshí, méi rén gōngrán fǎnduì.",
+          "translation": "After the public announcement, a consensus was reached and no one openly objected.",
+          "audio": "exam-l7-l35-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Measure words and casual nouns matter here: 公顷 is the unit hectare, 格子 is a square or a grid, and 个头儿 is a relaxed way to talk about someone's build or size. The last one belongs in conversation, not in a report.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Measure words and casual nouns matter here: 公顷 is the unit hectare, 格子 is a square or a grid, and 个头儿 is a relaxed way to talk about someone's build or size. The last one belongs in conversation, not in a report.",
+          "audio": "exam-l7-l35-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "供暖让屋子暖和，一公顷土地足够建公园。",
+          "pinyin": "Gōngnuǎn ràng wūzi nuǎnhuo, yī gōngqǐng tǔdì zúgòu jiàn gōngyuán.",
+          "translation": "Heating keeps the house warm, and one hectare of land is enough for a park.",
+          "audio": "exam-l7-l35-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "搁置",
+          "pinyin": "gēzhì",
+          "english": "to set aside; to shelve",
+          "audio": "exam-l7-l35-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "格子",
+          "pinyin": "gézi",
+          "english": "a grid; a square; a checkered pattern",
+          "audio": "exam-l7-l35-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "鸽子",
+          "pinyin": "gēzi",
+          "english": "a pigeon; a dove",
+          "audio": "exam-l7-l35-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "拱",
+          "pinyin": "gǒng",
+          "english": "to arch; to salute with folded hands",
+          "audio": "exam-l7-l35-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "弓",
+          "pinyin": "gōng",
+          "english": "a bow for shooting arrows",
+          "audio": "exam-l7-l35-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "功",
+          "pinyin": "gōng",
+          "english": "merit; achievement; work",
+          "audio": "exam-l7-l35-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "攻",
+          "pinyin": "gōng",
+          "english": "to attack; to assault",
+          "audio": "exam-l7-l35-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "供",
+          "pinyin": "gōng",
+          "english": "to supply; to provide",
+          "audio": "exam-l7-l35-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "公办",
+          "pinyin": "gōngbàn",
+          "english": "state-run; publicly operated",
+          "audio": "exam-l7-l35-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "供不应求",
+          "pinyin": "gōngbúyìngqiú",
+          "english": "supply falls short of demand",
+          "audio": "exam-l7-l35-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "功臣",
+          "pinyin": "gōngchén",
+          "english": "a meritorious official; a contributor",
+          "audio": "exam-l7-l35-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "公道",
+          "pinyin": "gōngdao",
+          "english": "fair; reasonable",
+          "audio": "exam-l7-l35-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "功底",
+          "pinyin": "gōngdǐ",
+          "english": "a solid foundation in a skill",
+          "audio": "exam-l7-l35-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "宫殿",
+          "pinyin": "gōngdiàn",
+          "english": "a palace",
+          "audio": "exam-l7-l35-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "攻读",
+          "pinyin": "gōngdú",
+          "english": "to pursue advanced studies",
+          "audio": "exam-l7-l35-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "公费",
+          "pinyin": "gōngfèi",
+          "english": "at public expense; government-funded",
+          "audio": "exam-l7-l35-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "供奉",
+          "pinyin": "gòngfèng",
+          "english": "to enshrine; to offer up; to serve",
+          "audio": "exam-l7-l35-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "公关",
+          "pinyin": "gōngguān",
+          "english": "public relations",
+          "audio": "exam-l7-l35-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "攻关",
+          "pinyin": "gōngguān",
+          "english": "to tackle a key problem",
+          "audio": "exam-l7-l35-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "共和国",
+          "pinyin": "gònghéguó",
+          "english": "a republic",
+          "audio": "exam-l7-l35-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "工会",
+          "pinyin": "gōnghuì",
+          "english": "a trade union; a labour union",
+          "audio": "exam-l7-l35-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "工匠",
+          "pinyin": "gōngjiàng",
+          "english": "a craftsman; an artisan",
+          "audio": "exam-l7-l35-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "恭敬",
+          "pinyin": "gōngjìng",
+          "english": "respectful; reverent",
+          "audio": "exam-l7-l35-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "攻克",
+          "pinyin": "gōngkè",
+          "english": "to capture; to overcome a difficulty",
+          "audio": "exam-l7-l35-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "工科",
+          "pinyin": "gōngkē",
+          "english": "engineering as a field of study",
+          "audio": "exam-l7-l35-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "公款",
+          "pinyin": "gōngkuǎn",
+          "english": "public funds",
+          "audio": "exam-l7-l35-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "功劳",
+          "pinyin": "gōngláo",
+          "english": "merit; a contribution",
+          "audio": "exam-l7-l35-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "公立",
+          "pinyin": "gōnglì",
+          "english": "public; state-funded",
+          "audio": "exam-l7-l35-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "功力",
+          "pinyin": "gōnglì",
+          "english": "skill; effort; attainment",
+          "audio": "exam-l7-l35-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "功利",
+          "pinyin": "gōnglì",
+          "english": "utility; self-interest; utilitarian",
+          "audio": "exam-l7-l35-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "功率",
+          "pinyin": "gōnglǜ",
+          "english": "power; wattage",
+          "audio": "exam-l7-l35-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "共鸣",
+          "pinyin": "gòngmíng",
+          "english": "resonance; a sympathetic response",
+          "audio": "exam-l7-l35-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "公墓",
+          "pinyin": "gōngmù",
+          "english": "a public cemetery",
+          "audio": "exam-l7-l35-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "供暖",
+          "pinyin": "gōngnuǎn",
+          "english": "heating; to supply heat",
+          "audio": "exam-l7-l35-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "公仆",
+          "pinyin": "gōngpú",
+          "english": "a public servant",
+          "audio": "exam-l7-l35-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "公顷",
+          "pinyin": "gōngqǐng",
+          "english": "a hectare",
+          "audio": "exam-l7-l35-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "供求",
+          "pinyin": "gōngqiú",
+          "english": "supply and demand",
+          "audio": "exam-l7-l35-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "公然",
+          "pinyin": "gōngrán",
+          "english": "openly; flagrantly",
+          "audio": "exam-l7-l35-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "共识",
+          "pinyin": "gòngshí",
+          "english": "a consensus; a shared view",
+          "audio": "exam-l7-l35-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "公示",
+          "pinyin": "gōngshì",
+          "english": "to make public; a public announcement",
+          "audio": "exam-l7-l35-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他把计划搁置了，改去喂格子里的鸽子。",
+          "pinyin": "Tā bǎ jìhuà gēzhì le, gǎi qù wèi gézi lǐ de gēzi.",
+          "english": "He shelved the plan and went instead to feed the pigeons in the coop.",
+          "audio": "exam-l7-l35-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他拱手行礼，然后拿起弓和箭。",
+          "pinyin": "Tā gǒngshǒu xínglǐ, ránhòu ná qǐ gōng hé jiàn.",
+          "english": "He saluted with folded hands, then picked up the bow and arrow.",
+          "audio": "exam-l7-l35-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这位工匠功底深厚，做的弓很有名。",
+          "pinyin": "Zhè wèi gōngjiàng gōngdǐ shēnhòu, zuò de gōng hěn yǒumíng.",
+          "english": "This craftsman has a solid foundation, and the bows he makes are famous.",
+          "audio": "exam-l7-l35-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他们攻读工科，希望攻克技术难题。",
+          "pinyin": "Tāmen gōngdú gōngkē, xīwàng gōngkè jìshù nántí.",
+          "english": "They pursue engineering studies, hoping to overcome technical problems.",
+          "audio": "exam-l7-l35-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "公办学校由公费支持，公立医院也一样。",
+          "pinyin": "Gōngbàn xuéxiào yóu gōngfèi zhīchí, gōnglì yīyuàn yě yīyàng.",
+          "english": "State-run schools are publicly funded, and public hospitals are the same.",
+          "audio": "exam-l7-l35-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这款产品供不应求，供求关系很紧张。",
+          "pinyin": "Zhè kuǎn chǎnpǐn gōngbúyìngqiú, gōngqiú guānxì hěn jǐnzhāng.",
+          "english": "This product is in short supply, and supply-demand relations are tight.",
+          "audio": "exam-l7-l35-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "老功臣受到恭敬的接待，大家承认他的功劳。",
+          "pinyin": "Lǎo gōngchén shòudào gōngjìng de jiēdài, dàjiā chéngrèn tā de gōngláo.",
+          "english": "The veteran contributor received a respectful reception, and all acknowledged his merit.",
+          "audio": "exam-l7-l35-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他研究公关和攻关，从不贪图功利。",
+          "pinyin": "Tā yánjiū gōngguān hé gōngguān, cóngbù tāntú gōnglì.",
+          "english": "He studies public relations and problem-solving, never seeking personal gain.",
+          "audio": "exam-l7-l35-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "宫殿里供奉着佛像，公墓在城外。",
+          "pinyin": "Gōngdiàn lǐ gòngfèng zhe fóxiàng, gōngmù zài chéngwài.",
+          "english": "Buddha images are enshrined in the palace, and the public cemetery lies outside the city.",
+          "audio": "exam-l7-l35-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "工会保护工人的公道，不许挪用公款。",
+          "pinyin": "Gōnghuì bǎohù gōngrén de gōngdao, bùxǔ nuóyòng gōngkuǎn.",
+          "english": "The union protects workers' fairness and forbids misuse of public funds.",
+          "audio": "exam-l7-l35-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "供暖让屋子暖和，一公顷土地足够建公园。",
+          "pinyin": "Gōngnuǎn ràng wūzi nuǎnhuo, yī gōngqǐng tǔdì zúgòu jiàn gōngyuán.",
+          "english": "Heating keeps the house warm, and one hectare of land is enough for a park.",
+          "audio": "exam-l7-l35-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "公示之后达成共识，没人公然反对。",
+          "pinyin": "Gōngshì zhīhòu dáchéng gòngshí, méi rén gōngrán fǎnduì.",
+          "english": "After the public announcement, a consensus was reached and no one openly objected.",
+          "audio": "exam-l7-l35-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

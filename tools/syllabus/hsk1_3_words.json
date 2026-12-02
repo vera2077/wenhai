@@ -1,0 +1,7002 @@
+[
+  {
+    "number": 1,
+    "level": 1,
+    "word": "爱",
+    "pinyin": "ài",
+    "pos": "动"
+  },
+  {
+    "number": 2,
+    "level": 1,
+    "word": "吧",
+    "pinyin": "ba",
+    "pos": "助"
+  },
+  {
+    "number": 3,
+    "level": 1,
+    "word": "八",
+    "pinyin": "bā",
+    "pos": "数"
+  },
+  {
+    "number": 4,
+    "level": 1,
+    "word": "爸爸",
+    "pinyin": "bàba",
+    "pos": "名"
+  },
+  {
+    "number": 5,
+    "level": 1,
+    "word": "百",
+    "pinyin": "bǎi",
+    "pos": "数"
+  },
+  {
+    "number": 6,
+    "level": 1,
+    "word": "白天",
+    "pinyin": "báitiān",
+    "pos": "名"
+  },
+  {
+    "number": 7,
+    "level": 1,
+    "word": "半",
+    "pinyin": "bàn",
+    "pos": "数、（副）"
+  },
+  {
+    "number": 8,
+    "level": 1,
+    "word": "包子",
+    "pinyin": "bāozi",
+    "pos": "名"
+  },
+  {
+    "number": 9,
+    "level": 1,
+    "word": "杯子",
+    "pinyin": "bēizi",
+    "pos": "名"
+  },
+  {
+    "number": 10,
+    "level": 1,
+    "word": "本",
+    "pinyin": "běn",
+    "pos": "量"
+  },
+  {
+    "number": 11,
+    "level": 1,
+    "word": "边",
+    "pinyin": "biān",
+    "pos": "名、后缀"
+  },
+  {
+    "number": 12,
+    "level": 1,
+    "word": "病",
+    "pinyin": "bìng",
+    "pos": "名、动"
+  },
+  {
+    "number": 13,
+    "level": 1,
+    "word": "不",
+    "pinyin": "bù",
+    "pos": "副"
+  },
+  {
+    "number": 14,
+    "level": 1,
+    "word": "不客气",
+    "pinyin": "bú kèqi",
+    "pos": ""
+  },
+  {
+    "number": 15,
+    "level": 1,
+    "word": "不要",
+    "pinyin": "búyào",
+    "pos": "副"
+  },
+  {
+    "number": 16,
+    "level": 1,
+    "word": "菜",
+    "pinyin": "cài",
+    "pos": "名"
+  },
+  {
+    "number": 17,
+    "level": 1,
+    "word": "茶",
+    "pinyin": "chá",
+    "pos": "名"
+  },
+  {
+    "number": 18,
+    "level": 1,
+    "word": "唱",
+    "pinyin": "chàng",
+    "pos": "动"
+  },
+  {
+    "number": 19,
+    "level": 1,
+    "word": "超市",
+    "pinyin": "chāoshì",
+    "pos": "名"
+  },
+  {
+    "number": 20,
+    "level": 1,
+    "word": "车",
+    "pinyin": "chē",
+    "pos": "名"
+  },
+  {
+    "number": 21,
+    "level": 1,
+    "word": "吃",
+    "pinyin": "chī",
+    "pos": "动"
+  },
+  {
+    "number": 22,
+    "level": 1,
+    "word": "穿",
+    "pinyin": "chuān",
+    "pos": "动"
+  },
+  {
+    "number": 23,
+    "level": 1,
+    "word": "出租车",
+    "pinyin": "chūzūchē",
+    "pos": "名"
+  },
+  {
+    "number": 24,
+    "level": 1,
+    "word": "大",
+    "pinyin": "dà",
+    "pos": "形"
+  },
+  {
+    "number": 25,
+    "level": 1,
+    "word": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "pos": ""
+  },
+  {
+    "number": 26,
+    "level": 1,
+    "word": "大家",
+    "pinyin": "dàjiā",
+    "pos": "代"
+  },
+  {
+    "number": 27,
+    "level": 1,
+    "word": "到",
+    "pinyin": "dào",
+    "pos": "动"
+  },
+  {
+    "number": 28,
+    "level": 1,
+    "word": "大学",
+    "pinyin": "dàxué",
+    "pos": "名"
+  },
+  {
+    "number": 29,
+    "level": 1,
+    "word": "大学生",
+    "pinyin": "dàxuéshēng",
+    "pos": "名"
+  },
+  {
+    "number": 30,
+    "level": 1,
+    "word": "的",
+    "pinyin": "de",
+    "pos": "助"
+  },
+  {
+    "number": 31,
+    "level": 1,
+    "word": "第",
+    "pinyin": "dì",
+    "pos": "前缀"
+  },
+  {
+    "number": 32,
+    "level": 1,
+    "word": "店",
+    "pinyin": "diàn",
+    "pos": "名"
+  },
+  {
+    "number": 33,
+    "level": 1,
+    "word": "点",
+    "pinyin": "diǎn",
+    "pos": "量、（名）"
+  },
+  {
+    "number": 34,
+    "level": 1,
+    "word": "电话",
+    "pinyin": "diànhuà",
+    "pos": "名"
+  },
+  {
+    "number": 35,
+    "level": 1,
+    "word": "电脑",
+    "pinyin": "diànnǎo",
+    "pos": "名"
+  },
+  {
+    "number": 36,
+    "level": 1,
+    "word": "电视",
+    "pinyin": "diànshì",
+    "pos": "名"
+  },
+  {
+    "number": 37,
+    "level": 1,
+    "word": "电影",
+    "pinyin": "diànyǐng",
+    "pos": "名"
+  },
+  {
+    "number": 38,
+    "level": 1,
+    "word": "电影院",
+    "pinyin": "diànyǐngyuàn",
+    "pos": "名"
+  },
+  {
+    "number": 39,
+    "level": 1,
+    "word": "弟弟",
+    "pinyin": "dìdi",
+    "pos": "名"
+  },
+  {
+    "number": 40,
+    "level": 1,
+    "word": "东西",
+    "pinyin": "dōngxi",
+    "pos": "名"
+  },
+  {
+    "number": 41,
+    "level": 1,
+    "word": "都",
+    "pinyin": "dōu",
+    "pos": "副"
+  },
+  {
+    "number": 42,
+    "level": 1,
+    "word": "读",
+    "pinyin": "dú",
+    "pos": "动"
+  },
+  {
+    "number": 43,
+    "level": 1,
+    "word": "对",
+    "pinyin": "duì",
+    "pos": "形、介、（动、量）"
+  },
+  {
+    "number": 44,
+    "level": 1,
+    "word": "对不起",
+    "pinyin": "duìbuqǐ",
+    "pos": "动"
+  },
+  {
+    "number": 45,
+    "level": 1,
+    "word": "多",
+    "pinyin": "duō",
+    "pos": "形、代、（动、数、"
+  },
+  {
+    "number": 46,
+    "level": 1,
+    "word": "多少",
+    "pinyin": "duōshao",
+    "pos": "代"
+  },
+  {
+    "number": 47,
+    "level": 1,
+    "word": "读书",
+    "pinyin": "dúshū",
+    "pos": "动"
+  },
+  {
+    "number": 48,
+    "level": 1,
+    "word": "二",
+    "pinyin": "èr",
+    "pos": "数"
+  },
+  {
+    "number": 49,
+    "level": 1,
+    "word": "儿子",
+    "pinyin": "érzi",
+    "pos": "名"
+  },
+  {
+    "number": 50,
+    "level": 1,
+    "word": "饭",
+    "pinyin": "fàn",
+    "pos": "名"
+  },
+  {
+    "number": 51,
+    "level": 1,
+    "word": "饭店",
+    "pinyin": "fàndiàn",
+    "pos": "名"
+  },
+  {
+    "number": 52,
+    "level": 1,
+    "word": "房间",
+    "pinyin": "fángjiān",
+    "pos": "名"
+  },
+  {
+    "number": 53,
+    "level": 1,
+    "word": "非常",
+    "pinyin": "fēicháng",
+    "pos": "副"
+  },
+  {
+    "number": 54,
+    "level": 1,
+    "word": "飞机",
+    "pinyin": "fēijī",
+    "pos": "名"
+  },
+  {
+    "number": 55,
+    "level": 1,
+    "word": "分",
+    "pinyin": "fēn",
+    "pos": "量、（动、名）"
+  },
+  {
+    "number": 56,
+    "level": 1,
+    "word": "分钟",
+    "pinyin": "fēnzhōng",
+    "pos": "量"
+  },
+  {
+    "number": 57,
+    "level": 1,
+    "word": "高兴",
+    "pinyin": "gāoxìng",
+    "pos": "形"
+  },
+  {
+    "number": 58,
+    "level": 1,
+    "word": "个",
+    "pinyin": "gè",
+    "pos": "量"
+  },
+  {
+    "number": 59,
+    "level": 1,
+    "word": "歌",
+    "pinyin": "gē",
+    "pos": "名"
+  },
+  {
+    "number": 60,
+    "level": 1,
+    "word": "哥哥",
+    "pinyin": "gēge",
+    "pos": "名"
+  },
+  {
+    "number": 61,
+    "level": 1,
+    "word": "给",
+    "pinyin": "gěi",
+    "pos": "动、（介）"
+  },
+  {
+    "number": 62,
+    "level": 1,
+    "word": "公司",
+    "pinyin": "gōngsī",
+    "pos": "名"
+  },
+  {
+    "number": 63,
+    "level": 1,
+    "word": "工作",
+    "pinyin": "gōngzuò",
+    "pos": "动、名"
+  },
+  {
+    "number": 64,
+    "level": 1,
+    "word": "狗",
+    "pinyin": "gǒu",
+    "pos": "名"
+  },
+  {
+    "number": 65,
+    "level": 1,
+    "word": "贵",
+    "pinyin": "guì",
+    "pos": "形"
+  },
+  {
+    "number": 66,
+    "level": 1,
+    "word": "国",
+    "pinyin": "guó",
+    "pos": "名"
+  },
+  {
+    "number": 67,
+    "level": 1,
+    "word": "还",
+    "pinyin": "hái",
+    "pos": "副"
+  },
+  {
+    "number": 68,
+    "level": 1,
+    "word": "孩子",
+    "pinyin": "háizi",
+    "pos": "名"
+  },
+  {
+    "number": 69,
+    "level": 1,
+    "word": "汉语",
+    "pinyin": "Hànyǔ",
+    "pos": "名"
+  },
+  {
+    "number": 70,
+    "level": 1,
+    "word": "汉字",
+    "pinyin": "Hànzì",
+    "pos": "名"
+  },
+  {
+    "number": 71,
+    "level": 1,
+    "word": "号",
+    "pinyin": "hào",
+    "pos": "名、量"
+  },
+  {
+    "number": 72,
+    "level": 1,
+    "word": "好",
+    "pinyin": "hǎo",
+    "pos": "形、（副）、（动）"
+  },
+  {
+    "number": 73,
+    "level": 1,
+    "word": "好吃",
+    "pinyin": "hǎochī",
+    "pos": "形"
+  },
+  {
+    "number": 74,
+    "level": 1,
+    "word": "好看",
+    "pinyin": "hǎokàn",
+    "pos": "形"
+  },
+  {
+    "number": 75,
+    "level": 1,
+    "word": "好听",
+    "pinyin": "hǎotīng",
+    "pos": "形"
+  },
+  {
+    "number": 76,
+    "level": 1,
+    "word": "好玩儿",
+    "pinyin": "hǎowánr",
+    "pos": "形"
+  },
+  {
+    "number": 77,
+    "level": 1,
+    "word": "和",
+    "pinyin": "hé",
+    "pos": "介、连"
+  },
+  {
+    "number": 78,
+    "level": 1,
+    "word": "喝",
+    "pinyin": "hē",
+    "pos": "动"
+  },
+  {
+    "number": 79,
+    "level": 1,
+    "word": "很",
+    "pinyin": "hěn",
+    "pos": "副"
+  },
+  {
+    "number": 80,
+    "level": 1,
+    "word": "后",
+    "pinyin": "hòu",
+    "pos": "名"
+  },
+  {
+    "number": 81,
+    "level": 1,
+    "word": "回",
+    "pinyin": "huí",
+    "pos": "动、（量）"
+  },
+  {
+    "number": 82,
+    "level": 1,
+    "word": "会",
+    "pinyin": "huì",
+    "pos": "动"
+  },
+  {
+    "number": 83,
+    "level": 1,
+    "word": "火车",
+    "pinyin": "huǒchē",
+    "pos": "名"
+  },
+  {
+    "number": 84,
+    "level": 1,
+    "word": "几",
+    "pinyin": "jǐ",
+    "pos": "代、数"
+  },
+  {
+    "number": 85,
+    "level": 1,
+    "word": "家",
+    "pinyin": "jiā",
+    "pos": "名、量、（后缀）"
+  },
+  {
+    "number": 86,
+    "level": 1,
+    "word": "见",
+    "pinyin": "jiàn",
+    "pos": "动"
+  },
+  {
+    "number": 87,
+    "level": 1,
+    "word": "件",
+    "pinyin": "jiàn",
+    "pos": "量"
+  },
+  {
+    "number": 88,
+    "level": 1,
+    "word": "叫",
+    "pinyin": "jiào",
+    "pos": "动、（介）"
+  },
+  {
+    "number": 89,
+    "level": 1,
+    "word": "饺子",
+    "pinyin": "jiǎozi",
+    "pos": "名"
+  },
+  {
+    "number": 90,
+    "level": 1,
+    "word": "家人",
+    "pinyin": "jiārén",
+    "pos": "名"
+  },
+  {
+    "number": 91,
+    "level": 1,
+    "word": "鸡蛋",
+    "pinyin": "jīdàn",
+    "pos": "名"
+  },
+  {
+    "number": 92,
+    "level": 1,
+    "word": "姐姐",
+    "pinyin": "jiějie",
+    "pos": "名"
+  },
+  {
+    "number": 93,
+    "level": 1,
+    "word": "今年",
+    "pinyin": "jīnnián",
+    "pos": "名"
+  },
+  {
+    "number": 94,
+    "level": 1,
+    "word": "今天",
+    "pinyin": "jīntiān",
+    "pos": "名"
+  },
+  {
+    "number": 95,
+    "level": 1,
+    "word": "九",
+    "pinyin": "jiǔ",
+    "pos": "数"
+  },
+  {
+    "number": 96,
+    "level": 1,
+    "word": "觉得",
+    "pinyin": "juéde",
+    "pos": "动"
+  },
+  {
+    "number": 97,
+    "level": 1,
+    "word": "开",
+    "pinyin": "kāi",
+    "pos": "动"
+  },
+  {
+    "number": 98,
+    "level": 1,
+    "word": "开车",
+    "pinyin": "kāichē",
+    "pos": "动"
+  },
+  {
+    "number": 99,
+    "level": 1,
+    "word": "看",
+    "pinyin": "kàn",
+    "pos": "动"
+  },
+  {
+    "number": 100,
+    "level": 1,
+    "word": "看病",
+    "pinyin": "kànbìng",
+    "pos": "动"
+  },
+  {
+    "number": 101,
+    "level": 1,
+    "word": "看见",
+    "pinyin": "kànjiàn",
+    "pos": "动"
+  },
+  {
+    "number": 102,
+    "level": 1,
+    "word": "课",
+    "pinyin": "kè",
+    "pos": "名"
+  },
+  {
+    "number": 103,
+    "level": 1,
+    "word": "可以",
+    "pinyin": "kěyǐ",
+    "pos": "动、形"
+  },
+  {
+    "number": 104,
+    "level": 1,
+    "word": "口",
+    "pinyin": "kǒu",
+    "pos": "名、量"
+  },
+  {
+    "number": 105,
+    "level": 1,
+    "word": "块",
+    "pinyin": "kuài",
+    "pos": "量"
+  },
+  {
+    "number": 106,
+    "level": 1,
+    "word": "来",
+    "pinyin": "lái",
+    "pos": "动"
+  },
+  {
+    "number": 107,
+    "level": 1,
+    "word": "老师",
+    "pinyin": "lǎoshī",
+    "pos": "名"
+  },
+  {
+    "number": 108,
+    "level": 1,
+    "word": "了",
+    "pinyin": "le",
+    "pos": "助"
+  },
+  {
+    "number": 109,
+    "level": 1,
+    "word": "冷",
+    "pinyin": "lěng",
+    "pos": "形"
+  },
+  {
+    "number": 110,
+    "level": 1,
+    "word": "里",
+    "pinyin": "lǐ",
+    "pos": "名"
+  },
+  {
+    "number": 111,
+    "level": 1,
+    "word": "两",
+    "pinyin": "liǎng",
+    "pos": "数"
+  },
+  {
+    "number": 112,
+    "level": 1,
+    "word": "零",
+    "pinyin": "líng",
+    "pos": "数"
+  },
+  {
+    "number": 113,
+    "level": 1,
+    "word": "六",
+    "pinyin": "liù",
+    "pos": "数"
+  },
+  {
+    "number": 114,
+    "level": 1,
+    "word": "吗",
+    "pinyin": "ma",
+    "pos": "助"
+  },
+  {
+    "number": 115,
+    "level": 1,
+    "word": "卖",
+    "pinyin": "mài",
+    "pos": "动"
+  },
+  {
+    "number": 116,
+    "level": 1,
+    "word": "买",
+    "pinyin": "mǎi",
+    "pos": "动"
+  },
+  {
+    "number": 117,
+    "level": 1,
+    "word": "妈妈",
+    "pinyin": "māma",
+    "pos": "名"
+  },
+  {
+    "number": 118,
+    "level": 1,
+    "word": "忙",
+    "pinyin": "máng",
+    "pos": "形、动"
+  },
+  {
+    "number": 119,
+    "level": 1,
+    "word": "猫",
+    "pinyin": "māo",
+    "pos": "名"
+  },
+  {
+    "number": 120,
+    "level": 1,
+    "word": "没关系",
+    "pinyin": "méi guānxi",
+    "pos": ""
+  },
+  {
+    "number": 121,
+    "level": 1,
+    "word": "妹妹",
+    "pinyin": "mèimei",
+    "pos": "名"
+  },
+  {
+    "number": 122,
+    "level": 1,
+    "word": "没事",
+    "pinyin": "méishì",
+    "pos": "动"
+  },
+  {
+    "number": 123,
+    "level": 1,
+    "word": "没（有）",
+    "pinyin": "méi(yǒu)",
+    "pos": "动、副"
+  },
+  {
+    "number": 124,
+    "level": 1,
+    "word": "们",
+    "pinyin": "men",
+    "pos": "后缀"
+  },
+  {
+    "number": 125,
+    "level": 1,
+    "word": "面包",
+    "pinyin": "miànbāo",
+    "pos": "名"
+  },
+  {
+    "number": 126,
+    "level": 1,
+    "word": "面条儿",
+    "pinyin": "miàntiáor",
+    "pos": "名"
+  },
+  {
+    "number": 127,
+    "level": 1,
+    "word": "米饭",
+    "pinyin": "mǐfàn",
+    "pos": "名"
+  },
+  {
+    "number": 128,
+    "level": 1,
+    "word": "明年",
+    "pinyin": "míngnián",
+    "pos": "名"
+  },
+  {
+    "number": 129,
+    "level": 1,
+    "word": "明天",
+    "pinyin": "míngtiān",
+    "pos": "名"
+  },
+  {
+    "number": 130,
+    "level": 1,
+    "word": "名字",
+    "pinyin": "míngzi",
+    "pos": "名"
+  },
+  {
+    "number": 131,
+    "level": 1,
+    "word": "那",
+    "pinyin": "nà",
+    "pos": "代、（连）"
+  },
+  {
+    "number": 132,
+    "level": 1,
+    "word": "哪",
+    "pinyin": "nǎ",
+    "pos": "代"
+  },
+  {
+    "number": 133,
+    "level": 1,
+    "word": "那边",
+    "pinyin": "nàbiān",
+    "pos": "代"
+  },
+  {
+    "number": 134,
+    "level": 1,
+    "word": "那个",
+    "pinyin": "nàge",
+    "pos": "代"
+  },
+  {
+    "number": 135,
+    "level": 1,
+    "word": "哪个",
+    "pinyin": "nǎge",
+    "pos": "代"
+  },
+  {
+    "number": 136,
+    "level": 1,
+    "word": "那里",
+    "pinyin": "nàlǐ",
+    "pos": "代"
+  },
+  {
+    "number": 137,
+    "level": 1,
+    "word": "哪里",
+    "pinyin": "nǎlǐ",
+    "pos": "代"
+  },
+  {
+    "number": 138,
+    "level": 1,
+    "word": "男",
+    "pinyin": "nán",
+    "pos": "形"
+  },
+  {
+    "number": 139,
+    "level": 1,
+    "word": "男朋友",
+    "pinyin": "nánpéngyou",
+    "pos": "名"
+  },
+  {
+    "number": 140,
+    "level": 1,
+    "word": "那儿",
+    "pinyin": "nàr",
+    "pos": "代"
+  },
+  {
+    "number": 141,
+    "level": 1,
+    "word": "哪儿",
+    "pinyin": "nǎr",
+    "pos": "代"
+  },
+  {
+    "number": 142,
+    "level": 1,
+    "word": "那些",
+    "pinyin": "nàxiē",
+    "pos": "代"
+  },
+  {
+    "number": 143,
+    "level": 1,
+    "word": "哪些",
+    "pinyin": "nǎxiē",
+    "pos": "代"
+  },
+  {
+    "number": 144,
+    "level": 1,
+    "word": "呢",
+    "pinyin": "ne",
+    "pos": "助"
+  },
+  {
+    "number": 145,
+    "level": 1,
+    "word": "能",
+    "pinyin": "néng",
+    "pos": "动"
+  },
+  {
+    "number": 146,
+    "level": 1,
+    "word": "你",
+    "pinyin": "nǐ",
+    "pos": "代"
+  },
+  {
+    "number": 147,
+    "level": 1,
+    "word": "你好",
+    "pinyin": "nǐ hǎo",
+    "pos": ""
+  },
+  {
+    "number": 148,
+    "level": 1,
+    "word": "年",
+    "pinyin": "nián",
+    "pos": "名、量"
+  },
+  {
+    "number": 149,
+    "level": 1,
+    "word": "你们",
+    "pinyin": "nǐmen",
+    "pos": "代"
+  },
+  {
+    "number": 150,
+    "level": 1,
+    "word": "您",
+    "pinyin": "nín",
+    "pos": "代"
+  },
+  {
+    "number": 151,
+    "level": 1,
+    "word": "牛奶",
+    "pinyin": "niúnǎi",
+    "pos": "名"
+  },
+  {
+    "number": 152,
+    "level": 1,
+    "word": "女",
+    "pinyin": "nǚ",
+    "pos": "形"
+  },
+  {
+    "number": 153,
+    "level": 1,
+    "word": "女儿",
+    "pinyin": "nǚ'ér",
+    "pos": "名"
+  },
+  {
+    "number": 154,
+    "level": 1,
+    "word": "女朋友",
+    "pinyin": "nǚpéngyou",
+    "pos": "名"
+  },
+  {
+    "number": 155,
+    "level": 1,
+    "word": "女士",
+    "pinyin": "nǚshì",
+    "pos": "名"
+  },
+  {
+    "number": 156,
+    "level": 1,
+    "word": "朋友",
+    "pinyin": "péngyou",
+    "pos": "名"
+  },
+  {
+    "number": 157,
+    "level": 1,
+    "word": "便宜",
+    "pinyin": "piányi",
+    "pos": "形"
+  },
+  {
+    "number": 158,
+    "level": 1,
+    "word": "漂亮",
+    "pinyin": "piàoliang",
+    "pos": "形"
+  },
+  {
+    "number": 159,
+    "level": 1,
+    "word": "苹果",
+    "pinyin": "píngguǒ",
+    "pos": "名"
+  },
+  {
+    "number": 160,
+    "level": 1,
+    "word": "七",
+    "pinyin": "qī",
+    "pos": "数"
+  },
+  {
+    "number": 161,
+    "level": 1,
+    "word": "前",
+    "pinyin": "qián",
+    "pos": "名"
+  },
+  {
+    "number": 162,
+    "level": 1,
+    "word": "钱",
+    "pinyin": "qián",
+    "pos": "名"
+  },
+  {
+    "number": 163,
+    "level": 1,
+    "word": "千",
+    "pinyin": "qiān",
+    "pos": "数"
+  },
+  {
+    "number": 164,
+    "level": 1,
+    "word": "起床",
+    "pinyin": "qǐchuáng",
+    "pos": "动"
+  },
+  {
+    "number": 165,
+    "level": 1,
+    "word": "请",
+    "pinyin": "qǐng",
+    "pos": "动"
+  },
+  {
+    "number": 166,
+    "level": 1,
+    "word": "请问",
+    "pinyin": "qǐngwèn",
+    "pos": "动"
+  },
+  {
+    "number": 167,
+    "level": 1,
+    "word": "去",
+    "pinyin": "qù",
+    "pos": "动"
+  },
+  {
+    "number": 168,
+    "level": 1,
+    "word": "去年",
+    "pinyin": "qùnián",
+    "pos": "名"
+  },
+  {
+    "number": 169,
+    "level": 1,
+    "word": "热",
+    "pinyin": "rè",
+    "pos": "形"
+  },
+  {
+    "number": 170,
+    "level": 1,
+    "word": "人",
+    "pinyin": "rén",
+    "pos": "名"
+  },
+  {
+    "number": 171,
+    "level": 1,
+    "word": "认识",
+    "pinyin": "rènshi",
+    "pos": "动"
+  },
+  {
+    "number": 172,
+    "level": 1,
+    "word": "日",
+    "pinyin": "rì",
+    "pos": "量、（名）"
+  },
+  {
+    "number": 173,
+    "level": 1,
+    "word": "三",
+    "pinyin": "sān",
+    "pos": "数"
+  },
+  {
+    "number": 174,
+    "level": 1,
+    "word": "上",
+    "pinyin": "shàng",
+    "pos": "名、动"
+  },
+  {
+    "number": 175,
+    "level": 1,
+    "word": "上班",
+    "pinyin": "shàngbān",
+    "pos": "动"
+  },
+  {
+    "number": 176,
+    "level": 1,
+    "word": "商店",
+    "pinyin": "shāngdiàn",
+    "pos": "名"
+  },
+  {
+    "number": 177,
+    "level": 1,
+    "word": "上课",
+    "pinyin": "shàngkè",
+    "pos": "动"
+  },
+  {
+    "number": 178,
+    "level": 1,
+    "word": "上午",
+    "pinyin": "shàngwǔ",
+    "pos": "名"
+  },
+  {
+    "number": 179,
+    "level": 1,
+    "word": "上学",
+    "pinyin": "shàngxué",
+    "pos": "动"
+  },
+  {
+    "number": 180,
+    "level": 1,
+    "word": "少",
+    "pinyin": "shǎo",
+    "pos": "形、动"
+  },
+  {
+    "number": 181,
+    "level": 1,
+    "word": "谁",
+    "pinyin": "shéi/shuí",
+    "pos": "代"
+  },
+  {
+    "number": 182,
+    "level": 1,
+    "word": "生病",
+    "pinyin": "shēngbìng",
+    "pos": "动"
+  },
+  {
+    "number": 183,
+    "level": 1,
+    "word": "什么",
+    "pinyin": "shénme",
+    "pos": "代"
+  },
+  {
+    "number": 184,
+    "level": 1,
+    "word": "十",
+    "pinyin": "shí",
+    "pos": "数"
+  },
+  {
+    "number": 185,
+    "level": 1,
+    "word": "事",
+    "pinyin": "shì",
+    "pos": "名"
+  },
+  {
+    "number": 186,
+    "level": 1,
+    "word": "是",
+    "pinyin": "shì",
+    "pos": "动"
+  },
+  {
+    "number": 187,
+    "level": 1,
+    "word": "时候",
+    "pinyin": "shíhou",
+    "pos": "名"
+  },
+  {
+    "number": 188,
+    "level": 1,
+    "word": "时间",
+    "pinyin": "shíjiān",
+    "pos": "名"
+  },
+  {
+    "number": 189,
+    "level": 1,
+    "word": "手机",
+    "pinyin": "shǒujī",
+    "pos": "名"
+  },
+  {
+    "number": 190,
+    "level": 1,
+    "word": "书",
+    "pinyin": "shū",
+    "pos": "名"
+  },
+  {
+    "number": 191,
+    "level": 1,
+    "word": "书店",
+    "pinyin": "shūdiàn",
+    "pos": "名"
+  },
+  {
+    "number": 192,
+    "level": 1,
+    "word": "睡",
+    "pinyin": "shuì",
+    "pos": "动"
+  },
+  {
+    "number": 193,
+    "level": 1,
+    "word": "水",
+    "pinyin": "shuǐ",
+    "pos": "名"
+  },
+  {
+    "number": 194,
+    "level": 1,
+    "word": "水果",
+    "pinyin": "shuǐguǒ",
+    "pos": "名"
+  },
+  {
+    "number": 195,
+    "level": 1,
+    "word": "睡觉",
+    "pinyin": "shuìjiào",
+    "pos": "动"
+  },
+  {
+    "number": 196,
+    "level": 1,
+    "word": "说",
+    "pinyin": "shuō",
+    "pos": "动"
+  },
+  {
+    "number": 197,
+    "level": 1,
+    "word": "说话",
+    "pinyin": "shuōhuà",
+    "pos": "动"
+  },
+  {
+    "number": 198,
+    "level": 1,
+    "word": "四",
+    "pinyin": "sì",
+    "pos": "数"
+  },
+  {
+    "number": 199,
+    "level": 1,
+    "word": "岁",
+    "pinyin": "suì",
+    "pos": "量"
+  },
+  {
+    "number": 200,
+    "level": 1,
+    "word": "他",
+    "pinyin": "tā",
+    "pos": "代"
+  },
+  {
+    "number": 201,
+    "level": 1,
+    "word": "它",
+    "pinyin": "tā",
+    "pos": "代"
+  },
+  {
+    "number": 202,
+    "level": 1,
+    "word": "她",
+    "pinyin": "tā",
+    "pos": "代"
+  },
+  {
+    "number": 203,
+    "level": 1,
+    "word": "太",
+    "pinyin": "tài",
+    "pos": "副"
+  },
+  {
+    "number": 204,
+    "level": 1,
+    "word": "他们",
+    "pinyin": "tāmen",
+    "pos": "代"
+  },
+  {
+    "number": 205,
+    "level": 1,
+    "word": "它们",
+    "pinyin": "tāmen",
+    "pos": "代"
+  },
+  {
+    "number": 206,
+    "level": 1,
+    "word": "她们",
+    "pinyin": "tāmen",
+    "pos": "代"
+  },
+  {
+    "number": 207,
+    "level": 1,
+    "word": "天",
+    "pinyin": "tiān",
+    "pos": "名、量"
+  },
+  {
+    "number": 208,
+    "level": 1,
+    "word": "天气",
+    "pinyin": "tiānqì",
+    "pos": "名"
+  },
+  {
+    "number": 209,
+    "level": 1,
+    "word": "听",
+    "pinyin": "tīng",
+    "pos": "动"
+  },
+  {
+    "number": 210,
+    "level": 1,
+    "word": "听见",
+    "pinyin": "tīngjiàn",
+    "pos": "动"
+  },
+  {
+    "number": 211,
+    "level": 1,
+    "word": "同学",
+    "pinyin": "tóngxué",
+    "pos": "名"
+  },
+  {
+    "number": 212,
+    "level": 1,
+    "word": "外",
+    "pinyin": "wài",
+    "pos": "名"
+  },
+  {
+    "number": 213,
+    "level": 1,
+    "word": "外边",
+    "pinyin": "wàibian",
+    "pos": "名"
+  },
+  {
+    "number": 214,
+    "level": 1,
+    "word": "玩",
+    "pinyin": "wán",
+    "pos": "动"
+  },
+  {
+    "number": 215,
+    "level": 1,
+    "word": "晚",
+    "pinyin": "wǎn",
+    "pos": "形"
+  },
+  {
+    "number": 216,
+    "level": 1,
+    "word": "晚饭",
+    "pinyin": "wǎnfàn",
+    "pos": "名"
+  },
+  {
+    "number": 217,
+    "level": 1,
+    "word": "晚上",
+    "pinyin": "wǎnshang",
+    "pos": "名"
+  },
+  {
+    "number": 218,
+    "level": 1,
+    "word": "喂",
+    "pinyin": "wèi",
+    "pos": "叹"
+  },
+  {
+    "number": 219,
+    "level": 1,
+    "word": "问",
+    "pinyin": "wèn",
+    "pos": "动"
+  },
+  {
+    "number": 220,
+    "level": 1,
+    "word": "问题",
+    "pinyin": "wèntí",
+    "pos": "名"
+  },
+  {
+    "number": 221,
+    "level": 1,
+    "word": "我",
+    "pinyin": "wǒ",
+    "pos": "代"
+  },
+  {
+    "number": 222,
+    "level": 1,
+    "word": "我们",
+    "pinyin": "wǒmen",
+    "pos": "代"
+  },
+  {
+    "number": 223,
+    "level": 1,
+    "word": "五",
+    "pinyin": "wǔ",
+    "pos": "数"
+  },
+  {
+    "number": 224,
+    "level": 1,
+    "word": "午饭",
+    "pinyin": "wǔfàn",
+    "pos": "名"
+  },
+  {
+    "number": 225,
+    "level": 1,
+    "word": "下",
+    "pinyin": "xià",
+    "pos": "名、动、量"
+  },
+  {
+    "number": 226,
+    "level": 1,
+    "word": "下雨",
+    "pinyin": "xià yǔ",
+    "pos": ""
+  },
+  {
+    "number": 227,
+    "level": 1,
+    "word": "下班",
+    "pinyin": "xiàbān",
+    "pos": "动"
+  },
+  {
+    "number": 228,
+    "level": 1,
+    "word": "下课",
+    "pinyin": "xiàkè",
+    "pos": "动"
+  },
+  {
+    "number": 229,
+    "level": 1,
+    "word": "想",
+    "pinyin": "xiǎng",
+    "pos": "动"
+  },
+  {
+    "number": 230,
+    "level": 1,
+    "word": "先生",
+    "pinyin": "xiānsheng",
+    "pos": "名"
+  },
+  {
+    "number": 231,
+    "level": 1,
+    "word": "现在",
+    "pinyin": "xiànzài",
+    "pos": "名"
+  },
+  {
+    "number": 232,
+    "level": 1,
+    "word": "小",
+    "pinyin": "xiǎo",
+    "pos": "形、前缀"
+  },
+  {
+    "number": 233,
+    "level": 1,
+    "word": "小朋友",
+    "pinyin": "xiǎopéngyǒu",
+    "pos": "名"
+  },
+  {
+    "number": 234,
+    "level": 1,
+    "word": "小时",
+    "pinyin": "xiǎoshí",
+    "pos": "名"
+  },
+  {
+    "number": 235,
+    "level": 1,
+    "word": "小学",
+    "pinyin": "xiǎoxué",
+    "pos": "名"
+  },
+  {
+    "number": 236,
+    "level": 1,
+    "word": "小学生",
+    "pinyin": "xiǎoxuéshēng",
+    "pos": "名"
+  },
+  {
+    "number": 237,
+    "level": 1,
+    "word": "下午",
+    "pinyin": "xiàwǔ",
+    "pos": "名"
+  },
+  {
+    "number": 238,
+    "level": 1,
+    "word": "写",
+    "pinyin": "xiě",
+    "pos": "动"
+  },
+  {
+    "number": 239,
+    "level": 1,
+    "word": "些",
+    "pinyin": "xiē",
+    "pos": "量"
+  },
+  {
+    "number": 240,
+    "level": 1,
+    "word": "谢谢",
+    "pinyin": "xièxie",
+    "pos": "动"
+  },
+  {
+    "number": 241,
+    "level": 1,
+    "word": "喜欢",
+    "pinyin": "xǐhuan",
+    "pos": "动"
+  },
+  {
+    "number": 242,
+    "level": 1,
+    "word": "新",
+    "pinyin": "xīn",
+    "pos": "形"
+  },
+  {
+    "number": 243,
+    "level": 1,
+    "word": "星期",
+    "pinyin": "xīngqī",
+    "pos": "名"
+  },
+  {
+    "number": 244,
+    "level": 1,
+    "word": "星期日",
+    "pinyin": "xīngqīrì",
+    "pos": "名"
+  },
+  {
+    "number": 245,
+    "level": 1,
+    "word": "星期天",
+    "pinyin": "xīngqītiān",
+    "pos": "名"
+  },
+  {
+    "number": 246,
+    "level": 1,
+    "word": "休息",
+    "pinyin": "xiūxi",
+    "pos": "动"
+  },
+  {
+    "number": 247,
+    "level": 1,
+    "word": "学",
+    "pinyin": "xué",
+    "pos": "动"
+  },
+  {
+    "number": 248,
+    "level": 1,
+    "word": "雪",
+    "pinyin": "xuě",
+    "pos": "名"
+  },
+  {
+    "number": 249,
+    "level": 1,
+    "word": "学生",
+    "pinyin": "xuéshēng",
+    "pos": "名"
+  },
+  {
+    "number": 250,
+    "level": 1,
+    "word": "学习",
+    "pinyin": "xuéxí",
+    "pos": "动"
+  },
+  {
+    "number": 251,
+    "level": 1,
+    "word": "学校",
+    "pinyin": "xuéxiào",
+    "pos": "名"
+  },
+  {
+    "number": 252,
+    "level": 1,
+    "word": "要",
+    "pinyin": "yào",
+    "pos": "动"
+  },
+  {
+    "number": 253,
+    "level": 1,
+    "word": "也",
+    "pinyin": "yě",
+    "pos": "副"
+  },
+  {
+    "number": 254,
+    "level": 1,
+    "word": "一",
+    "pinyin": "yī",
+    "pos": "数"
+  },
+  {
+    "number": 255,
+    "level": 1,
+    "word": "一半",
+    "pinyin": "yíbàn",
+    "pos": "数"
+  },
+  {
+    "number": 256,
+    "level": 1,
+    "word": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "pos": "数量"
+  },
+  {
+    "number": 257,
+    "level": 1,
+    "word": "衣服",
+    "pinyin": "yīfu",
+    "pos": "名"
+  },
+  {
+    "number": 258,
+    "level": 1,
+    "word": "医生",
+    "pinyin": "yīshēng",
+    "pos": "名"
+  },
+  {
+    "number": 259,
+    "level": 1,
+    "word": "一下",
+    "pinyin": "yíxià",
+    "pos": "数量、（副）"
+  },
+  {
+    "number": 260,
+    "level": 1,
+    "word": "一些",
+    "pinyin": "yìxiē",
+    "pos": "数量"
+  },
+  {
+    "number": 261,
+    "level": 1,
+    "word": "医院",
+    "pinyin": "yīyuàn",
+    "pos": "名"
+  },
+  {
+    "number": 262,
+    "level": 1,
+    "word": "椅子",
+    "pinyin": "yǐzi",
+    "pos": "名"
+  },
+  {
+    "number": 263,
+    "level": 1,
+    "word": "有",
+    "pinyin": "yǒu",
+    "pos": "动"
+  },
+  {
+    "number": 264,
+    "level": 1,
+    "word": "有的",
+    "pinyin": "yǒude",
+    "pos": "代"
+  },
+  {
+    "number": 265,
+    "level": 1,
+    "word": "有些",
+    "pinyin": "yǒuxiē",
+    "pos": "代、（副）"
+  },
+  {
+    "number": 266,
+    "level": 1,
+    "word": "有（一）点儿",
+    "pinyin": "yǒu(yì)diǎnr",
+    "pos": "副"
+  },
+  {
+    "number": 267,
+    "level": 1,
+    "word": "雨",
+    "pinyin": "yǔ",
+    "pos": "名"
+  },
+  {
+    "number": 268,
+    "level": 1,
+    "word": "元",
+    "pinyin": "yuán",
+    "pos": "量"
+  },
+  {
+    "number": 269,
+    "level": 1,
+    "word": "月",
+    "pinyin": "yuè",
+    "pos": "名"
+  },
+  {
+    "number": 270,
+    "level": 1,
+    "word": "再",
+    "pinyin": "zài",
+    "pos": "副"
+  },
+  {
+    "number": 271,
+    "level": 1,
+    "word": "在",
+    "pinyin": "zài",
+    "pos": "动、介、副"
+  },
+  {
+    "number": 272,
+    "level": 1,
+    "word": "再见",
+    "pinyin": "zàijiàn",
+    "pos": "动"
+  },
+  {
+    "number": 273,
+    "level": 1,
+    "word": "早",
+    "pinyin": "zǎo",
+    "pos": "形"
+  },
+  {
+    "number": 274,
+    "level": 1,
+    "word": "早饭",
+    "pinyin": "zǎofàn",
+    "pos": "名"
+  },
+  {
+    "number": 275,
+    "level": 1,
+    "word": "早上",
+    "pinyin": "zǎoshang",
+    "pos": "名"
+  },
+  {
+    "number": 276,
+    "level": 1,
+    "word": "怎么",
+    "pinyin": "zěnme",
+    "pos": "代"
+  },
+  {
+    "number": 277,
+    "level": 1,
+    "word": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "pos": "代"
+  },
+  {
+    "number": 278,
+    "level": 1,
+    "word": "找",
+    "pinyin": "zhǎo",
+    "pos": "动"
+  },
+  {
+    "number": 279,
+    "level": 1,
+    "word": "这",
+    "pinyin": "zhè",
+    "pos": "代"
+  },
+  {
+    "number": 280,
+    "level": 1,
+    "word": "这边",
+    "pinyin": "zhèbiān",
+    "pos": "代"
+  },
+  {
+    "number": 281,
+    "level": 1,
+    "word": "这个",
+    "pinyin": "zhège",
+    "pos": "代"
+  },
+  {
+    "number": 282,
+    "level": 1,
+    "word": "这里",
+    "pinyin": "zhèlǐ",
+    "pos": "代"
+  },
+  {
+    "number": 283,
+    "level": 1,
+    "word": "真",
+    "pinyin": "zhēn",
+    "pos": "副、（形）"
+  },
+  {
+    "number": 284,
+    "level": 1,
+    "word": "正在",
+    "pinyin": "zhèngzài",
+    "pos": "副"
+  },
+  {
+    "number": 285,
+    "level": 1,
+    "word": "这儿",
+    "pinyin": "zhèr",
+    "pos": "代"
+  },
+  {
+    "number": 286,
+    "level": 1,
+    "word": "这些",
+    "pinyin": "zhèxiē",
+    "pos": "代"
+  },
+  {
+    "number": 287,
+    "level": 1,
+    "word": "只",
+    "pinyin": "zhī",
+    "pos": "量"
+  },
+  {
+    "number": 288,
+    "level": 1,
+    "word": "知道",
+    "pinyin": "zhīdào",
+    "pos": "动"
+  },
+  {
+    "number": 289,
+    "level": 1,
+    "word": "中国",
+    "pinyin": "Zhōngguó",
+    "pos": "名"
+  },
+  {
+    "number": 290,
+    "level": 1,
+    "word": "中文",
+    "pinyin": "Zhōngwén",
+    "pos": "名"
+  },
+  {
+    "number": 291,
+    "level": 1,
+    "word": "中午",
+    "pinyin": "zhōngwǔ",
+    "pos": "名"
+  },
+  {
+    "number": 292,
+    "level": 1,
+    "word": "中学",
+    "pinyin": "zhōngxué",
+    "pos": "名"
+  },
+  {
+    "number": 293,
+    "level": 1,
+    "word": "中学生",
+    "pinyin": "zhōngxuéshēng",
+    "pos": "名"
+  },
+  {
+    "number": 294,
+    "level": 1,
+    "word": "住",
+    "pinyin": "zhù",
+    "pos": "动"
+  },
+  {
+    "number": 295,
+    "level": 1,
+    "word": "桌子",
+    "pinyin": "zhuōzi",
+    "pos": "名"
+  },
+  {
+    "number": 296,
+    "level": 1,
+    "word": "字",
+    "pinyin": "zì",
+    "pos": "名"
+  },
+  {
+    "number": 297,
+    "level": 1,
+    "word": "坐",
+    "pinyin": "zuò",
+    "pos": "动"
+  },
+  {
+    "number": 298,
+    "level": 1,
+    "word": "做",
+    "pinyin": "zuò",
+    "pos": "动"
+  },
+  {
+    "number": 299,
+    "level": 1,
+    "word": "做饭",
+    "pinyin": "zuò fàn",
+    "pos": ""
+  },
+  {
+    "number": 300,
+    "level": 1,
+    "word": "昨天",
+    "pinyin": "zuótiān",
+    "pos": "名"
+  },
+  {
+    "number": 301,
+    "level": 2,
+    "word": "啊",
+    "pinyin": "a",
+    "pos": "助"
+  },
+  {
+    "number": 302,
+    "level": 2,
+    "word": "爱好",
+    "pinyin": "àihào",
+    "pos": "动、名"
+  },
+  {
+    "number": 303,
+    "level": 2,
+    "word": "白色",
+    "pinyin": "báisè",
+    "pos": "名"
+  },
+  {
+    "number": 304,
+    "level": 2,
+    "word": "班",
+    "pinyin": "bān",
+    "pos": "名、（量）"
+  },
+  {
+    "number": 305,
+    "level": 2,
+    "word": "帮",
+    "pinyin": "bāng",
+    "pos": "动"
+  },
+  {
+    "number": 306,
+    "level": 2,
+    "word": "帮忙",
+    "pinyin": "bāngmáng",
+    "pos": "动"
+  },
+  {
+    "number": 307,
+    "level": 2,
+    "word": "包",
+    "pinyin": "bāo",
+    "pos": "动、名、量"
+  },
+  {
+    "number": 308,
+    "level": 2,
+    "word": "本子",
+    "pinyin": "běnzi",
+    "pos": "名"
+  },
+  {
+    "number": 309,
+    "level": 2,
+    "word": "比",
+    "pinyin": "bǐ",
+    "pos": "动、介"
+  },
+  {
+    "number": 310,
+    "level": 2,
+    "word": "笔",
+    "pinyin": "bǐ",
+    "pos": "名、（量）"
+  },
+  {
+    "number": 311,
+    "level": 2,
+    "word": "别",
+    "pinyin": "bié",
+    "pos": "副"
+  },
+  {
+    "number": 312,
+    "level": 2,
+    "word": "不好意思",
+    "pinyin": "bù hǎoyìsi",
+    "pos": ""
+  },
+  {
+    "number": 313,
+    "level": 2,
+    "word": "不错",
+    "pinyin": "búcuò",
+    "pos": "形"
+  },
+  {
+    "number": 314,
+    "level": 2,
+    "word": "长",
+    "pinyin": "cháng",
+    "pos": "形"
+  },
+  {
+    "number": 315,
+    "level": 2,
+    "word": "车站",
+    "pinyin": "chēzhàn",
+    "pos": "名"
+  },
+  {
+    "number": 316,
+    "level": 2,
+    "word": "出",
+    "pinyin": "chū",
+    "pos": "动"
+  },
+  {
+    "number": 317,
+    "level": 2,
+    "word": "床",
+    "pinyin": "chuáng",
+    "pos": "名"
+  },
+  {
+    "number": 318,
+    "level": 2,
+    "word": "出国",
+    "pinyin": "chūguó",
+    "pos": "动"
+  },
+  {
+    "number": 319,
+    "level": 2,
+    "word": "出来",
+    "pinyin": "chūlái",
+    "pos": "动"
+  },
+  {
+    "number": 320,
+    "level": 2,
+    "word": "出门",
+    "pinyin": "chūmén",
+    "pos": "动"
+  },
+  {
+    "number": 321,
+    "level": 2,
+    "word": "出去",
+    "pinyin": "chūqù",
+    "pos": "动"
+  },
+  {
+    "number": 322,
+    "level": 2,
+    "word": "词",
+    "pinyin": "cí",
+    "pos": "名"
+  },
+  {
+    "number": 323,
+    "level": 2,
+    "word": "次",
+    "pinyin": "cì",
+    "pos": "量、（形）"
+  },
+  {
+    "number": 324,
+    "level": 2,
+    "word": "从",
+    "pinyin": "cóng",
+    "pos": "介、（副）"
+  },
+  {
+    "number": 325,
+    "level": 2,
+    "word": "从小",
+    "pinyin": "cóngxiǎo",
+    "pos": "副"
+  },
+  {
+    "number": 326,
+    "level": 2,
+    "word": "错",
+    "pinyin": "cuò",
+    "pos": "形"
+  },
+  {
+    "number": 327,
+    "level": 2,
+    "word": "打",
+    "pinyin": "dǎ",
+    "pos": "动"
+  },
+  {
+    "number": 328,
+    "level": 2,
+    "word": "打车",
+    "pinyin": "dǎchē",
+    "pos": "动"
+  },
+  {
+    "number": 329,
+    "level": 2,
+    "word": "打开",
+    "pinyin": "dǎkāi",
+    "pos": "动"
+  },
+  {
+    "number": 330,
+    "level": 2,
+    "word": "但",
+    "pinyin": "dàn",
+    "pos": "连、（副）"
+  },
+  {
+    "number": 331,
+    "level": 2,
+    "word": "但是",
+    "pinyin": "dànshì",
+    "pos": "连"
+  },
+  {
+    "number": 332,
+    "level": 2,
+    "word": "得",
+    "pinyin": "de",
+    "pos": "助"
+  },
+  {
+    "number": 333,
+    "level": 2,
+    "word": "地",
+    "pinyin": "de",
+    "pos": "助"
+  },
+  {
+    "number": 334,
+    "level": 2,
+    "word": "等",
+    "pinyin": "děng",
+    "pos": "动、（介）"
+  },
+  {
+    "number": 335,
+    "level": 2,
+    "word": "点",
+    "pinyin": "diǎn",
+    "pos": "动、（名、量）"
+  },
+  {
+    "number": 336,
+    "level": 2,
+    "word": "地铁",
+    "pinyin": "dìtiě",
+    "pos": "名"
+  },
+  {
+    "number": 337,
+    "level": 2,
+    "word": "动",
+    "pinyin": "dòng",
+    "pos": "动"
+  },
+  {
+    "number": 338,
+    "level": 2,
+    "word": "懂",
+    "pinyin": "dǒng",
+    "pos": "动"
+  },
+  {
+    "number": 339,
+    "level": 2,
+    "word": "饭馆",
+    "pinyin": "fànguǎn",
+    "pos": "名"
+  },
+  {
+    "number": 340,
+    "level": 2,
+    "word": "飞",
+    "pinyin": "fēi",
+    "pos": "动"
+  },
+  {
+    "number": 341,
+    "level": 2,
+    "word": "高",
+    "pinyin": "gāo",
+    "pos": "形、名"
+  },
+  {
+    "number": 342,
+    "level": 2,
+    "word": "告诉",
+    "pinyin": "gàosu",
+    "pos": "动"
+  },
+  {
+    "number": 343,
+    "level": 2,
+    "word": "高中",
+    "pinyin": "gāozhōng",
+    "pos": "名"
+  },
+  {
+    "number": 344,
+    "level": 2,
+    "word": "跟",
+    "pinyin": "gēn",
+    "pos": "介、连、（名、动）"
+  },
+  {
+    "number": 345,
+    "level": 2,
+    "word": "个子",
+    "pinyin": "gèzi",
+    "pos": "名"
+  },
+  {
+    "number": 346,
+    "level": 2,
+    "word": "公交车",
+    "pinyin": "gōngjiāochē",
+    "pos": "名"
+  },
+  {
+    "number": 347,
+    "level": 2,
+    "word": "过",
+    "pinyin": "guo",
+    "pos": "助"
+  },
+  {
+    "number": 348,
+    "level": 2,
+    "word": "过",
+    "pinyin": "guò",
+    "pos": "动"
+  },
+  {
+    "number": 349,
+    "level": 2,
+    "word": "过来",
+    "pinyin": "guòlái",
+    "pos": "动"
+  },
+  {
+    "number": 350,
+    "level": 2,
+    "word": "过年",
+    "pinyin": "guònián",
+    "pos": "动"
+  },
+  {
+    "number": 351,
+    "level": 2,
+    "word": "过去",
+    "pinyin": "guòqù",
+    "pos": "动"
+  },
+  {
+    "number": 352,
+    "level": 2,
+    "word": "还是",
+    "pinyin": "háishi",
+    "pos": "副、连"
+  },
+  {
+    "number": 353,
+    "level": 2,
+    "word": "黑色",
+    "pinyin": "hēisè",
+    "pos": "名"
+  },
+  {
+    "number": 354,
+    "level": 2,
+    "word": "红茶",
+    "pinyin": "hóngchá",
+    "pos": "名"
+  },
+  {
+    "number": 355,
+    "level": 2,
+    "word": "红色",
+    "pinyin": "hóngsè",
+    "pos": "名"
+  },
+  {
+    "number": 356,
+    "level": 2,
+    "word": "后面",
+    "pinyin": "hòumiàn",
+    "pos": "名"
+  },
+  {
+    "number": 357,
+    "level": 2,
+    "word": "画",
+    "pinyin": "huà",
+    "pos": "动、名"
+  },
+  {
+    "number": 358,
+    "level": 2,
+    "word": "花",
+    "pinyin": "huā",
+    "pos": "动"
+  },
+  {
+    "number": 359,
+    "level": 2,
+    "word": "花",
+    "pinyin": "huā",
+    "pos": "名、（形）"
+  },
+  {
+    "number": 360,
+    "level": 2,
+    "word": "坏",
+    "pinyin": "huài",
+    "pos": "形"
+  },
+  {
+    "number": 361,
+    "level": 2,
+    "word": "回来",
+    "pinyin": "huílái",
+    "pos": "动"
+  },
+  {
+    "number": 362,
+    "level": 2,
+    "word": "回去",
+    "pinyin": "huíqù",
+    "pos": "动"
+  },
+  {
+    "number": 363,
+    "level": 2,
+    "word": "间",
+    "pinyin": "jiān",
+    "pos": "量、（名）"
+  },
+  {
+    "number": 364,
+    "level": 2,
+    "word": "教",
+    "pinyin": "jiāo",
+    "pos": "动"
+  },
+  {
+    "number": 365,
+    "level": 2,
+    "word": "教室",
+    "pinyin": "jiàoshì",
+    "pos": "名"
+  },
+  {
+    "number": 366,
+    "level": 2,
+    "word": "机场",
+    "pinyin": "jīchǎng",
+    "pos": "名"
+  },
+  {
+    "number": 367,
+    "level": 2,
+    "word": "记得",
+    "pinyin": "jìde",
+    "pos": "动"
+  },
+  {
+    "number": 368,
+    "level": 2,
+    "word": "介绍",
+    "pinyin": "jièshào",
+    "pos": "动"
+  },
+  {
+    "number": 369,
+    "level": 2,
+    "word": "进",
+    "pinyin": "jìn",
+    "pos": "动"
+  },
+  {
+    "number": 370,
+    "level": 2,
+    "word": "近",
+    "pinyin": "jìn",
+    "pos": "形"
+  },
+  {
+    "number": 371,
+    "level": 2,
+    "word": "经常",
+    "pinyin": "jīngcháng",
+    "pos": "副"
+  },
+  {
+    "number": 372,
+    "level": 2,
+    "word": "进来",
+    "pinyin": "jìnlái",
+    "pos": "动"
+  },
+  {
+    "number": 373,
+    "level": 2,
+    "word": "进去",
+    "pinyin": "jìnqù",
+    "pos": "动"
+  },
+  {
+    "number": 374,
+    "level": 2,
+    "word": "机票",
+    "pinyin": "jīpiào",
+    "pos": "名"
+  },
+  {
+    "number": 375,
+    "level": 2,
+    "word": "就",
+    "pinyin": "jiù",
+    "pos": "副、（介）"
+  },
+  {
+    "number": 376,
+    "level": 2,
+    "word": "酒店",
+    "pinyin": "jiǔdiàn",
+    "pos": "名"
+  },
+  {
+    "number": 377,
+    "level": 2,
+    "word": "咖啡",
+    "pinyin": "kāfēi",
+    "pos": "名"
+  },
+  {
+    "number": 378,
+    "level": 2,
+    "word": "开始",
+    "pinyin": "kāishǐ",
+    "pos": "动、名"
+  },
+  {
+    "number": 379,
+    "level": 2,
+    "word": "开学",
+    "pinyin": "kāixué",
+    "pos": "动"
+  },
+  {
+    "number": 380,
+    "level": 2,
+    "word": "考",
+    "pinyin": "kǎo",
+    "pos": "动"
+  },
+  {
+    "number": 381,
+    "level": 2,
+    "word": "考试",
+    "pinyin": "kǎoshì",
+    "pos": "动、名"
+  },
+  {
+    "number": 382,
+    "level": 2,
+    "word": "可能",
+    "pinyin": "kěnéng",
+    "pos": "形、名、动"
+  },
+  {
+    "number": 383,
+    "level": 2,
+    "word": "快",
+    "pinyin": "kuài",
+    "pos": "形、副"
+  },
+  {
+    "number": 384,
+    "level": 2,
+    "word": "快乐",
+    "pinyin": "kuàilè",
+    "pos": "形"
+  },
+  {
+    "number": 385,
+    "level": 2,
+    "word": "快要",
+    "pinyin": "kuàiyào",
+    "pos": "副"
+  },
+  {
+    "number": 386,
+    "level": 2,
+    "word": "裤子",
+    "pinyin": "kùzi",
+    "pos": "名"
+  },
+  {
+    "number": 387,
+    "level": 2,
+    "word": "篮球",
+    "pinyin": "lánqiú",
+    "pos": "名"
+  },
+  {
+    "number": 388,
+    "level": 2,
+    "word": "累",
+    "pinyin": "lèi",
+    "pos": "形、动"
+  },
+  {
+    "number": 389,
+    "level": 2,
+    "word": "离",
+    "pinyin": "lí",
+    "pos": "动"
+  },
+  {
+    "number": 390,
+    "level": 2,
+    "word": "里面",
+    "pinyin": "lǐmiàn",
+    "pos": "名"
+  },
+  {
+    "number": 391,
+    "level": 2,
+    "word": "楼",
+    "pinyin": "lóu",
+    "pos": "名"
+  },
+  {
+    "number": 392,
+    "level": 2,
+    "word": "路",
+    "pinyin": "lù",
+    "pos": "名"
+  },
+  {
+    "number": 393,
+    "level": 2,
+    "word": "绿茶",
+    "pinyin": "lǜchá",
+    "pos": "名"
+  },
+  {
+    "number": 394,
+    "level": 2,
+    "word": "绿色",
+    "pinyin": "lǜsè",
+    "pos": "名、（形）"
+  },
+  {
+    "number": 395,
+    "level": 2,
+    "word": "路上",
+    "pinyin": "lùshang",
+    "pos": "名"
+  },
+  {
+    "number": 396,
+    "level": 2,
+    "word": "旅游",
+    "pinyin": "lǚyóu",
+    "pos": "动"
+  },
+  {
+    "number": 397,
+    "level": 2,
+    "word": "慢",
+    "pinyin": "màn",
+    "pos": "形"
+  },
+  {
+    "number": 398,
+    "level": 2,
+    "word": "每",
+    "pinyin": "měi",
+    "pos": "代、（副）"
+  },
+  {
+    "number": 399,
+    "level": 2,
+    "word": "没意思",
+    "pinyin": "méi yìsi",
+    "pos": ""
+  },
+  {
+    "number": 400,
+    "level": 2,
+    "word": "门",
+    "pinyin": "mén",
+    "pos": "名"
+  },
+  {
+    "number": 401,
+    "level": 2,
+    "word": "门口",
+    "pinyin": "ménkǒu",
+    "pos": "名"
+  },
+  {
+    "number": 402,
+    "level": 2,
+    "word": "门票",
+    "pinyin": "ménpiào",
+    "pos": "名"
+  },
+  {
+    "number": 403,
+    "level": 2,
+    "word": "面",
+    "pinyin": "miàn",
+    "pos": "后缀、（动、名、量）"
+  },
+  {
+    "number": 404,
+    "level": 2,
+    "word": "名",
+    "pinyin": "míng",
+    "pos": "名、量"
+  },
+  {
+    "number": 405,
+    "level": 2,
+    "word": "拿",
+    "pinyin": "ná",
+    "pos": "动"
+  },
+  {
+    "number": 406,
+    "level": 2,
+    "word": "奶茶",
+    "pinyin": "nǎichá",
+    "pos": "名"
+  },
+  {
+    "number": 407,
+    "level": 2,
+    "word": "奶奶",
+    "pinyin": "nǎinai",
+    "pos": "名"
+  },
+  {
+    "number": 408,
+    "level": 2,
+    "word": "那么",
+    "pinyin": "nàme",
+    "pos": "代、连"
+  },
+  {
+    "number": 409,
+    "level": 2,
+    "word": "男孩儿",
+    "pinyin": "nánháir",
+    "pos": "名"
+  },
+  {
+    "number": 410,
+    "level": 2,
+    "word": "那样",
+    "pinyin": "nàyàng",
+    "pos": "代"
+  },
+  {
+    "number": 411,
+    "level": 2,
+    "word": "鸟",
+    "pinyin": "niǎo",
+    "pos": "名"
+  },
+  {
+    "number": 412,
+    "level": 2,
+    "word": "女孩儿",
+    "pinyin": "nǚháir",
+    "pos": "名"
+  },
+  {
+    "number": 413,
+    "level": 2,
+    "word": "旁边",
+    "pinyin": "pángbiān",
+    "pos": "名"
+  },
+  {
+    "number": 414,
+    "level": 2,
+    "word": "跑",
+    "pinyin": "pǎo",
+    "pos": "动"
+  },
+  {
+    "number": 415,
+    "level": 2,
+    "word": "跑步",
+    "pinyin": "pǎobù",
+    "pos": "动"
+  },
+  {
+    "number": 416,
+    "level": 2,
+    "word": "票",
+    "pinyin": "piào",
+    "pos": "名"
+  },
+  {
+    "number": 417,
+    "level": 2,
+    "word": "前面",
+    "pinyin": "qiánmiàn",
+    "pos": "名"
+  },
+  {
+    "number": 418,
+    "level": 2,
+    "word": "起来",
+    "pinyin": "qǐlái",
+    "pos": "动"
+  },
+  {
+    "number": 419,
+    "level": 2,
+    "word": "晴",
+    "pinyin": "qíng",
+    "pos": "形"
+  },
+  {
+    "number": 420,
+    "level": 2,
+    "word": "球",
+    "pinyin": "qiú",
+    "pos": "名"
+  },
+  {
+    "number": 421,
+    "level": 2,
+    "word": "妻子",
+    "pinyin": "qīzi",
+    "pos": "名"
+  },
+  {
+    "number": 422,
+    "level": 2,
+    "word": "让",
+    "pinyin": "ràng",
+    "pos": "动、（介）"
+  },
+  {
+    "number": 423,
+    "level": 2,
+    "word": "肉",
+    "pinyin": "ròu",
+    "pos": "名"
+  },
+  {
+    "number": 424,
+    "level": 2,
+    "word": "商场",
+    "pinyin": "shāngchǎng",
+    "pos": "名"
+  },
+  {
+    "number": 425,
+    "level": 2,
+    "word": "上来",
+    "pinyin": "shànglái",
+    "pos": "动"
+  },
+  {
+    "number": 426,
+    "level": 2,
+    "word": "上面",
+    "pinyin": "shàngmiàn",
+    "pos": "名"
+  },
+  {
+    "number": 427,
+    "level": 2,
+    "word": "上去",
+    "pinyin": "shàngqù",
+    "pos": "动"
+  },
+  {
+    "number": 428,
+    "level": 2,
+    "word": "上网",
+    "pinyin": "shàngwǎng",
+    "pos": "动"
+  },
+  {
+    "number": 429,
+    "level": 2,
+    "word": "生日",
+    "pinyin": "shēngrì",
+    "pos": "名"
+  },
+  {
+    "number": 430,
+    "level": 2,
+    "word": "身体",
+    "pinyin": "shēntǐ",
+    "pos": "名"
+  },
+  {
+    "number": 431,
+    "level": 2,
+    "word": "时",
+    "pinyin": "shí",
+    "pos": "名、（量）"
+  },
+  {
+    "number": 432,
+    "level": 2,
+    "word": "事情",
+    "pinyin": "shìqing",
+    "pos": "名"
+  },
+  {
+    "number": 433,
+    "level": 2,
+    "word": "手",
+    "pinyin": "shǒu",
+    "pos": "名"
+  },
+  {
+    "number": 434,
+    "level": 2,
+    "word": "手表",
+    "pinyin": "shǒubiǎo",
+    "pos": "名"
+  },
+  {
+    "number": 435,
+    "level": 2,
+    "word": "书包",
+    "pinyin": "shūbāo",
+    "pos": "名"
+  },
+  {
+    "number": 436,
+    "level": 2,
+    "word": "舒服",
+    "pinyin": "shūfu",
+    "pos": "形"
+  },
+  {
+    "number": 437,
+    "level": 2,
+    "word": "送",
+    "pinyin": "sòng",
+    "pos": "动"
+  },
+  {
+    "number": 438,
+    "level": 2,
+    "word": "虽然",
+    "pinyin": "suīrán",
+    "pos": "连"
+  },
+  {
+    "number": 439,
+    "level": 2,
+    "word": "所以",
+    "pinyin": "suǒyǐ",
+    "pos": "连"
+  },
+  {
+    "number": 440,
+    "level": 2,
+    "word": "疼",
+    "pinyin": "téng",
+    "pos": "形、（动）"
+  },
+  {
+    "number": 441,
+    "level": 2,
+    "word": "题",
+    "pinyin": "tí",
+    "pos": "名"
+  },
+  {
+    "number": 442,
+    "level": 2,
+    "word": "踢",
+    "pinyin": "tī",
+    "pos": "动"
+  },
+  {
+    "number": 443,
+    "level": 2,
+    "word": "条",
+    "pinyin": "tiáo",
+    "pos": "量、（名）"
+  },
+  {
+    "number": 444,
+    "level": 2,
+    "word": "跳舞",
+    "pinyin": "tiàowǔ",
+    "pos": "动"
+  },
+  {
+    "number": 445,
+    "level": 2,
+    "word": "头",
+    "pinyin": "tóu",
+    "pos": "名、（量）、（形）"
+  },
+  {
+    "number": 446,
+    "level": 2,
+    "word": "外国",
+    "pinyin": "wàiguó",
+    "pos": "名"
+  },
+  {
+    "number": 447,
+    "level": 2,
+    "word": "外面",
+    "pinyin": "wàimiàn",
+    "pos": "名"
+  },
+  {
+    "number": 448,
+    "level": 2,
+    "word": "完",
+    "pinyin": "wán",
+    "pos": "动"
+  },
+  {
+    "number": 449,
+    "level": 2,
+    "word": "万",
+    "pinyin": "wàn",
+    "pos": "数"
+  },
+  {
+    "number": 450,
+    "level": 2,
+    "word": "忘",
+    "pinyin": "wàng",
+    "pos": "动"
+  },
+  {
+    "number": 451,
+    "level": 2,
+    "word": "往",
+    "pinyin": "wǎng",
+    "pos": "动、介"
+  },
+  {
+    "number": 452,
+    "level": 2,
+    "word": "网上",
+    "pinyin": "wǎngshang",
+    "pos": "名"
+  },
+  {
+    "number": 453,
+    "level": 2,
+    "word": "位",
+    "pinyin": "wèi",
+    "pos": "量"
+  },
+  {
+    "number": 454,
+    "level": 2,
+    "word": "为什么",
+    "pinyin": "wèi shénme",
+    "pos": ""
+  },
+  {
+    "number": 455,
+    "level": 2,
+    "word": "洗",
+    "pinyin": "xǐ",
+    "pos": "动"
+  },
+  {
+    "number": 456,
+    "level": 2,
+    "word": "下来",
+    "pinyin": "xiàlái",
+    "pos": "动"
+  },
+  {
+    "number": 457,
+    "level": 2,
+    "word": "下面",
+    "pinyin": "xiàmiàn",
+    "pos": "名"
+  },
+  {
+    "number": 458,
+    "level": 2,
+    "word": "笑",
+    "pinyin": "xiào",
+    "pos": "动"
+  },
+  {
+    "number": 459,
+    "level": 2,
+    "word": "小孩儿",
+    "pinyin": "xiǎoháir",
+    "pos": "名"
+  },
+  {
+    "number": 460,
+    "level": 2,
+    "word": "小时候",
+    "pinyin": "xiǎoshíhou",
+    "pos": "名"
+  },
+  {
+    "number": 461,
+    "level": 2,
+    "word": "下去",
+    "pinyin": "xiàqù",
+    "pos": "动"
+  },
+  {
+    "number": 462,
+    "level": 2,
+    "word": "姓",
+    "pinyin": "xìng",
+    "pos": "名、动"
+  },
+  {
+    "number": 463,
+    "level": 2,
+    "word": "姓名",
+    "pinyin": "xìngmíng",
+    "pos": "名"
+  },
+  {
+    "number": 464,
+    "level": 2,
+    "word": "洗手间",
+    "pinyin": "xǐshǒujiān",
+    "pos": "名"
+  },
+  {
+    "number": 465,
+    "level": 2,
+    "word": "希望",
+    "pinyin": "xīwàng",
+    "pos": "动"
+  },
+  {
+    "number": 466,
+    "level": 2,
+    "word": "眼睛",
+    "pinyin": "yǎnjing",
+    "pos": "名"
+  },
+  {
+    "number": 467,
+    "level": 2,
+    "word": "颜色",
+    "pinyin": "yánsè",
+    "pos": "名"
+  },
+  {
+    "number": 468,
+    "level": 2,
+    "word": "药",
+    "pinyin": "yào",
+    "pos": "名"
+  },
+  {
+    "number": 469,
+    "level": 2,
+    "word": "药店",
+    "pinyin": "yàodiàn",
+    "pos": "名"
+  },
+  {
+    "number": 470,
+    "level": 2,
+    "word": "爷爷",
+    "pinyin": "yéye",
+    "pos": "名"
+  },
+  {
+    "number": 471,
+    "level": 2,
+    "word": "一会儿",
+    "pinyin": "yíhuìr",
+    "pos": "数量、（副）"
+  },
+  {
+    "number": 472,
+    "level": 2,
+    "word": "已经",
+    "pinyin": "yǐjīng",
+    "pos": "副"
+  },
+  {
+    "number": 473,
+    "level": 2,
+    "word": "阴",
+    "pinyin": "yīn",
+    "pos": "形"
+  },
+  {
+    "number": 474,
+    "level": 2,
+    "word": "因为",
+    "pinyin": "yīnwèi",
+    "pos": "介、连"
+  },
+  {
+    "number": 475,
+    "level": 2,
+    "word": "一起",
+    "pinyin": "yìqǐ",
+    "pos": "副"
+  },
+  {
+    "number": 476,
+    "level": 2,
+    "word": "意思",
+    "pinyin": "yìsi",
+    "pos": "名"
+  },
+  {
+    "number": 477,
+    "level": 2,
+    "word": "游",
+    "pinyin": "yóu",
+    "pos": "动"
+  },
+  {
+    "number": 478,
+    "level": 2,
+    "word": "右",
+    "pinyin": "yòu",
+    "pos": "名"
+  },
+  {
+    "number": 479,
+    "level": 2,
+    "word": "有意思",
+    "pinyin": "yǒu yìsi",
+    "pos": ""
+  },
+  {
+    "number": 480,
+    "level": 2,
+    "word": "右边",
+    "pinyin": "yòubian",
+    "pos": "名"
+  },
+  {
+    "number": 481,
+    "level": 2,
+    "word": "有时（候）",
+    "pinyin": "yǒushí(hou)",
+    "pos": "副"
+  },
+  {
+    "number": 482,
+    "level": 2,
+    "word": "游泳",
+    "pinyin": "yóuyǒng",
+    "pos": "动"
+  },
+  {
+    "number": 483,
+    "level": 2,
+    "word": "鱼",
+    "pinyin": "yú",
+    "pos": "名"
+  },
+  {
+    "number": 484,
+    "level": 2,
+    "word": "远",
+    "pinyin": "yuǎn",
+    "pos": "形"
+  },
+  {
+    "number": 485,
+    "level": 2,
+    "word": "运动",
+    "pinyin": "yùndòng",
+    "pos": "动、名"
+  },
+  {
+    "number": 486,
+    "level": 2,
+    "word": "站",
+    "pinyin": "zhàn",
+    "pos": "名"
+  },
+  {
+    "number": 487,
+    "level": 2,
+    "word": "丈夫",
+    "pinyin": "zhàngfu",
+    "pos": "名"
+  },
+  {
+    "number": 488,
+    "level": 2,
+    "word": "着",
+    "pinyin": "zhe",
+    "pos": "助"
+  },
+  {
+    "number": 489,
+    "level": 2,
+    "word": "这么",
+    "pinyin": "zhème",
+    "pos": "代"
+  },
+  {
+    "number": 490,
+    "level": 2,
+    "word": "正",
+    "pinyin": "zhèng",
+    "pos": "副、（形）"
+  },
+  {
+    "number": 491,
+    "level": 2,
+    "word": "这样",
+    "pinyin": "zhèyàng",
+    "pos": "代"
+  },
+  {
+    "number": 492,
+    "level": 2,
+    "word": "周",
+    "pinyin": "zhōu",
+    "pos": "名、（量）"
+  },
+  {
+    "number": 493,
+    "level": 2,
+    "word": "准备",
+    "pinyin": "zhǔnbèi",
+    "pos": "动"
+  },
+  {
+    "number": 494,
+    "level": 2,
+    "word": "自己",
+    "pinyin": "zìjǐ",
+    "pos": "代"
+  },
+  {
+    "number": 495,
+    "level": 2,
+    "word": "走",
+    "pinyin": "zǒu",
+    "pos": "动"
+  },
+  {
+    "number": 496,
+    "level": 2,
+    "word": "走路",
+    "pinyin": "zǒulù",
+    "pos": "动"
+  },
+  {
+    "number": 497,
+    "level": 2,
+    "word": "最",
+    "pinyin": "zuì",
+    "pos": "副"
+  },
+  {
+    "number": 498,
+    "level": 2,
+    "word": "左",
+    "pinyin": "zuǒ",
+    "pos": "名"
+  },
+  {
+    "number": 499,
+    "level": 2,
+    "word": "左边",
+    "pinyin": "zuǒbian",
+    "pos": "名"
+  },
+  {
+    "number": 500,
+    "level": 2,
+    "word": "足球",
+    "pinyin": "zúqiú",
+    "pos": "名"
+  },
+  {
+    "number": 501,
+    "level": 3,
+    "word": "矮",
+    "pinyin": "ǎi",
+    "pos": "形"
+  },
+  {
+    "number": 502,
+    "level": 3,
+    "word": "爱人",
+    "pinyin": "àiren",
+    "pos": "名"
+  },
+  {
+    "number": 503,
+    "level": 3,
+    "word": "安静",
+    "pinyin": "ānjìng",
+    "pos": "形"
+  },
+  {
+    "number": 504,
+    "level": 3,
+    "word": "安全",
+    "pinyin": "ānquán",
+    "pos": "形"
+  },
+  {
+    "number": 505,
+    "level": 3,
+    "word": "阿姨",
+    "pinyin": "āyí",
+    "pos": "名"
+  },
+  {
+    "number": 506,
+    "level": 3,
+    "word": "把",
+    "pinyin": "bǎ",
+    "pos": "量、介"
+  },
+  {
+    "number": 507,
+    "level": 3,
+    "word": "办",
+    "pinyin": "bàn",
+    "pos": "动"
+  },
+  {
+    "number": 508,
+    "level": 3,
+    "word": "搬",
+    "pinyin": "bān",
+    "pos": "动"
+  },
+  {
+    "number": 509,
+    "level": 3,
+    "word": "办法",
+    "pinyin": "bànfǎ",
+    "pos": "名"
+  },
+  {
+    "number": 510,
+    "level": 3,
+    "word": "办公室",
+    "pinyin": "bàngōngshì",
+    "pos": "名"
+  },
+  {
+    "number": 511,
+    "level": 3,
+    "word": "帮助",
+    "pinyin": "bāngzhù",
+    "pos": "动"
+  },
+  {
+    "number": 512,
+    "level": 3,
+    "word": "班级",
+    "pinyin": "bānjí",
+    "pos": "名"
+  },
+  {
+    "number": 513,
+    "level": 3,
+    "word": "搬家",
+    "pinyin": "bānjiā",
+    "pos": "动"
+  },
+  {
+    "number": 514,
+    "level": 3,
+    "word": "半天",
+    "pinyin": "bàntiān",
+    "pos": "数量"
+  },
+  {
+    "number": 515,
+    "level": 3,
+    "word": "饱",
+    "pinyin": "bǎo",
+    "pos": "形"
+  },
+  {
+    "number": 516,
+    "level": 3,
+    "word": "报纸",
+    "pinyin": "bàozhǐ",
+    "pos": "名"
+  },
+  {
+    "number": 517,
+    "level": 3,
+    "word": "被",
+    "pinyin": "bèi",
+    "pos": "介"
+  },
+  {
+    "number": 518,
+    "level": 3,
+    "word": "北",
+    "pinyin": "běi",
+    "pos": "名"
+  },
+  {
+    "number": 519,
+    "level": 3,
+    "word": "北方",
+    "pinyin": "běifāng",
+    "pos": "名"
+  },
+  {
+    "number": 520,
+    "level": 3,
+    "word": "变",
+    "pinyin": "biàn",
+    "pos": "动"
+  },
+  {
+    "number": 521,
+    "level": 3,
+    "word": "遍",
+    "pinyin": "biàn",
+    "pos": "量"
+  },
+  {
+    "number": 522,
+    "level": 3,
+    "word": "变成",
+    "pinyin": "biànchéng",
+    "pos": "动"
+  },
+  {
+    "number": 523,
+    "level": 3,
+    "word": "变化",
+    "pinyin": "biànhuà",
+    "pos": "动、名"
+  },
+  {
+    "number": 524,
+    "level": 3,
+    "word": "表演",
+    "pinyin": "biǎoyǎn",
+    "pos": "动"
+  },
+  {
+    "number": 525,
+    "level": 3,
+    "word": "别的",
+    "pinyin": "biéde",
+    "pos": "代"
+  },
+  {
+    "number": 526,
+    "level": 3,
+    "word": "别人",
+    "pinyin": "biérén",
+    "pos": "代"
+  },
+  {
+    "number": 527,
+    "level": 3,
+    "word": "笔记",
+    "pinyin": "bǐjì",
+    "pos": "名"
+  },
+  {
+    "number": 528,
+    "level": 3,
+    "word": "比较",
+    "pinyin": "bǐjiào",
+    "pos": "动、介、副"
+  },
+  {
+    "number": 529,
+    "level": 3,
+    "word": "笔记本",
+    "pinyin": "bǐjìběn",
+    "pos": "名"
+  },
+  {
+    "number": 530,
+    "level": 3,
+    "word": "冰",
+    "pinyin": "bīng",
+    "pos": "名、（动）"
+  },
+  {
+    "number": 531,
+    "level": 3,
+    "word": "冰激凌",
+    "pinyin": "bīngjīlíng",
+    "pos": "名"
+  },
+  {
+    "number": 532,
+    "level": 3,
+    "word": "病人",
+    "pinyin": "bìngrén",
+    "pos": "名"
+  },
+  {
+    "number": 533,
+    "level": 3,
+    "word": "宾馆",
+    "pinyin": "bīnguǎn",
+    "pos": "名"
+  },
+  {
+    "number": 534,
+    "level": 3,
+    "word": "冰箱",
+    "pinyin": "bīngxiāng",
+    "pos": "名"
+  },
+  {
+    "number": 535,
+    "level": 3,
+    "word": "比如",
+    "pinyin": "bǐrú",
+    "pos": "动"
+  },
+  {
+    "number": 536,
+    "level": 3,
+    "word": "比赛",
+    "pinyin": "bǐsài",
+    "pos": "动、名"
+  },
+  {
+    "number": 537,
+    "level": 3,
+    "word": "必须",
+    "pinyin": "bìxū",
+    "pos": "副"
+  },
+  {
+    "number": 538,
+    "level": 3,
+    "word": "不同",
+    "pinyin": "bù tóng",
+    "pos": ""
+  },
+  {
+    "number": 539,
+    "level": 3,
+    "word": "不但",
+    "pinyin": "búdàn",
+    "pos": "连"
+  },
+  {
+    "number": 540,
+    "level": 3,
+    "word": "不见",
+    "pinyin": "bújiàn",
+    "pos": "动"
+  },
+  {
+    "number": 541,
+    "level": 3,
+    "word": "不久",
+    "pinyin": "bùjiǔ",
+    "pos": "形"
+  },
+  {
+    "number": 542,
+    "level": 3,
+    "word": "不行",
+    "pinyin": "bùxíng",
+    "pos": "动、形"
+  },
+  {
+    "number": 543,
+    "level": 3,
+    "word": "不用",
+    "pinyin": "búyòng",
+    "pos": "副"
+  },
+  {
+    "number": 544,
+    "level": 3,
+    "word": "才",
+    "pinyin": "cái",
+    "pos": "副"
+  },
+  {
+    "number": 545,
+    "level": 3,
+    "word": "菜单",
+    "pinyin": "càidān",
+    "pos": "名"
+  },
+  {
+    "number": 546,
+    "level": 3,
+    "word": "参加",
+    "pinyin": "cānjiā",
+    "pos": "动"
+  },
+  {
+    "number": 547,
+    "level": 3,
+    "word": "草",
+    "pinyin": "cǎo",
+    "pos": "名"
+  },
+  {
+    "number": 548,
+    "level": 3,
+    "word": "草地",
+    "pinyin": "cǎodì",
+    "pos": "名"
+  },
+  {
+    "number": 549,
+    "level": 3,
+    "word": "层",
+    "pinyin": "céng",
+    "pos": "量"
+  },
+  {
+    "number": 550,
+    "level": 3,
+    "word": "查",
+    "pinyin": "chá",
+    "pos": "动"
+  },
+  {
+    "number": 551,
+    "level": 3,
+    "word": "差",
+    "pinyin": "chà",
+    "pos": "形、动"
+  },
+  {
+    "number": 552,
+    "level": 3,
+    "word": "差不多",
+    "pinyin": "chàbuduō",
+    "pos": "形、副"
+  },
+  {
+    "number": 553,
+    "level": 3,
+    "word": "尝",
+    "pinyin": "cháng",
+    "pos": "动"
+  },
+  {
+    "number": 554,
+    "level": 3,
+    "word": "常",
+    "pinyin": "cháng",
+    "pos": "副"
+  },
+  {
+    "number": 555,
+    "level": 3,
+    "word": "常见",
+    "pinyin": "cháng jiàn",
+    "pos": ""
+  },
+  {
+    "number": 556,
+    "level": 3,
+    "word": "常用",
+    "pinyin": "cháng yòng",
+    "pos": ""
+  },
+  {
+    "number": 557,
+    "level": 3,
+    "word": "常常",
+    "pinyin": "chángcháng",
+    "pos": "副"
+  },
+  {
+    "number": 558,
+    "level": 3,
+    "word": "成绩",
+    "pinyin": "chéngjì",
+    "pos": "名"
+  },
+  {
+    "number": 559,
+    "level": 3,
+    "word": "城市",
+    "pinyin": "chéngshì",
+    "pos": "名"
+  },
+  {
+    "number": 560,
+    "level": 3,
+    "word": "衬衫",
+    "pinyin": "chènshān",
+    "pos": "名"
+  },
+  {
+    "number": 561,
+    "level": 3,
+    "word": "迟到",
+    "pinyin": "chídào",
+    "pos": "动"
+  },
+  {
+    "number": 562,
+    "level": 3,
+    "word": "船",
+    "pinyin": "chuán",
+    "pos": "名"
+  },
+  {
+    "number": 563,
+    "level": 3,
+    "word": "出发",
+    "pinyin": "chūfā",
+    "pos": "动"
+  },
+  {
+    "number": 564,
+    "level": 3,
+    "word": "除了",
+    "pinyin": "chúle",
+    "pos": "介"
+  },
+  {
+    "number": 565,
+    "level": 3,
+    "word": "春天",
+    "pinyin": "chūntiān",
+    "pos": "名"
+  },
+  {
+    "number": 566,
+    "level": 3,
+    "word": "出生",
+    "pinyin": "chūshēng",
+    "pos": "动"
+  },
+  {
+    "number": 567,
+    "level": 3,
+    "word": "出院",
+    "pinyin": "chūyuàn",
+    "pos": "动"
+  },
+  {
+    "number": 568,
+    "level": 3,
+    "word": "初中",
+    "pinyin": "chūzhōng",
+    "pos": "名"
+  },
+  {
+    "number": 569,
+    "level": 3,
+    "word": "词典",
+    "pinyin": "cídiǎn",
+    "pos": "名"
+  },
+  {
+    "number": 570,
+    "level": 3,
+    "word": "聪明",
+    "pinyin": "cōngmíng",
+    "pos": "形"
+  },
+  {
+    "number": 571,
+    "level": 3,
+    "word": "大概",
+    "pinyin": "dàgài",
+    "pos": "形、副、（名）"
+  },
+  {
+    "number": 572,
+    "level": 3,
+    "word": "带",
+    "pinyin": "dài",
+    "pos": "动、（名）"
+  },
+  {
+    "number": 573,
+    "level": 3,
+    "word": "蛋糕",
+    "pinyin": "dàngāo",
+    "pos": "名"
+  },
+  {
+    "number": 574,
+    "level": 3,
+    "word": "当然",
+    "pinyin": "dāngrán",
+    "pos": "副"
+  },
+  {
+    "number": 575,
+    "level": 3,
+    "word": "担心",
+    "pinyin": "dānxīn",
+    "pos": "动"
+  },
+  {
+    "number": 576,
+    "level": 3,
+    "word": "到处",
+    "pinyin": "dàochù",
+    "pos": "副"
+  },
+  {
+    "number": 577,
+    "level": 3,
+    "word": "大人",
+    "pinyin": "dàren",
+    "pos": "名"
+  },
+  {
+    "number": 578,
+    "level": 3,
+    "word": "打扫",
+    "pinyin": "dǎsǎo",
+    "pos": "动"
+  },
+  {
+    "number": 579,
+    "level": 3,
+    "word": "打算",
+    "pinyin": "dǎsuàn",
+    "pos": "动、名"
+  },
+  {
+    "number": 580,
+    "level": 3,
+    "word": "大小",
+    "pinyin": "dàxiǎo",
+    "pos": "名"
+  },
+  {
+    "number": 581,
+    "level": 3,
+    "word": "大熊猫",
+    "pinyin": "dàxióngmāo",
+    "pos": "名"
+  },
+  {
+    "number": 582,
+    "level": 3,
+    "word": "大衣",
+    "pinyin": "dàyī",
+    "pos": "名"
+  },
+  {
+    "number": 583,
+    "level": 3,
+    "word": "得",
+    "pinyin": "dé",
+    "pos": "动"
+  },
+  {
+    "number": 584,
+    "level": 3,
+    "word": "得到",
+    "pinyin": "dédào",
+    "pos": "动"
+  },
+  {
+    "number": 585,
+    "level": 3,
+    "word": "得分",
+    "pinyin": "défēn",
+    "pos": "动、名"
+  },
+  {
+    "number": 586,
+    "level": 3,
+    "word": "的话",
+    "pinyin": "dehuà",
+    "pos": "助"
+  },
+  {
+    "number": 587,
+    "level": 3,
+    "word": "得",
+    "pinyin": "děi",
+    "pos": "动"
+  },
+  {
+    "number": 588,
+    "level": 3,
+    "word": "灯",
+    "pinyin": "dēng",
+    "pos": "名"
+  },
+  {
+    "number": 589,
+    "level": 3,
+    "word": "地",
+    "pinyin": "dì",
+    "pos": "名"
+  },
+  {
+    "number": 590,
+    "level": 3,
+    "word": "电",
+    "pinyin": "diàn",
+    "pos": "名、（动）"
+  },
+  {
+    "number": 591,
+    "level": 3,
+    "word": "电梯",
+    "pinyin": "diàntī",
+    "pos": "名"
+  },
+  {
+    "number": 592,
+    "level": 3,
+    "word": "电子书",
+    "pinyin": "diànzǐshū",
+    "pos": "名"
+  },
+  {
+    "number": 593,
+    "level": 3,
+    "word": "地点",
+    "pinyin": "dìdiǎn",
+    "pos": "名"
+  },
+  {
+    "number": 594,
+    "level": 3,
+    "word": "地方",
+    "pinyin": "dìfang",
+    "pos": "名"
+  },
+  {
+    "number": 595,
+    "level": 3,
+    "word": "地图",
+    "pinyin": "dìtú",
+    "pos": "名"
+  },
+  {
+    "number": 596,
+    "level": 3,
+    "word": "丢",
+    "pinyin": "diū",
+    "pos": "动"
+  },
+  {
+    "number": 597,
+    "level": 3,
+    "word": "东",
+    "pinyin": "dōng",
+    "pos": "名"
+  },
+  {
+    "number": 598,
+    "level": 3,
+    "word": "东北",
+    "pinyin": "dōngběi",
+    "pos": "名"
+  },
+  {
+    "number": 599,
+    "level": 3,
+    "word": "懂得",
+    "pinyin": "dǒngde",
+    "pos": "动"
+  },
+  {
+    "number": 600,
+    "level": 3,
+    "word": "东方",
+    "pinyin": "dōngfāng",
+    "pos": "名"
+  },
+  {
+    "number": 601,
+    "level": 3,
+    "word": "东南",
+    "pinyin": "dōngnán",
+    "pos": "名"
+  },
+  {
+    "number": 602,
+    "level": 3,
+    "word": "冬天",
+    "pinyin": "dōngtiān",
+    "pos": "名"
+  },
+  {
+    "number": 603,
+    "level": 3,
+    "word": "动物",
+    "pinyin": "dòngwù",
+    "pos": "名"
+  },
+  {
+    "number": 604,
+    "level": 3,
+    "word": "动物园",
+    "pinyin": "dòngwùyuán",
+    "pos": "名"
+  },
+  {
+    "number": 605,
+    "level": 3,
+    "word": "段",
+    "pinyin": "duàn",
+    "pos": "量"
+  },
+  {
+    "number": 606,
+    "level": 3,
+    "word": "短",
+    "pinyin": "duǎn",
+    "pos": "形"
+  },
+  {
+    "number": 607,
+    "level": 3,
+    "word": "短裤",
+    "pinyin": "duǎnkù",
+    "pos": "名"
+  },
+  {
+    "number": 608,
+    "level": 3,
+    "word": "锻炼",
+    "pinyin": "duànliàn",
+    "pos": "动"
+  },
+  {
+    "number": 609,
+    "level": 3,
+    "word": "对话",
+    "pinyin": "duìhuà",
+    "pos": "动"
+  },
+  {
+    "number": 610,
+    "level": 3,
+    "word": "饿",
+    "pinyin": "è",
+    "pos": "形"
+  },
+  {
+    "number": 611,
+    "level": 3,
+    "word": "耳朵",
+    "pinyin": "ěrduo",
+    "pos": "名"
+  },
+  {
+    "number": 612,
+    "level": 3,
+    "word": "耳机",
+    "pinyin": "ěrjī",
+    "pos": "名"
+  },
+  {
+    "number": 613,
+    "level": 3,
+    "word": "而且",
+    "pinyin": "érqiě",
+    "pos": "连"
+  },
+  {
+    "number": 614,
+    "level": 3,
+    "word": "发",
+    "pinyin": "fā",
+    "pos": "动"
+  },
+  {
+    "number": 615,
+    "level": 3,
+    "word": "放",
+    "pinyin": "fàng",
+    "pos": "动"
+  },
+  {
+    "number": 616,
+    "level": 3,
+    "word": "方便",
+    "pinyin": "fāngbiàn",
+    "pos": "形"
+  },
+  {
+    "number": 617,
+    "level": 3,
+    "word": "方便面",
+    "pinyin": "fāngbiànmiàn",
+    "pos": "名"
+  },
+  {
+    "number": 618,
+    "level": 3,
+    "word": "方法",
+    "pinyin": "fāngfǎ",
+    "pos": "名"
+  },
+  {
+    "number": 619,
+    "level": 3,
+    "word": "放假",
+    "pinyin": "fàngjià",
+    "pos": "动"
+  },
+  {
+    "number": 620,
+    "level": 3,
+    "word": "方向",
+    "pinyin": "fāngxiàng",
+    "pos": "名"
+  },
+  {
+    "number": 621,
+    "level": 3,
+    "word": "放心",
+    "pinyin": "fàngxīn",
+    "pos": "动"
+  },
+  {
+    "number": 622,
+    "level": 3,
+    "word": "放学",
+    "pinyin": "fàngxué",
+    "pos": "动"
+  },
+  {
+    "number": 623,
+    "level": 3,
+    "word": "房子",
+    "pinyin": "fángzi",
+    "pos": "名"
+  },
+  {
+    "number": 624,
+    "level": 3,
+    "word": "发烧",
+    "pinyin": "fāshāo",
+    "pos": "动"
+  },
+  {
+    "number": 625,
+    "level": 3,
+    "word": "发生",
+    "pinyin": "fāshēng",
+    "pos": "动"
+  },
+  {
+    "number": 626,
+    "level": 3,
+    "word": "发现",
+    "pinyin": "fāxiàn",
+    "pos": "动"
+  },
+  {
+    "number": 627,
+    "level": 3,
+    "word": "发展",
+    "pinyin": "fāzhǎn",
+    "pos": "动"
+  },
+  {
+    "number": 628,
+    "level": 3,
+    "word": "风",
+    "pinyin": "fēng",
+    "pos": "名"
+  },
+  {
+    "number": 629,
+    "level": 3,
+    "word": "封",
+    "pinyin": "fēng",
+    "pos": "量、（动）"
+  },
+  {
+    "number": 630,
+    "level": 3,
+    "word": "分开",
+    "pinyin": "fēnkāi",
+    "pos": "动"
+  },
+  {
+    "number": 631,
+    "level": 3,
+    "word": "附近",
+    "pinyin": "fùjìn",
+    "pos": "名"
+  },
+  {
+    "number": 632,
+    "level": 3,
+    "word": "夫妻",
+    "pinyin": "fūqī",
+    "pos": "名"
+  },
+  {
+    "number": 633,
+    "level": 3,
+    "word": "服务",
+    "pinyin": "fúwù",
+    "pos": "动"
+  },
+  {
+    "number": 634,
+    "level": 3,
+    "word": "复习",
+    "pinyin": "fùxí",
+    "pos": "动"
+  },
+  {
+    "number": 635,
+    "level": 3,
+    "word": "该",
+    "pinyin": "gāi",
+    "pos": "动"
+  },
+  {
+    "number": 636,
+    "level": 3,
+    "word": "干",
+    "pinyin": "gàn",
+    "pos": "动"
+  },
+  {
+    "number": 637,
+    "level": 3,
+    "word": "感兴趣",
+    "pinyin": "gǎn xìngqù",
+    "pos": ""
+  },
+  {
+    "number": 638,
+    "level": 3,
+    "word": "感到",
+    "pinyin": "gǎndào",
+    "pos": "动"
+  },
+  {
+    "number": 639,
+    "level": 3,
+    "word": "刚",
+    "pinyin": "gāng",
+    "pos": "副"
+  },
+  {
+    "number": 640,
+    "level": 3,
+    "word": "刚才",
+    "pinyin": "gāngcái",
+    "pos": "名"
+  },
+  {
+    "number": 641,
+    "level": 3,
+    "word": "刚刚",
+    "pinyin": "gānggāng",
+    "pos": "副"
+  },
+  {
+    "number": 642,
+    "level": 3,
+    "word": "干净",
+    "pinyin": "gānjìng",
+    "pos": "形"
+  },
+  {
+    "number": 643,
+    "level": 3,
+    "word": "感冒",
+    "pinyin": "gǎnmào",
+    "pos": "名、动"
+  },
+  {
+    "number": 644,
+    "level": 3,
+    "word": "高铁",
+    "pinyin": "gāotiě",
+    "pos": "名"
+  },
+  {
+    "number": 645,
+    "level": 3,
+    "word": "更",
+    "pinyin": "gèng",
+    "pos": "副"
+  },
+  {
+    "number": 646,
+    "level": 3,
+    "word": "根据",
+    "pinyin": "gēnjù",
+    "pos": "动、介、（名）"
+  },
+  {
+    "number": 647,
+    "level": 3,
+    "word": "公斤",
+    "pinyin": "gōngjīn",
+    "pos": "量"
+  },
+  {
+    "number": 648,
+    "level": 3,
+    "word": "公园",
+    "pinyin": "gōngyuán",
+    "pos": "名"
+  },
+  {
+    "number": 649,
+    "level": 3,
+    "word": "工作日",
+    "pinyin": "gōngzuòrì",
+    "pos": "名"
+  },
+  {
+    "number": 650,
+    "level": 3,
+    "word": "刮",
+    "pinyin": "guā",
+    "pos": "动"
+  },
+  {
+    "number": 651,
+    "level": 3,
+    "word": "关",
+    "pinyin": "guān",
+    "pos": "动、（名）"
+  },
+  {
+    "number": 652,
+    "level": 3,
+    "word": "关机",
+    "pinyin": "guānjī",
+    "pos": "动"
+  },
+  {
+    "number": 653,
+    "level": 3,
+    "word": "关系",
+    "pinyin": "guānxì",
+    "pos": "名、（动）"
+  },
+  {
+    "number": 654,
+    "level": 3,
+    "word": "关心",
+    "pinyin": "guānxīn",
+    "pos": "动"
+  },
+  {
+    "number": 655,
+    "level": 3,
+    "word": "关于",
+    "pinyin": "guānyú",
+    "pos": "介"
+  },
+  {
+    "number": 656,
+    "level": 3,
+    "word": "关注",
+    "pinyin": "guānzhù",
+    "pos": "动"
+  },
+  {
+    "number": 657,
+    "level": 3,
+    "word": "国家",
+    "pinyin": "guójiā",
+    "pos": "名"
+  },
+  {
+    "number": 658,
+    "level": 3,
+    "word": "过节",
+    "pinyin": "guòjié",
+    "pos": "动"
+  },
+  {
+    "number": 659,
+    "level": 3,
+    "word": "过去",
+    "pinyin": "guòqù",
+    "pos": "名"
+  },
+  {
+    "number": 660,
+    "level": 3,
+    "word": "故事",
+    "pinyin": "gùshi",
+    "pos": "名"
+  },
+  {
+    "number": 661,
+    "level": 3,
+    "word": "海",
+    "pinyin": "hǎi",
+    "pos": "名"
+  },
+  {
+    "number": 662,
+    "level": 3,
+    "word": "害怕",
+    "pinyin": "hàipà",
+    "pos": "动"
+  },
+  {
+    "number": 663,
+    "level": 3,
+    "word": "好多",
+    "pinyin": "hǎoduō",
+    "pos": "数"
+  },
+  {
+    "number": 664,
+    "level": 3,
+    "word": "好久",
+    "pinyin": "hǎojiǔ",
+    "pos": "形"
+  },
+  {
+    "number": 665,
+    "level": 3,
+    "word": "号码",
+    "pinyin": "hàomǎ",
+    "pos": "名"
+  },
+  {
+    "number": 666,
+    "level": 3,
+    "word": "好像",
+    "pinyin": "hǎoxiàng",
+    "pos": "动、副"
+  },
+  {
+    "number": 667,
+    "level": 3,
+    "word": "河",
+    "pinyin": "hé",
+    "pos": "名"
+  },
+  {
+    "number": 668,
+    "level": 3,
+    "word": "黑板",
+    "pinyin": "hēibǎn",
+    "pos": "名"
+  },
+  {
+    "number": 669,
+    "level": 3,
+    "word": "合适",
+    "pinyin": "héshì",
+    "pos": "形"
+  },
+  {
+    "number": 670,
+    "level": 3,
+    "word": "红绿灯",
+    "pinyin": "hóng-lǜdēng",
+    "pos": "名"
+  },
+  {
+    "number": 671,
+    "level": 3,
+    "word": "后来",
+    "pinyin": "hòulái",
+    "pos": "名"
+  },
+  {
+    "number": 672,
+    "level": 3,
+    "word": "后年",
+    "pinyin": "hòunián",
+    "pos": "名"
+  },
+  {
+    "number": 673,
+    "level": 3,
+    "word": "后天",
+    "pinyin": "hòutiān",
+    "pos": "名"
+  },
+  {
+    "number": 674,
+    "level": 3,
+    "word": "画家",
+    "pinyin": "huàjiā",
+    "pos": "名"
+  },
+  {
+    "number": 675,
+    "level": 3,
+    "word": "还",
+    "pinyin": "huán",
+    "pos": "动"
+  },
+  {
+    "number": 676,
+    "level": 3,
+    "word": "换",
+    "pinyin": "huàn",
+    "pos": "动"
+  },
+  {
+    "number": 677,
+    "level": 3,
+    "word": "黄色",
+    "pinyin": "huángsè",
+    "pos": "名"
+  },
+  {
+    "number": 678,
+    "level": 3,
+    "word": "环境",
+    "pinyin": "huánjìng",
+    "pos": "名"
+  },
+  {
+    "number": 679,
+    "level": 3,
+    "word": "欢迎",
+    "pinyin": "huānyíng",
+    "pos": "动"
+  },
+  {
+    "number": 680,
+    "level": 3,
+    "word": "花园",
+    "pinyin": "huāyuán",
+    "pos": "名"
+  },
+  {
+    "number": 681,
+    "level": 3,
+    "word": "会",
+    "pinyin": "huì",
+    "pos": "名"
+  },
+  {
+    "number": 682,
+    "level": 3,
+    "word": "回答",
+    "pinyin": "huídá",
+    "pos": "动"
+  },
+  {
+    "number": 683,
+    "level": 3,
+    "word": "会议",
+    "pinyin": "huìyì",
+    "pos": "名"
+  },
+  {
+    "number": 684,
+    "level": 3,
+    "word": "或",
+    "pinyin": "huò",
+    "pos": "连、（副）"
+  },
+  {
+    "number": 685,
+    "level": 3,
+    "word": "或者",
+    "pinyin": "huòzhě",
+    "pos": "连"
+  },
+  {
+    "number": 686,
+    "level": 3,
+    "word": "护照",
+    "pinyin": "hùzhào",
+    "pos": "名"
+  },
+  {
+    "number": 687,
+    "level": 3,
+    "word": "极",
+    "pinyin": "jí",
+    "pos": "副"
+  },
+  {
+    "number": 688,
+    "level": 3,
+    "word": "急",
+    "pinyin": "jí",
+    "pos": "形、动"
+  },
+  {
+    "number": 689,
+    "level": 3,
+    "word": "记",
+    "pinyin": "jì",
+    "pos": "动"
+  },
+  {
+    "number": 690,
+    "level": 3,
+    "word": "季",
+    "pinyin": "jì",
+    "pos": "名"
+  },
+  {
+    "number": 691,
+    "level": 3,
+    "word": "鸡",
+    "pinyin": "jī",
+    "pos": "名"
+  },
+  {
+    "number": 692,
+    "level": 3,
+    "word": "加",
+    "pinyin": "jiā",
+    "pos": "动"
+  },
+  {
+    "number": 693,
+    "level": 3,
+    "word": "检查",
+    "pinyin": "jiǎnchá",
+    "pos": "动"
+  },
+  {
+    "number": 694,
+    "level": 3,
+    "word": "坚持",
+    "pinyin": "jiānchí",
+    "pos": "动"
+  },
+  {
+    "number": 695,
+    "level": 3,
+    "word": "简单",
+    "pinyin": "jiǎndān",
+    "pos": "形"
+  },
+  {
+    "number": 696,
+    "level": 3,
+    "word": "讲",
+    "pinyin": "jiǎng",
+    "pos": "动"
+  },
+  {
+    "number": 697,
+    "level": 3,
+    "word": "健康",
+    "pinyin": "jiànkāng",
+    "pos": "形"
+  },
+  {
+    "number": 698,
+    "level": 3,
+    "word": "见面",
+    "pinyin": "jiànmiàn",
+    "pos": "动"
+  },
+  {
+    "number": 699,
+    "level": 3,
+    "word": "检票",
+    "pinyin": "jiǎnpiào",
+    "pos": "动"
+  },
+  {
+    "number": 700,
+    "level": 3,
+    "word": "角",
+    "pinyin": "jiǎo",
+    "pos": "量"
+  },
+  {
+    "number": 701,
+    "level": 3,
+    "word": "脚",
+    "pinyin": "jiǎo",
+    "pos": "名"
+  },
+  {
+    "number": 702,
+    "level": 3,
+    "word": "假期",
+    "pinyin": "jiàqī",
+    "pos": "名"
+  },
+  {
+    "number": 703,
+    "level": 3,
+    "word": "节",
+    "pinyin": "jié",
+    "pos": "量、名、（动）"
+  },
+  {
+    "number": 704,
+    "level": 3,
+    "word": "借",
+    "pinyin": "jiè",
+    "pos": "动"
+  },
+  {
+    "number": 705,
+    "level": 3,
+    "word": "接",
+    "pinyin": "jiē",
+    "pos": "动"
+  },
+  {
+    "number": 706,
+    "level": 3,
+    "word": "街",
+    "pinyin": "jiē",
+    "pos": "名"
+  },
+  {
+    "number": 707,
+    "level": 3,
+    "word": "结婚",
+    "pinyin": "jiéhūn",
+    "pos": "动"
+  },
+  {
+    "number": 708,
+    "level": 3,
+    "word": "解决",
+    "pinyin": "jiějué",
+    "pos": "动"
+  },
+  {
+    "number": 709,
+    "level": 3,
+    "word": "姐妹",
+    "pinyin": "jiěmèi",
+    "pos": "名"
+  },
+  {
+    "number": 710,
+    "level": 3,
+    "word": "节目",
+    "pinyin": "jiémù",
+    "pos": "名"
+  },
+  {
+    "number": 711,
+    "level": 3,
+    "word": "节日",
+    "pinyin": "jiérì",
+    "pos": "名"
+  },
+  {
+    "number": 712,
+    "level": 3,
+    "word": "结束",
+    "pinyin": "jiéshù",
+    "pos": "动"
+  },
+  {
+    "number": 713,
+    "level": 3,
+    "word": "几乎",
+    "pinyin": "jīhū",
+    "pos": "副"
+  },
+  {
+    "number": 714,
+    "level": 3,
+    "word": "机会",
+    "pinyin": "jīhuì",
+    "pos": "名"
+  },
+  {
+    "number": 715,
+    "level": 3,
+    "word": "季节",
+    "pinyin": "jìjié",
+    "pos": "名"
+  },
+  {
+    "number": 716,
+    "level": 3,
+    "word": "斤",
+    "pinyin": "jīn",
+    "pos": "量"
+  },
+  {
+    "number": 717,
+    "level": 3,
+    "word": "经过",
+    "pinyin": "jīngguò",
+    "pos": "动、名"
+  },
+  {
+    "number": 718,
+    "level": 3,
+    "word": "经理",
+    "pinyin": "jīnglǐ",
+    "pos": "名"
+  },
+  {
+    "number": 719,
+    "level": 3,
+    "word": "旧",
+    "pinyin": "jiù",
+    "pos": "形"
+  },
+  {
+    "number": 720,
+    "level": 3,
+    "word": "久",
+    "pinyin": "jiǔ",
+    "pos": "形"
+  },
+  {
+    "number": 721,
+    "level": 3,
+    "word": "酒",
+    "pinyin": "jiǔ",
+    "pos": "名"
+  },
+  {
+    "number": 722,
+    "level": 3,
+    "word": "句",
+    "pinyin": "jù",
+    "pos": "量"
+  },
+  {
+    "number": 723,
+    "level": 3,
+    "word": "决定",
+    "pinyin": "juédìng",
+    "pos": "动、名"
+  },
+  {
+    "number": 724,
+    "level": 3,
+    "word": "句子",
+    "pinyin": "jùzi",
+    "pos": "名"
+  },
+  {
+    "number": 725,
+    "level": 3,
+    "word": "卡",
+    "pinyin": "kǎ",
+    "pos": "名"
+  },
+  {
+    "number": 726,
+    "level": 3,
+    "word": "开花",
+    "pinyin": "kāihuā",
+    "pos": "动"
+  },
+  {
+    "number": 727,
+    "level": 3,
+    "word": "开会",
+    "pinyin": "kāihuì",
+    "pos": "动"
+  },
+  {
+    "number": 728,
+    "level": 3,
+    "word": "开机",
+    "pinyin": "kāijī",
+    "pos": "动"
+  },
+  {
+    "number": 729,
+    "level": 3,
+    "word": "开心",
+    "pinyin": "kāixīn",
+    "pos": "形"
+  },
+  {
+    "number": 730,
+    "level": 3,
+    "word": "看来",
+    "pinyin": "kànlái",
+    "pos": "动"
+  },
+  {
+    "number": 731,
+    "level": 3,
+    "word": "刻",
+    "pinyin": "kè",
+    "pos": "量、（动）"
+  },
+  {
+    "number": 732,
+    "level": 3,
+    "word": "可",
+    "pinyin": "kě",
+    "pos": "连、（副）"
+  },
+  {
+    "number": 733,
+    "level": 3,
+    "word": "渴",
+    "pinyin": "kě",
+    "pos": "形"
+  },
+  {
+    "number": 734,
+    "level": 3,
+    "word": "可爱",
+    "pinyin": "kě'ài",
+    "pos": "形"
+  },
+  {
+    "number": 735,
+    "level": 3,
+    "word": "课本",
+    "pinyin": "kèběn",
+    "pos": "名"
+  },
+  {
+    "number": 736,
+    "level": 3,
+    "word": "客人",
+    "pinyin": "kèrén",
+    "pos": "名"
+  },
+  {
+    "number": 737,
+    "level": 3,
+    "word": "可是",
+    "pinyin": "kěshì",
+    "pos": "连"
+  },
+  {
+    "number": 738,
+    "level": 3,
+    "word": "课文",
+    "pinyin": "kèwén",
+    "pos": "名"
+  },
+  {
+    "number": 739,
+    "level": 3,
+    "word": "空调",
+    "pinyin": "kōngtiáo",
+    "pos": "名"
+  },
+  {
+    "number": 740,
+    "level": 3,
+    "word": "哭",
+    "pinyin": "kū",
+    "pos": "动"
+  },
+  {
+    "number": 741,
+    "level": 3,
+    "word": "筷子",
+    "pinyin": "kuàizi",
+    "pos": "名"
+  },
+  {
+    "number": 742,
+    "level": 3,
+    "word": "矿泉水",
+    "pinyin": "kuàngquánshuǐ",
+    "pos": "名"
+  },
+  {
+    "number": 743,
+    "level": 3,
+    "word": "来自",
+    "pinyin": "láizì",
+    "pos": "动"
+  },
+  {
+    "number": 744,
+    "level": 3,
+    "word": "蓝",
+    "pinyin": "lán",
+    "pos": "形"
+  },
+  {
+    "number": 745,
+    "level": 3,
+    "word": "老",
+    "pinyin": "lǎo",
+    "pos": "形、前缀、（副）"
+  },
+  {
+    "number": 746,
+    "level": 3,
+    "word": "老人",
+    "pinyin": "lǎorén",
+    "pos": "名"
+  },
+  {
+    "number": 747,
+    "level": 3,
+    "word": "练",
+    "pinyin": "liàn",
+    "pos": "动"
+  },
+  {
+    "number": 748,
+    "level": 3,
+    "word": "脸",
+    "pinyin": "liǎn",
+    "pos": "名"
+  },
+  {
+    "number": 749,
+    "level": 3,
+    "word": "辆",
+    "pinyin": "liàng",
+    "pos": "量"
+  },
+  {
+    "number": 750,
+    "level": 3,
+    "word": "凉快",
+    "pinyin": "liángkuai",
+    "pos": "形"
+  },
+  {
+    "number": 751,
+    "level": 3,
+    "word": "练习",
+    "pinyin": "liànxí",
+    "pos": "动、名"
+  },
+  {
+    "number": 752,
+    "level": 3,
+    "word": "聊",
+    "pinyin": "liáo",
+    "pos": "动"
+  },
+  {
+    "number": 753,
+    "level": 3,
+    "word": "了解",
+    "pinyin": "liǎojiě",
+    "pos": "动"
+  },
+  {
+    "number": 754,
+    "level": 3,
+    "word": "聊天儿",
+    "pinyin": "liáotiānr",
+    "pos": "动"
+  },
+  {
+    "number": 755,
+    "level": 3,
+    "word": "离开",
+    "pinyin": "líkāi",
+    "pos": "动"
+  },
+  {
+    "number": 756,
+    "level": 3,
+    "word": "邻居",
+    "pinyin": "línjū",
+    "pos": "名"
+  },
+  {
+    "number": 757,
+    "level": 3,
+    "word": "历史",
+    "pinyin": "lìshǐ",
+    "pos": "名"
+  },
+  {
+    "number": 758,
+    "level": 3,
+    "word": "留学",
+    "pinyin": "liúxué",
+    "pos": "动"
+  },
+  {
+    "number": 759,
+    "level": 3,
+    "word": "留学生",
+    "pinyin": "liúxuéshēng",
+    "pos": "名"
+  },
+  {
+    "number": 760,
+    "level": 3,
+    "word": "礼物",
+    "pinyin": "lǐwù",
+    "pos": "名"
+  },
+  {
+    "number": 761,
+    "level": 3,
+    "word": "楼梯",
+    "pinyin": "lóutī",
+    "pos": "名"
+  },
+  {
+    "number": 762,
+    "level": 3,
+    "word": "路边",
+    "pinyin": "lùbiān",
+    "pos": "名"
+  },
+  {
+    "number": 763,
+    "level": 3,
+    "word": "路口",
+    "pinyin": "lùkǒu",
+    "pos": "名"
+  },
+  {
+    "number": 764,
+    "level": 3,
+    "word": "马",
+    "pinyin": "mǎ",
+    "pos": "名"
+  },
+  {
+    "number": 765,
+    "level": 3,
+    "word": "马路",
+    "pinyin": "mǎlù",
+    "pos": "名"
+  },
+  {
+    "number": 766,
+    "level": 3,
+    "word": "满意",
+    "pinyin": "mǎnyì",
+    "pos": "动"
+  },
+  {
+    "number": 767,
+    "level": 3,
+    "word": "毛",
+    "pinyin": "máo",
+    "pos": "量、（名）"
+  },
+  {
+    "number": 768,
+    "level": 3,
+    "word": "马上",
+    "pinyin": "mǎshàng",
+    "pos": "副"
+  },
+  {
+    "number": 769,
+    "level": 3,
+    "word": "米",
+    "pinyin": "mǐ",
+    "pos": "量"
+  },
+  {
+    "number": 770,
+    "level": 3,
+    "word": "面前",
+    "pinyin": "miànqián",
+    "pos": "名"
+  },
+  {
+    "number": 771,
+    "level": 3,
+    "word": "明白",
+    "pinyin": "míngbai",
+    "pos": "形、动"
+  },
+  {
+    "number": 772,
+    "level": 3,
+    "word": "名单",
+    "pinyin": "míngdān",
+    "pos": "名"
+  },
+  {
+    "number": 773,
+    "level": 3,
+    "word": "名人",
+    "pinyin": "míngrén",
+    "pos": "名"
+  },
+  {
+    "number": 774,
+    "level": 3,
+    "word": "南",
+    "pinyin": "nán",
+    "pos": "名"
+  },
+  {
+    "number": 775,
+    "level": 3,
+    "word": "难",
+    "pinyin": "nán",
+    "pos": "形、（动）"
+  },
+  {
+    "number": 776,
+    "level": 3,
+    "word": "南方",
+    "pinyin": "nánfāng",
+    "pos": "名"
+  },
+  {
+    "number": 777,
+    "level": 3,
+    "word": "难过",
+    "pinyin": "nánguò",
+    "pos": "形"
+  },
+  {
+    "number": 778,
+    "level": 3,
+    "word": "难看",
+    "pinyin": "nánkàn",
+    "pos": "形"
+  },
+  {
+    "number": 779,
+    "level": 3,
+    "word": "男人",
+    "pinyin": "nánrén",
+    "pos": "名"
+  },
+  {
+    "number": 780,
+    "level": 3,
+    "word": "男生",
+    "pinyin": "nánshēng",
+    "pos": "名"
+  },
+  {
+    "number": 781,
+    "level": 3,
+    "word": "难题",
+    "pinyin": "nántí",
+    "pos": "名"
+  },
+  {
+    "number": 782,
+    "level": 3,
+    "word": "难听",
+    "pinyin": "nántīng",
+    "pos": "形"
+  },
+  {
+    "number": 783,
+    "level": 3,
+    "word": "年级",
+    "pinyin": "niánjí",
+    "pos": "名"
+  },
+  {
+    "number": 784,
+    "level": 3,
+    "word": "年轻",
+    "pinyin": "niánqīng",
+    "pos": "形"
+  },
+  {
+    "number": 785,
+    "level": 3,
+    "word": "牛",
+    "pinyin": "niú",
+    "pos": "名、（形）"
+  },
+  {
+    "number": 786,
+    "level": 3,
+    "word": "努力",
+    "pinyin": "nǔlì",
+    "pos": "动、形"
+  },
+  {
+    "number": 787,
+    "level": 3,
+    "word": "女人",
+    "pinyin": "nǚrén",
+    "pos": "名"
+  },
+  {
+    "number": 788,
+    "level": 3,
+    "word": "女生",
+    "pinyin": "nǚshēng",
+    "pos": "名"
+  },
+  {
+    "number": 789,
+    "level": 3,
+    "word": "爬",
+    "pinyin": "pá",
+    "pos": "动"
+  },
+  {
+    "number": 790,
+    "level": 3,
+    "word": "怕",
+    "pinyin": "pà",
+    "pos": "动、（副）"
+  },
+  {
+    "number": 791,
+    "level": 3,
+    "word": "拍照",
+    "pinyin": "pāizhào",
+    "pos": "动"
+  },
+  {
+    "number": 792,
+    "level": 3,
+    "word": "胖",
+    "pinyin": "pàng",
+    "pos": "形"
+  },
+  {
+    "number": 793,
+    "level": 3,
+    "word": "盘子",
+    "pinyin": "pánzi",
+    "pos": "名"
+  },
+  {
+    "number": 794,
+    "level": 3,
+    "word": "啤酒",
+    "pinyin": "píjiǔ",
+    "pos": "名"
+  },
+  {
+    "number": 795,
+    "level": 3,
+    "word": "平时",
+    "pinyin": "píngshí",
+    "pos": "名"
+  },
+  {
+    "number": 796,
+    "level": 3,
+    "word": "瓶子",
+    "pinyin": "píngzi",
+    "pos": "名"
+  },
+  {
+    "number": 797,
+    "level": 3,
+    "word": "骑",
+    "pinyin": "qí",
+    "pos": "动"
+  },
+  {
+    "number": 798,
+    "level": 3,
+    "word": "起",
+    "pinyin": "qǐ",
+    "pos": "动、（量）"
+  },
+  {
+    "number": 799,
+    "level": 3,
+    "word": "铅笔",
+    "pinyin": "qiānbǐ",
+    "pos": "名"
+  },
+  {
+    "number": 800,
+    "level": 3,
+    "word": "前年",
+    "pinyin": "qiánnián",
+    "pos": "名"
+  },
+  {
+    "number": 801,
+    "level": 3,
+    "word": "前天",
+    "pinyin": "qiántiān",
+    "pos": "名"
+  },
+  {
+    "number": 802,
+    "level": 3,
+    "word": "汽车",
+    "pinyin": "qìchē",
+    "pos": "名"
+  },
+  {
+    "number": 803,
+    "level": 3,
+    "word": "起飞",
+    "pinyin": "qǐfēi",
+    "pos": "动"
+  },
+  {
+    "number": 804,
+    "level": 3,
+    "word": "奇怪",
+    "pinyin": "qíguài",
+    "pos": "形"
+  },
+  {
+    "number": 805,
+    "level": 3,
+    "word": "清楚",
+    "pinyin": "qīngchu",
+    "pos": "形、动"
+  },
+  {
+    "number": 806,
+    "level": 3,
+    "word": "请假",
+    "pinyin": "qǐngjià",
+    "pos": "动"
+  },
+  {
+    "number": 807,
+    "level": 3,
+    "word": "请客",
+    "pinyin": "qǐngkè",
+    "pos": "动"
+  },
+  {
+    "number": 808,
+    "level": 3,
+    "word": "其实",
+    "pinyin": "qíshí",
+    "pos": "副"
+  },
+  {
+    "number": 809,
+    "level": 3,
+    "word": "其他",
+    "pinyin": "qítā",
+    "pos": "代"
+  },
+  {
+    "number": 810,
+    "level": 3,
+    "word": "球场",
+    "pinyin": "qiúchǎng",
+    "pos": "名"
+  },
+  {
+    "number": 811,
+    "level": 3,
+    "word": "秋天",
+    "pinyin": "qiūtiān",
+    "pos": "名"
+  },
+  {
+    "number": 812,
+    "level": 3,
+    "word": "裙子",
+    "pinyin": "qúnzi",
+    "pos": "名"
+  },
+  {
+    "number": 813,
+    "level": 3,
+    "word": "然后",
+    "pinyin": "ránhòu",
+    "pos": "连"
+  },
+  {
+    "number": 814,
+    "level": 3,
+    "word": "认得",
+    "pinyin": "rènde",
+    "pos": "动"
+  },
+  {
+    "number": 815,
+    "level": 3,
+    "word": "认为",
+    "pinyin": "rènwéi",
+    "pos": "动"
+  },
+  {
+    "number": 816,
+    "level": 3,
+    "word": "认真",
+    "pinyin": "rènzhēn",
+    "pos": "形"
+  },
+  {
+    "number": 817,
+    "level": 3,
+    "word": "热情",
+    "pinyin": "rèqíng",
+    "pos": "形"
+  },
+  {
+    "number": 818,
+    "level": 3,
+    "word": "容易",
+    "pinyin": "róngyì",
+    "pos": "形"
+  },
+  {
+    "number": 819,
+    "level": 3,
+    "word": "如果",
+    "pinyin": "rúguǒ",
+    "pos": "连"
+  },
+  {
+    "number": 820,
+    "level": 3,
+    "word": "伞",
+    "pinyin": "sǎn",
+    "pos": "名"
+  },
+  {
+    "number": 821,
+    "level": 3,
+    "word": "扫",
+    "pinyin": "sǎo",
+    "pos": "动"
+  },
+  {
+    "number": 822,
+    "level": 3,
+    "word": "沙发",
+    "pinyin": "shāfā",
+    "pos": "名"
+  },
+  {
+    "number": 823,
+    "level": 3,
+    "word": "山",
+    "pinyin": "shān",
+    "pos": "名"
+  },
+  {
+    "number": 824,
+    "level": 3,
+    "word": "上衣",
+    "pinyin": "shàngyī",
+    "pos": "名"
+  },
+  {
+    "number": 825,
+    "level": 3,
+    "word": "勺子",
+    "pinyin": "sháozi",
+    "pos": "名"
+  },
+  {
+    "number": 826,
+    "level": 3,
+    "word": "身边",
+    "pinyin": "shēnbiān",
+    "pos": "名"
+  },
+  {
+    "number": 827,
+    "level": 3,
+    "word": "声",
+    "pinyin": "shēng",
+    "pos": "名、量"
+  },
+  {
+    "number": 828,
+    "level": 3,
+    "word": "身高",
+    "pinyin": "shēngāo",
+    "pos": "名"
+  },
+  {
+    "number": 829,
+    "level": 3,
+    "word": "生活",
+    "pinyin": "shēnghuó",
+    "pos": "名、动"
+  },
+  {
+    "number": 830,
+    "level": 3,
+    "word": "生气",
+    "pinyin": "shēngqì",
+    "pos": "动"
+  },
+  {
+    "number": 831,
+    "level": 3,
+    "word": "声音",
+    "pinyin": "shēngyīn",
+    "pos": "名"
+  },
+  {
+    "number": 832,
+    "level": 3,
+    "word": "市",
+    "pinyin": "shì",
+    "pos": "名"
+  },
+  {
+    "number": 833,
+    "level": 3,
+    "word": "试",
+    "pinyin": "shì",
+    "pos": "动"
+  },
+  {
+    "number": 834,
+    "level": 3,
+    "word": "室",
+    "pinyin": "shì",
+    "pos": "名"
+  },
+  {
+    "number": 835,
+    "level": 3,
+    "word": "世界",
+    "pinyin": "shìjiè",
+    "pos": "名"
+  },
+  {
+    "number": 836,
+    "level": 3,
+    "word": "受",
+    "pinyin": "shòu",
+    "pos": "动"
+  },
+  {
+    "number": 837,
+    "level": 3,
+    "word": "瘦",
+    "pinyin": "shòu",
+    "pos": "形"
+  },
+  {
+    "number": 838,
+    "level": 3,
+    "word": "收",
+    "pinyin": "shōu",
+    "pos": "动"
+  },
+  {
+    "number": 839,
+    "level": 3,
+    "word": "受到",
+    "pinyin": "shòudào",
+    "pos": "动"
+  },
+  {
+    "number": 840,
+    "level": 3,
+    "word": "收到",
+    "pinyin": "shōudào",
+    "pos": "动"
+  },
+  {
+    "number": 841,
+    "level": 3,
+    "word": "树",
+    "pinyin": "shù",
+    "pos": "名"
+  },
+  {
+    "number": 842,
+    "level": 3,
+    "word": "刷",
+    "pinyin": "shuā",
+    "pos": "动"
+  },
+  {
+    "number": 843,
+    "level": 3,
+    "word": "双",
+    "pinyin": "shuāng",
+    "pos": "量"
+  },
+  {
+    "number": 844,
+    "level": 3,
+    "word": "水平",
+    "pinyin": "shuǐpíng",
+    "pos": "名"
+  },
+  {
+    "number": 845,
+    "level": 3,
+    "word": "叔叔",
+    "pinyin": "shūshu",
+    "pos": "名"
+  },
+  {
+    "number": 846,
+    "level": 3,
+    "word": "数学",
+    "pinyin": "shùxué",
+    "pos": "名"
+  },
+  {
+    "number": 847,
+    "level": 3,
+    "word": "四季",
+    "pinyin": "sìjì",
+    "pos": "名"
+  },
+  {
+    "number": 848,
+    "level": 3,
+    "word": "司机",
+    "pinyin": "sījī",
+    "pos": "名"
+  },
+  {
+    "number": 849,
+    "level": 3,
+    "word": "太阳",
+    "pinyin": "tàiyáng",
+    "pos": "名"
+  },
+  {
+    "number": 850,
+    "level": 3,
+    "word": "糖",
+    "pinyin": "táng",
+    "pos": "名"
+  },
+  {
+    "number": 851,
+    "level": 3,
+    "word": "特别",
+    "pinyin": "tèbié",
+    "pos": "形、副"
+  },
+  {
+    "number": 852,
+    "level": 3,
+    "word": "甜",
+    "pinyin": "tián",
+    "pos": "形"
+  },
+  {
+    "number": 853,
+    "level": 3,
+    "word": "跳",
+    "pinyin": "tiào",
+    "pos": "动"
+  },
+  {
+    "number": 854,
+    "level": 3,
+    "word": "提高",
+    "pinyin": "tígāo",
+    "pos": "动"
+  },
+  {
+    "number": 855,
+    "level": 3,
+    "word": "挺",
+    "pinyin": "tǐng",
+    "pos": "副、（动）"
+  },
+  {
+    "number": 856,
+    "level": 3,
+    "word": "听说",
+    "pinyin": "tīngshuō",
+    "pos": "动"
+  },
+  {
+    "number": 857,
+    "level": 3,
+    "word": "体育",
+    "pinyin": "tǐyù",
+    "pos": "名"
+  },
+  {
+    "number": 858,
+    "level": 3,
+    "word": "体育馆",
+    "pinyin": "tǐyùguǎn",
+    "pos": "名"
+  },
+  {
+    "number": 859,
+    "level": 3,
+    "word": "同事",
+    "pinyin": "tóngshì",
+    "pos": "名"
+  },
+  {
+    "number": 860,
+    "level": 3,
+    "word": "同意",
+    "pinyin": "tóngyì",
+    "pos": "动"
+  },
+  {
+    "number": 861,
+    "level": 3,
+    "word": "头发",
+    "pinyin": "tóufa",
+    "pos": "名"
+  },
+  {
+    "number": 862,
+    "level": 3,
+    "word": "腿",
+    "pinyin": "tuǐ",
+    "pos": "名"
+  },
+  {
+    "number": 863,
+    "level": 3,
+    "word": "突然",
+    "pinyin": "tūrán",
+    "pos": "形"
+  },
+  {
+    "number": 864,
+    "level": 3,
+    "word": "图书馆",
+    "pinyin": "túshūguǎn",
+    "pos": "名"
+  },
+  {
+    "number": 865,
+    "level": 3,
+    "word": "外地",
+    "pinyin": "wàidì",
+    "pos": "名"
+  },
+  {
+    "number": 866,
+    "level": 3,
+    "word": "外卖",
+    "pinyin": "wàimài",
+    "pos": "动、名"
+  },
+  {
+    "number": 867,
+    "level": 3,
+    "word": "外语",
+    "pinyin": "wàiyǔ",
+    "pos": "名"
+  },
+  {
+    "number": 868,
+    "level": 3,
+    "word": "碗",
+    "pinyin": "wǎn",
+    "pos": "名"
+  },
+  {
+    "number": 869,
+    "level": 3,
+    "word": "完成",
+    "pinyin": "wánchéng",
+    "pos": "动"
+  },
+  {
+    "number": 870,
+    "level": 3,
+    "word": "晚点",
+    "pinyin": "wǎndiǎn",
+    "pos": "动"
+  },
+  {
+    "number": 871,
+    "level": 3,
+    "word": "忘记",
+    "pinyin": "wàngjì",
+    "pos": "动"
+  },
+  {
+    "number": 872,
+    "level": 3,
+    "word": "网球",
+    "pinyin": "wǎngqiú",
+    "pos": "名"
+  },
+  {
+    "number": 873,
+    "level": 3,
+    "word": "网站",
+    "pinyin": "wǎngzhàn",
+    "pos": "名"
+  },
+  {
+    "number": 874,
+    "level": 3,
+    "word": "晚会",
+    "pinyin": "wǎnhuì",
+    "pos": "名"
+  },
+  {
+    "number": 875,
+    "level": 3,
+    "word": "为",
+    "pinyin": "wèi",
+    "pos": "介"
+  },
+  {
+    "number": 876,
+    "level": 3,
+    "word": "为了",
+    "pinyin": "wèile",
+    "pos": "介"
+  },
+  {
+    "number": 877,
+    "level": 3,
+    "word": "卫生间",
+    "pinyin": "wèishēngjiān",
+    "pos": "名"
+  },
+  {
+    "number": 878,
+    "level": 3,
+    "word": "文化",
+    "pinyin": "wénhuà",
+    "pos": "名"
+  },
+  {
+    "number": 879,
+    "level": 3,
+    "word": "屋子",
+    "pinyin": "wūzi",
+    "pos": "名"
+  },
+  {
+    "number": 880,
+    "level": 3,
+    "word": "西",
+    "pinyin": "xī",
+    "pos": "名"
+  },
+  {
+    "number": 881,
+    "level": 3,
+    "word": "喜爱",
+    "pinyin": "xǐ'ài",
+    "pos": "动"
+  },
+  {
+    "number": 882,
+    "level": 3,
+    "word": "先",
+    "pinyin": "xiān",
+    "pos": "副"
+  },
+  {
+    "number": 883,
+    "level": 3,
+    "word": "向",
+    "pinyin": "xiàng",
+    "pos": "动、介"
+  },
+  {
+    "number": 884,
+    "level": 3,
+    "word": "像",
+    "pinyin": "xiàng",
+    "pos": "动、（副）、（名）"
+  },
+  {
+    "number": 885,
+    "level": 3,
+    "word": "相机",
+    "pinyin": "xiàngjī",
+    "pos": "名"
+  },
+  {
+    "number": 886,
+    "level": 3,
+    "word": "香蕉",
+    "pinyin": "xiāngjiāo",
+    "pos": "名"
+  },
+  {
+    "number": 887,
+    "level": 3,
+    "word": "相信",
+    "pinyin": "xiāngxìn",
+    "pos": "动"
+  },
+  {
+    "number": 888,
+    "level": 3,
+    "word": "箱子",
+    "pinyin": "xiāngzi",
+    "pos": "名"
+  },
+  {
+    "number": 889,
+    "level": 3,
+    "word": "小区",
+    "pinyin": "xiǎoqū",
+    "pos": "名"
+  },
+  {
+    "number": 890,
+    "level": 3,
+    "word": "小心",
+    "pinyin": "xiǎoxīn",
+    "pos": "动、形"
+  },
+  {
+    "number": 891,
+    "level": 3,
+    "word": "校园",
+    "pinyin": "xiàoyuán",
+    "pos": "名"
+  },
+  {
+    "number": 892,
+    "level": 3,
+    "word": "校长",
+    "pinyin": "xiàozhǎng",
+    "pos": "名"
+  },
+  {
+    "number": 893,
+    "level": 3,
+    "word": "夏天",
+    "pinyin": "xiàtiān",
+    "pos": "名"
+  },
+  {
+    "number": 894,
+    "level": 3,
+    "word": "西北",
+    "pinyin": "xīběi",
+    "pos": "名"
+  },
+  {
+    "number": 895,
+    "level": 3,
+    "word": "鞋",
+    "pinyin": "xié",
+    "pos": "名"
+  },
+  {
+    "number": 896,
+    "level": 3,
+    "word": "西方",
+    "pinyin": "xīfāng",
+    "pos": "名"
+  },
+  {
+    "number": 897,
+    "level": 3,
+    "word": "西瓜",
+    "pinyin": "xīguā",
+    "pos": "名"
+  },
+  {
+    "number": 898,
+    "level": 3,
+    "word": "习惯",
+    "pinyin": "xíguàn",
+    "pos": "动、名"
+  },
+  {
+    "number": 899,
+    "level": 3,
+    "word": "信",
+    "pinyin": "xìn",
+    "pos": "动、名"
+  },
+  {
+    "number": 900,
+    "level": 3,
+    "word": "西南",
+    "pinyin": "xīnán",
+    "pos": "名"
+  },
+  {
+    "number": 901,
+    "level": 3,
+    "word": "行",
+    "pinyin": "xíng",
+    "pos": "动、形"
+  },
+  {
+    "number": 902,
+    "level": 3,
+    "word": "行李",
+    "pinyin": "xíngli",
+    "pos": "名"
+  },
+  {
+    "number": 903,
+    "level": 3,
+    "word": "兴趣",
+    "pinyin": "xìngqù",
+    "pos": "名"
+  },
+  {
+    "number": 904,
+    "level": 3,
+    "word": "心里",
+    "pinyin": "xīnlǐ",
+    "pos": "名"
+  },
+  {
+    "number": 905,
+    "level": 3,
+    "word": "新年",
+    "pinyin": "xīnnián",
+    "pos": "名"
+  },
+  {
+    "number": 906,
+    "level": 3,
+    "word": "新闻",
+    "pinyin": "xīnwén",
+    "pos": "名"
+  },
+  {
+    "number": 907,
+    "level": 3,
+    "word": "新鲜",
+    "pinyin": "xīnxiān",
+    "pos": "形"
+  },
+  {
+    "number": 908,
+    "level": 3,
+    "word": "信用卡",
+    "pinyin": "xìnyòngkǎ",
+    "pos": "名"
+  },
+  {
+    "number": 909,
+    "level": 3,
+    "word": "休假",
+    "pinyin": "xiūjià",
+    "pos": "动"
+  },
+  {
+    "number": 910,
+    "level": 3,
+    "word": "洗衣机",
+    "pinyin": "xǐyījī",
+    "pos": "名"
+  },
+  {
+    "number": 911,
+    "level": 3,
+    "word": "洗澡",
+    "pinyin": "xǐzǎo",
+    "pos": "动"
+  },
+  {
+    "number": 912,
+    "level": 3,
+    "word": "选",
+    "pinyin": "xuǎn",
+    "pos": "动"
+  },
+  {
+    "number": 913,
+    "level": 3,
+    "word": "选择",
+    "pinyin": "xuǎnzé",
+    "pos": "动"
+  },
+  {
+    "number": 914,
+    "level": 3,
+    "word": "学期",
+    "pinyin": "xuéqī",
+    "pos": "名"
+  },
+  {
+    "number": 915,
+    "level": 3,
+    "word": "需要",
+    "pinyin": "xūyào",
+    "pos": "动、名"
+  },
+  {
+    "number": 916,
+    "level": 3,
+    "word": "牙",
+    "pinyin": "yá",
+    "pos": "名"
+  },
+  {
+    "number": 917,
+    "level": 3,
+    "word": "羊",
+    "pinyin": "yáng",
+    "pos": "名"
+  },
+  {
+    "number": 918,
+    "level": 3,
+    "word": "养",
+    "pinyin": "yǎng",
+    "pos": "动"
+  },
+  {
+    "number": 919,
+    "level": 3,
+    "word": "要求",
+    "pinyin": "yāoqiú",
+    "pos": "动、名"
+  },
+  {
+    "number": 920,
+    "level": 3,
+    "word": "牙刷",
+    "pinyin": "yáshuā",
+    "pos": "名"
+  },
+  {
+    "number": 921,
+    "level": 3,
+    "word": "页",
+    "pinyin": "yè",
+    "pos": "量"
+  },
+  {
+    "number": 922,
+    "level": 3,
+    "word": "一般",
+    "pinyin": "yìbān",
+    "pos": "形"
+  },
+  {
+    "number": 923,
+    "level": 3,
+    "word": "一边",
+    "pinyin": "yìbiān",
+    "pos": "副"
+  },
+  {
+    "number": 924,
+    "level": 3,
+    "word": "一定",
+    "pinyin": "yídìng",
+    "pos": "形、副"
+  },
+  {
+    "number": 925,
+    "level": 3,
+    "word": "一共",
+    "pinyin": "yígòng",
+    "pos": "副"
+  },
+  {
+    "number": 926,
+    "level": 3,
+    "word": "以后",
+    "pinyin": "yǐhòu",
+    "pos": "名"
+  },
+  {
+    "number": 927,
+    "level": 3,
+    "word": "一块儿",
+    "pinyin": "yíkuàir",
+    "pos": "名、副"
+  },
+  {
+    "number": 928,
+    "level": 3,
+    "word": "应该",
+    "pinyin": "yīnggāi",
+    "pos": "动"
+  },
+  {
+    "number": 929,
+    "level": 3,
+    "word": "影响",
+    "pinyin": "yǐngxiǎng",
+    "pos": "动、名"
+  },
+  {
+    "number": 930,
+    "level": 3,
+    "word": "银行",
+    "pinyin": "yínháng",
+    "pos": "名"
+  },
+  {
+    "number": 931,
+    "level": 3,
+    "word": "银行卡",
+    "pinyin": "yínhángkǎ",
+    "pos": "名"
+  },
+  {
+    "number": 932,
+    "level": 3,
+    "word": "饮料",
+    "pinyin": "yǐnliào",
+    "pos": "名"
+  },
+  {
+    "number": 933,
+    "level": 3,
+    "word": "音乐",
+    "pinyin": "yīnyuè",
+    "pos": "名"
+  },
+  {
+    "number": 934,
+    "level": 3,
+    "word": "以前",
+    "pinyin": "yǐqián",
+    "pos": "名"
+  },
+  {
+    "number": 935,
+    "level": 3,
+    "word": "以上",
+    "pinyin": "yǐshàng",
+    "pos": "名"
+  },
+  {
+    "number": 936,
+    "level": 3,
+    "word": "以外",
+    "pinyin": "yǐwài",
+    "pos": "名"
+  },
+  {
+    "number": 937,
+    "level": 3,
+    "word": "以为",
+    "pinyin": "yǐwéi",
+    "pos": "动"
+  },
+  {
+    "number": 938,
+    "level": 3,
+    "word": "以下",
+    "pinyin": "yǐxià",
+    "pos": "名"
+  },
+  {
+    "number": 939,
+    "level": 3,
+    "word": "一样",
+    "pinyin": "yíyàng",
+    "pos": "形"
+  },
+  {
+    "number": 940,
+    "level": 3,
+    "word": "一直",
+    "pinyin": "yìzhí",
+    "pos": "副"
+  },
+  {
+    "number": 941,
+    "level": 3,
+    "word": "用",
+    "pinyin": "yòng",
+    "pos": "动"
+  },
+  {
+    "number": 942,
+    "level": 3,
+    "word": "又",
+    "pinyin": "yòu",
+    "pos": "副"
+  },
+  {
+    "number": 943,
+    "level": 3,
+    "word": "有关",
+    "pinyin": "yǒuguān",
+    "pos": "动、介"
+  },
+  {
+    "number": 944,
+    "level": 3,
+    "word": "邮件",
+    "pinyin": "yóujiàn",
+    "pos": "名"
+  },
+  {
+    "number": 945,
+    "level": 3,
+    "word": "游客",
+    "pinyin": "yóukè",
+    "pos": "名"
+  },
+  {
+    "number": 946,
+    "level": 3,
+    "word": "有名",
+    "pinyin": "yǒumíng",
+    "pos": "形"
+  },
+  {
+    "number": 947,
+    "level": 3,
+    "word": "游戏",
+    "pinyin": "yóuxì",
+    "pos": "名"
+  },
+  {
+    "number": 948,
+    "level": 3,
+    "word": "邮箱",
+    "pinyin": "yóuxiāng",
+    "pos": "名"
+  },
+  {
+    "number": 949,
+    "level": 3,
+    "word": "有用",
+    "pinyin": "yǒuyòng",
+    "pos": "形"
+  },
+  {
+    "number": 950,
+    "level": 3,
+    "word": "园",
+    "pinyin": "yuán",
+    "pos": "名"
+  },
+  {
+    "number": 951,
+    "level": 3,
+    "word": "员",
+    "pinyin": "yuán",
+    "pos": "后缀"
+  },
+  {
+    "number": 952,
+    "level": 3,
+    "word": "愿意",
+    "pinyin": "yuànyì",
+    "pos": "动"
+  },
+  {
+    "number": 953,
+    "level": 3,
+    "word": "遇到",
+    "pinyin": "yùdào",
+    "pos": "动"
+  },
+  {
+    "number": 954,
+    "level": 3,
+    "word": "越",
+    "pinyin": "yuè",
+    "pos": "副"
+  },
+  {
+    "number": 955,
+    "level": 3,
+    "word": "月亮",
+    "pinyin": "yuèliang",
+    "pos": "名"
+  },
+  {
+    "number": 956,
+    "level": 3,
+    "word": "遇见",
+    "pinyin": "yùjiàn",
+    "pos": "动"
+  },
+  {
+    "number": 957,
+    "level": 3,
+    "word": "羽毛球",
+    "pinyin": "yǔmáoqiú",
+    "pos": "名"
+  },
+  {
+    "number": 958,
+    "level": 3,
+    "word": "运动会",
+    "pinyin": "yùndònghuì",
+    "pos": "名"
+  },
+  {
+    "number": 959,
+    "level": 3,
+    "word": "运动员",
+    "pinyin": "yùndòngyuán",
+    "pos": "名"
+  },
+  {
+    "number": 960,
+    "level": 3,
+    "word": "语言",
+    "pinyin": "yǔyán",
+    "pos": "名"
+  },
+  {
+    "number": 961,
+    "level": 3,
+    "word": "雨衣",
+    "pinyin": "yǔyī",
+    "pos": "名"
+  },
+  {
+    "number": 962,
+    "level": 3,
+    "word": "脏",
+    "pinyin": "zāng",
+    "pos": "形"
+  },
+  {
+    "number": 963,
+    "level": 3,
+    "word": "咱们",
+    "pinyin": "zánmen",
+    "pos": "代"
+  },
+  {
+    "number": 964,
+    "level": 3,
+    "word": "怎么办",
+    "pinyin": "zěnme bàn",
+    "pos": ""
+  },
+  {
+    "number": 965,
+    "level": 3,
+    "word": "怎样",
+    "pinyin": "zěnyàng",
+    "pos": "代"
+  },
+  {
+    "number": 966,
+    "level": 3,
+    "word": "站",
+    "pinyin": "zhàn",
+    "pos": "动"
+  },
+  {
+    "number": 967,
+    "level": 3,
+    "word": "长",
+    "pinyin": "zhǎng",
+    "pos": "动、后缀"
+  },
+  {
+    "number": 968,
+    "level": 3,
+    "word": "张",
+    "pinyin": "zhāng",
+    "pos": "动、量"
+  },
+  {
+    "number": 969,
+    "level": 3,
+    "word": "照",
+    "pinyin": "zhào",
+    "pos": "动"
+  },
+  {
+    "number": 970,
+    "level": 3,
+    "word": "照顾",
+    "pinyin": "zhàogù",
+    "pos": "动"
+  },
+  {
+    "number": 971,
+    "level": 3,
+    "word": "着急",
+    "pinyin": "zháojí",
+    "pos": "形"
+  },
+  {
+    "number": 972,
+    "level": 3,
+    "word": "照片",
+    "pinyin": "zhàopiàn",
+    "pos": "名"
+  },
+  {
+    "number": 973,
+    "level": 3,
+    "word": "照相",
+    "pinyin": "zhàoxiàng",
+    "pos": "动"
+  },
+  {
+    "number": 974,
+    "level": 3,
+    "word": "只",
+    "pinyin": "zhǐ",
+    "pos": "副"
+  },
+  {
+    "number": 975,
+    "level": 3,
+    "word": "纸",
+    "pinyin": "zhǐ",
+    "pos": "名"
+  },
+  {
+    "number": 976,
+    "level": 3,
+    "word": "只能",
+    "pinyin": "zhǐ néng",
+    "pos": ""
+  },
+  {
+    "number": 977,
+    "level": 3,
+    "word": "直到",
+    "pinyin": "zhídào",
+    "pos": "动"
+  },
+  {
+    "number": 978,
+    "level": 3,
+    "word": "只是",
+    "pinyin": "zhǐshì",
+    "pos": "副、连"
+  },
+  {
+    "number": 979,
+    "level": 3,
+    "word": "只要",
+    "pinyin": "zhǐyào",
+    "pos": "连"
+  },
+  {
+    "number": 980,
+    "level": 3,
+    "word": "只有",
+    "pinyin": "zhǐyǒu",
+    "pos": "连"
+  },
+  {
+    "number": 981,
+    "level": 3,
+    "word": "种",
+    "pinyin": "zhǒng",
+    "pos": "量"
+  },
+  {
+    "number": 982,
+    "level": 3,
+    "word": "中",
+    "pinyin": "zhōng",
+    "pos": "名"
+  },
+  {
+    "number": 983,
+    "level": 3,
+    "word": "中间",
+    "pinyin": "zhōngjiān",
+    "pos": "名"
+  },
+  {
+    "number": 984,
+    "level": 3,
+    "word": "重要",
+    "pinyin": "zhòngyào",
+    "pos": "形"
+  },
+  {
+    "number": 985,
+    "level": 3,
+    "word": "终于",
+    "pinyin": "zhōngyú",
+    "pos": "副"
+  },
+  {
+    "number": 986,
+    "level": 3,
+    "word": "周末",
+    "pinyin": "zhōumò",
+    "pos": "名"
+  },
+  {
+    "number": 987,
+    "level": 3,
+    "word": "主要",
+    "pinyin": "zhǔyào",
+    "pos": "形"
+  },
+  {
+    "number": 988,
+    "level": 3,
+    "word": "注意",
+    "pinyin": "zhùyì",
+    "pos": "动"
+  },
+  {
+    "number": 989,
+    "level": 3,
+    "word": "住院",
+    "pinyin": "zhùyuàn",
+    "pos": "动"
+  },
+  {
+    "number": 990,
+    "level": 3,
+    "word": "子",
+    "pinyin": "zi",
+    "pos": "后缀"
+  },
+  {
+    "number": 991,
+    "level": 3,
+    "word": "字典",
+    "pinyin": "zìdiǎn",
+    "pos": "名"
+  },
+  {
+    "number": 992,
+    "level": 3,
+    "word": "自行车",
+    "pinyin": "zìxíngchē",
+    "pos": "名"
+  },
+  {
+    "number": 993,
+    "level": 3,
+    "word": "总",
+    "pinyin": "zǒng",
+    "pos": "副、（动、形）"
+  },
+  {
+    "number": 994,
+    "level": 3,
+    "word": "总是",
+    "pinyin": "zǒngshì",
+    "pos": "副"
+  },
+  {
+    "number": 995,
+    "level": 3,
+    "word": "嘴",
+    "pinyin": "zuǐ",
+    "pos": "名"
+  },
+  {
+    "number": 996,
+    "level": 3,
+    "word": "最好",
+    "pinyin": "zuìhǎo",
+    "pos": "副"
+  },
+  {
+    "number": 997,
+    "level": 3,
+    "word": "最后",
+    "pinyin": "zuìhòu",
+    "pos": "名"
+  },
+  {
+    "number": 998,
+    "level": 3,
+    "word": "最近",
+    "pinyin": "zuìjìn",
+    "pos": "名"
+  },
+  {
+    "number": 999,
+    "level": 3,
+    "word": "做客",
+    "pinyin": "zuòkè",
+    "pos": "动"
+  },
+  {
+    "number": 1000,
+    "level": 3,
+    "word": "作业",
+    "pinyin": "zuòyè",
+    "pos": "名"
+  }
+]

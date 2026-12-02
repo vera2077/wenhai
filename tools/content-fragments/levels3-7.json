@@ -1,0 +1,659 @@
+{
+  "levels": [
+    {
+      "number": 3,
+      "title": "HSK 3",
+      "description": "Elementary. Daily routines, telling time, and simple plans for the day.",
+      "units": [
+        {
+          "id": "hsk3u1",
+          "title": "A Day in My Life",
+          "lessons": [
+            {
+              "id": "hsk3u1-l1",
+              "title": "My morning and evening",
+              "lecture": [
+                {
+                  "id": "b1",
+                  "language": "en",
+                  "text": "In this lesson you will learn to describe your daily routine, say what time things happen, and talk about simple plans. We practise time words first, then common everyday verbs.",
+                  "say": "In this lesson you will learn to describe your daily routine, say what time things happen, and talk about simple plans. We practise time words first, then common everyday verbs.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk3l1-b1.mp3"
+                },
+                {
+                  "id": "b2",
+                  "language": "zh",
+                  "text": "我每天早上七点起床。",
+                  "pinyin": "wǒ měitiān zǎoshang qī diǎn qǐchuáng",
+                  "translation": "I get up at seven every morning.",
+                  "audio": "hsk3l1-b2.mp3"
+                },
+                {
+                  "id": "b3",
+                  "language": "en",
+                  "text": "The phrase qi dian means seven o'clock. Dian is the word for o'clock and comes after the number. Mei tian means every day.",
+                  "say": "The phrase chee dee-en means seven o'clock. Dee-en is the word for o'clock and comes after the number. May tyen means every day.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk3l1-b3.mp3"
+                },
+                {
+                  "id": "b4",
+                  "language": "zh",
+                  "text": "我先刷牙，然后吃早饭。",
+                  "pinyin": "wǒ xiān shuāyá, ránhòu chī zǎofàn",
+                  "translation": "First I brush my teeth, then I eat breakfast.",
+                  "audio": "hsk3l1-b4.mp3"
+                },
+                {
+                  "id": "b5",
+                  "language": "en",
+                  "text": "Xian means first and ranhou means then. Use them to put events in order. Shuaya means to brush your teeth, and zaofan is the morning meal.",
+                  "say": "Shen means first and ran-ho means then. Use them to put events in order. Shwa-yah means to brush your teeth, and zow-fan is the morning meal.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk3l1-b5.mp3"
+                },
+                {
+                  "id": "b6",
+                  "language": "zh",
+                  "text": "我坐地铁去上班。",
+                  "pinyin": "wǒ zuò dìtiě qù shàngbān",
+                  "translation": "I take the subway to work.",
+                  "audio": "hsk3l1-b6.mp3"
+                },
+                {
+                  "id": "b7",
+                  "language": "en",
+                  "text": "To say how you travel, use zuo, meaning to take or ride, before the vehicle. Ditie is subway, and shangban means to go to work.",
+                  "say": "To say how you travel, use dwo, meaning to take or ride, before the vehicle. Dee-tyeh is subway, and shang-ban means to go to work.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk3l1-b7.mp3"
+                },
+                {
+                  "id": "b8",
+                  "language": "zh",
+                  "text": "晚上我常常看书或者听音乐。",
+                  "pinyin": "wǎnshang wǒ chángcháng kàn shū huòzhě tīng yīnyuè",
+                  "translation": "In the evening I often read or listen to music.",
+                  "audio": "hsk3l1-b8.mp3"
+                },
+                {
+                  "id": "b9",
+                  "language": "en",
+                  "text": "Changchang means often and huozhe means or. Put a time word such as wanshang, meaning evening, at the start of the sentence.",
+                  "say": "Chang-chang means often and hwo-jeh means or. Put a time word such as wan-shang, meaning evening, at the start of the sentence.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk3l1-b9.mp3"
+                },
+                {
+                  "id": "b10",
+                  "language": "zh",
+                  "text": "我每天十一点睡觉。",
+                  "pinyin": "wǒ měitiān shíyī diǎn shuìjiào",
+                  "translation": "I go to bed at eleven every day.",
+                  "audio": "hsk3l1-b10.mp3"
+                }
+              ],
+              "vocabulary": [
+                { "id": "v1", "hanzi": "早上", "pinyin": "zǎoshang", "english": "morning", "audio": "hsk3l1-v1.mp3" },
+                { "id": "v2", "hanzi": "起床", "pinyin": "qǐchuáng", "english": "to get up", "audio": "hsk3l1-v2.mp3" },
+                { "id": "v3", "hanzi": "刷牙", "pinyin": "shuāyá", "english": "to brush one's teeth", "audio": "hsk3l1-v3.mp3" },
+                { "id": "v4", "hanzi": "早饭", "pinyin": "zǎofàn", "english": "breakfast", "audio": "hsk3l1-v4.mp3" },
+                { "id": "v5", "hanzi": "点", "pinyin": "diǎn", "english": "o'clock", "audio": "hsk3l1-v5.mp3" },
+                { "id": "v6", "hanzi": "先", "pinyin": "xiān", "english": "first", "audio": "hsk3l1-v6.mp3" },
+                { "id": "v7", "hanzi": "然后", "pinyin": "ránhòu", "english": "then; after that", "audio": "hsk3l1-v7.mp3" },
+                { "id": "v8", "hanzi": "坐", "pinyin": "zuò", "english": "to sit; to take (transport)", "audio": "hsk3l1-v8.mp3" },
+                { "id": "v9", "hanzi": "地铁", "pinyin": "dìtiě", "english": "subway; metro", "audio": "hsk3l1-v9.mp3" },
+                { "id": "v10", "hanzi": "上班", "pinyin": "shàngbān", "english": "to go to work", "audio": "hsk3l1-v10.mp3" },
+                { "id": "v11", "hanzi": "晚上", "pinyin": "wǎnshang", "english": "evening", "audio": "hsk3l1-v11.mp3" },
+                { "id": "v12", "hanzi": "常常", "pinyin": "chángcháng", "english": "often", "audio": "hsk3l1-v12.mp3" },
+                { "id": "v13", "hanzi": "或者", "pinyin": "huòzhě", "english": "or", "audio": "hsk3l1-v13.mp3" },
+                { "id": "v14", "hanzi": "睡觉", "pinyin": "shuìjiào", "english": "to sleep; to go to bed", "audio": "hsk3l1-v14.mp3" },
+                { "id": "v15", "hanzi": "计划", "pinyin": "jìhuà", "english": "plan", "audio": "hsk3l1-v15.mp3" }
+              ],
+              "sentences": [
+                { "id": "s1", "hanzi": "我每天七点起床。", "pinyin": "wǒ měitiān qī diǎn qǐchuáng", "english": "I get up at seven every day.", "audio": "hsk3l1-s1.mp3" },
+                { "id": "s2", "hanzi": "我先刷牙，然后吃早饭。", "pinyin": "wǒ xiān shuāyá, ránhòu chī zǎofàn", "english": "First I brush my teeth, then I eat breakfast.", "audio": "hsk3l1-s2.mp3" },
+                { "id": "s3", "hanzi": "你几点上班？", "pinyin": "nǐ jǐ diǎn shàngbān", "english": "What time do you go to work?", "audio": "hsk3l1-s3.mp3" },
+                { "id": "s4", "hanzi": "我坐地铁去上班。", "pinyin": "wǒ zuò dìtiě qù shàngbān", "english": "I take the subway to work.", "audio": "hsk3l1-s4.mp3" },
+                { "id": "s5", "hanzi": "晚上我常常看书。", "pinyin": "wǎnshang wǒ chángcháng kàn shū", "english": "In the evening I often read.", "audio": "hsk3l1-s5.mp3" },
+                { "id": "s6", "hanzi": "你看书或者听音乐？", "pinyin": "nǐ kàn shū huòzhě tīng yīnyuè", "english": "Do you read or listen to music?", "audio": "hsk3l1-s6.mp3" },
+                { "id": "s7", "hanzi": "我十一点睡觉。", "pinyin": "wǒ shíyī diǎn shuìjiào", "english": "I go to bed at eleven.", "audio": "hsk3l1-s7.mp3" },
+                { "id": "s8", "hanzi": "这个计划很好。", "pinyin": "zhège jìhuà hěn hǎo", "english": "This plan is good.", "audio": "hsk3l1-s8.mp3" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "HSK 4",
+      "description": "Lower-intermediate. Directions, transport, hotels and simple travel arrangements.",
+      "units": [
+        {
+          "id": "hsk4u1",
+          "title": "Travelling Around Town",
+          "lessons": [
+            {
+              "id": "hsk4u1-l1",
+              "title": "How do I get there?",
+              "lecture": [
+                {
+                  "id": "b1",
+                  "language": "en",
+                  "text": "In this lesson you will ask for directions, choose a way to travel, and talk about a short trip. Place words in Chinese often come before the verb, so listen for where they appear.",
+                  "say": "In this lesson you will ask for directions, choose a way to travel, and talk about a short trip. Place words in Chinese often come before the verb, so listen for where they appear.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk4l1-b1.mp3"
+                },
+                {
+                  "id": "b2",
+                  "language": "zh",
+                  "text": "请问，火车站在哪里？",
+                  "pinyin": "qǐngwèn, huǒchē zhàn zài nǎlǐ",
+                  "translation": "Excuse me, where is the train station?",
+                  "audio": "hsk4l1-b2.mp3"
+                },
+                {
+                  "id": "b3",
+                  "language": "en",
+                  "text": "Qingwen is a polite way to begin a question. Huoche zhan means train station, and zai nali asks where something is.",
+                  "say": "Ching-wen is a polite way to begin a question. Hwo-cheh zhan means train station, and dzai na-lee asks where something is.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk4l1-b3.mp3"
+                },
+                {
+                  "id": "b4",
+                  "language": "zh",
+                  "text": "一直往前走，然后向右转。",
+                  "pinyin": "yìzhí wǎng qián zǒu, ránhòu xiàng yòu zhuǎn",
+                  "translation": "Go straight ahead, then turn right.",
+                  "audio": "hsk4l1-b4.mp3"
+                },
+                {
+                  "id": "b5",
+                  "language": "en",
+                  "text": "Yizhi means straight and wang qian zou means walk forward. Xiang you zhuan means turn to the right. These phrases are useful when giving directions.",
+                  "say": "Ee-jhr means straight and wang chyen dzoh means walk forward. Shyeng yo jwan means turn to the right. These phrases are useful when giving directions.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk4l1-b5.mp3"
+                },
+                {
+                  "id": "b6",
+                  "language": "zh",
+                  "text": "从这里到机场要四十分钟。",
+                  "pinyin": "cóng zhèlǐ dào jīchǎng yào sìshí fēnzhōng",
+                  "translation": "It takes forty minutes from here to the airport.",
+                  "audio": "hsk4l1-b6.mp3"
+                },
+                {
+                  "id": "b7",
+                  "language": "en",
+                  "text": "Cong zheli means from here and dao means to or until. Yao here means takes, as in how long something takes. Fenzhong means minutes.",
+                  "say": "Tsong jeh-lee means from here and dow means to or until. Yow here means takes, as in how long something takes. Fen-jong means minutes.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk4l1-b7.mp3"
+                },
+                {
+                  "id": "b8",
+                  "language": "zh",
+                  "text": "我想订一间房间，住三晚。",
+                  "pinyin": "wǒ xiǎng dìng yì jiān fángjiān, zhù sān wǎn",
+                  "translation": "I would like to book a room for three nights.",
+                  "audio": "hsk4l1-b8.mp3"
+                },
+                {
+                  "id": "b9",
+                  "language": "en",
+                  "text": "Xiang means would like and ding means to book. A hotel room is a fangjian, and wan means night. To say how long you stay, put the number before wan.",
+                  "say": "Shyeng means would like and ding means to book. A hotel room is a fang-jyen, and wan means night. To say how long you stay, put the number before wan.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk4l1-b9.mp3"
+                },
+                {
+                  "id": "b10",
+                  "language": "zh",
+                  "text": "请把护照给我看一下。",
+                  "pinyin": "qǐng bǎ hùzhào gěi wǒ kàn yíxià",
+                  "translation": "Please show me your passport.",
+                  "audio": "hsk4l1-b10.mp3"
+                }
+              ],
+              "vocabulary": [
+                { "id": "v1", "hanzi": "方向", "pinyin": "fāngxiàng", "english": "direction", "audio": "hsk4l1-v1.mp3" },
+                { "id": "v2", "hanzi": "左", "pinyin": "zuǒ", "english": "left", "audio": "hsk4l1-v2.mp3" },
+                { "id": "v3", "hanzi": "右", "pinyin": "yòu", "english": "right", "audio": "hsk4l1-v3.mp3" },
+                { "id": "v4", "hanzi": "一直", "pinyin": "yìzhí", "english": "straight; continuously", "audio": "hsk4l1-v4.mp3" },
+                { "id": "v5", "hanzi": "转", "pinyin": "zhuǎn", "english": "to turn", "audio": "hsk4l1-v5.mp3" },
+                { "id": "v6", "hanzi": "火车站", "pinyin": "huǒchē zhàn", "english": "train station", "audio": "hsk4l1-v6.mp3" },
+                { "id": "v7", "hanzi": "机场", "pinyin": "jīchǎng", "english": "airport", "audio": "hsk4l1-v7.mp3" },
+                { "id": "v8", "hanzi": "分钟", "pinyin": "fēnzhōng", "english": "minute", "audio": "hsk4l1-v8.mp3" },
+                { "id": "v9", "hanzi": "远", "pinyin": "yuǎn", "english": "far", "audio": "hsk4l1-v9.mp3" },
+                { "id": "v10", "hanzi": "近", "pinyin": "jìn", "english": "near", "audio": "hsk4l1-v10.mp3" },
+                { "id": "v11", "hanzi": "订", "pinyin": "dìng", "english": "to book; to reserve", "audio": "hsk4l1-v11.mp3" },
+                { "id": "v12", "hanzi": "房间", "pinyin": "fángjiān", "english": "room", "audio": "hsk4l1-v12.mp3" },
+                { "id": "v13", "hanzi": "护照", "pinyin": "hùzhào", "english": "passport", "audio": "hsk4l1-v13.mp3" },
+                { "id": "v14", "hanzi": "行李", "pinyin": "xíngli", "english": "luggage", "audio": "hsk4l1-v14.mp3" },
+                { "id": "v15", "hanzi": "迟到", "pinyin": "chídào", "english": "to be late", "audio": "hsk4l1-v15.mp3" }
+              ],
+              "sentences": [
+                { "id": "s1", "hanzi": "请问，地铁站在哪里？", "pinyin": "qǐngwèn, dìtiě zhàn zài nǎlǐ", "english": "Excuse me, where is the subway station?", "audio": "hsk4l1-s1.mp3" },
+                { "id": "s2", "hanzi": "一直往前走，然后向左转。", "pinyin": "yìzhí wǎng qián zǒu, ránhòu xiàng zuǒ zhuǎn", "english": "Go straight ahead, then turn left.", "audio": "hsk4l1-s2.mp3" },
+                { "id": "s3", "hanzi": "从这里到机场要四十分钟。", "pinyin": "cóng zhèlǐ dào jīchǎng yào sìshí fēnzhōng", "english": "It takes forty minutes from here to the airport.", "audio": "hsk4l1-s3.mp3" },
+                { "id": "s4", "hanzi": "火车站离这里远吗？", "pinyin": "huǒchē zhàn lí zhèlǐ yuǎn ma", "english": "Is the train station far from here?", "audio": "hsk4l1-s4.mp3" },
+                { "id": "s5", "hanzi": "我想订一间房间。", "pinyin": "wǒ xiǎng dìng yì jiān fángjiān", "english": "I would like to book a room.", "audio": "hsk4l1-s5.mp3" },
+                { "id": "s6", "hanzi": "我住两晚。", "pinyin": "wǒ zhù liǎng wǎn", "english": "I am staying for two nights.", "audio": "hsk4l1-s6.mp3" },
+                { "id": "s7", "hanzi": "我的行李不见了。", "pinyin": "wǒ de xíngli bú jiàn le", "english": "My luggage is missing.", "audio": "hsk4l1-s7.mp3" },
+                { "id": "s8", "hanzi": "请不要迟到。", "pinyin": "qǐng bùyào chídào", "english": "Please do not be late.", "audio": "hsk4l1-s8.mp3" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "HSK 5",
+      "description": "Intermediate. Describing symptoms, visiting a doctor, and discussing healthy habits.",
+      "units": [
+        {
+          "id": "hsk5u1",
+          "title": "Health and Daily Habits",
+          "lessons": [
+            {
+              "id": "hsk5u1-l1",
+              "title": "I do not feel well",
+              "lecture": [
+                {
+                  "id": "b1",
+                  "language": "en",
+                  "text": "In this lesson you will describe how you feel, explain symptoms to a doctor, and compare past and present habits. Notice that a body part is often followed directly by a word meaning to hurt.",
+                  "say": "In this lesson you will describe how you feel, explain symptoms to a doctor, and compare past and present habits. Notice that a body part is often followed directly by a word meaning to hurt.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk5l1-b1.mp3"
+                },
+                {
+                  "id": "b2",
+                  "language": "zh",
+                  "text": "我最近觉得头疼，晚上睡不好。",
+                  "pinyin": "wǒ zuìjìn juéde tóu téng, wǎnshang shuì bu hǎo",
+                  "translation": "Recently I have had a headache and sleep badly at night.",
+                  "audio": "hsk5l1-b2.mp3"
+                },
+                {
+                  "id": "b3",
+                  "language": "en",
+                  "text": "Zuijin means recently and juede means to feel. Tou teng means headache: tou is head and teng means to hurt. Shui bu hao means to sleep badly.",
+                  "say": "Dzoo-yin means recently and jyoo-deh means to feel. Toe teng means headache: toe is head and teng means to hurt. Shway boo how means to sleep badly.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk5l1-b3.mp3"
+                },
+                {
+                  "id": "b4",
+                  "language": "zh",
+                  "text": "你要多休息，少吃油腻的东西。",
+                  "pinyin": "nǐ yào duō xiūxi, shǎo chī yóunì de dōngxi",
+                  "translation": "You should rest more and eat fewer greasy things.",
+                  "audio": "hsk5l1-b4.mp3"
+                },
+                {
+                  "id": "b5",
+                  "language": "en",
+                  "text": "Yao can mean should as well as want. Duo means more and shao means less or few. Xiuxi means to rest and youni means greasy.",
+                  "say": "Yow can mean should as well as want. Dwo means more and shaow means less or few. Shyo-shi means to rest and yo-nee means greasy.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk5l1-b5.mp3"
+                },
+                {
+                  "id": "b6",
+                  "language": "zh",
+                  "text": "医生让我每天散步半小时。",
+                  "pinyin": "yīshēng ràng wǒ měitiān sànbù bàn xiǎoshí",
+                  "translation": "The doctor tells me to walk for half an hour every day.",
+                  "audio": "hsk5l1-b6.mp3"
+                },
+                {
+                  "id": "b7",
+                  "language": "en",
+                  "text": "Yisheng means doctor and rang means to let or to ask someone to do something. Sanbu means to take a walk and ban means half.",
+                  "say": "Ee-sheng means doctor and rang means to let or to ask someone to do something. San-boo means to take a walk and ban means half.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk5l1-b7.mp3"
+                },
+                {
+                  "id": "b8",
+                  "language": "zh",
+                  "text": "我以前常常感冒，现在身体好多了。",
+                  "pinyin": "wǒ yǐqián chángcháng gǎnmào, xiànzài shēntǐ hǎo duō le",
+                  "translation": "I often caught colds before; now my health is much better.",
+                  "audio": "hsk5l1-b8.mp3"
+                },
+                {
+                  "id": "b9",
+                  "language": "en",
+                  "text": "Yi qian means before and xianzai means now. Shenti means body or health. Hao duo le means much better, a useful pattern for comparing past and present.",
+                  "say": "Ee chyen means before and shen-dzai means now. Shen-tee means body or health. How dwo leh means much better, a useful pattern for comparing past and present.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk5l1-b9.mp3"
+                },
+                {
+                  "id": "b10",
+                  "language": "zh",
+                  "text": "保持好习惯比吃药更重要。",
+                  "pinyin": "bǎochí hǎo xíguàn bǐ chī yào gèng zhòngyào",
+                  "translation": "Keeping good habits is more important than taking medicine.",
+                  "audio": "hsk5l1-b10.mp3"
+                }
+              ],
+              "vocabulary": [
+                { "id": "v1", "hanzi": "身体", "pinyin": "shēntǐ", "english": "body; health", "audio": "hsk5l1-v1.mp3" },
+                { "id": "v2", "hanzi": "头疼", "pinyin": "tóuténg", "english": "headache", "audio": "hsk5l1-v2.mp3" },
+                { "id": "v3", "hanzi": "疼", "pinyin": "téng", "english": "to hurt; to ache", "audio": "hsk5l1-v3.mp3" },
+                { "id": "v4", "hanzi": "感冒", "pinyin": "gǎnmào", "english": "to catch a cold", "audio": "hsk5l1-v4.mp3" },
+                { "id": "v5", "hanzi": "医生", "pinyin": "yīshēng", "english": "doctor", "audio": "hsk5l1-v5.mp3" },
+                { "id": "v6", "hanzi": "休息", "pinyin": "xiūxi", "english": "to rest", "audio": "hsk5l1-v6.mp3" },
+                { "id": "v7", "hanzi": "散步", "pinyin": "sànbù", "english": "to take a walk", "audio": "hsk5l1-v7.mp3" },
+                { "id": "v8", "hanzi": "药", "pinyin": "yào", "english": "medicine", "audio": "hsk5l1-v8.mp3" },
+                { "id": "v9", "hanzi": "油腻", "pinyin": "yóunì", "english": "greasy; oily", "audio": "hsk5l1-v9.mp3" },
+                { "id": "v10", "hanzi": "习惯", "pinyin": "xíguàn", "english": "habit", "audio": "hsk5l1-v10.mp3" },
+                { "id": "v11", "hanzi": "保持", "pinyin": "bǎochí", "english": "to keep; to maintain", "audio": "hsk5l1-v11.mp3" },
+                { "id": "v12", "hanzi": "重要", "pinyin": "zhòngyào", "english": "important", "audio": "hsk5l1-v12.mp3" },
+                { "id": "v13", "hanzi": "检查", "pinyin": "jiǎnchá", "english": "to check; examination", "audio": "hsk5l1-v13.mp3" },
+                { "id": "v14", "hanzi": "健康", "pinyin": "jiànkāng", "english": "healthy; health", "audio": "hsk5l1-v14.mp3" },
+                { "id": "v15", "hanzi": "精神", "pinyin": "jīngshen", "english": "energy; spirits", "audio": "hsk5l1-v15.mp3" }
+              ],
+              "sentences": [
+                { "id": "s1", "hanzi": "我最近觉得头疼。", "pinyin": "wǒ zuìjìn juéde tóu téng", "english": "I have had a headache recently.", "audio": "hsk5l1-s1.mp3" },
+                { "id": "s2", "hanzi": "医生让我多休息。", "pinyin": "yīshēng ràng wǒ duō xiūxi", "english": "The doctor told me to rest more.", "audio": "hsk5l1-s2.mp3" },
+                { "id": "s3", "hanzi": "你哪里不舒服？", "pinyin": "nǐ nǎlǐ bù shūfu", "english": "Where do you feel uncomfortable?", "audio": "hsk5l1-s3.mp3" },
+                { "id": "s4", "hanzi": "我每天散步半小时。", "pinyin": "wǒ měitiān sànbù bàn xiǎoshí", "english": "I walk for half an hour every day.", "audio": "hsk5l1-s4.mp3" },
+                { "id": "s5", "hanzi": "少吃油腻的东西。", "pinyin": "shǎo chī yóunì de dōngxi", "english": "Eat fewer greasy things.", "audio": "hsk5l1-s5.mp3" },
+                { "id": "s6", "hanzi": "我以前常常感冒。", "pinyin": "wǒ yǐqián chángcháng gǎnmào", "english": "I used to catch colds often.", "audio": "hsk5l1-s6.mp3" },
+                { "id": "s7", "hanzi": "现在身体好多了。", "pinyin": "xiànzài shēntǐ hǎo duō le", "english": "Now my health is much better.", "audio": "hsk5l1-s7.mp3" },
+                { "id": "s8", "hanzi": "保持好习惯很重要。", "pinyin": "bǎochí hǎo xíguàn hěn zhòngyào", "english": "Keeping good habits is important.", "audio": "hsk5l1-s8.mp3" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "HSK 6",
+      "description": "Upper-intermediate. Work, study, projects and giving clear reasons for an opinion.",
+      "units": [
+        {
+          "id": "hsk6u1",
+          "title": "Work and Study",
+          "lessons": [
+            {
+              "id": "hsk6u1-l1",
+              "title": "My work and future plans",
+              "lecture": [
+                {
+                  "id": "b1",
+                  "language": "en",
+                  "text": "In this lesson you will talk about a job or a course of study, describe a project, and give reasons for a choice. Longer sentences often use paired connectors such as although and but.",
+                  "say": "In this lesson you will talk about a job or a course of study, describe a project, and give reasons for a choice. Longer sentences often use paired connectors such as although and but.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk6l1-b1.mp3"
+                },
+                {
+                  "id": "b2",
+                  "language": "zh",
+                  "text": "我现在在一家公司做项目，同时晚上上课。",
+                  "pinyin": "wǒ xiànzài zài yì jiā gōngsī zuò xiàngmù, tóngshí wǎnshang shàngkè",
+                  "translation": "I now work on projects at a company, and I also take classes in the evening.",
+                  "audio": "hsk6l1-b2.mp3"
+                },
+                {
+                  "id": "b3",
+                  "language": "en",
+                  "text": "Zai yi jia gongsi means at a company; jia is a measure word for businesses. Xiangmu means a project. Tongshi means at the same time and links two ideas.",
+                  "say": "Dzai ee jya gong-see means at a company; jya is a measure word for businesses. Shyeng-moo means a project. Tong-shr means at the same time and links two ideas.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk6l1-b3.mp3"
+                },
+                {
+                  "id": "b4",
+                  "language": "zh",
+                  "text": "虽然工作很忙，但是我觉得很有意思。",
+                  "pinyin": "suīrán gōngzuò hěn máng, dànshì wǒ juéde hěn yǒu yìsi",
+                  "translation": "Although the work is busy, I find it very interesting.",
+                  "audio": "hsk6l1-b4.mp3"
+                },
+                {
+                  "id": "b5",
+                  "language": "en",
+                  "text": "Suiran means although and danshi means but. Chinese often uses both in one sentence. Yousi means interesting; here yi si carries the sense of interest.",
+                  "say": "Sway-ran means although and dan-shr means but. Chinese often uses both in one sentence. Yo-shr means interesting; here ee-shr carries the sense of interest.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk6l1-b5.mp3"
+                },
+                {
+                  "id": "b6",
+                  "language": "zh",
+                  "text": "我打算申请研究生，因为想做研究。",
+                  "pinyin": "wǒ dǎsuàn shēnqǐng yánjiūshēng, yīnwèi xiǎng zuò yánjiū",
+                  "translation": "I plan to apply for graduate study because I want to do research.",
+                  "audio": "hsk6l1-b6.mp3"
+                },
+                {
+                  "id": "b7",
+                  "language": "en",
+                  "text": "Dasuan means to plan and shenqing means to apply. Yanjiu sheng is a graduate student. Yinwei gives the reason, just like because in English.",
+                  "say": "Dah-swan means to plan and shen-ching means to apply. Yen-joo sheng is a graduate student. Yin-way gives the reason, just like because in English.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk6l1-b7.mp3"
+                },
+                {
+                  "id": "b8",
+                  "language": "zh",
+                  "text": "这份工作压力大，不过能学到很多。",
+                  "pinyin": "zhè fèn gōngzuò yālì dà, búguò néng xuédào hěn duō",
+                  "translation": "This job is stressful, but you can learn a lot from it.",
+                  "audio": "hsk6l1-b8.mp3"
+                },
+                {
+                  "id": "b9",
+                  "language": "en",
+                  "text": "Zhe fen means this, with fen as a measure word for a job or a document. Yali means pressure and buguo means however. Xuedao means to learn or to gain.",
+                  "say": "Jeh fen means this, with fen as a measure word for a job or a document. Yah-lee means pressure and boo-gwo means however. Syoo-dow means to learn or to gain.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk6l1-b9.mp3"
+                },
+                {
+                  "id": "b10",
+                  "language": "zh",
+                  "text": "我觉得经验比薪水更重要。",
+                  "pinyin": "wǒ juéde jīngyàn bǐ xīnshuǐ gèng zhòngyào",
+                  "translation": "I think experience is more important than salary.",
+                  "audio": "hsk6l1-b10.mp3"
+                }
+              ],
+              "vocabulary": [
+                { "id": "v1", "hanzi": "公司", "pinyin": "gōngsī", "english": "company", "audio": "hsk6l1-v1.mp3" },
+                { "id": "v2", "hanzi": "工作", "pinyin": "gōngzuò", "english": "job; to work", "audio": "hsk6l1-v2.mp3" },
+                { "id": "v3", "hanzi": "项目", "pinyin": "xiàngmù", "english": "project", "audio": "hsk6l1-v3.mp3" },
+                { "id": "v4", "hanzi": "同时", "pinyin": "tóngshí", "english": "at the same time", "audio": "hsk6l1-v4.mp3" },
+                { "id": "v5", "hanzi": "上课", "pinyin": "shàngkè", "english": "to attend class", "audio": "hsk6l1-v5.mp3" },
+                { "id": "v6", "hanzi": "虽然", "pinyin": "suīrán", "english": "although", "audio": "hsk6l1-v6.mp3" },
+                { "id": "v7", "hanzi": "但是", "pinyin": "dànshì", "english": "but", "audio": "hsk6l1-v7.mp3" },
+                { "id": "v8", "hanzi": "意思", "pinyin": "yìsi", "english": "meaning; interest", "audio": "hsk6l1-v8.mp3" },
+                { "id": "v9", "hanzi": "打算", "pinyin": "dǎsuàn", "english": "to plan; to intend", "audio": "hsk6l1-v9.mp3" },
+                { "id": "v10", "hanzi": "申请", "pinyin": "shēnqǐng", "english": "to apply", "audio": "hsk6l1-v10.mp3" },
+                { "id": "v11", "hanzi": "研究生", "pinyin": "yánjiūshēng", "english": "graduate student", "audio": "hsk6l1-v11.mp3" },
+                { "id": "v12", "hanzi": "因为", "pinyin": "yīnwèi", "english": "because", "audio": "hsk6l1-v12.mp3" },
+                { "id": "v13", "hanzi": "压力", "pinyin": "yālì", "english": "pressure; stress", "audio": "hsk6l1-v13.mp3" },
+                { "id": "v14", "hanzi": "经验", "pinyin": "jīngyàn", "english": "experience", "audio": "hsk6l1-v14.mp3" },
+                { "id": "v15", "hanzi": "薪水", "pinyin": "xīnshuǐ", "english": "salary", "audio": "hsk6l1-v15.mp3" }
+              ],
+              "sentences": [
+                { "id": "s1", "hanzi": "我现在在一家公司工作。", "pinyin": "wǒ xiànzài zài yì jiā gōngsī gōngzuò", "english": "I work at a company now.", "audio": "hsk6l1-s1.mp3" },
+                { "id": "s2", "hanzi": "我晚上上课。", "pinyin": "wǒ wǎnshang shàngkè", "english": "I take classes in the evening.", "audio": "hsk6l1-s2.mp3" },
+                { "id": "s3", "hanzi": "虽然工作很忙，但是很有意思。", "pinyin": "suīrán gōngzuò hěn máng, dànshì hěn yǒu yìsi", "english": "Although the work is busy, it is interesting.", "audio": "hsk6l1-s3.mp3" },
+                { "id": "s4", "hanzi": "我打算申请研究生。", "pinyin": "wǒ dǎsuàn shēnqǐng yánjiūshēng", "english": "I plan to apply for graduate study.", "audio": "hsk6l1-s4.mp3" },
+                { "id": "s5", "hanzi": "因为我想做研究。", "pinyin": "yīnwèi wǒ xiǎng zuò yánjiū", "english": "Because I want to do research.", "audio": "hsk6l1-s5.mp3" },
+                { "id": "s6", "hanzi": "这份工作压力很大。", "pinyin": "zhè fèn gōngzuò yālì hěn dà", "english": "This job has a lot of pressure.", "audio": "hsk6l1-s6.mp3" },
+                { "id": "s7", "hanzi": "我能学到很多经验。", "pinyin": "wǒ néng xuédào hěn duō jīngyàn", "english": "I can gain a lot of experience.", "audio": "hsk6l1-s7.mp3" },
+                { "id": "s8", "hanzi": "我觉得经验比薪水更重要。", "pinyin": "wǒ juéde jīngyàn bǐ xīnshuǐ gèng zhòngyào", "english": "I think experience matters more than salary.", "audio": "hsk6l1-s8.mp3" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "HSK 7",
+      "description": "Advanced. Expressing nuanced views about society, technology and the environment.",
+      "units": [
+        {
+          "id": "hsk7u1",
+          "title": "Ideas and Opinions",
+          "lessons": [
+            {
+              "id": "hsk7u1-l1",
+              "title": "What do you think?",
+              "lecture": [
+                {
+                  "id": "b1",
+                  "language": "en",
+                  "text": "In this lesson you will state a view, support it with reasons, and acknowledge the other side. Advanced Chinese often sounds calm and indirect rather than forceful.",
+                  "say": "In this lesson you will state a view, support it with reasons, and acknowledge the other side. Advanced Chinese often sounds calm and indirect rather than forceful.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk7l1-b1.mp3"
+                },
+                {
+                  "id": "b2",
+                  "language": "zh",
+                  "text": "我认为保护环境是每个人的责任。",
+                  "pinyin": "wǒ rènwéi bǎohù huánjìng shì měi ge rén de zérèn",
+                  "translation": "I believe protecting the environment is everyone's responsibility.",
+                  "audio": "hsk7l1-b2.mp3"
+                },
+                {
+                  "id": "b3",
+                  "language": "en",
+                  "text": "Renwei means to believe or to consider. Baohu means to protect and huanjing means environment. Zeren means responsibility; this sentence literally says is every person's.",
+                  "say": "Ren-way means to believe or to consider. Bao-hoo means to protect and hwan-jing means environment. Zeh-ren means responsibility; this sentence literally says is every person's.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk7l1-b3.mp3"
+                },
+                {
+                  "id": "b4",
+                  "language": "zh",
+                  "text": "一方面科技让生活方便，另一方面它也带来问题。",
+                  "pinyin": "yì fāngmiàn kējì ràng shēnghuó fāngbiàn, lìng yì fāngmiàn tā yě dàilái wèntí",
+                  "translation": "On one hand technology makes life convenient; on the other hand it also brings problems.",
+                  "audio": "hsk7l1-b4.mp3"
+                },
+                {
+                  "id": "b5",
+                  "language": "en",
+                  "text": "Yi fangmian means on one hand and ling yi fangmian introduces the other side. Keji means technology and fangbian means convenient. Dailai means to bring about.",
+                  "say": "Ee fang-myen means on one hand and ling ee fang-myen introduces the other side. Keh-jee means technology and fang-byen means convenient. Dai-lai means to bring about.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk7l1-b5.mp3"
+                },
+                {
+                  "id": "b6",
+                  "language": "zh",
+                  "text": "即使发展很快，我们也不能浪费资源。",
+                  "pinyin": "jíshǐ fāzhǎn hěn kuài, wǒmen yě bù néng làngfèi zīyuán",
+                  "translation": "Even if development is fast, we cannot waste resources.",
+                  "audio": "hsk7l1-b6.mp3"
+                },
+                {
+                  "id": "b7",
+                  "language": "en",
+                  "text": "Jishi means even if and often pairs with ye, meaning also or still. Fazhan means development, langfei means to waste, and ziyuan means resources.",
+                  "say": "Jee-shr means even if and often pairs with yeh, meaning also or still. Fa-jan means development, lang-fay means to waste, and dzee-ywen means resources.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk7l1-b7.mp3"
+                },
+                {
+                  "id": "b8",
+                  "language": "zh",
+                  "text": "这个看法有道理，不过还需要更多证据。",
+                  "pinyin": "zhège kànfǎ yǒu dàolǐ, búguò hái xūyào gèng duō zhèngjù",
+                  "translation": "This view makes sense, but more evidence is still needed.",
+                  "audio": "hsk7l1-b8.mp3"
+                },
+                {
+                  "id": "b9",
+                  "language": "en",
+                  "text": "Kanfa means a view or an opinion and you daoli means reasonable. Xuyau means to need and zhengju means evidence. Buguo makes the disagreement sound gentle.",
+                  "say": "Kan-fah means a view or an opinion and yo dow-lee means reasonable. Shyoo-yow means to need and jeng-jyoo means evidence. Boo-gwo makes the disagreement sound gentle.",
+                  "pinyin": "",
+                  "translation": "",
+                  "audio": "hsk7l1-b9.mp3"
+                },
+                {
+                  "id": "b10",
+                  "language": "zh",
+                  "text": "总的来说，这个决定值得支持。",
+                  "pinyin": "zǒngde lái shuō, zhège juédìng zhídé zhīchí",
+                  "translation": "Overall, this decision deserves support.",
+                  "audio": "hsk7l1-b10.mp3"
+                }
+              ],
+              "vocabulary": [
+                { "id": "v1", "hanzi": "观点", "pinyin": "guāndiǎn", "english": "viewpoint", "audio": "hsk7l1-v1.mp3" },
+                { "id": "v2", "hanzi": "认为", "pinyin": "rènwéi", "english": "to believe; to consider", "audio": "hsk7l1-v2.mp3" },
+                { "id": "v3", "hanzi": "责任", "pinyin": "zérèn", "english": "responsibility", "audio": "hsk7l1-v3.mp3" },
+                { "id": "v4", "hanzi": "环境", "pinyin": "huánjìng", "english": "environment", "audio": "hsk7l1-v4.mp3" },
+                { "id": "v5", "hanzi": "保护", "pinyin": "bǎohù", "english": "to protect", "audio": "hsk7l1-v5.mp3" },
+                { "id": "v6", "hanzi": "科技", "pinyin": "kējì", "english": "technology", "audio": "hsk7l1-v6.mp3" },
+                { "id": "v7", "hanzi": "发展", "pinyin": "fāzhǎn", "english": "development", "audio": "hsk7l1-v7.mp3" },
+                { "id": "v8", "hanzi": "影响", "pinyin": "yǐngxiǎng", "english": "influence; to affect", "audio": "hsk7l1-v8.mp3" },
+                { "id": "v9", "hanzi": "资源", "pinyin": "zīyuán", "english": "resources", "audio": "hsk7l1-v9.mp3" },
+                { "id": "v10", "hanzi": "浪费", "pinyin": "làngfèi", "english": "to waste", "audio": "hsk7l1-v10.mp3" },
+                { "id": "v11", "hanzi": "即使", "pinyin": "jíshǐ", "english": "even if", "audio": "hsk7l1-v11.mp3" },
+                { "id": "v12", "hanzi": "因此", "pinyin": "yīncǐ", "english": "therefore", "audio": "hsk7l1-v12.mp3" },
+                { "id": "v13", "hanzi": "证据", "pinyin": "zhèngjù", "english": "evidence", "audio": "hsk7l1-v13.mp3" },
+                { "id": "v14", "hanzi": "值得", "pinyin": "zhídé", "english": "to be worth; to deserve", "audio": "hsk7l1-v14.mp3" },
+                { "id": "v15", "hanzi": "结论", "pinyin": "jiélùn", "english": "conclusion", "audio": "hsk7l1-v15.mp3" }
+              ],
+              "sentences": [
+                { "id": "s1", "hanzi": "我认为这个观点有道理。", "pinyin": "wǒ rènwéi zhège guāndiǎn yǒu dàolǐ", "english": "I think this viewpoint makes sense.", "audio": "hsk7l1-s1.mp3" },
+                { "id": "s2", "hanzi": "保护环境是每个人的责任。", "pinyin": "bǎohù huánjìng shì měi ge rén de zérèn", "english": "Protecting the environment is everyone's responsibility.", "audio": "hsk7l1-s2.mp3" },
+                { "id": "s3", "hanzi": "一方面方便，另一方面有问题。", "pinyin": "yì fāngmiàn fāngbiàn, lìng yì fāngmiàn yǒu wèntí", "english": "On one hand it is convenient; on the other hand there are problems.", "audio": "hsk7l1-s3.mp3" },
+                { "id": "s4", "hanzi": "即使很贵，也值得买。", "pinyin": "jíshǐ hěn guì, yě zhídé mǎi", "english": "Even if it is expensive, it is worth buying.", "audio": "hsk7l1-s4.mp3" },
+                { "id": "s5", "hanzi": "科技发展影响我们的生活。", "pinyin": "kējì fāzhǎn yǐngxiǎng wǒmen de shēnghuó", "english": "Technological development affects our lives.", "audio": "hsk7l1-s5.mp3" },
+                { "id": "s6", "hanzi": "我们不应该浪费资源。", "pinyin": "wǒmen bù yīnggāi làngfèi zīyuán", "english": "We should not waste resources.", "audio": "hsk7l1-s6.mp3" },
+                { "id": "s7", "hanzi": "还需要更多证据。", "pinyin": "hái xūyào gèng duō zhèngjù", "english": "More evidence is still needed.", "audio": "hsk7l1-s7.mp3" },
+                { "id": "s8", "hanzi": "总的来说，这个结论合理。", "pinyin": "zǒngde lái shuō, zhège jiélùn hélǐ", "english": "Overall, this conclusion is reasonable.", "audio": "hsk7l1-s8.mp3" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

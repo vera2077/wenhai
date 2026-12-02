@@ -1,0 +1,1686 @@
+{
+  "level": 2,
+  "unitId": "hsk2-u1",
+  "lessons": [
+    {
+      "id": "exam-l2-l01",
+      "title": "First Steps: Sounds, Hobbies and New Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word a is a small sound you make when you are surprised, a bit like saying ah in English. It can also soften the tone of a whole sentence.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l01-b1.mp3",
+          "say": "The word ah is a small sound you make when you are surprised, a bit like saying ah in English. It can also soften the tone of a whole sentence."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "你的爱好是什么？",
+          "pinyin": "Nǐ de àihào shì shénme?",
+          "translation": "What is your hobby?",
+          "audio": "exam-l2-l01-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To talk about a hobby, use àihào. The word ài means love and hào means liking, so together they point to something you enjoy doing often.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l01-b3.mp3",
+          "say": "To talk about a hobby, use eye how. The word eye means love and how means liking, so together they point to something you enjoy doing often."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我喜欢白色，这个包是白色的。",
+          "pinyin": "Wǒ xǐhuan báisè, zhège bāo shì báisè de.",
+          "translation": "I like white; this bag is white.",
+          "audio": "exam-l2-l01-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The word bān can mean a class or a group of people who work together. You can also hear it when talking about a work shift.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l01-b5.mp3",
+          "say": "The word ban can mean a class or a group of people who work together. You can also hear it when talking about a work shift."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我们班有一个新同学。",
+          "pinyin": "Wǒmen bān yǒu yí ge xīn tóngxué.",
+          "translation": "Our class has a new classmate.",
+          "audio": "exam-l2-l01-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Use bāng or bāngmáng when you help someone. Bāng is the short form, while bāngmáng is the fuller way to say lend a hand.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l01-b7.mp3",
+          "say": "Use bang or bang mahng when you help someone. Bang is the short form, while bang mahng is the fuller way to say lend a hand."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "请你帮我一个忙，好吗？",
+          "pinyin": "Qǐng nǐ bāng wǒ yí ge máng, hǎo ma?",
+          "translation": "Please do me a favor, okay?",
+          "audio": "exam-l2-l01-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "A bāo is a bag or a package, and the verb bāo means to wrap things up. The same sound works nicely for both ideas.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l01-b9.mp3",
+          "say": "A bow is a bag or a package, and the verb bow means to wrap things up. The same sound works nicely for both ideas."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这个包里有一个本子和一支笔。",
+          "pinyin": "Zhège bāo lǐ yǒu yí ge běnzi hé yì zhī bǐ.",
+          "translation": "In this bag there is a notebook and a pen.",
+          "audio": "exam-l2-l01-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Use bǐ when you compare two things, and that same sound bǐ also names a pen. The words around it tell you which meaning is meant.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l01-b11.mp3",
+          "say": "Use bee when you compare two things, and that same sound bee also names a pen. The words around it tell you which meaning is meant."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这支笔比那支长。",
+          "pinyin": "Zhè zhī bǐ bǐ nà zhī cháng.",
+          "translation": "This pen is longer than that one.",
+          "audio": "exam-l2-l01-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "啊",
+          "pinyin": "a",
+          "english": "an interjection of surprise or emphasis, like ah",
+          "audio": "exam-l2-l01-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "爱好",
+          "pinyin": "àihào",
+          "english": "a hobby or something a person enjoys doing",
+          "audio": "exam-l2-l01-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "白色",
+          "pinyin": "báisè",
+          "english": "the color white",
+          "audio": "exam-l2-l01-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "班",
+          "pinyin": "bān",
+          "english": "a class, a group, or a work shift",
+          "audio": "exam-l2-l01-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "帮",
+          "pinyin": "bāng",
+          "english": "to help or assist someone",
+          "audio": "exam-l2-l01-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "帮忙",
+          "pinyin": "bāngmáng",
+          "english": "to give a hand or do a favor",
+          "audio": "exam-l2-l01-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "english": "a bag or parcel, or to wrap something",
+          "audio": "exam-l2-l01-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "本子",
+          "pinyin": "běnzi",
+          "english": "a notebook or small booklet",
+          "audio": "exam-l2-l01-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "english": "to compare, or than in comparisons",
+          "audio": "exam-l2-l01-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "english": "a pen or other writing tool",
+          "audio": "exam-l2-l01-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "别",
+          "pinyin": "bié",
+          "english": "do not; used to tell someone not to do something",
+          "audio": "exam-l2-l01-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "不好意思",
+          "pinyin": "bù hǎoyìsi",
+          "english": "a little embarrassed or apologetic",
+          "audio": "exam-l2-l01-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "不错",
+          "pinyin": "búcuò",
+          "english": "quite good or not bad at all",
+          "audio": "exam-l2-l01-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "english": "long in length",
+          "audio": "exam-l2-l01-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "车站",
+          "pinyin": "chēzhàn",
+          "english": "a station or bus stop",
+          "audio": "exam-l2-l01-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "出",
+          "pinyin": "chū",
+          "english": "to go out or come out",
+          "audio": "exam-l2-l01-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "english": "a bed",
+          "audio": "exam-l2-l01-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "出国",
+          "pinyin": "chūguó",
+          "english": "to go abroad or leave the country",
+          "audio": "exam-l2-l01-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "出来",
+          "pinyin": "chūlái",
+          "english": "to come out or emerge",
+          "audio": "exam-l2-l01-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "出门",
+          "pinyin": "chūmén",
+          "english": "to leave home or go outside",
+          "audio": "exam-l2-l01-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "啊，你的爱好是什么？",
+          "pinyin": "Ā, nǐ de àihào shì shénme?",
+          "english": "Ah, what is your hobby?",
+          "audio": "exam-l2-l01-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我床边的本子是白色的。",
+          "pinyin": "Wǒ chuáng biān de běnzi shì báisè de.",
+          "english": "The notebook beside my bed is white.",
+          "audio": "exam-l2-l01-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他们在一个班学习。",
+          "pinyin": "Tāmen zài yí ge bān xuéxí.",
+          "english": "They study in the same class.",
+          "audio": "exam-l2-l01-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "请你帮我一下。",
+          "pinyin": "Qǐng nǐ bāng wǒ yíxià.",
+          "english": "Please give me a hand.",
+          "audio": "exam-l2-l01-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "谢谢你来帮忙。",
+          "pinyin": "Xièxie nǐ lái bāngmáng.",
+          "english": "Thanks for coming to help.",
+          "audio": "exam-l2-l01-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这个包很漂亮。",
+          "pinyin": "Zhège bāo hěn piàoliang.",
+          "english": "This bag is very pretty.",
+          "audio": "exam-l2-l01-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我买了一支笔和一个本子。",
+          "pinyin": "Wǒ mǎi le yì zhī bǐ hé yí ge běnzi.",
+          "english": "I bought a pen and a notebook.",
+          "audio": "exam-l2-l01-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这支笔比那支长。",
+          "pinyin": "Zhè zhī bǐ bǐ nà zhī cháng.",
+          "english": "This pen is longer than that one.",
+          "audio": "exam-l2-l01-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "别出门，外面下雨。",
+          "pinyin": "Bié chūmén, wàimiàn xià yǔ.",
+          "english": "Do not go out; it is raining outside.",
+          "audio": "exam-l2-l01-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "不好意思，我来晚了。",
+          "pinyin": "Bù hǎoyìsi, wǒ lái wǎn le.",
+          "english": "Sorry, I arrived late.",
+          "audio": "exam-l2-l01-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这部电影真不错。",
+          "pinyin": "Zhè bù diànyǐng zhēn búcuò.",
+          "english": "This movie is really not bad.",
+          "audio": "exam-l2-l01-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他出了车站，出来后出国了。",
+          "pinyin": "Tā chū le chēzhàn, chūlái hòu chūguó le.",
+          "english": "He left the station, came out, and went abroad.",
+          "audio": "exam-l2-l01-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l2-l02",
+      "title": "Getting Around: Words, Waiting and Ways to Travel",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The word chūqù means to go out. It is built from chū, to go out, and qù, to go. Together they point to heading outside.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l02-b1.mp3",
+          "say": "The word choo chyoo means to go out. It is built from choo, to go out, and chyoo, to go. Together they point to heading outside."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "你想出去吗？",
+          "pinyin": "Nǐ xiǎng chūqù ma?",
+          "translation": "Do you want to go out?",
+          "audio": "exam-l2-l02-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A cí is a single word or term. When you learn a language, you gather new cí the way you gather new tools.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l02-b3.mp3",
+          "say": "A tsee is a single word or term. When you learn a language, you gather new tsee the way you gather new tools."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这个词我经常用。",
+          "pinyin": "Zhège cí wǒ jīngcháng yòng.",
+          "translation": "I use this word often.",
+          "audio": "exam-l2-l02-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Use cì to count how many times something happens. Three times in Chinese is sān cì.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l02-b5.mp3",
+          "say": "Use tsuh to count how many times something happens. Three times in Chinese is sahn tsuh."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我去过三次那个饭馆。",
+          "pinyin": "Wǒ qù guo sān cì nàge fànguǎn.",
+          "translation": "I have been to that restaurant three times.",
+          "audio": "exam-l2-l02-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The word cóng means from. Combine it with xiǎo, small, and you get cóngxiǎo, meaning from childhood onward.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l02-b7.mp3",
+          "say": "The word tsohng means from. Combine it with shyaow, small, and you get tsohng shyaow, meaning from childhood onward."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我从小就坐地铁。",
+          "pinyin": "Wǒ cóngxiǎo jiù zuò dìtiě.",
+          "translation": "I have ridden the subway since childhood.",
+          "audio": "exam-l2-l02-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Cuò means wrong. If you make a mistake, you can say wǒ shuō cuò le, meaning I said it wrong.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l02-b9.mp3",
+          "say": "Tswoh means wrong. If you make a mistake, you can say woh shwoh tswoh luh, meaning I said it wrong."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "对不起，我说错了。",
+          "pinyin": "Duìbuqǐ, wǒ shuō cuò le.",
+          "translation": "Sorry, I said it wrong.",
+          "audio": "exam-l2-l02-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Dǎ is a busy little verb. It can mean to hit, to call, or to do an action. Dǎchē is to take a taxi and dǎkāi is to open.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l02-b11.mp3",
+          "say": "Dah is a busy little verb. It can mean to hit, to call, or to do an action. Dah cheh is to take a taxi and dah kai is to open."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "请打开门，我们打车去。",
+          "pinyin": "Qǐng dǎkāi mén, wǒmen dǎchē qù.",
+          "translation": "Please open the door; we will take a taxi.",
+          "audio": "exam-l2-l02-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "出去",
+          "pinyin": "chūqù",
+          "english": "to go out or head outside",
+          "audio": "exam-l2-l02-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "词",
+          "pinyin": "cí",
+          "english": "a word or a short term",
+          "audio": "exam-l2-l02-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "次",
+          "pinyin": "cì",
+          "english": "a time, as in how many times something happens",
+          "audio": "exam-l2-l02-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "english": "from, marking a starting point",
+          "audio": "exam-l2-l02-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "从小",
+          "pinyin": "cóngxiǎo",
+          "english": "from childhood; since one was small",
+          "audio": "exam-l2-l02-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "english": "wrong or mistaken",
+          "audio": "exam-l2-l02-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "english": "to hit, to call, or to perform an action",
+          "audio": "exam-l2-l02-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "打车",
+          "pinyin": "dǎchē",
+          "english": "to hail or take a taxi",
+          "audio": "exam-l2-l02-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "打开",
+          "pinyin": "dǎkāi",
+          "english": "to open something",
+          "audio": "exam-l2-l02-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "但",
+          "pinyin": "dàn",
+          "english": "but, joining two contrasting ideas",
+          "audio": "exam-l2-l02-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "english": "but or however, a fuller form of but",
+          "audio": "exam-l2-l02-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "得",
+          "pinyin": "de",
+          "english": "a particle linking a verb to its result or manner",
+          "audio": "exam-l2-l02-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "地",
+          "pinyin": "de",
+          "english": "a particle that turns a word into a manner adverb",
+          "audio": "exam-l2-l02-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "等",
+          "pinyin": "děng",
+          "english": "to wait or wait for",
+          "audio": "exam-l2-l02-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "english": "to order food, or a point in time",
+          "audio": "exam-l2-l02-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "english": "an underground railway or metro",
+          "audio": "exam-l2-l02-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "动",
+          "pinyin": "dòng",
+          "english": "to move or stir",
+          "audio": "exam-l2-l02-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "english": "to understand or comprehend",
+          "audio": "exam-l2-l02-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn",
+          "english": "a small restaurant or eating place",
+          "audio": "exam-l2-l02-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "飞",
+          "pinyin": "fēi",
+          "english": "to fly through the air",
+          "audio": "exam-l2-l02-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我想出去，但外面下雨。",
+          "pinyin": "Wǒ xiǎng chūqù, dàn wàimiàn xià yǔ.",
+          "english": "I want to go out, but it is raining outside.",
+          "audio": "exam-l2-l02-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这个词的用法很难。",
+          "pinyin": "Zhège cí de yòngfǎ hěn nán.",
+          "english": "The way this word is used is difficult.",
+          "audio": "exam-l2-l02-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我去了三次那个饭馆。",
+          "pinyin": "Wǒ qù le sān cì nàge fànguǎn.",
+          "english": "I went to that restaurant three times.",
+          "audio": "exam-l2-l02-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他从学校回家。",
+          "pinyin": "Tā cóng xuéxiào huí jiā.",
+          "english": "He returns home from school.",
+          "audio": "exam-l2-l02-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我从小就喜欢坐地铁。",
+          "pinyin": "Wǒ cóngxiǎo jiù xǐhuan zuò dìtiě.",
+          "english": "I have liked riding the subway since I was little.",
+          "audio": "exam-l2-l02-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "对不起，我说错了。",
+          "pinyin": "Duìbuqǐ, wǒ shuō cuò le.",
+          "english": "Sorry, I said it wrong.",
+          "audio": "exam-l2-l02-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "我给你打电话。",
+          "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+          "english": "I will give you a phone call.",
+          "audio": "exam-l2-l02-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "请打开门，然后打车去机场。",
+          "pinyin": "Qǐng dǎkāi mén, ránhòu dǎchē qù jīchǎng.",
+          "english": "Please open the door, then take a taxi to the airport.",
+          "audio": "exam-l2-l02-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他跑得很快，球飞得更高。",
+          "pinyin": "Tā pǎo de hěn kuài, qiú fēi de gèng gāo.",
+          "english": "He runs fast, but the ball flies even higher.",
+          "audio": "exam-l2-l02-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "她认真地写字，也不动。",
+          "pinyin": "Tā rènzhēn de xiězì, yě bú dòng.",
+          "english": "She writes carefully and stays perfectly still.",
+          "audio": "exam-l2-l02-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我等了你一个小时，但是你没来。",
+          "pinyin": "Wǒ děng le nǐ yí ge xiǎoshí, dànshì nǐ méi lái.",
+          "english": "I waited an hour for you, but you did not come.",
+          "audio": "exam-l2-l02-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我们点菜的时候，他懂我的意思。",
+          "pinyin": "Wǒmen diǎn cài de shíhou, tā dǒng wǒ de yìsi.",
+          "english": "When we ordered the dishes, he understood what I meant.",
+          "audio": "exam-l2-l02-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l2-l03",
+      "title": "People and Places: Describing the World Around You",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Gāo means tall or high. Use it for a person's height or for a tall building.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l03-b1.mp3",
+          "say": "Gow means tall or high. Use it for a person's height or for a tall building."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他个子很高。",
+          "pinyin": "Tā gèzi hěn gāo.",
+          "translation": "He is very tall.",
+          "audio": "exam-l2-l03-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To tell someone something, use gàosu. It is a gentle way of sharing information with a friend.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l03-b3.mp3",
+          "say": "To tell someone something, use gow soo. It is a gentle way of sharing information with a friend."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "请你告诉我你的爱好。",
+          "pinyin": "Qǐng nǐ gàosu wǒ nǐ de àihào.",
+          "translation": "Please tell me your hobby.",
+          "audio": "exam-l2-l03-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Gēn means with, as when you go somewhere with a friend. It can also mean to follow someone.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l03-b5.mp3",
+          "say": "Gen means with, as when you go somewhere with a friend. It can also mean to follow someone."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我跟你一起去。",
+          "pinyin": "Wǒ gēn nǐ yìqǐ qù.",
+          "translation": "I will go together with you.",
+          "audio": "exam-l2-l03-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The word guò has two lives here. As guo it marks past experience, and as guò it means to cross or pass.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l03-b7.mp3",
+          "say": "The word gwoh has two lives here. As gwoh it marks past experience, and as gwoh it means to cross or pass."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我去过北京，也过过马路。",
+          "pinyin": "Wǒ qù guo Běijīng, yě guò guo mǎlù.",
+          "translation": "I have been to Beijing, and I have crossed the road too.",
+          "audio": "exam-l2-l03-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Colors matter here. Hóngsè is red, hēisè is black, and hóngchá is the tea that English calls black tea.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l03-b9.mp3",
+          "say": "Colors matter here. Hohng seh is red, hay seh is black, and hohng chah is the tea that English calls black tea."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我喜欢红色和红茶。",
+          "pinyin": "Wǒ xǐhuan hóngsè hé hóngchá.",
+          "translation": "I like red and black tea.",
+          "audio": "exam-l2-l03-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Huà can mean a drawing, and huā is a flower. The same sound also means to spend money, so listen for the sentence around it.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l03-b11.mp3",
+          "say": "Hwah can mean a drawing, and hwah is a flower. The same sound also means to spend money, so listen for the sentence around it."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我画了一朵花。",
+          "pinyin": "Wǒ huà le yì duǒ huā.",
+          "translation": "I drew a flower.",
+          "audio": "exam-l2-l03-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "english": "tall or high",
+          "audio": "exam-l2-l03-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "english": "to tell or inform someone",
+          "audio": "exam-l2-l03-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "高中",
+          "pinyin": "gāozhōng",
+          "english": "senior high school",
+          "audio": "exam-l2-l03-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "english": "with, or to follow along",
+          "audio": "exam-l2-l03-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "个子",
+          "pinyin": "gèzi",
+          "english": "a person's height or build",
+          "audio": "exam-l2-l03-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "公交车",
+          "pinyin": "gōngjiāochē",
+          "english": "a public bus",
+          "audio": "exam-l2-l03-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "过",
+          "pinyin": "guo",
+          "english": "a particle marking past experience",
+          "audio": "exam-l2-l03-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "过",
+          "pinyin": "guò",
+          "english": "to cross, pass, or spend time",
+          "audio": "exam-l2-l03-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "过来",
+          "pinyin": "guòlái",
+          "english": "to come over toward the speaker",
+          "audio": "exam-l2-l03-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "过年",
+          "pinyin": "guònián",
+          "english": "to celebrate the New Year",
+          "audio": "exam-l2-l03-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "过去",
+          "pinyin": "guòqù",
+          "english": "to go over, or the past",
+          "audio": "exam-l2-l03-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "还是",
+          "pinyin": "háishi",
+          "english": "or, used when offering a choice",
+          "audio": "exam-l2-l03-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "黑色",
+          "pinyin": "hēisè",
+          "english": "the color black",
+          "audio": "exam-l2-l03-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "红茶",
+          "pinyin": "hóngchá",
+          "english": "red tea, known in English as black tea",
+          "audio": "exam-l2-l03-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "红色",
+          "pinyin": "hóngsè",
+          "english": "the color red",
+          "audio": "exam-l2-l03-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "后面",
+          "pinyin": "hòumiàn",
+          "english": "behind, or the back part",
+          "audio": "exam-l2-l03-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "画",
+          "pinyin": "huà",
+          "english": "to draw, or a painting",
+          "audio": "exam-l2-l03-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "花",
+          "pinyin": "huā",
+          "english": "to spend money or time",
+          "audio": "exam-l2-l03-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "花",
+          "pinyin": "huā",
+          "english": "a flower",
+          "audio": "exam-l2-l03-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "english": "bad, broken, or no longer working",
+          "audio": "exam-l2-l03-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他个子很高，坐在后面。",
+          "pinyin": "Tā gèzi hěn gāo, zuò zài hòumiàn.",
+          "english": "He is tall and sits at the back.",
+          "audio": "exam-l2-l03-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "请你告诉我。",
+          "pinyin": "Qǐng nǐ gàosu wǒ.",
+          "english": "Please tell me.",
+          "audio": "exam-l2-l03-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "我哥哥在高中读书。",
+          "pinyin": "Wǒ gēge zài gāozhōng dúshū.",
+          "english": "My older brother studies at senior high school.",
+          "audio": "exam-l2-l03-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我跟你一起去看画。",
+          "pinyin": "Wǒ gēn nǐ yìqǐ qù kàn huà.",
+          "english": "I will go with you to see the painting.",
+          "audio": "exam-l2-l03-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我坐公交车去学校，常常花很多钱。",
+          "pinyin": "Wǒ zuò gōngjiāochē qù xuéxiào, chángcháng huā hěn duō qián.",
+          "english": "I take the bus to school and often spend a lot of money.",
+          "audio": "exam-l2-l03-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我去过北京。",
+          "pinyin": "Wǒ qù guo Běijīng.",
+          "english": "I have been to Beijing.",
+          "audio": "exam-l2-l03-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "过马路要小心。",
+          "pinyin": "Guò mǎlù yào xiǎoxīn.",
+          "english": "Be careful when crossing the road.",
+          "audio": "exam-l2-l03-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "你过来一下，这朵花很漂亮。",
+          "pinyin": "Nǐ guòlái yíxià, zhè duǒ huā hěn piàoliang.",
+          "english": "Come over here; this flower is very pretty.",
+          "audio": "exam-l2-l03-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我们家过年很热闹。",
+          "pinyin": "Wǒmen jiā guònián hěn rènao.",
+          "english": "Our family celebrates the New Year with great excitement.",
+          "audio": "exam-l2-l03-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他走过去了，门坏了。",
+          "pinyin": "Tā zǒu guòqù le, mén huài le.",
+          "english": "He walked over, and the door broke.",
+          "audio": "exam-l2-l03-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "喝茶还是咖啡？",
+          "pinyin": "Hē chá háishi kāfēi?",
+          "english": "Tea or coffee?",
+          "audio": "exam-l2-l03-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我喜欢红茶和红色，不喜欢黑色。",
+          "pinyin": "Wǒ xǐhuan hóngchá hé hóngsè, bù xǐhuan hēisè.",
+          "english": "I like black tea and the color red, but not black.",
+          "audio": "exam-l2-l03-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l2-l04",
+      "title": "Plans and Places: Travel, School and Ordering",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Huílái means to come back, and huíqù means to go back. The difference is simply the direction of the movement.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l04-b1.mp3",
+          "say": "Hway lie means to come back, and hway chyoo means to go back. The difference is simply the direction of the movement."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我明天回来，你下午回去。",
+          "pinyin": "Wǒ míngtiān huílái, nǐ xiàwǔ huíqù.",
+          "translation": "I will come back tomorrow; you go back in the afternoon.",
+          "audio": "exam-l2-l04-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Jiān is a measure word used for rooms. So yì jiān jiàoshì means one classroom.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l04-b3.mp3",
+          "say": "Jyen is a measure word used for rooms. So yee jyen jyow shih means one classroom."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这是一间教室。",
+          "pinyin": "Zhè shì yì jiān jiàoshì.",
+          "translation": "This is a classroom.",
+          "audio": "exam-l2-l04-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Jiāo means to teach. A jiàoshì is a classroom, the place where teaching takes place.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l04-b5.mp3",
+          "say": "Jyow means to teach. A jyow shih is a classroom, the place where teaching takes place."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "老师教我们，我们进教室。",
+          "pinyin": "Lǎoshī jiāo wǒmen, wǒmen jìn jiàoshì.",
+          "translation": "The teacher teaches us; we enter the classroom.",
+          "audio": "exam-l2-l04-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "At the airport you buy a jīpiào, a plane ticket, and perhaps stay at a jiǔdiàn, a hotel.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l04-b7.mp3",
+          "say": "At the airport you buy a jee pyow, a plane ticket, and perhaps stay at a jyo dyen, a hotel."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我在机场买机票。",
+          "pinyin": "Wǒ zài jīchǎng mǎi jīpiào.",
+          "translation": "I buy a plane ticket at the airport.",
+          "audio": "exam-l2-l04-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Jìde means to remember and jièshào means to introduce. Both come in handy when you meet new people.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l04-b9.mp3",
+          "say": "Jee duh means to remember and jyeh shaw means to introduce. Both come in handy when you meet new people."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我记得你，请介绍一下。",
+          "pinyin": "Wǒ jìde nǐ, qǐng jièshào yíxià.",
+          "translation": "I remember you; please introduce yourself.",
+          "audio": "exam-l2-l04-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Jīngcháng means often. If you often drink coffee, you can say that you jīngcháng hē kāfēi.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l04-b11.mp3",
+          "say": "Jing chahng means often. If you often drink coffee, you can say that you jing chahng heh kah fay."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "我经常喝咖啡，也经常考试。",
+          "pinyin": "Wǒ jīngcháng hē kāfēi, yě jīngcháng kǎoshì.",
+          "translation": "I often drink coffee, and I often take exams.",
+          "audio": "exam-l2-l04-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "回来",
+          "pinyin": "huílái",
+          "english": "to come back to where one was",
+          "audio": "exam-l2-l04-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "回去",
+          "pinyin": "huíqù",
+          "english": "to go back to where one came from",
+          "audio": "exam-l2-l04-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "间",
+          "pinyin": "jiān",
+          "english": "a measure word for rooms",
+          "audio": "exam-l2-l04-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "教",
+          "pinyin": "jiāo",
+          "english": "to teach or instruct",
+          "audio": "exam-l2-l04-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "english": "a classroom or teaching room",
+          "audio": "exam-l2-l04-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "机场",
+          "pinyin": "jīchǎng",
+          "english": "an airport",
+          "audio": "exam-l2-l04-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "记得",
+          "pinyin": "jìde",
+          "english": "to remember or keep in mind",
+          "audio": "exam-l2-l04-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "english": "to introduce a person or thing",
+          "audio": "exam-l2-l04-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "english": "to enter or go inside",
+          "audio": "exam-l2-l04-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "english": "near or close by",
+          "audio": "exam-l2-l04-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "经常",
+          "pinyin": "jīngcháng",
+          "english": "often or frequently",
+          "audio": "exam-l2-l04-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "进来",
+          "pinyin": "jìnlái",
+          "english": "to come in",
+          "audio": "exam-l2-l04-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "进去",
+          "pinyin": "jìnqù",
+          "english": "to go in",
+          "audio": "exam-l2-l04-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "机票",
+          "pinyin": "jīpiào",
+          "english": "a ticket for a flight",
+          "audio": "exam-l2-l04-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "english": "then, just, or only",
+          "audio": "exam-l2-l04-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "酒店",
+          "pinyin": "jiǔdiàn",
+          "english": "a hotel or guesthouse",
+          "audio": "exam-l2-l04-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "english": "coffee as a drink",
+          "audio": "exam-l2-l04-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "english": "to begin or to start",
+          "audio": "exam-l2-l04-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "开学",
+          "pinyin": "kāixué",
+          "english": "the opening of a school term",
+          "audio": "exam-l2-l04-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "考",
+          "pinyin": "kǎo",
+          "english": "to test or to take a test",
+          "audio": "exam-l2-l04-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他明天回来。",
+          "pinyin": "Tā míngtiān huílái.",
+          "english": "He will come back tomorrow.",
+          "audio": "exam-l2-l04-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "我下午回去。",
+          "pinyin": "Wǒ xiàwǔ huíqù.",
+          "english": "I will go back in the afternoon.",
+          "audio": "exam-l2-l04-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这是一间教室，请进。",
+          "pinyin": "Zhè shì yì jiān jiàoshì, qǐng jìn.",
+          "english": "This is a classroom; please come in.",
+          "audio": "exam-l2-l04-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "她教我们汉语。",
+          "pinyin": "Tā jiāo wǒmen Hànyǔ.",
+          "english": "She teaches us Chinese.",
+          "audio": "exam-l2-l04-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我在机场等你。",
+          "pinyin": "Wǒ zài jīchǎng děng nǐ.",
+          "english": "I will wait for you at the airport.",
+          "audio": "exam-l2-l04-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我记得你的名字。",
+          "pinyin": "Wǒ jìde nǐ de míngzi.",
+          "english": "I remember your name.",
+          "audio": "exam-l2-l04-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "请你介绍一下。",
+          "pinyin": "Qǐng nǐ jièshào yíxià.",
+          "english": "Please introduce yourself.",
+          "audio": "exam-l2-l04-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "请进来，我们进去看看。",
+          "pinyin": "Qǐng jìnlái, wǒmen jìnqù kànkan.",
+          "english": "Please come in; let us go in and take a look.",
+          "audio": "exam-l2-l04-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "学校离这里很近。",
+          "pinyin": "Xuéxiào lí zhèlǐ hěn jìn.",
+          "english": "The school is very near here.",
+          "audio": "exam-l2-l04-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我经常喝咖啡。",
+          "pinyin": "Wǒ jīngcháng hē kāfēi.",
+          "english": "I often drink coffee.",
+          "audio": "exam-l2-l04-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "课马上开始，就要开学了。",
+          "pinyin": "Kè mǎshàng kāishǐ, jiù yào kāixué le.",
+          "english": "Class starts soon; the new term is about to begin.",
+          "audio": "exam-l2-l04-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "我考过了，就买机票去酒店。",
+          "pinyin": "Wǒ kǎo guò le, jiù mǎi jīpiào qù jiǔdiàn.",
+          "english": "Once I have taken the exam, I will buy a plane ticket and go to the hotel.",
+          "audio": "exam-l2-l04-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l2-l05",
+      "title": "Everyday Details: Speed, Feelings and Places",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Kǎoshì is an exam. It joins kǎo, to test, and shì, a word you may recall from expressions of agreement.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l05-b1.mp3",
+          "say": "Kow shih is an exam. It joins kow, to test, and shih, a word you may recall from expressions of agreement."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我明天考试，你可能也考。",
+          "pinyin": "Wǒ míngtiān kǎoshì, nǐ kěnéng yě kǎo.",
+          "translation": "I have an exam tomorrow; you may take one too.",
+          "audio": "exam-l2-l05-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Kuài means fast and màn means slow. Add lè to kuài and you get kuàilè, meaning happy, a word often heard at birthdays.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l05-b3.mp3",
+          "say": "Kwai means fast and mahn means slow. Add luh to kwai and you get kwai luh, meaning happy, a word often heard at birthdays."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "跑得快，走得慢。",
+          "pinyin": "Pǎo de kuài, zǒu de màn.",
+          "translation": "Run fast, walk slowly.",
+          "audio": "exam-l2-l05-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Kuàiyào means soon, and it often sits right before a verb. If it is about to rain, you can say kuàiyào xià yǔ le.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l05-b5.mp3",
+          "say": "Kwai yow means soon, and it often sits right before a verb. If it is about to rain, you can say kwai yow shya yoo luh."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "快要考试了，我很累。",
+          "pinyin": "Kuàiyào kǎoshì le, wǒ hěn lèi.",
+          "translation": "The exam is coming soon; I am tired.",
+          "audio": "exam-l2-l05-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Colors return with lǜsè, green, and lǜchá, green tea. Tea and travel begin with similar sounds, so listen carefully.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l05-b7.mp3",
+          "say": "Colors return with lyoo seh, green, and lyoo chah, green tea. Tea and travel begin with similar sounds, so listen carefully."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我喜欢绿茶和绿色。",
+          "pinyin": "Wǒ xǐhuan lǜchá hé lǜsè.",
+          "translation": "I like green tea and the color green.",
+          "audio": "exam-l2-l05-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Lù is a road and lùshang means on the road. When you are on your way somewhere, you are lùshang.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l05-b9.mp3",
+          "say": "Loo is a road and loo shahng means on the road. When you are on your way somewhere, you are loo shahng."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我在路上，每天都很忙。",
+          "pinyin": "Wǒ zài lùshang, měi tiān dōu hěn máng.",
+          "translation": "I am on the road, busy every day.",
+          "audio": "exam-l2-l05-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Use měi to say each or every. Méi yìsi means not interesting, so a very long road can be méi yìsi.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l2-l05-b11.mp3",
+          "say": "Use may to say each or every. May yee suh means not interesting, so a very long road can be may yee suh."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这条路没意思，门在哪里？",
+          "pinyin": "Zhè tiáo lù méi yìsi, mén zài nǎlǐ?",
+          "translation": "This road is boring; where is the gate?",
+          "audio": "exam-l2-l05-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "考试",
+          "pinyin": "kǎoshì",
+          "english": "an exam, or the act of taking one",
+          "audio": "exam-l2-l05-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "可能",
+          "pinyin": "kěnéng",
+          "english": "possibly or perhaps",
+          "audio": "exam-l2-l05-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "english": "fast or quick",
+          "audio": "exam-l2-l05-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "快乐",
+          "pinyin": "kuàilè",
+          "english": "happy or cheerful",
+          "audio": "exam-l2-l05-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "快要",
+          "pinyin": "kuàiyào",
+          "english": "soon or about to happen",
+          "audio": "exam-l2-l05-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "裤子",
+          "pinyin": "kùzi",
+          "english": "trousers or pants",
+          "audio": "exam-l2-l05-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "篮球",
+          "pinyin": "lánqiú",
+          "english": "the sport of basketball",
+          "audio": "exam-l2-l05-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "english": "tired or weary",
+          "audio": "exam-l2-l05-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "离",
+          "pinyin": "lí",
+          "english": "to be at a distance from, or from",
+          "audio": "exam-l2-l05-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "里面",
+          "pinyin": "lǐmiàn",
+          "english": "the inside or interior",
+          "audio": "exam-l2-l05-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "english": "a building or a floor of one",
+          "audio": "exam-l2-l05-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "路",
+          "pinyin": "lù",
+          "english": "a road, street, or route",
+          "audio": "exam-l2-l05-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "绿茶",
+          "pinyin": "lǜchá",
+          "english": "green tea",
+          "audio": "exam-l2-l05-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "绿色",
+          "pinyin": "lǜsè",
+          "english": "the color green",
+          "audio": "exam-l2-l05-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "路上",
+          "pinyin": "lùshang",
+          "english": "on the road or on the way",
+          "audio": "exam-l2-l05-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "english": "to travel for pleasure",
+          "audio": "exam-l2-l05-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "english": "slow or unhurried",
+          "audio": "exam-l2-l05-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "每",
+          "pinyin": "měi",
+          "english": "each or every",
+          "audio": "exam-l2-l05-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "没意思",
+          "pinyin": "méi yìsi",
+          "english": "boring or not interesting",
+          "audio": "exam-l2-l05-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "门",
+          "pinyin": "mén",
+          "english": "a door or gate",
+          "audio": "exam-l2-l05-v20.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我明天考试。",
+          "pinyin": "Wǒ míngtiān kǎoshì.",
+          "english": "I have an exam tomorrow.",
+          "audio": "exam-l2-l05-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他可能来。",
+          "pinyin": "Tā kěnéng lái.",
+          "english": "He may come.",
+          "audio": "exam-l2-l05-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "跑得快，走得慢。",
+          "pinyin": "Pǎo de kuài, zǒu de màn.",
+          "english": "Run fast, walk slowly.",
+          "audio": "exam-l2-l05-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "生日快乐！",
+          "pinyin": "Shēngrì kuàilè!",
+          "english": "Happy birthday!",
+          "audio": "exam-l2-l05-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "快要下雨了，门还开着。",
+          "pinyin": "Kuàiyào xià yǔ le, mén hái kāizhe.",
+          "english": "It is about to rain, and the door is still open.",
+          "audio": "exam-l2-l05-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "这条裤子很贵。",
+          "pinyin": "Zhè tiáo kùzi hěn guì.",
+          "english": "These trousers are very expensive.",
+          "audio": "exam-l2-l05-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他们打篮球。",
+          "pinyin": "Tāmen dǎ lánqiú.",
+          "english": "They play basketball.",
+          "audio": "exam-l2-l05-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我很累，想喝绿茶。",
+          "pinyin": "Wǒ hěn lèi, xiǎng hē lǜchá.",
+          "english": "I am tired and want to drink green tea.",
+          "audio": "exam-l2-l05-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "学校离家很远。",
+          "pinyin": "Xuéxiào lí jiā hěn yuǎn.",
+          "english": "The school is far from home.",
+          "audio": "exam-l2-l05-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "里面有绿色的篮球。",
+          "pinyin": "Lǐmiàn yǒu lǜsè de lánqiú.",
+          "english": "Inside there is a green basketball.",
+          "audio": "exam-l2-l05-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "我住在三楼，每天都去旅游。",
+          "pinyin": "Wǒ zhù zài sān lóu, měi tiān dōu qù lǚyóu.",
+          "english": "I live on the third floor and travel every day.",
+          "audio": "exam-l2-l05-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这条路很宽，路上没意思。",
+          "pinyin": "Zhè tiáo lù hěn kuān, lùshang méi yìsi.",
+          "english": "This road is wide, but the journey is boring.",
+          "audio": "exam-l2-l05-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

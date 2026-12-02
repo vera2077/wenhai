@@ -1,0 +1,2036 @@
+{
+  "level": 4,
+  "unitId": "hsk4-u1",
+  "lessons": [
+    {
+      "id": "exam-l4-l26",
+      "title": "A Day That Got Rearranged",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Headache is 头痛 (tóu tòng); the evening meal is 晚餐 (wǎn cān). Both come up at the end of a long day.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l26-b1.mp3",
+          "say": "Headache is 头痛 (toe tong); the evening meal is 晚餐 (wahn tsahn). Both come up at the end of a long day."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我晚上头痛，吃了晚餐就想说晚安。",
+          "pinyin": "wǒ wǎn shàng tóu tòng chī le wǎn cān jiù xiǎng shuō wǎn ān",
+          "translation": "In the evening I have a headache; after dinner I just want to say good night.",
+          "audio": "exam-l4-l26-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To postpone is 推迟 (tuī chí); to launch a product is 推出 (tuī chū). They share 推 (tuī), the idea of pushing, but point in different directions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l26-b3.mp3",
+          "say": "To postpone is 推迟 (tway chih); to launch a product is 推出 (tway choo). They share 推 (tway), the idea of pushing, but point in different directions."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "会议推迟了，新手机下个月推出。",
+          "pinyin": "huì yì tuī chí le xīn shǒu jī xià gè yuè tuī chū",
+          "translation": "The meeting was postponed, and the new phone will be launched next month.",
+          "audio": "exam-l4-l26-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "The web family: 网页 (wǎng yè) is a page, 网址 (wǎng zhǐ) is an address, and 网友 (wǎng yǒu) is a friend you meet online.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l26-b5.mp3",
+          "say": "The web family: 网页 (wang yeh) is a page, 网址 (wang jr) is an address, and 网友 (wang yo) is a friend you meet online."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "我在网页上找到网址，还认识了一个网友。",
+          "pinyin": "wǒ zài wǎng yè shàng zhǎo dào wǎng zhǐ hái rèn shi le yí gè wǎng yǒu",
+          "translation": "I found the web address on the page and also met an online friend.",
+          "audio": "exam-l4-l26-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Clean and safe: 卫生 (wèi shēng) means hygiene, while 危险 (wēi xiǎn) means danger. They describe opposite conditions.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l26-b7.mp3",
+          "say": "Clean and safe: 卫生 (way sheng) means hygiene, while 危险 (way shen) means danger. They describe opposite conditions."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这里很卫生，没有危险。",
+          "pinyin": "zhè lǐ hěn wèi shēng méi yǒu wēi xiǎn",
+          "translation": "This place is hygienic and has no danger.",
+          "audio": "exam-l4-l26-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "For taste, 味道 (wèi dào) is the flavor you notice, and 闻 (wén) is the act of smelling. 味道很好 (wèi dào hěn hǎo) means something is delicious.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l26-b9.mp3",
+          "say": "For taste, 味道 (way daw) is the flavor you notice, and 闻 (wen) is the act of smelling. 味道很好 (way daw hen how) means something is delicious."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "这汤味道好，你闻一闻。",
+          "pinyin": "zhè tāng wèi dào hǎo nǐ wén yi wén",
+          "translation": "This soup tastes good; take a smell.",
+          "audio": "exam-l4-l26-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Two words for writing: 文章 (wén zhāng) is an essay, and 文字 (wén zì) is written characters. 完全 (wán quán) means completely and often modifies a verb.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l26-b11.mp3",
+          "say": "Two words for writing: 文章 (wen jang) is an essay, and 文字 (wen dz) is written characters. 完全 (wan chwan) means completely and often modifies a verb."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这篇文章的文字简单，我完全看懂了。",
+          "pinyin": "zhè piān wén zhāng de wén zì jiǎn dān wǒ wán quán kàn dǒng le",
+          "translation": "The wording of this article is simple; I understood it completely.",
+          "audio": "exam-l4-l26-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "头痛",
+          "pinyin": "tóutòng",
+          "english": "ache in the head; headache",
+          "audio": "exam-l4-l26-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "图",
+          "pinyin": "tú",
+          "english": "a drawing, chart, or map",
+          "audio": "exam-l4-l26-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "土",
+          "pinyin": "tǔ",
+          "english": "earth or dirt; soil",
+          "audio": "exam-l4-l26-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "推",
+          "pinyin": "tuī",
+          "english": "to push something away or forward",
+          "audio": "exam-l4-l26-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "推迟",
+          "pinyin": "tuīchí",
+          "english": "to move an event to a later time",
+          "audio": "exam-l4-l26-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "推出",
+          "pinyin": "tuīchū",
+          "english": "to bring a new product out; to launch",
+          "audio": "exam-l4-l26-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "脱",
+          "pinyin": "tuō",
+          "english": "to remove clothing or shoes",
+          "audio": "exam-l4-l26-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "图片",
+          "pinyin": "túpiàn",
+          "english": "a picture or image file",
+          "audio": "exam-l4-l26-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "外出",
+          "pinyin": "wàichū",
+          "english": "to go out; to leave the house",
+          "audio": "exam-l4-l26-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "外套",
+          "pinyin": "wàitào",
+          "english": "a coat worn over other clothes",
+          "audio": "exam-l4-l26-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "晚安",
+          "pinyin": "wǎn'ān",
+          "english": "a polite good-night wish",
+          "audio": "exam-l4-l26-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "晚餐",
+          "pinyin": "wǎncān",
+          "english": "the evening meal",
+          "audio": "exam-l4-l26-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "网购",
+          "pinyin": "wǎnggòu",
+          "english": "shopping over the internet",
+          "audio": "exam-l4-l26-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "往往",
+          "pinyin": "wǎngwǎng",
+          "english": "usually; more often than not",
+          "audio": "exam-l4-l26-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "网页",
+          "pinyin": "wǎngyè",
+          "english": "a single page on the web",
+          "audio": "exam-l4-l26-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "网友",
+          "pinyin": "wǎngyǒu",
+          "english": "a friend met online",
+          "audio": "exam-l4-l26-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "网址",
+          "pinyin": "wǎngzhǐ",
+          "english": "the address of a web page",
+          "audio": "exam-l4-l26-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "完全",
+          "pinyin": "wánquán",
+          "english": "wholly; entirely",
+          "audio": "exam-l4-l26-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "袜子",
+          "pinyin": "wàzi",
+          "english": "a sock",
+          "audio": "exam-l4-l26-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "为",
+          "pinyin": "wéi",
+          "english": "to do; to serve as; for the sake of",
+          "audio": "exam-l4-l26-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "味",
+          "pinyin": "wèi",
+          "english": "a taste or scent",
+          "audio": "exam-l4-l26-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "味道",
+          "pinyin": "wèidào",
+          "english": "the way something tastes or smells",
+          "audio": "exam-l4-l26-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "卫生",
+          "pinyin": "wèishēng",
+          "english": "cleanliness; hygienic",
+          "audio": "exam-l4-l26-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "危险",
+          "pinyin": "wēixiǎn",
+          "english": "likely to cause harm; unsafe",
+          "audio": "exam-l4-l26-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "闻",
+          "pinyin": "wén",
+          "english": "to smell; to hear news of",
+          "audio": "exam-l4-l26-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "温度",
+          "pinyin": "wēndù",
+          "english": "how hot or cold something is",
+          "audio": "exam-l4-l26-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "文件",
+          "pinyin": "wénjiàn",
+          "english": "a computer file or official document",
+          "audio": "exam-l4-l26-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "文章",
+          "pinyin": "wénzhāng",
+          "english": "a written piece; an essay",
+          "audio": "exam-l4-l26-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "文字",
+          "pinyin": "wénzì",
+          "english": "written characters; wording",
+          "audio": "exam-l4-l26-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "无",
+          "pinyin": "wú",
+          "english": "to have none; without",
+          "audio": "exam-l4-l26-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我头痛，想早点吃晚餐，然后说晚安。",
+          "pinyin": "wǒ tóu tòng xiǎng zǎo diǎn chī wǎn cān rán hòu shuō wǎn ān",
+          "english": "I have a headache, so I want to eat dinner early and then say good night.",
+          "audio": "exam-l4-l26-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "请把这张图片和文件发到网页上。",
+          "pinyin": "qǐng bǎ zhè zhāng tú piàn hé wén jiàn fā dào wǎng yè shàng",
+          "english": "Please send this picture and the file to the web page.",
+          "audio": "exam-l4-l26-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他把外套脱下来，又穿上了干净的袜子。",
+          "pinyin": "tā bǎ wài tào tuō xià lái yòu chuān shàng le gān jìng de wà zi",
+          "english": "He took off his coat and put on clean socks.",
+          "audio": "exam-l4-l26-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "会议推迟到下午，因为他要外出。",
+          "pinyin": "huì yì tuī chí dào xià wǔ yīn wèi tā yào wài chū",
+          "english": "The meeting was pushed to the afternoon because he has to go out.",
+          "audio": "exam-l4-l26-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "公司下个月推出新的网购方式。",
+          "pinyin": "gōng sī xià gè yuè tuī chū xīn de wǎng gòu fāng shì",
+          "english": "The company will launch a new way of online shopping next month.",
+          "audio": "exam-l4-l26-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我常常和网友聊天，有时忘了看网址。",
+          "pinyin": "wǒ cháng cháng hé wǎng yǒu liáo tiān yǒu shí wàng le kàn wǎng zhǐ",
+          "english": "I often chat with online friends and sometimes forget to check the web address.",
+          "audio": "exam-l4-l26-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这汤的味道很好，闻起来很香。",
+          "pinyin": "zhè tāng de wèi dào hěn hǎo wén qǐ lái hěn xiāng",
+          "english": "This soup tastes great and smells wonderful.",
+          "audio": "exam-l4-l26-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "土有点湿，可是屋里很卫生。",
+          "pinyin": "tǔ yǒu diǎn shī kě shì wū lǐ hěn wèi shēng",
+          "english": "The soil is a little damp, but the room is very clean.",
+          "audio": "exam-l4-l26-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "冬天温度低，外出要小心路滑危险。",
+          "pinyin": "dōng tiān wēn dù dī wài chū yào xiǎo xīn lù huá wēi xiǎn",
+          "english": "In winter the temperature is low; going out you should watch for slippery roads.",
+          "audio": "exam-l4-l26-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这篇文章的文字很简单，我完全看懂了。",
+          "pinyin": "zhè piān wén zhāng de wén zì hěn jiǎn dān wǒ wán quán kàn dǒng le",
+          "english": "The wording of this article is simple; I understood it completely.",
+          "audio": "exam-l4-l26-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他往往先画图，再做别的事。",
+          "pinyin": "tā wǎng wǎng xiān huà tú zài zuò bié de shì",
+          "english": "He often draws a diagram first, then does other things.",
+          "audio": "exam-l4-l26-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这里无水无电，只有一张桌子。",
+          "pinyin": "zhè lǐ wú shuǐ wú diàn zhǐ yǒu yì zhāng zhuō zi",
+          "english": "Here there is no water and no electricity, only a table.",
+          "audio": "exam-l4-l26-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l27",
+      "title": "Plans, Prices, and a Poor Signal",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Lunch is 午餐 (wǔ cān); boring is 无聊 (wú liáo). You might feel 无聊 during a long 午餐 break.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l27-b1.mp3",
+          "say": "Lunch is 午餐 (woo tsahn); boring is 无聊 (woo lyow). You might feel 无聊 during a long 午餐 break."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "午餐很简单，我觉得有点无聊。",
+          "pinyin": "wǔ cān hěn jiǎn dān wǒ jué de yǒu diǎn wú liáo",
+          "translation": "Lunch is simple and I find it a bit boring.",
+          "audio": "exam-l4-l27-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Misunderstanding is 误会 (wù huì); if you cannot explain, say 无法 (wú fǎ). 无论 (wú lùn) means no matter what and often pairs with 都 (dōu).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l27-b3.mp3",
+          "say": "Misunderstanding is 误会 (woo hway); if you cannot explain, say 无法 (woo fah). 无论 (woo lwun) means no matter what and often pairs with 都 (doh)."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这是个误会，我无法说清，无论谁问都一样。",
+          "pinyin": "zhè shì ge wù huì wǒ wú fǎ shuō qīng wú lùn shuí wèn dōu yí yàng",
+          "translation": "This is a misunderstanding I can't explain clearly; no matter who asks, it's the same.",
+          "audio": "exam-l4-l27-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Pollution is 污染 (wū rǎn); to decrease is 下降 (xià jiàng). When air is polluted, numbers may 下降.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l27-b5.mp3",
+          "say": "Pollution is 污染 (oo ran); to decrease is 下降 (shyah jyang). When air is polluted, numbers may 下降."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "污染严重，鱼的数量下降了。",
+          "pinyin": "wū rǎn yán zhòng yú de shù liàng xià jiàng le",
+          "translation": "Pollution is severe and the number of fish has dropped.",
+          "audio": "exam-l4-l27-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Salty is 咸 (xián) and savory-fresh is 鲜 (xiān); fragrant is 香 (xiāng). To smell is 闻 (wén). These describe flavor and scent.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l27-b7.mp3",
+          "say": "Salty is 咸 (shen) and savory-fresh is 鲜 (shen); fragrant is 香 (shyang). To smell is 闻 (wen). These describe flavor and scent."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "菜有点咸，可是很鲜，闻起来也香。",
+          "pinyin": "cài yǒu diǎn xián kě shì hěn xiān wén qǐ lái yě xiāng",
+          "translation": "The dish is a bit salty but very savory, and it smells fragrant too.",
+          "audio": "exam-l4-l27-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Idea is 想法 (xiǎng fǎ); opposite is 相反 (xiāng fǎn); each other is 相互 (xiāng hù); same is 相同 (xiāng tóng). 相比 (xiāng bǐ) means compared with.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l27-b9.mp3",
+          "say": "Idea is 想法 (shyang fah); opposite is 相反 (shyang fan); each other is 相互 (shyang hoo); same is 相同 (shyang tong). 相比 (shyang bee) means compared with."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "我的想法和他相反，但我们相互帮助。",
+          "pinyin": "wǒ de xiǎng fǎ hé tā xiāng fǎn dàn wǒ men xiāng hù bāng zhù",
+          "translation": "My idea is opposite to his, but we help each other.",
+          "audio": "exam-l4-l27-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Online is 线上 (xiàn shàng), offline is 线下 (xiàn xià), and cash is 现金 (xiàn jīn). 现有 (xiàn yǒu) means currently available; 效果 (xiào guǒ) is the effect.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l27-b11.mp3",
+          "say": "Online is 线上 (shen shang), offline is 线下 (shen shah), and cash is 现金 (shen jin). 现有 (shen yo) means currently available; 效果 (shyaw gwoh) is the effect."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "线上付款和用现金，效果差不多。",
+          "pinyin": "xiàn shàng fù kuǎn hé yòng xiàn jīn xiào guǒ chà bu duō",
+          "translation": "Paying online and using cash have about the same effect.",
+          "audio": "exam-l4-l27-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "午餐",
+          "pinyin": "wǔcān",
+          "english": "the midday meal; lunch",
+          "audio": "exam-l4-l27-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "无法",
+          "pinyin": "wúfǎ",
+          "english": "to be unable to; with no way to",
+          "audio": "exam-l4-l27-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "误会",
+          "pinyin": "wùhuì",
+          "english": "a misunderstanding; to misunderstand",
+          "audio": "exam-l4-l27-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "无聊",
+          "pinyin": "wúliáo",
+          "english": "bored; dull; tedious",
+          "audio": "exam-l4-l27-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "无论",
+          "pinyin": "wúlùn",
+          "english": "no matter what; regardless of",
+          "audio": "exam-l4-l27-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "污染",
+          "pinyin": "wūrǎn",
+          "english": "pollution; to contaminate",
+          "audio": "exam-l4-l27-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "细",
+          "pinyin": "xì",
+          "english": "thin; fine; detailed",
+          "audio": "exam-l4-l27-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "吸",
+          "pinyin": "xī",
+          "english": "to inhale; to absorb",
+          "audio": "exam-l4-l27-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "下降",
+          "pinyin": "xiàjiàng",
+          "english": "to go down; to decrease",
+          "audio": "exam-l4-l27-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "咸",
+          "pinyin": "xián",
+          "english": "salty in taste",
+          "audio": "exam-l4-l27-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "鲜",
+          "pinyin": "xiān",
+          "english": "fresh; deliciously savory",
+          "audio": "exam-l4-l27-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "项",
+          "pinyin": "xiàng",
+          "english": "an item; a term; a measure word for tasks",
+          "audio": "exam-l4-l27-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "响",
+          "pinyin": "xiǎng",
+          "english": "to make a sound; to ring",
+          "audio": "exam-l4-l27-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "香",
+          "pinyin": "xiāng",
+          "english": "fragrant; pleasant-smelling",
+          "audio": "exam-l4-l27-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "相比",
+          "pinyin": "xiāngbǐ",
+          "english": "compared with",
+          "audio": "exam-l4-l27-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "想法",
+          "pinyin": "xiǎngfǎ",
+          "english": "an idea; a way of thinking",
+          "audio": "exam-l4-l27-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "相反",
+          "pinyin": "xiāngfǎn",
+          "english": "opposite; contrary",
+          "audio": "exam-l4-l27-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "相互",
+          "pinyin": "xiānghù",
+          "english": "mutual; toward each other",
+          "audio": "exam-l4-l27-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "相同",
+          "pinyin": "xiāngtóng",
+          "english": "the same; identical",
+          "audio": "exam-l4-l27-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "详细",
+          "pinyin": "xiángxì",
+          "english": "full of detail; thorough",
+          "audio": "exam-l4-l27-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "鲜花",
+          "pinyin": "xiānhuā",
+          "english": "fresh flowers",
+          "audio": "exam-l4-l27-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "现金",
+          "pinyin": "xiànjīn",
+          "english": "physical cash money",
+          "audio": "exam-l4-l27-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "羡慕",
+          "pinyin": "xiànmù",
+          "english": "to envy; to admire",
+          "audio": "exam-l4-l27-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "线上",
+          "pinyin": "xiàshàng",
+          "english": "online; on the internet",
+          "audio": "exam-l4-l27-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "线下",
+          "pinyin": "xiànxià",
+          "english": "offline; in person",
+          "audio": "exam-l4-l27-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "现有",
+          "pinyin": "xiànyǒu",
+          "english": "currently available; in stock",
+          "audio": "exam-l4-l27-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "小吃",
+          "pinyin": "xiǎochī",
+          "english": "a light snack; local small eats",
+          "audio": "exam-l4-l27-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "效果",
+          "pinyin": "xiàoguǒ",
+          "english": "the effect or result produced",
+          "audio": "exam-l4-l27-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "笑话",
+          "pinyin": "xiàohua",
+          "english": "a joke; to laugh at",
+          "audio": "exam-l4-l27-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "小伙子",
+          "pinyin": "xiǎohuǒzi",
+          "english": "a young man; a lad",
+          "audio": "exam-l4-l27-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "中午我吃午餐，觉得有点无聊。",
+          "pinyin": "zhōng wǔ wǒ chī wǔ cān jué de yǒu diǎn wú liáo",
+          "english": "At noon I eat lunch and feel a bit bored.",
+          "audio": "exam-l4-l27-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这事是个误会，我无法解释清楚。",
+          "pinyin": "zhè shì ge wù huì wǒ wú fǎ jiě shì qīng chu",
+          "english": "This is a misunderstanding; I can't explain it clearly.",
+          "audio": "exam-l4-l27-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "无论天气怎样，他都出去吃小吃。",
+          "pinyin": "wú lùn tiān qì zěn yàng tā dōu chū qù chī xiǎo chī",
+          "english": "No matter the weather, he goes out to eat snacks.",
+          "audio": "exam-l4-l27-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "污染让水变脏，鱼无法呼吸，数量下降。",
+          "pinyin": "wū rǎn ràng shuǐ biàn zāng yú wú fǎ hū xī shù liàng xià jiàng",
+          "english": "Pollution dirties the water; fish can't breathe and their numbers drop.",
+          "audio": "exam-l4-l27-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这汤太咸了，可是那道菜很鲜。",
+          "pinyin": "zhè tāng tài xián le kě shì nà dào cài hěn xiān",
+          "english": "This soup is too salty, but that dish is deliciously fresh.",
+          "audio": "exam-l4-l27-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "手机响的时候，我正在看详细的信息。",
+          "pinyin": "shǒu jī xiǎng de shí hou wǒ zhèng zài kàn xiáng xì de xìn xī",
+          "english": "When the phone rang, I was reading detailed information.",
+          "audio": "exam-l4-l27-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "和去年相比，鲜花的价格相同吗？",
+          "pinyin": "hé qù nián xiāng bǐ xiān huā de jià gé xiāng tóng ma",
+          "english": "Compared with last year, are the flower prices the same?",
+          "audio": "exam-l4-l27-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "我的想法和他的相反，但我们相互尊重。",
+          "pinyin": "wǒ de xiǎng fǎ hé tā de xiāng fǎn dàn wǒ men xiāng hù zūn zhòng",
+          "english": "My idea is the opposite of his, but we respect each other.",
+          "audio": "exam-l4-l27-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我羡慕他会用现金买东西。",
+          "pinyin": "wǒ xiàn mù tā huì yòng xiàn jīn mǎi dōng xi",
+          "english": "I envy that he can pay with cash.",
+          "audio": "exam-l4-l27-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "线上和线下买东西，效果差不多。",
+          "pinyin": "xiàn shàng hé xiàn xià mǎi dōng xi xiào guǒ chà bu duō",
+          "english": "Buying online or in person gives about the same result.",
+          "audio": "exam-l4-l27-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "现有三项工作，他先挑了一项。",
+          "pinyin": "xiàn yǒu sān xiàng gōng zuò tā xiān tiāo le yí xiàng",
+          "english": "There are currently three tasks; he picked one first.",
+          "audio": "exam-l4-l27-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "小伙子讲了笑话，大家闻到花香就笑了。",
+          "pinyin": "xiǎo huǒ zi jiǎng le xiào hua dà jiā wén dào huā xiāng jiù xiào le",
+          "english": "The young man told a joke; everyone smelled the fragrance and laughed.",
+          "audio": "exam-l4-l27-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l28",
+      "title": "Small Details, Big Feelings",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Novel is 小说 (xiǎo shuō); news or a message is 消息 (xiāo xi). A small group is 小组 (xiǎo zǔ).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l28-b1.mp3",
+          "say": "Novel is 小说 (shyaw shwoh); news or a message is 消息 (shyaw see). A small group is 小组 (shyaw dzoo)."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "小组里有人说了一个好消息。",
+          "pinyin": "xiǎo zǔ lǐ yǒu rén shuō le yí gè hǎo xiāo xi",
+          "translation": "Someone in the small group shared good news.",
+          "audio": "exam-l4-l28-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Blood is 血 (xiě) and tomato is 西红柿 (xī hóng shì); the heart is 心 (xīn). Food can attract you: 吸引 (xī yǐn).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l28-b3.mp3",
+          "say": "Blood is 血 (shee) and tomato is 西红柿 (see hong shr); the heart is 心 (sin). Food can attract you: 吸引 (see yin)."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他喜欢吃西红柿，说对心有好处。",
+          "pinyin": "tā xǐ huan chī xī hóng shì shuō duì xīn yǒu hǎo chù",
+          "translation": "He likes eating tomatoes and says they are good for the heart.",
+          "audio": "exam-l4-l28-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Personality is 性格 (xìng gé) and gender is 性别 (xìng bié); the suffix 性 (xìng) turns ideas into abstract nouns.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l28-b5.mp3",
+          "say": "Personality is 性格 (shing geh) and gender is 性别 (shing byeh); the suffix 性 (shing) turns ideas into abstract nouns."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "她性格好，性别不影响她的工作。",
+          "pinyin": "tā xìng gé hǎo xìng bié bù yǐng xiǎng tā de gōng zuò",
+          "translation": "Her personality is good; gender doesn't affect her work.",
+          "audio": "exam-l4-l28-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Wake up is 醒 (xǐng); excited is 兴奋 (xīng fèn); happy is 幸福 (xìng fú). Stars are 星星 (xīng xing).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l28-b7.mp3",
+          "say": "Wake up is 醒 (shing); excited is 兴奋 (shing fen); happy is 幸福 (shing foo). Stars are 星星 (shing shing)."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "醒来后看到星星，孩子们很兴奋。",
+          "pinyin": "xǐng lái hòu kàn dào xīng xing hái zi men hěn xīng fèn",
+          "translation": "After waking and seeing the stars, the children were excited.",
+          "audio": "exam-l4-l28-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Signal is 信号 (xìn hào) and information is 信息 (xìn xī); confidence is 信心 (xìn xīn). Mood is 心情 (xīn qíng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l28-b9.mp3",
+          "say": "Signal is 信号 (sin how) and information is 信息 (sin see); confidence is 信心 (sin sin). Mood is 心情 (sin ching)."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "信息来了，信号也好，我心情不错。",
+          "pinyin": "xìn xī lái le xìn hào yě hǎo wǒ xīn qíng bú cuò",
+          "translation": "The information arrived, the signal is good too, and I'm in a good mood.",
+          "audio": "exam-l4-l28-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "To repair is 修 (xiū) or 修理 (xiū lǐ); careful is 细心 (xì xīn); to press is 压 (yā). Tuition is 学费 (xué fèi) at a college 学院 (xué yuàn).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l28-b11.mp3",
+          "say": "To repair is 修 (shyo) or 修理 (shyo lee); careful is 细心 (see sin); to press is 压 (yah). Tuition is 学费 (shweh fay) at a college 学院 (shweh ywen)."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "哥哥细心修理，弟弟帮忙。",
+          "pinyin": "gē ge xì xīn xiū lǐ dì di bāng máng",
+          "translation": "Big brother repairs carefully while little brother helps.",
+          "audio": "exam-l4-l28-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "小说",
+          "pinyin": "xiǎoshuō",
+          "english": "a novel; a work of fiction",
+          "audio": "exam-l4-l28-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "消息",
+          "pinyin": "xiāoxi",
+          "english": "a piece of news; a message",
+          "audio": "exam-l4-l28-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "小组",
+          "pinyin": "xiǎozǔ",
+          "english": "a small team or group",
+          "audio": "exam-l4-l28-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "西部",
+          "pinyin": "xībù",
+          "english": "the western part of a region",
+          "audio": "exam-l4-l28-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "血",
+          "pinyin": "xiě",
+          "english": "blood",
+          "audio": "exam-l4-l28-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "西红柿",
+          "pinyin": "xīhóngshì",
+          "english": "tomato",
+          "audio": "exam-l4-l28-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "心",
+          "pinyin": "xīn",
+          "english": "heart; the center of feeling",
+          "audio": "exam-l4-l28-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "性",
+          "pinyin": "xìng",
+          "english": "a suffix forming abstract nouns; gender",
+          "audio": "exam-l4-l28-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "醒",
+          "pinyin": "xǐng",
+          "english": "to wake up; to become sober",
+          "audio": "exam-l4-l28-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "性别",
+          "pinyin": "xìngbié",
+          "english": "gender; sex",
+          "audio": "exam-l4-l28-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "兴奋",
+          "pinyin": "xīngfèn",
+          "english": "excited; thrilled",
+          "audio": "exam-l4-l28-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "幸福",
+          "pinyin": "xìngfú",
+          "english": "happiness; a blessed state",
+          "audio": "exam-l4-l28-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "性格",
+          "pinyin": "xìnggé",
+          "english": "personality; character",
+          "audio": "exam-l4-l28-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "星星",
+          "pinyin": "xīngxing",
+          "english": "a star in the sky",
+          "audio": "exam-l4-l28-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "信号",
+          "pinyin": "xìnhào",
+          "english": "a signal",
+          "audio": "exam-l4-l28-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "辛苦",
+          "pinyin": "xīnkǔ",
+          "english": "hard-working; laborious",
+          "audio": "exam-l4-l28-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "心情",
+          "pinyin": "xīnqíng",
+          "english": "mood; state of mind",
+          "audio": "exam-l4-l28-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "信息",
+          "pinyin": "xìnxī",
+          "english": "information; data",
+          "audio": "exam-l4-l28-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "信心",
+          "pinyin": "xìnxīn",
+          "english": "confidence; faith",
+          "audio": "exam-l4-l28-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "熊",
+          "pinyin": "xióng",
+          "english": "a bear",
+          "audio": "exam-l4-l28-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "兄弟",
+          "pinyin": "xiōngdì",
+          "english": "brothers; close male friends",
+          "audio": "exam-l4-l28-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "修",
+          "pinyin": "xiū",
+          "english": "to fix; to mend",
+          "audio": "exam-l4-l28-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "修理",
+          "pinyin": "xiūlǐ",
+          "english": "to repair; maintenance",
+          "audio": "exam-l4-l28-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "细心",
+          "pinyin": "xìxīn",
+          "english": "careful and attentive to detail",
+          "audio": "exam-l4-l28-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "吸引",
+          "pinyin": "xīyǐn",
+          "english": "to attract; to draw interest",
+          "audio": "exam-l4-l28-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "许多",
+          "pinyin": "xǔduō",
+          "english": "many; a great deal of",
+          "audio": "exam-l4-l28-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "学费",
+          "pinyin": "xuéfèi",
+          "english": "tuition fees",
+          "audio": "exam-l4-l28-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "学院",
+          "pinyin": "xuéyuàn",
+          "english": "a college or faculty",
+          "audio": "exam-l4-l28-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "压",
+          "pinyin": "yā",
+          "english": "to press; to weigh down",
+          "audio": "exam-l4-l28-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "牙膏",
+          "pinyin": "yágāo",
+          "english": "toothpaste",
+          "audio": "exam-l4-l28-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我晚上看小说，醒来时心情很好。",
+          "pinyin": "wǒ wǎn shàng kàn xiǎo shuō xǐng lái shí xīn qíng hěn hǎo",
+          "english": "I read a novel at night and woke up in a good mood.",
+          "audio": "exam-l4-l28-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他给我们小组带来一个好消息。",
+          "pinyin": "tā gěi wǒ men xiǎo zǔ dài lái yí gè hǎo xiāo xi",
+          "english": "He brought our small group some good news.",
+          "audio": "exam-l4-l28-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "西部下雪了，路上有许多车。",
+          "pinyin": "xī bù xià xuě le lù shàng yǒu xǔ duō chē",
+          "english": "It snowed in the west and there are many cars on the road.",
+          "audio": "exam-l4-l28-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "医生说他流血了，要马上休息。",
+          "pinyin": "yī shēng shuō tā liú xiě le yào mǎ shàng xiū xi",
+          "english": "The doctor said he is bleeding and must rest at once.",
+          "audio": "exam-l4-l28-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "西红柿对心有好处。",
+          "pinyin": "xī hóng shì duì xīn yǒu hǎo chù",
+          "english": "Tomatoes are good for the heart.",
+          "audio": "exam-l4-l28-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "她性格开朗，性别不影响工作。",
+          "pinyin": "tā xìng gé kāi lǎng xìng bié bù yǐng xiǎng gōng zuò",
+          "english": "Her personality is cheerful; gender doesn't affect the work.",
+          "audio": "exam-l4-l28-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "孩子们看到星星很兴奋。",
+          "pinyin": "hái zi men kàn dào xīng xing hěn xīng fèn",
+          "english": "The children were excited to see the stars.",
+          "audio": "exam-l4-l28-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "手机信号不好，修理店也没消息。",
+          "pinyin": "shǒu jī xìn hào bù hǎo xiū lǐ diàn yě méi xiāo xi",
+          "english": "The phone signal is poor and the repair shop has no news either.",
+          "audio": "exam-l4-l28-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "细心的她工作辛苦，但觉得幸福。",
+          "pinyin": "xì xīn de tā gōng zuò xīn kǔ dàn jué de xìng fú",
+          "english": "Careful as she is, her work is hard, yet she feels happy.",
+          "audio": "exam-l4-l28-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "信息很多，我对自己有信心。",
+          "pinyin": "xìn xī hěn duō wǒ duì zì jǐ yǒu xìn xīn",
+          "english": "There is a lot of information, and I have confidence in myself.",
+          "audio": "exam-l4-l28-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他们兄弟修好机器后，买了牙膏回家。",
+          "pinyin": "tā men xiōng dì xiū hǎo jī qì hòu mǎi le yá gāo huí jiā",
+          "english": "After the brothers fixed the machine, they bought toothpaste and went home.",
+          "audio": "exam-l4-l28-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "学院的学费压得人难受，可仍然吸引人。",
+          "pinyin": "xué yuàn de xué fèi yā de rén nán shòu kě réng rán xī yǐn rén",
+          "english": "The college's tuition weighs on people, yet it still attracts them.",
+          "audio": "exam-l4-l28-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l29",
+      "title": "Under the Stage Lights",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Actor is 演员 (yǎn yuán); to perform is 演 (yǎn); a show is 演出 (yǎn chū).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l29-b1.mp3",
+          "say": "Actor is 演员 (yen ywen); to perform is 演 (yen); a show is 演出 (yen choo)."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "演员今晚要演出，压力不小。",
+          "pinyin": "yǎn yuán jīn wǎn yào yǎn chū yā lì bù xiǎo",
+          "translation": "The actor has a show tonight; the pressure is not small.",
+          "audio": "exam-l4-l29-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To sing is 演唱 (yǎn chàng); smoke or a cigarette is 烟 (yān). Strict is 严格 (yán gé) and to form a habit is 养成 (yǎng chéng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l29-b3.mp3",
+          "say": "To sing is 演唱 (yen chang); smoke or a cigarette is 烟 (yen). Strict is 严格 (yan geh) and to form a habit is 养成 (yang cheng)."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他严格养成习惯，不抽烟。",
+          "pinyin": "tā yán gé yǎng chéng xí guàn bù chōu yān",
+          "translation": "He strictly forms good habits and doesn't smoke.",
+          "audio": "exam-l4-l29-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Sunlight is 阳光 (yáng guāng); a leaf is 叶子 (yè zi); before the eyes is 眼前 (yǎn qián); appearance is 样子 (yàng zi).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l29-b5.mp3",
+          "say": "Sunlight is 阳光 (yang gwong); a leaf is 叶子 (yeh dz); before the eyes is 眼前 (yen chen); appearance is 样子 (yang dz)."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "阳光下叶子很亮，眼前一片绿色。",
+          "pinyin": "yáng guāng xià yè zi hěn liàng yǎn qián yí piàn lǜ sè",
+          "translation": "The leaves are bright in the sunlight; before my eyes is a patch of green.",
+          "audio": "exam-l4-l29-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Research is 研究 (yán jiū) and a graduate student is 研究生 (yán jiū shēng). Asia is 亚洲 (Yà zhōu); already is 已 (yǐ).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l29-b7.mp3",
+          "say": "Research is 研究 (yan jo) and a graduate student is 研究生 (yan jo sheng). Asia is 亚洲 (yah joh); already is 已 (yee)."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "研究生研究亚洲，已有很多发现。",
+          "pinyin": "yán jiū shēng yán jiū yà zhōu yǐ yǒu hěn duō fā xiàn",
+          "translation": "The graduate student researches Asia and has already made many findings.",
+          "audio": "exam-l4-l29-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Serious is 严重 (yán zhòng); an opinion is 意见 (yì jiàn); therefore is 因此 (yīn cǐ).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l29-b9.mp3",
+          "say": "Serious is 严重 (yan jong); an opinion is 意见 (ee shen); therefore is 因此 (een tsz)."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "问题严重，他提出意见，因此大家知道了。",
+          "pinyin": "wèn tí yán zhòng tā tí chū yì jiàn yīn cǐ dà jiā zhī dào le",
+          "translation": "The problem was serious; he gave his opinion, so everyone learned about it.",
+          "audio": "exam-l4-l29-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "To invite is 邀请 (yāo qǐng); if is 要是 (yào shi); a key is 钥匙 (yào shi); perhaps is 也许 (yě xǔ).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l29-b11.mp3",
+          "say": "To invite is 邀请 (yao ching); if is 要是 (yao shr); a key is 钥匙 (yao shr); perhaps is 也许 (yeh sheu)."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "要是他来，就用钥匙开门，也许在夜里。",
+          "pinyin": "yào shi tā lái jiù yòng yào shi kāi mén yě xǔ zài yè lǐ",
+          "translation": "If he comes, use the key to open the door, perhaps at night.",
+          "audio": "exam-l4-l29-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "压力",
+          "pinyin": "yālì",
+          "english": "pressure; stress",
+          "audio": "exam-l4-l29-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "盐",
+          "pinyin": "yán",
+          "english": "salt",
+          "audio": "exam-l4-l29-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "演",
+          "pinyin": "yǎn",
+          "english": "to perform; to act a role",
+          "audio": "exam-l4-l29-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "烟",
+          "pinyin": "yān",
+          "english": "smoke; a cigarette",
+          "audio": "exam-l4-l29-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "演唱",
+          "pinyin": "yǎnchàng",
+          "english": "to sing a song in performance",
+          "audio": "exam-l4-l29-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "演出",
+          "pinyin": "yǎnchū",
+          "english": "a show; to put on a performance",
+          "audio": "exam-l4-l29-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "养成",
+          "pinyin": "yǎngchéng",
+          "english": "to develop; to form a habit",
+          "audio": "exam-l4-l29-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "严格",
+          "pinyin": "yángé",
+          "english": "strict; rigorous",
+          "audio": "exam-l4-l29-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "阳光",
+          "pinyin": "yángguāng",
+          "english": "sunlight",
+          "audio": "exam-l4-l29-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "样子",
+          "pinyin": "yàngzi",
+          "english": "appearance; manner; a pattern",
+          "audio": "exam-l4-l29-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng",
+          "english": "eyeglasses",
+          "audio": "exam-l4-l29-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "研究",
+          "pinyin": "yánjiū",
+          "english": "to study; research",
+          "audio": "exam-l4-l29-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "研究生",
+          "pinyin": "yánjiūshēng",
+          "english": "a graduate student",
+          "audio": "exam-l4-l29-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "眼前",
+          "pinyin": "yǎnqián",
+          "english": "right before one's eyes; at the moment",
+          "audio": "exam-l4-l29-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "演员",
+          "pinyin": "yǎnyuán",
+          "english": "an actor or performer",
+          "audio": "exam-l4-l29-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "严重",
+          "pinyin": "yánzhòng",
+          "english": "serious; severe",
+          "audio": "exam-l4-l29-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "邀请",
+          "pinyin": "yāoqǐng",
+          "english": "to invite",
+          "audio": "exam-l4-l29-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "要是",
+          "pinyin": "yàoshi",
+          "english": "if; suppose",
+          "audio": "exam-l4-l29-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "钥匙",
+          "pinyin": "yàoshi",
+          "english": "a key",
+          "audio": "exam-l4-l29-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "亚洲",
+          "pinyin": "Yàzhōu",
+          "english": "Asia",
+          "audio": "exam-l4-l29-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "夜",
+          "pinyin": "yè",
+          "english": "night",
+          "audio": "exam-l4-l29-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "夜晚",
+          "pinyin": "yèwǎn",
+          "english": "nighttime",
+          "audio": "exam-l4-l29-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "也许",
+          "pinyin": "yěxǔ",
+          "english": "perhaps; maybe",
+          "audio": "exam-l4-l29-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "叶子",
+          "pinyin": "yèzi",
+          "english": "a leaf",
+          "audio": "exam-l4-l29-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "已",
+          "pinyin": "yǐ",
+          "english": "already",
+          "audio": "exam-l4-l29-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "意见",
+          "pinyin": "yìjiàn",
+          "english": "an opinion; a suggestion",
+          "audio": "exam-l4-l29-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "因此",
+          "pinyin": "yīncǐ",
+          "english": "therefore; for this reason",
+          "audio": "exam-l4-l29-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "以内",
+          "pinyin": "yǐnèi",
+          "english": "within; inside a limit",
+          "audio": "exam-l4-l29-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "赢",
+          "pinyin": "yíng",
+          "english": "to win",
+          "audio": "exam-l4-l29-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "赢得",
+          "pinyin": "yíngdé",
+          "english": "to win; to gain through effort",
+          "audio": "exam-l4-l29-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "演员在夜晚演出，压力很大。",
+          "pinyin": "yǎn yuán zài yè wǎn yǎn chū yā lì hěn dà",
+          "english": "The actor performs at night under great pressure.",
+          "audio": "exam-l4-l29-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "他演唱时戴着眼镜，样子很认真。",
+          "pinyin": "tā yǎn chàng shí dài zhe yǎn jìng yàng zi hěn rèn zhēn",
+          "english": "When he sings he wears glasses and looks very serious.",
+          "audio": "exam-l4-l29-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "盐放多了，菜的味道太咸。",
+          "pinyin": "yán fàng duō le cài de wèi dào tài xián",
+          "english": "Too much salt was added; the dish tastes too salty.",
+          "audio": "exam-l4-l29-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "房间里都是烟，他咳嗽了。",
+          "pinyin": "fáng jiān lǐ dōu shì yān tā ké sou le",
+          "english": "The room was full of smoke and he coughed.",
+          "audio": "exam-l4-l29-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "老师很严格，养成了我们细心的习惯。",
+          "pinyin": "lǎo shī hěn yán gé yǎng chéng le wǒ men xì xīn de xí guàn",
+          "english": "The teacher is strict and formed in us a careful habit.",
+          "audio": "exam-l4-l29-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "阳光照在叶子上，眼前很亮。",
+          "pinyin": "yáng guāng zhào zài yè zi shàng yǎn qián hěn liàng",
+          "english": "Sunlight shines on the leaves; before my eyes it is bright.",
+          "audio": "exam-l4-l29-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他研究亚洲的历史，已经是研究生了。",
+          "pinyin": "tā yán jiū yà zhōu de lì shǐ yǐ jīng shì yán jiū shēng le",
+          "english": "He researches Asian history and is already a graduate student.",
+          "audio": "exam-l4-l29-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "问题严重，他提出了意见。",
+          "pinyin": "wèn tí yán zhòng tā tí chū le yì jiàn",
+          "english": "The problem is serious; he offered an opinion.",
+          "audio": "exam-l4-l29-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "我邀请朋友吃饭，要是他来，我就高兴。",
+          "pinyin": "wǒ yāo qǐng péng you chī fàn yào shi tā lái wǒ jiù gāo xìng",
+          "english": "I invited a friend to eat; if he comes I'll be happy.",
+          "audio": "exam-l4-l29-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我找不到钥匙，也许放在桌子上了。",
+          "pinyin": "wǒ zhǎo bú dào yào shi yě xǔ fàng zài zhuō zi shàng le",
+          "english": "I can't find the key; perhaps it's on the table.",
+          "audio": "exam-l4-l29-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "十天以内，他赢了比赛。",
+          "pinyin": "shí tiān yǐ nèi tā yíng le bǐ sài",
+          "english": "Within ten days he won the match.",
+          "audio": "exam-l4-l29-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "因为他努力，因此赢得了大家的掌声。",
+          "pinyin": "yīn wèi tā nǔ lì yīn cǐ yíng dé le dà jiā de zhǎng shēng",
+          "english": "Because he worked hard, he therefore won everyone's applause.",
+          "audio": "exam-l4-l29-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l4-l30",
+      "title": "A Friendly Impression",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "To apply for a job is 应聘 (yìng pìn); an impression is 印象 (yìn xiàng). A dean is 院长 (yuàn zhǎng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l30-b1.mp3",
+          "say": "To apply for a job is 应聘 (ying pin); an impression is 印象 (yin shyang). A dean is 院长 (ywen jang)."
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他应聘时给院长留下了好印象。",
+          "pinyin": "tā yìng pìn shí gěi yuàn zhǎng liú xià le hǎo yìn xiàng",
+          "translation": "When he applied, he made a good impression on the dean.",
+          "audio": "exam-l4-l30-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "To cause or arouse is 引起 (yǐn qǐ); everything is 一切 (yí qiè); a whole life is 一生 (yì shēng).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l30-b3.mp3",
+          "say": "To cause or arouse is 引起 (yin chee); everything is 一切 (ee chyeh); a whole life is 一生 (ee sheng)."
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "他的话引起了注意，改变了一切。",
+          "pinyin": "tā de huà yǐn qǐ le zhù yì gǎi biàn le yí qiè",
+          "translation": "His words drew attention and changed everything.",
+          "audio": "exam-l4-l30-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Art is 艺术 (yì shù); brave is 勇敢 (yǒng gǎn); humorous is 幽默 (yōu mò); excellent is 优秀 (yōu xiù).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l30-b5.mp3",
+          "say": "Art is 艺术 (ee shoo); brave is 勇敢 (yong gan); humorous is 幽默 (yo moh); excellent is 优秀 (yo sho)."
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "勇敢又幽默的人，往往很优秀。",
+          "pinyin": "yǒng gǎn yòu yōu mò de rén wǎng wǎng hěn yōu xiù",
+          "translation": "A person who is brave and humorous is often excellent.",
+          "audio": "exam-l4-l30-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Used to is 用来 (yòng lái) and used for is 用于 (yòng yú); forever is 永远 (yǒng yuǎn); effective is 有效 (yǒu xiào).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l30-b7.mp3",
+          "say": "Used to is 用来 (yong lie) and used for is 用于 (yong yew); forever is 永远 (yong ywen); effective is 有效 (yo shyao)."
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这把刀用来切东西，很有效。",
+          "pinyin": "zhè bǎ dāo yòng lái qiē dōng xi hěn yǒu xiào",
+          "translation": "This knife is used for cutting things and works well.",
+          "audio": "exam-l4-l30-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "Friendly is 友好 (yǒu hǎo); friendship is 友谊 (yǒu yì); especially is 尤其 (yóu qí); to sightsee is 游玩 (yóu wán).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l30-b9.mp3",
+          "say": "Friendly is 友好 (yo how); friendship is 友谊 (yo yee); especially is 尤其 (yo chee); to sightsee is 游玩 (yo wan)."
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "朋友们友好相处，尤其喜欢一起游玩。",
+          "pinyin": "péng you men yǒu hǎo xiāng chǔ yóu qí xǐ huan yì qǐ yóu wán",
+          "translation": "The friends get along friendly, especially enjoying sightseeing together.",
+          "audio": "exam-l4-l30-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Because is 由于 (yóu yú) and from is 由 (yóu); originally is 原来 (yuán lái) and reason is 原因 (yuán yīn).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l4-l30-b11.mp3",
+          "say": "Because is 由于 (yo yew) and from is 由 (yo); originally is 原来 (ywen lie) and reason is 原因 (ywen yin)."
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "由于时间不够，我们原来想游玩。",
+          "pinyin": "yóu yú shí jiān bú gòu wǒ men yuán lái xiǎng yóu wán",
+          "translation": "Because we lacked time, we had originally wanted to go sightseeing.",
+          "audio": "exam-l4-l30-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "应聘",
+          "pinyin": "yìngpìn",
+          "english": "to apply for a job or position",
+          "audio": "exam-l4-l30-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "引起",
+          "pinyin": "yǐnqǐ",
+          "english": "to cause; to give rise to",
+          "audio": "exam-l4-l30-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "印象",
+          "pinyin": "yìnxiàng",
+          "english": "an impression",
+          "audio": "exam-l4-l30-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "一切",
+          "pinyin": "yíqiè",
+          "english": "everything; all",
+          "audio": "exam-l4-l30-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "一生",
+          "pinyin": "yìshēng",
+          "english": "a whole life; lifetime",
+          "audio": "exam-l4-l30-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "艺术",
+          "pinyin": "yìshù",
+          "english": "art",
+          "audio": "exam-l4-l30-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "勇敢",
+          "pinyin": "yǒnggǎn",
+          "english": "brave; courageous",
+          "audio": "exam-l4-l30-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "用来",
+          "pinyin": "yònglái",
+          "english": "to be used in order to",
+          "audio": "exam-l4-l30-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "用于",
+          "pinyin": "yòngyú",
+          "english": "to be used for a purpose",
+          "audio": "exam-l4-l30-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "永远",
+          "pinyin": "yǒngyuǎn",
+          "english": "forever; always",
+          "audio": "exam-l4-l30-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "由",
+          "pinyin": "yóu",
+          "english": "from; by; because of",
+          "audio": "exam-l4-l30-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "油",
+          "pinyin": "yóu",
+          "english": "oil",
+          "audio": "exam-l4-l30-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "优点",
+          "pinyin": "yōudiǎn",
+          "english": "a strong point; merit",
+          "audio": "exam-l4-l30-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "友好",
+          "pinyin": "yǒuhǎo",
+          "english": "friendly",
+          "audio": "exam-l4-l30-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "幽默",
+          "pinyin": "yōumò",
+          "english": "humorous; funny",
+          "audio": "exam-l4-l30-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "尤其",
+          "pinyin": "yóuqí",
+          "english": "especially; particularly",
+          "audio": "exam-l4-l30-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "友情",
+          "pinyin": "yǒuqíng",
+          "english": "friendly affection; camaraderie",
+          "audio": "exam-l4-l30-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "有趣",
+          "pinyin": "yǒuqù",
+          "english": "interesting; amusing",
+          "audio": "exam-l4-l30-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "游玩",
+          "pinyin": "yóuwán",
+          "english": "to go sightseeing; to play",
+          "audio": "exam-l4-l30-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "有效",
+          "pinyin": "yǒuxiào",
+          "english": "effective; valid",
+          "audio": "exam-l4-l30-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "优秀",
+          "pinyin": "yōuxiù",
+          "english": "excellent; outstanding",
+          "audio": "exam-l4-l30-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "友谊",
+          "pinyin": "yǒuyì",
+          "english": "friendship",
+          "audio": "exam-l4-l30-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "由于",
+          "pinyin": "yóuyú",
+          "english": "because; owing to",
+          "audio": "exam-l4-l30-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "有着",
+          "pinyin": "yǒuzhe",
+          "english": "to possess; to have",
+          "audio": "exam-l4-l30-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "与",
+          "pinyin": "yǔ",
+          "english": "and; with; to",
+          "audio": "exam-l4-l30-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "原来",
+          "pinyin": "yuánlái",
+          "english": "originally; as it turns out",
+          "audio": "exam-l4-l30-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "远离",
+          "pinyin": "yuǎnlí",
+          "english": "to stay far away from",
+          "audio": "exam-l4-l30-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "原谅",
+          "pinyin": "yuánliàng",
+          "english": "to forgive",
+          "audio": "exam-l4-l30-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "原因",
+          "pinyin": "yuányīn",
+          "english": "a reason; a cause",
+          "audio": "exam-l4-l30-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "院长",
+          "pinyin": "yuànzhǎng",
+          "english": "a dean; an academy president",
+          "audio": "exam-l4-l30-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他应聘工作，给院长留下好印象。",
+          "pinyin": "tā yìng pìn gōng zuò gěi yuàn zhǎng liú xià hǎo yìn xiàng",
+          "english": "He applied for a job and made a good impression on the dean.",
+          "audio": "exam-l4-l30-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这个问题引起了大家的注意。",
+          "pinyin": "zhè ge wèn tí yǐn qǐ le dà jiā de zhù yì",
+          "english": "This question drew everyone's attention.",
+          "audio": "exam-l4-l30-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他勇敢又幽默，有一切优点。",
+          "pinyin": "tā yǒng gǎn yòu yōu mò yǒu yí qiè yōu diǎn",
+          "english": "He is brave and humorous, with every good quality.",
+          "audio": "exam-l4-l30-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这笔钱用来买油，用于做饭。",
+          "pinyin": "zhè bǐ qián yòng lái mǎi yóu yòng yú zuò fàn",
+          "english": "This money is used to buy oil and for cooking.",
+          "audio": "exam-l4-l30-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "艺术让他的生活永远有趣。",
+          "pinyin": "yì shù ràng tā de shēng huó yǒng yuǎn yǒu qù",
+          "english": "Art makes his life interesting forever.",
+          "audio": "exam-l4-l30-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他优秀又友好，和同学有着友谊。",
+          "pinyin": "tā yōu xiù yòu yǒu hǎo hé tóng xué yǒu zhe yǒu yì",
+          "english": "He is excellent and friendly and has friendship with classmates.",
+          "audio": "exam-l4-l30-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "由于下雨，尤其路远，我们没去游玩。",
+          "pinyin": "yóu yú xià yǔ yóu qí lù yuǎn wǒ men méi qù yóu wán",
+          "english": "Because of the rain, especially the long road, we didn't go sightseeing.",
+          "audio": "exam-l4-l30-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这种药很有效，原因是它新。",
+          "pinyin": "zhè zhǒng yào hěn yǒu xiào yuán yīn shì tā xīn",
+          "english": "This medicine is very effective; the reason is that it is new.",
+          "audio": "exam-l4-l30-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "原来他住了很久，与邻居很熟。",
+          "pinyin": "yuán lái tā zhù le hěn jiǔ yǔ lín jū hěn shú",
+          "english": "It turns out he has lived here a long time and knows the neighbors well.",
+          "audio": "exam-l4-l30-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "我原谅了他，也远离了争吵。",
+          "pinyin": "wǒ yuán liàng le tā yě yuǎn lí le zhēng chǎo",
+          "english": "I forgave him and stayed away from quarrels.",
+          "audio": "exam-l4-l30-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "友情由真心开始，一生都在。",
+          "pinyin": "yǒu qíng yóu zhēn xīn kāi shǐ yì shēng dōu zài",
+          "english": "Friendship begins with a sincere heart and lasts a whole life.",
+          "audio": "exam-l4-l30-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他选择了远离城市，原因很简单。",
+          "pinyin": "tā xuǎn zé le yuǎn lí chéng shì yuán yīn hěn jiǎn dān",
+          "english": "He chose to stay away from the city; the reason is simple.",
+          "audio": "exam-l4-l30-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

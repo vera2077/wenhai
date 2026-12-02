@@ -1,0 +1,2386 @@
+{
+  "level": 7,
+  "unitId": "hsk7-u1",
+  "lessons": [
+    {
+      "id": "exam-l7-l61",
+      "title": "Lesson 1: Voices, Places and Turning Points",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson many words grow around the idea of an opening or a span. The word kǒuyīn simply names the way a person pronounces a language, and it carries no judgement; it is a neutral label you can use about anyone.",
+          "pinyin": "",
+          "translation": "",
+          "say": "In this lesson many words grow around the idea of an opening or a span. The word ko yin simply names the way a person pronounces a language, and it carries no judgement; it is a neutral label you can use about anyone.",
+          "audio": "exam-l7-l61-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他的口音很重，我有点听不懂。",
+          "pinyin": "Tā de kǒuyīn hěn zhòng, wǒ yǒudiǎn tīng bù dǒng.",
+          "translation": "He has a strong accent, so I can't quite understand him.",
+          "audio": "exam-l7-l61-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "When you mean carrying a bag over the shoulder, choose kuà rather than a verb for holding something in the hand. A common pattern places it before zài and a body part, as when a bag rests on the shoulder.",
+          "pinyin": "",
+          "translation": "",
+          "say": "When you mean carrying a bag over the shoulder, choose kwah rather than a verb for holding something in the hand. A common pattern places it before zài and a body part, as when a bag rests on the shoulder.",
+          "audio": "exam-l7-l61-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "她挎着篮子走进了市场。",
+          "pinyin": "Tā kuà zhe lánzi zǒu jìn le shìchǎng.",
+          "translation": "She walked into the market with a basket on her arm.",
+          "audio": "exam-l7-l61-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "A room that feels roomy is described with kuānchang. It is a warm, everyday adjective, equally at home in conversation and in light descriptive writing about a home or an office.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A room that feels roomy is described with kwen chang. It is a warm, everyday adjective, equally at home in conversation and in light descriptive writing about a home or an office.",
+          "audio": "exam-l7-l61-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这家店宽敞，坐起来很舒服。",
+          "pinyin": "Zhè jiā diàn kuānchang, zuò qǐlái hěn shūfu.",
+          "translation": "This shop is spacious and very comfortable to sit in.",
+          "audio": "exam-l7-l61-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Notice the pair kuòsàn and kuàyuè. The first describes something spreading outward in every direction, while the second describes crossing a line or rising above a limit; the images behind them are quite different.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Notice the pair kwoh san and kwah ywe. The first describes something spreading outward in every direction, while the second describes crossing a line or rising above a limit; the images behind them are quite different.",
+          "audio": "exam-l7-l61-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "消息很快扩散到了全国。",
+          "pinyin": "Xiāoxi hěn kuài kuòsàn dào le quánguó.",
+          "translation": "The news quickly spread throughout the country.",
+          "audio": "exam-l7-l61-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "For a forgiving attitude, kuānróng is the natural choice. It sounds personal and gentle, and it often appears with duì plus the person whose mistake is being forgiven.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For a forgiving attitude, kwen rong is the natural choice. It sounds personal and gentle, and it often appears with duì plus the person whose mistake is being forgiven.",
+          "audio": "exam-l7-l61-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他对别人的错误很宽容。",
+          "pinyin": "Tā duì biérén de cuòwù hěn kuānróng.",
+          "translation": "He is very tolerant of other people's mistakes.",
+          "audio": "exam-l7-l61-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "A useful closing phrase is kǔjìn-gānlái, which pictures hardship giving way to sweetness. Reserve it for a hopeful turning point in a long story rather than for small everyday events.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A useful closing phrase is koo jin gan lie, which pictures hardship giving way to sweetness. Reserve it for a hopeful turning point in a long story rather than for small everyday events.",
+          "audio": "exam-l7-l61-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "苦尽甘来，他们终于过上了好日子。",
+          "pinyin": "Kǔjìn-gānlái, tāmen zhōngyú guò shàng le hǎo rìzi.",
+          "translation": "After hardship came joy; they finally lived a good life.",
+          "audio": "exam-l7-l61-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "口音",
+          "pinyin": "kǒuyīn",
+          "english": "accent in speech; the way someone pronounces a language",
+          "audio": "exam-l7-l61-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "口罩",
+          "pinyin": "kǒuzhào",
+          "english": "a face mask covering the mouth and nose",
+          "audio": "exam-l7-l61-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "口子",
+          "pinyin": "kǒuzi",
+          "english": "an opening or slit; a cut in a surface",
+          "audio": "exam-l7-l61-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "挎",
+          "pinyin": "kuà",
+          "english": "to carry something over the shoulder or on the arm",
+          "audio": "exam-l7-l61-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "跨",
+          "pinyin": "kuà",
+          "english": "to step or stride over; to span across",
+          "audio": "exam-l7-l61-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "垮",
+          "pinyin": "kuǎ",
+          "english": "to collapse or cave in",
+          "audio": "exam-l7-l61-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "夸大",
+          "pinyin": "kuādà",
+          "english": "to exaggerate; to overstate something",
+          "audio": "exam-l7-l61-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "跨度",
+          "pinyin": "kuàdù",
+          "english": "the span or distance across something",
+          "audio": "exam-l7-l61-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "跨国",
+          "pinyin": "kuàguó",
+          "english": "crossing national borders; multinational",
+          "audio": "exam-l7-l61-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "快活",
+          "pinyin": "kuàihuo",
+          "english": "cheerful and lively; in high spirits",
+          "audio": "exam-l7-l61-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "夸夸其谈",
+          "pinyin": "kuākuā-qítán",
+          "english": "to talk big; empty and boastful talk",
+          "audio": "exam-l7-l61-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "宽敞",
+          "pinyin": "kuānchang",
+          "english": "roomy; spacious and comfortable",
+          "audio": "exam-l7-l61-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "款待",
+          "pinyin": "kuǎndài",
+          "english": "to entertain or treat someone generously",
+          "audio": "exam-l7-l61-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "宽泛",
+          "pinyin": "kuānfàn",
+          "english": "broad in scope; general rather than detailed",
+          "audio": "exam-l7-l61-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "狂",
+          "pinyin": "kuáng",
+          "english": "wild; crazy; wildly enthusiastic",
+          "audio": "exam-l7-l61-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "矿",
+          "pinyin": "kuàng",
+          "english": "a mine; a mineral deposit in the ground",
+          "audio": "exam-l7-l61-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "框",
+          "pinyin": "kuàng",
+          "english": "a frame; to frame or to restrict",
+          "audio": "exam-l7-l61-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "筐",
+          "pinyin": "kuāng",
+          "english": "a large basket; a framed carrying container",
+          "audio": "exam-l7-l61-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "矿藏",
+          "pinyin": "kuàngcáng",
+          "english": "mineral reserves lying underground",
+          "audio": "exam-l7-l61-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "矿产",
+          "pinyin": "kuàngchǎn",
+          "english": "mineral products; resources obtained by mining",
+          "audio": "exam-l7-l61-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "狂欢",
+          "pinyin": "kuánghuān",
+          "english": "wild celebration; to revel without restraint",
+          "audio": "exam-l7-l61-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "框架",
+          "pinyin": "kuàngjià",
+          "english": "a framework or supporting structure",
+          "audio": "exam-l7-l61-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "旷课",
+          "pinyin": "kuàngkè",
+          "english": "to skip class without a good reason",
+          "audio": "exam-l7-l61-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "况且",
+          "pinyin": "kuàngqiě",
+          "english": "besides; moreover; in addition",
+          "audio": "exam-l7-l61-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "狂热",
+          "pinyin": "kuángrè",
+          "english": "fanatical; showing ardent enthusiasm",
+          "audio": "exam-l7-l61-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "宽广",
+          "pinyin": "kuānguǎng",
+          "english": "broad and wide in extent",
+          "audio": "exam-l7-l61-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "宽厚",
+          "pinyin": "kuānhòu",
+          "english": "kind and forgiving; broad and thick",
+          "audio": "exam-l7-l61-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "宽阔",
+          "pinyin": "kuānkuò",
+          "english": "wide and open, as a road or stretch of water",
+          "audio": "exam-l7-l61-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "宽容",
+          "pinyin": "kuānróng",
+          "english": "tolerant; ready to forgive",
+          "audio": "exam-l7-l61-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "宽恕",
+          "pinyin": "kuānshù",
+          "english": "to forgive; to pardon an offence",
+          "audio": "exam-l7-l61-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "宽松",
+          "pinyin": "kuānsōng",
+          "english": "loose; relaxed; not tight or strict",
+          "audio": "exam-l7-l61-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "款项",
+          "pinyin": "kuǎnxiàng",
+          "english": "a sum of money; an item in a payment list",
+          "audio": "exam-l7-l61-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "夸耀",
+          "pinyin": "kuāyào",
+          "english": "to boast; to show off one's achievements",
+          "audio": "exam-l7-l61-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "跨越",
+          "pinyin": "kuàyuè",
+          "english": "to leap across; to rise above a limit",
+          "audio": "exam-l7-l61-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "库存",
+          "pinyin": "kùcún",
+          "english": "stock; goods held in storage",
+          "audio": "exam-l7-l61-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "亏本",
+          "pinyin": "kuīběn",
+          "english": "to lose money on a deal or business",
+          "audio": "exam-l7-l61-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "亏待",
+          "pinyin": "kuīdài",
+          "english": "to treat someone unfairly or shabbily",
+          "audio": "exam-l7-l61-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "枯竭",
+          "pinyin": "kūjié",
+          "english": "dried up; completely exhausted",
+          "audio": "exam-l7-l61-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "苦尽甘来",
+          "pinyin": "kǔjìn-gānlái",
+          "english": "after hardship comes joy",
+          "audio": "exam-l7-l61-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "窟窿",
+          "pinyin": "kūlong",
+          "english": "a hole; a cavity in something solid",
+          "audio": "exam-l7-l61-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他说话有很重的口音。",
+          "pinyin": "Tā shuōhuà yǒu hěn zhòng de kǒuyīn.",
+          "english": "He speaks with a strong accent.",
+          "audio": "exam-l7-l61-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "出门时别忘了戴口罩。",
+          "pinyin": "Chūmén shí bié wàngle dài kǒuzhào.",
+          "english": "Don't forget to put on a face mask when you go out.",
+          "audio": "exam-l7-l61-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "他把包挎在肩上就走了。",
+          "pinyin": "Tā bǎ bāo kuà zài jiānshang jiù zǒu le.",
+          "english": "He slung the bag over his shoulder and left.",
+          "audio": "exam-l7-l61-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这座桥的跨度很大。",
+          "pinyin": "Zhè zuò qiáo de kuàdù hěn dà.",
+          "english": "This bridge has a very large span.",
+          "audio": "exam-l7-l61-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "那家公司的业务已经跨国了。",
+          "pinyin": "Nà jiā gōngsī de yèwù yǐjīng kuàguó le.",
+          "english": "That company's business has already gone multinational.",
+          "audio": "exam-l7-l61-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "新办公室又宽敞又明亮。",
+          "pinyin": "Xīn bàngōngshì yòu kuānchang yòu míngliàng.",
+          "english": "The new office is both spacious and bright.",
+          "audio": "exam-l7-l61-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "主人热情地款待了客人。",
+          "pinyin": "Zhǔrén rèqíng de kuǎndài le kèrén.",
+          "english": "The host entertained the guest warmly.",
+          "audio": "exam-l7-l61-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他说话太夸大了，我不信。",
+          "pinyin": "Tā shuōhuà tài kuādà le, wǒ bù xìn.",
+          "english": "He exaggerates too much, so I don't believe him.",
+          "audio": "exam-l7-l61-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "库存已经不多了，要快点进货。",
+          "pinyin": "Kùcún yǐjīng bù duō le, yào kuài diǎn jìnhuò.",
+          "english": "Stock is running low, so we need to restock soon.",
+          "audio": "exam-l7-l61-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "经过多年辛苦，他们终于苦尽甘来。",
+          "pinyin": "Jīngguò duō nián xīnkǔ, tāmen zhōngyú kǔjìn-gānlái.",
+          "english": "After years of hardship, they finally saw joy after sorrow.",
+          "audio": "exam-l7-l61-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这一带矿藏很丰富。",
+          "pinyin": "Zhè yí dài kuàngcáng hěn fēngfù.",
+          "english": "Mineral deposits are abundant in this area.",
+          "audio": "exam-l7-l61-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "墙上有个窟窿，得补一补。",
+          "pinyin": "Qiáng shang yǒu ge kūlong, děi bǔ yi bǔ.",
+          "english": "There is a hole in the wall; it needs patching.",
+          "audio": "exam-l7-l61-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l62",
+      "title": "Lesson 2: Voices, Places and Turning Points",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Several words here describe pressure and release. The verb kǔn means to bind things together, and the same sound also serves as a measure word for a bundle that has been tied.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Several words here describe pressure and release. The verb kun means to bind things together, and the same sound also serves as a measure word for a bundle that has been tied.",
+          "audio": "exam-l7-l62-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他把旧报纸捆成一捆。",
+          "pinyin": "Tā bǎ jiù bàozhǐ kǔn chéng yì kǔn.",
+          "translation": "He tied the old newspapers into a bundle.",
+          "audio": "exam-l7-l62-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "When a team grows by adding people, use kuòchōng. It is more concrete than a general word for increase because it suggests filling out something that already exists.",
+          "pinyin": "",
+          "translation": "",
+          "say": "When a team grows by adding people, use kwoh chong. It is more concrete than a general word for increase because it suggests filling out something that already exists.",
+          "audio": "exam-l7-l62-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "公司决定扩充销售队伍。",
+          "pinyin": "Gōngsī juédìng kuòchōng xiāoshòu duìwu.",
+          "translation": "The company decided to expand its sales team.",
+          "audio": "exam-l7-l62-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "For open tears, kūqì is the plain neutral verb that suits narration and description. A quieter, more literary word would feel out of place in an ordinary report.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For open tears, koo chee is the plain neutral verb that suits narration and description. A quieter, more literary word would feel out of place in an ordinary report.",
+          "audio": "exam-l7-l62-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "听到这个消息，她忍不住哭泣。",
+          "pinyin": "Tīng dào zhège xiāoxi, tā rěn bù zhù kūqì.",
+          "translation": "Hearing the news, she could not help crying.",
+          "audio": "exam-l7-l62-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Plants that lose their freshness are described with kūwěi. The word can also describe a person's energy fading away, so the surrounding sentence tells you whether the meaning is literal.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Plants that lose their freshness are described with koo way. The word can also describe a person's energy fading away, so the surrounding sentence tells you whether the meaning is literal.",
+          "audio": "exam-l7-l62-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "没有浇水，花都枯萎了。",
+          "pinyin": "Méi yǒu jiāoshuǐ, huā dōu kūwěi le.",
+          "translation": "Without watering, the flowers all withered.",
+          "audio": "exam-l7-l62-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "A guest who comes to visit is called láibīn in notices and invitations. It is more formal than the everyday word for guest, and it adds a distinctly welcoming tone.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A guest who comes to visit is called lie bin in notices and invitations. It is more formal than the everyday word for guest, and it adds a distinctly welcoming tone.",
+          "audio": "exam-l7-l62-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "来宾们已经在门口等候。",
+          "pinyin": "Láibīnmen yǐjīng zài ménkǒu děnghòu.",
+          "translation": "The guests are already waiting at the entrance.",
+          "audio": "exam-l7-l62-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Finally, distinguish lǎnduò from lǎnde. The first calls someone lazy as a trait of character, while the second only says that a person cannot be bothered to do a particular thing.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Finally, distinguish lan dwoh from lan deh. The first calls someone lazy as a trait of character, while the second only says that a person cannot be bothered to do a particular thing.",
+          "audio": "exam-l7-l62-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他太懒惰，什么都不想做。",
+          "pinyin": "Tā tài lǎnduò, shénme dōu bù xiǎng zuò.",
+          "translation": "He is so lazy that he does not want to do anything.",
+          "audio": "exam-l7-l62-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "捆",
+          "pinyin": "kǔn",
+          "english": "to tie up; a bundle of things tied together",
+          "audio": "exam-l7-l62-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "苦难",
+          "pinyin": "kǔnàn",
+          "english": "suffering; a long period of hardship",
+          "audio": "exam-l7-l62-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "苦恼",
+          "pinyin": "kǔnǎo",
+          "english": "annoyed; troubled in mind",
+          "audio": "exam-l7-l62-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "困惑",
+          "pinyin": "kùnhuò",
+          "english": "puzzled; at a loss to understand",
+          "audio": "exam-l7-l62-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "困境",
+          "pinyin": "kùnjìng",
+          "english": "a difficult situation; a predicament",
+          "audio": "exam-l7-l62-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "扩",
+          "pinyin": "kuò",
+          "english": "to expand; to make larger",
+          "audio": "exam-l7-l62-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "扩充",
+          "pinyin": "kuòchōng",
+          "english": "to expand by adding more people or material",
+          "audio": "exam-l7-l62-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "阔绰",
+          "pinyin": "kuòchuò",
+          "english": "wealthy and generous in spending",
+          "audio": "exam-l7-l62-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "括号",
+          "pinyin": "kuòhào",
+          "english": "parentheses; brackets around an aside",
+          "audio": "exam-l7-l62-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "扩建",
+          "pinyin": "kuòjiàn",
+          "english": "to extend a building; to enlarge a facility",
+          "audio": "exam-l7-l62-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "扩散",
+          "pinyin": "kuòsàn",
+          "english": "to spread out; to diffuse in all directions",
+          "audio": "exam-l7-l62-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "扩张",
+          "pinyin": "kuòzhāng",
+          "english": "to expand; to stretch outward",
+          "audio": "exam-l7-l62-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "哭泣",
+          "pinyin": "kūqì",
+          "english": "to cry; to weep openly",
+          "audio": "exam-l7-l62-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "苦涩",
+          "pinyin": "kǔsè",
+          "english": "bitter and astringent in taste or feeling",
+          "audio": "exam-l7-l62-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "酷似",
+          "pinyin": "kùsì",
+          "english": "to closely resemble someone or something",
+          "audio": "exam-l7-l62-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "枯萎",
+          "pinyin": "kūwěi",
+          "english": "withered; dried up from lack of water",
+          "audio": "exam-l7-l62-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "苦笑",
+          "pinyin": "kǔxiào",
+          "english": "a bitter or forced smile",
+          "audio": "exam-l7-l62-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "哭笑不得",
+          "pinyin": "kūxiào-bùdé",
+          "english": "not knowing whether to laugh or cry",
+          "audio": "exam-l7-l62-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "苦心",
+          "pinyin": "kǔxīn",
+          "english": "painstaking effort; careful thought",
+          "audio": "exam-l7-l62-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "蜡",
+          "pinyin": "là",
+          "english": "wax; a wax substance",
+          "audio": "exam-l7-l62-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "喇叭",
+          "pinyin": "lǎba",
+          "english": "a horn; a loudspeaker for announcements",
+          "audio": "exam-l7-l62-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "拉动",
+          "pinyin": "lādòng",
+          "english": "to pull; to drive an economy forward",
+          "audio": "exam-l7-l62-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "来宾",
+          "pinyin": "láibīn",
+          "english": "a visiting guest; a person who comes to visit",
+          "audio": "exam-l7-l62-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "来电",
+          "pinyin": "láidiàn",
+          "english": "to call in; an incoming telephone call",
+          "audio": "exam-l7-l62-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "来访",
+          "pinyin": "láifǎng",
+          "english": "to come and visit someone",
+          "audio": "exam-l7-l62-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "来回",
+          "pinyin": "láihuí",
+          "english": "back and forth; a round trip",
+          "audio": "exam-l7-l62-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "来历",
+          "pinyin": "láilì",
+          "english": "origin; the background history of a person or thing",
+          "audio": "exam-l7-l62-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "来龙去脉",
+          "pinyin": "láilóng-qùmài",
+          "english": "the whole story from beginning to end",
+          "audio": "exam-l7-l62-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "来年",
+          "pinyin": "láinián",
+          "english": "next year",
+          "audio": "exam-l7-l62-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "来之不易",
+          "pinyin": "láizhī-búyì",
+          "english": "hard-won; not easily obtained",
+          "audio": "exam-l7-l62-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "啦啦队",
+          "pinyin": "lālāduì",
+          "english": "a cheerleading squad",
+          "audio": "exam-l7-l62-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "拉链",
+          "pinyin": "lāliàn",
+          "english": "a zipper on clothing or a bag",
+          "audio": "exam-l7-l62-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "拉拢",
+          "pinyin": "lālǒng",
+          "english": "to draw someone over to one's side",
+          "audio": "exam-l7-l62-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "揽",
+          "pinyin": "lǎn",
+          "english": "to take on a task; to pull into one's arms",
+          "audio": "exam-l7-l62-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "缆车",
+          "pinyin": "lǎnchē",
+          "english": "a cable car running on cables",
+          "audio": "exam-l7-l62-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "懒得",
+          "pinyin": "lǎnde",
+          "english": "can't be bothered; unwilling to do something",
+          "audio": "exam-l7-l62-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "懒惰",
+          "pinyin": "lǎnduò",
+          "english": "lazy; idle by habit",
+          "audio": "exam-l7-l62-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "栏杆",
+          "pinyin": "lángān",
+          "english": "a railing; a handrail along a stair or balcony",
+          "audio": "exam-l7-l62-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "狼狈",
+          "pinyin": "lángbèi",
+          "english": "in an awkward fix; thoroughly discomfited",
+          "audio": "exam-l7-l62-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "朗诵",
+          "pinyin": "lǎngsòng",
+          "english": "to recite a poem or text aloud",
+          "audio": "exam-l7-l62-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他把行李捆好了。",
+          "pinyin": "Tā bǎ xíngli kǔn hǎo le.",
+          "english": "He has tied up his luggage.",
+          "audio": "exam-l7-l62-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "那段苦难的日子终于过去了。",
+          "pinyin": "Nà duàn kǔnàn de rìzi zhōngyú guòqù le.",
+          "english": "Those days of hardship are finally over.",
+          "audio": "exam-l7-l62-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这个问题让他很苦恼。",
+          "pinyin": "Zhège wèntí ràng tā hěn kǔnǎo.",
+          "english": "This problem troubles him a great deal.",
+          "audio": "exam-l7-l62-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "我对他的做法感到困惑。",
+          "pinyin": "Wǒ duì tā de zuòfǎ gǎndào kùnhuò.",
+          "english": "I am puzzled by the way he did it.",
+          "audio": "exam-l7-l62-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "公司陷入了困境。",
+          "pinyin": "Gōngsī xiànrù le kùnjìng.",
+          "english": "The company fell into a difficult situation.",
+          "audio": "exam-l7-l62-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "我们需要扩充团队。",
+          "pinyin": "Wǒmen xūyào kuòchōng tuánduì.",
+          "english": "We need to expand the team.",
+          "audio": "exam-l7-l62-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "听到消息后，大家忍不住哭泣。",
+          "pinyin": "Tīng dào xiāoxi hòu, dàjiā rěn bù zhù kūqì.",
+          "english": "On hearing the news, everyone could not help weeping.",
+          "audio": "exam-l7-l62-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这些花已经枯萎了。",
+          "pinyin": "Zhèxiē huā yǐjīng kūwěi le.",
+          "english": "These flowers have already withered.",
+          "audio": "exam-l7-l62-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他苦苦寻找，终于查清了来历。",
+          "pinyin": "Tā kǔkǔ xúnzhǎo, zhōngyú cháqīng le láilì.",
+          "english": "He searched hard and finally found out its origin.",
+          "audio": "exam-l7-l62-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他懒得做饭，就叫了外卖。",
+          "pinyin": "Tā lǎnde zuòfàn, jiù jiào le wàimài.",
+          "english": "He couldn't be bothered to cook, so he ordered takeout.",
+          "audio": "exam-l7-l62-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他狼狈地跑进屋里。",
+          "pinyin": "Tā lángbèi de pǎo jìn wū li.",
+          "english": "He ran into the room in a sorry state.",
+          "audio": "exam-l7-l62-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "她用朗诵的方式表演了这首诗。",
+          "pinyin": "Tā yòng lǎngsòng de fāngshì biǎoyǎn le zhè shǒu shī.",
+          "english": "She performed the poem by reciting it aloud.",
+          "audio": "exam-l7-l62-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l63",
+      "title": "Lesson 3: Voices, Places and Turning Points",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "The language of eating is lively here. Lángtūn-hǔyàn pictures a person eating like a wolf and a tiger; use it for hearty hurried eating, never for a refined and leisurely meal.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The language of eating is lively here. Lángtūn-hǔyàn pictures a person eating like a wolf and a tiger; use it for hearty hurried eating, never for a refined and leisurely meal.",
+          "audio": "exam-l7-l63-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他狼吞虎咽，一会儿就吃完了。",
+          "pinyin": "Tā lángtūn-hǔyàn, yíhuìr jiù chī wán le.",
+          "translation": "He wolfed it down and finished in no time.",
+          "audio": "exam-l7-l63-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "Keep lánmù and lántú apart. One is a column or section in a publication, the other a blueprint or grand plan; one is printed on a page, the other drawn for the future.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Keep lan moo and lan too apart. One is a column or section in a publication, the other a blueprint or grand plan; one is printed on a page, the other drawn for the future.",
+          "audio": "exam-l7-l63-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这个栏目介绍了城市的蓝图。",
+          "pinyin": "Zhège lánmù jièshào le chéngshì de lántú.",
+          "translation": "This column introduced the city's blueprint.",
+          "audio": "exam-l7-l63-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "To misuse power or resources, choose lànyòng. It clearly carries disapproval and is stronger than a neutral word for use, which makes it a natural tool for criticism.",
+          "pinyin": "",
+          "translation": "",
+          "say": "To misuse power or resources, choose lan yong. It clearly carries disapproval and is stronger than a neutral word for use, which makes it a natural tool for criticism.",
+          "audio": "exam-l7-l63-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "他滥用职权，受到了处分。",
+          "pinyin": "Tā lànyòng zhíquán, shòudào le chǔfèn.",
+          "translation": "He abused his authority and was disciplined.",
+          "audio": "exam-l7-l63-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The verb láojì means to remember firmly. It is often paired with a phrase about the heart or the mind and sounds a little more solemn than the ordinary word for remember.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The verb lao jee means to remember firmly. It is often paired with a phrase about the heart or the mind and sounds a little more solemn than the ordinary word for remember.",
+          "audio": "exam-l7-l63-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "请牢记这个重要的日期。",
+          "pinyin": "Qǐng láojì zhège zhòngyào de rìqī.",
+          "translation": "Please remember this important date well.",
+          "audio": "exam-l7-l63-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "A polite request can open with láojià, an expression that literally mentions troubling someone. It softens a command and fits naturally at shop counters and in crowded places.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A polite request can open with lao jyah, an expression that literally mentions troubling someone. It softens a command and fits naturally at shop counters and in crowded places.",
+          "audio": "exam-l7-l63-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "劳驾，请把窗户关上。",
+          "pinyin": "Láojià, qǐng bǎ chuānghu guān shàng.",
+          "translation": "Excuse me, please close the window.",
+          "audio": "exam-l7-l63-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "For an unfriendly manner, lěngdàn describes coldness, while léngjiǎo can describe sharp corners in a personality. Both are judgements about people, so they deserve careful handling.",
+          "pinyin": "",
+          "translation": "",
+          "say": "For an unfriendly manner, leng dan describes coldness, while leng jyao can describe sharp corners in a personality. Both are judgements about people, so they deserve careful handling.",
+          "audio": "exam-l7-l63-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他对客人很冷淡。",
+          "pinyin": "Tā duì kèrén hěn lěngdàn.",
+          "translation": "He is very cold toward the guests.",
+          "audio": "exam-l7-l63-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "狼吞虎咽",
+          "pinyin": "lángtūn-hǔyàn",
+          "english": "to wolf down food; to eat very greedily",
+          "audio": "exam-l7-l63-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "栏目",
+          "pinyin": "lánmù",
+          "english": "a column or section in a publication",
+          "audio": "exam-l7-l63-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "蓝图",
+          "pinyin": "lántú",
+          "english": "a blueprint; a bold plan for the future",
+          "audio": "exam-l7-l63-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "滥用",
+          "pinyin": "lànyòng",
+          "english": "to abuse; to use something wrongly",
+          "audio": "exam-l7-l63-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "涝",
+          "pinyin": "lào",
+          "english": "waterlogging; damage caused by too much rain",
+          "audio": "exam-l7-l63-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "捞",
+          "pinyin": "lāo",
+          "english": "to scoop up; to drag something out of water",
+          "audio": "exam-l7-l63-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "老伴儿",
+          "pinyin": "lǎobànr",
+          "english": "one's spouse; an old and devoted partner",
+          "audio": "exam-l7-l63-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "老大",
+          "pinyin": "lǎodà",
+          "english": "the eldest child; a boss or leader",
+          "audio": "exam-l7-l63-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "唠叨",
+          "pinyin": "láodao",
+          "english": "to nag; to chatter repeatedly about small things",
+          "audio": "exam-l7-l63-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "牢固",
+          "pinyin": "láogù",
+          "english": "firm; solid; sturdy and hard to shake",
+          "audio": "exam-l7-l63-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "老化",
+          "pinyin": "lǎohuà",
+          "english": "to age; to become outdated or worn",
+          "audio": "exam-l7-l63-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "牢记",
+          "pinyin": "láojì",
+          "english": "to keep firmly in mind; to remember well",
+          "audio": "exam-l7-l63-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "劳驾",
+          "pinyin": "láojià",
+          "english": "excuse me; may I trouble you for a moment",
+          "audio": "exam-l7-l63-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "牢牢",
+          "pinyin": "láoláo",
+          "english": "firmly; tightly and without wavering",
+          "audio": "exam-l7-l63-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "劳累",
+          "pinyin": "láolèi",
+          "english": "tired from overwork; involving hard labour",
+          "audio": "exam-l7-l63-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "老人家",
+          "pinyin": "lǎorenjia",
+          "english": "an elderly person; a respectful form of address",
+          "audio": "exam-l7-l63-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "牢骚",
+          "pinyin": "láosāo",
+          "english": "a grumble; a complaint voiced repeatedly",
+          "audio": "exam-l7-l63-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "劳务",
+          "pinyin": "láowù",
+          "english": "labor as a service; paid work",
+          "audio": "exam-l7-l63-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "老乡",
+          "pinyin": "lǎoxiāng",
+          "english": "a fellow townsman; someone from one's home region",
+          "audio": "exam-l7-l63-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "老字号",
+          "pinyin": "lǎozìhao",
+          "english": "an old and established business or brand",
+          "audio": "exam-l7-l63-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "腊月",
+          "pinyin": "làyuè",
+          "english": "the twelfth month of the lunar calendar",
+          "audio": "exam-l7-l63-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "蜡烛",
+          "pinyin": "làzhú",
+          "english": "a candle made of wax",
+          "audio": "exam-l7-l63-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "乐此不疲",
+          "pinyin": "lècǐ-bùpí",
+          "english": "to enjoy something so much one never tires",
+          "audio": "exam-l7-l63-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "勒",
+          "pinyin": "lēi",
+          "english": "to tighten; to strap something firmly",
+          "audio": "exam-l7-l63-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "雷达",
+          "pinyin": "léidá",
+          "english": "radar; a system for detecting distant objects",
+          "audio": "exam-l7-l63-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "累计",
+          "pinyin": "lěijì",
+          "english": "to add up; a cumulative total",
+          "audio": "exam-l7-l63-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "累积",
+          "pinyin": "lěijī",
+          "english": "to gather or build up over time",
+          "audio": "exam-l7-l63-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "雷同",
+          "pinyin": "léitóng",
+          "english": "identical or suspiciously similar",
+          "audio": "exam-l7-l63-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "累赘",
+          "pinyin": "léizhui",
+          "english": "a burden; something cumbersome and unwanted",
+          "audio": "exam-l7-l63-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "愣",
+          "pinyin": "lèng",
+          "english": "to be stunned; temporarily dazed",
+          "audio": "exam-l7-l63-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "冷淡",
+          "pinyin": "lěngdàn",
+          "english": "cold; indifferent in manner",
+          "audio": "exam-l7-l63-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "冷冻",
+          "pinyin": "lěngdòng",
+          "english": "to freeze; preserved at very low temperature",
+          "audio": "exam-l7-l63-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "棱角",
+          "pinyin": "léngjiǎo",
+          "english": "edges and corners; sharpness in a personality",
+          "audio": "exam-l7-l63-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "冷酷",
+          "pinyin": "lěngkù",
+          "english": "cold and harsh; showing no mercy",
+          "audio": "exam-l7-l63-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "冷落",
+          "pinyin": "lěngluò",
+          "english": "to cold-shoulder; left neglected",
+          "audio": "exam-l7-l63-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "冷门",
+          "pinyin": "lěngmén",
+          "english": "an unpopular field; a dark horse in competition",
+          "audio": "exam-l7-l63-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "冷漠",
+          "pinyin": "lěngmò",
+          "english": "indifferent; without warmth or concern",
+          "audio": "exam-l7-l63-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "冷气",
+          "pinyin": "lěngqì",
+          "english": "cool air; air conditioning",
+          "audio": "exam-l7-l63-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "冷却",
+          "pinyin": "lěngquè",
+          "english": "to cool down; to lose heat or calm",
+          "audio": "exam-l7-l63-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "冷战",
+          "pinyin": "lěngzhàn",
+          "english": "the Cold War; a long silent standoff",
+          "audio": "exam-l7-l63-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他饿坏了，狼吞虎咽地吃了起来。",
+          "pinyin": "Tā è huài le, lángtūn-hǔyàn de chī le qǐlái.",
+          "english": "He was so hungry that he wolfed his food down.",
+          "audio": "exam-l7-l63-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "这份报纸新开了一个栏目。",
+          "pinyin": "Zhè fèn bàozhǐ xīn kāi le yí ge lánmù.",
+          "english": "This newspaper has opened a new column.",
+          "audio": "exam-l7-l63-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这份蓝图描绘了城市的未来。",
+          "pinyin": "Zhè fèn lántú miáohuì le chéngshì de wèilái.",
+          "english": "This blueprint depicts the city's future.",
+          "audio": "exam-l7-l63-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他滥用自己的权力。",
+          "pinyin": "Tā lànyòng zìjǐ de quánlì.",
+          "english": "He abuses his own power.",
+          "audio": "exam-l7-l63-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这里一下雨就容易涝。",
+          "pinyin": "Zhèli yí xià yǔ jiù róngyì lào.",
+          "english": "This place easily gets waterlogged when it rains.",
+          "audio": "exam-l7-l63-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他从水里捞出了一只鞋。",
+          "pinyin": "Tā cóng shuǐ li lāo chū le yì zhī xié.",
+          "english": "He fished a shoe out of the water.",
+          "audio": "exam-l7-l63-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "爷爷和奶奶是老伴儿。",
+          "pinyin": "Yéye hé nǎinai shì lǎobànr.",
+          "english": "Grandpa and grandma are an old devoted couple.",
+          "audio": "exam-l7-l63-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "奶奶总爱唠叨几句。",
+          "pinyin": "Nǎinai zǒng ài láodao jǐ jù.",
+          "english": "Grandma always likes to nag a few words.",
+          "audio": "exam-l7-l63-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "请把这个日子牢记在心里。",
+          "pinyin": "Qǐng bǎ zhège rìzi láojì zài xīn li.",
+          "english": "Please keep this date firmly in mind.",
+          "audio": "exam-l7-l63-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "劳驾，帮我拿一下行李。",
+          "pinyin": "Láojià, bāng wǒ ná yíxià xíngli.",
+          "english": "Excuse me, could you help me with my luggage?",
+          "audio": "exam-l7-l63-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "夏天到了，该开冷气了。",
+          "pinyin": "Xiàtiān dào le, gāi kāi lěngqì le.",
+          "english": "Summer has arrived; it is time to turn on the air conditioning.",
+          "audio": "exam-l7-l63-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "那部老片放了太久，已经老化了。",
+          "pinyin": "Nà bù lǎo piàn fàng le tài jiǔ, yǐjīng lǎohuà le.",
+          "english": "That old film has been around too long and is now dated.",
+          "audio": "exam-l7-l63-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l64",
+      "title": "Lesson 4: Voices, Places and Turning Points",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Willingness is expressed with lèyì, which joins the ideas of joy and intention. It is friendlier than a plain form of will and is common when agreeing to help someone.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Willingness is expressed with leh yee, which joins the ideas of joy and intention. It is friendlier than a plain form of will and is common when agreeing to help someone.",
+          "audio": "exam-l7-l64-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "我很乐意帮你搬家。",
+          "pinyin": "Wǒ hěn lèyì bāng nǐ bānjiā.",
+          "translation": "I am happy to help you move house.",
+          "audio": "exam-l7-l64-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A bright point in a report or a performance is a liàngdiǎn. The word is upbeat and turns up frequently in reviews, summaries and news stories about achievements.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A bright point in a report or a performance is a lyang dyan. The word is upbeat and turns up frequently in reviews, summaries and news stories about achievements.",
+          "audio": "exam-l7-l64-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这次比赛的亮点是最后一分钟。",
+          "pinyin": "Zhè cì bǐsài de liàngdiǎn shì zuìhòu yì fēnzhōng.",
+          "translation": "The highlight of the match was the last minute.",
+          "audio": "exam-l7-l64-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "Honesty in an official is described with liánjié. It is a formal approving word, most at home in news reports and in descriptions of people who hold public office.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Honesty in an official is described with lyen jyeh. It is a formal approving word, most at home in news reports and in descriptions of people who hold public office.",
+          "audio": "exam-l7-l64-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这位干部很廉洁。",
+          "pinyin": "Zhè wèi gànbù hěn liánjié.",
+          "translation": "This official is very honest and clean.",
+          "audio": "exam-l7-l64-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "Keep liánluò and liánméng distinct. The first is the everyday act of getting in touch, while the second is an alliance formed by groups; one is a small action, the other an organization.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Keep lyen lwoh and lyen meng distinct. The first is the everyday act of getting in touch, while the second is an alliance formed by groups; one is a small action, the other an organization.",
+          "audio": "exam-l7-l64-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "我们保持联络。",
+          "pinyin": "Wǒmen bǎochí liánluò.",
+          "translation": "Let us stay in touch.",
+          "audio": "exam-l7-l64-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "When people work side by side on a project, liánshǒu captures the sense of joined hands. It suggests active cooperation rather than simply being present in the same place.",
+          "pinyin": "",
+          "translation": "",
+          "say": "When people work side by side on a project, lyen sho captures the sense of joined hands. It suggests active cooperation rather than simply being present in the same place.",
+          "audio": "exam-l7-l64-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "两家公司联手开发新产品。",
+          "pinyin": "Liǎng jiā gōngsī liánshǒu kāifā xīn chǎnpǐn.",
+          "translation": "The two companies teamed up to develop a new product.",
+          "audio": "exam-l7-l64-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "A note on rhythm: liánnián means year after year, while liánlián means again and again. The repeated syllable in each adds a clear feeling of something happening over and over.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A note on rhythm: lyen nyan means year after year, while lyen lyen means again and again. The repeated syllable in each adds a clear feeling of something happening over and over.",
+          "audio": "exam-l7-l64-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "他连年获得好评。",
+          "pinyin": "Tā liánnián huòdé hǎopíng.",
+          "translation": "He has received good reviews year after year.",
+          "audio": "exam-l7-l64-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "乐意",
+          "pinyin": "lèyì",
+          "english": "willing; happy to do something",
+          "audio": "exam-l7-l64-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "乐园",
+          "pinyin": "lèyuán",
+          "english": "a paradise; a place of fun and amusement",
+          "audio": "exam-l7-l64-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "炼",
+          "pinyin": "liàn",
+          "english": "to refine; to temper through heat or effort",
+          "audio": "exam-l7-l64-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "立案",
+          "pinyin": "lì'àn",
+          "english": "to file a case; to register something officially",
+          "audio": "exam-l7-l64-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "良",
+          "pinyin": "liáng",
+          "english": "good; fine; of satisfactory quality",
+          "audio": "exam-l7-l64-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "亮点",
+          "pinyin": "liàngdiǎn",
+          "english": "a highlight; a bright and noteworthy point",
+          "audio": "exam-l7-l64-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "量化",
+          "pinyin": "liànghuà",
+          "english": "to quantify; to express as a number",
+          "audio": "exam-l7-l64-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "谅解",
+          "pinyin": "liàngjiě",
+          "english": "to understand and forgive someone",
+          "audio": "exam-l7-l64-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "两口子",
+          "pinyin": "liǎngkǒuzi",
+          "english": "a married couple; husband and wife",
+          "audio": "exam-l7-l64-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "亮丽",
+          "pinyin": "liànglì",
+          "english": "bright and beautiful; pleasing to the eye",
+          "audio": "exam-l7-l64-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "两栖",
+          "pinyin": "liǎngqī",
+          "english": "amphibious; able to work in two modes",
+          "audio": "exam-l7-l64-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "两手",
+          "pinyin": "liǎngshǒu",
+          "english": "both hands; two methods or strategies",
+          "audio": "exam-l7-l64-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "凉爽",
+          "pinyin": "liángshuǎng",
+          "english": "pleasantly cool; refreshingly not hot",
+          "audio": "exam-l7-l64-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "连贯",
+          "pinyin": "liánguàn",
+          "english": "coherent; smoothly connected",
+          "audio": "exam-l7-l64-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "亮相",
+          "pinyin": "liàngxiàng",
+          "english": "to make an appearance; to show oneself publicly",
+          "audio": "exam-l7-l64-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "两下子",
+          "pinyin": "liǎngxiàzi",
+          "english": "a couple of moves; a display of skill",
+          "audio": "exam-l7-l64-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "良心",
+          "pinyin": "liángxīn",
+          "english": "conscience; an inner sense of right and wrong",
+          "audio": "exam-l7-l64-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "良性",
+          "pinyin": "liángxìng",
+          "english": "benign; of a favourable and harmless kind",
+          "audio": "exam-l7-l64-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "两翼",
+          "pinyin": "liǎngyì",
+          "english": "two wings; the two sides of a structure",
+          "audio": "exam-l7-l64-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "联欢",
+          "pinyin": "liánhuān",
+          "english": "a joint celebration; a lively get-together",
+          "audio": "exam-l7-l64-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "廉价",
+          "pinyin": "liánjià",
+          "english": "cheap; low in price",
+          "audio": "exam-l7-l64-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "脸颊",
+          "pinyin": "liǎnjiá",
+          "english": "the cheek; the side of the face",
+          "audio": "exam-l7-l64-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "廉洁",
+          "pinyin": "liánjié",
+          "english": "honest and clean; free from corruption",
+          "audio": "exam-l7-l64-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "连连",
+          "pinyin": "liánlián",
+          "english": "repeatedly; again and again",
+          "audio": "exam-l7-l64-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "恋恋不舍",
+          "pinyin": "liànliàn-bùshě",
+          "english": "reluctant to part with someone or something",
+          "audio": "exam-l7-l64-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "联络",
+          "pinyin": "liánluò",
+          "english": "to get in touch; to make contact",
+          "audio": "exam-l7-l64-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "联盟",
+          "pinyin": "liánméng",
+          "english": "an alliance; a league of members",
+          "audio": "exam-l7-l64-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "连绵",
+          "pinyin": "liánmián",
+          "english": "continuous; stretching without a break",
+          "audio": "exam-l7-l64-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "连年",
+          "pinyin": "liánnián",
+          "english": "for years running; year after year",
+          "audio": "exam-l7-l64-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "连任",
+          "pinyin": "liánrèn",
+          "english": "to serve a successive term; to be re-elected",
+          "audio": "exam-l7-l64-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "联赛",
+          "pinyin": "liánsài",
+          "english": "a league competition; a regular sports series",
+          "audio": "exam-l7-l64-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "联手",
+          "pinyin": "liánshǒu",
+          "english": "to join hands; to work together",
+          "audio": "exam-l7-l64-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "连锁",
+          "pinyin": "liánsuǒ",
+          "english": "a chain of shops; linked together",
+          "audio": "exam-l7-l64-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "连同",
+          "pinyin": "liántóng",
+          "english": "together with; along with something else",
+          "audio": "exam-l7-l64-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "怜惜",
+          "pinyin": "liánxī",
+          "english": "to pity; to regard with tender concern",
+          "audio": "exam-l7-l64-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "连夜",
+          "pinyin": "liányè",
+          "english": "that same night; without waiting till morning",
+          "audio": "exam-l7-l64-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "廉正",
+          "pinyin": "liánzhèng",
+          "english": "upright and honest in conduct",
+          "audio": "exam-l7-l64-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "帘子",
+          "pinyin": "liánzi",
+          "english": "a curtain; a hanging screen",
+          "audio": "exam-l7-l64-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "莲子",
+          "pinyin": "liánzǐ",
+          "english": "a lotus seed; the seed of the water lily",
+          "audio": "exam-l7-l64-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "潦草",
+          "pinyin": "liáocǎo",
+          "english": "careless; sloppy; done in a hurry",
+          "audio": "exam-l7-l64-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "我很乐意帮助你。",
+          "pinyin": "Wǒ hěn lèyì bāngzhù nǐ.",
+          "english": "I am very willing to help you.",
+          "audio": "exam-l7-l64-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "儿童乐园里有很多玩具。",
+          "pinyin": "Értóng lèyuán li yǒu hěn duō wánjù.",
+          "english": "There are many toys in the children's amusement park.",
+          "audio": "exam-l7-l64-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这次活动的亮点很多。",
+          "pinyin": "Zhè cì huódòng de liàngdiǎn hěn duō.",
+          "english": "This event has many highlights.",
+          "audio": "exam-l7-l64-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他把数据量化了。",
+          "pinyin": "Tā bǎ shùjù liànghuà le.",
+          "english": "He quantified the data.",
+          "audio": "exam-l7-l64-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "我谅解他的难处。",
+          "pinyin": "Wǒ liàngjiě tā de nánchù.",
+          "english": "I understand and forgive his difficulty.",
+          "audio": "exam-l7-l64-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他们两口子感情很好。",
+          "pinyin": "Tāmen liǎngkǒuzi gǎnqíng hěn hǎo.",
+          "english": "The husband and wife have a good relationship.",
+          "audio": "exam-l7-l64-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "今天的天气真凉爽。",
+          "pinyin": "Jīntiān de tiānqì zhēn liángshuǎng.",
+          "english": "The weather today is pleasantly cool.",
+          "audio": "exam-l7-l64-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这篇文章写得很连贯。",
+          "pinyin": "Zhè piān wénzhāng xiě de hěn liánguàn.",
+          "english": "This article is written very coherently.",
+          "audio": "exam-l7-l64-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "他在晚会上亮相了。",
+          "pinyin": "Tā zài wǎnhuì shang liàngxiàng le.",
+          "english": "He made an appearance at the evening party.",
+          "audio": "exam-l7-l64-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "做人要有良心。",
+          "pinyin": "Zuòrén yào yǒu liángxīn.",
+          "english": "One should have a conscience.",
+          "audio": "exam-l7-l64-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "两国联手打击犯罪。",
+          "pinyin": "Liǎng guó liánshǒu dǎjī fànzuì.",
+          "english": "The two countries joined hands to fight crime.",
+          "audio": "exam-l7-l64-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "物价连年上涨。",
+          "pinyin": "Wùjià liánnián shàngzhǎng.",
+          "english": "Prices have risen year after year.",
+          "audio": "exam-l7-l64-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l7-l65",
+      "title": "Lesson 5: Voices, Places and Turning Points",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "Medical and measurement words share this lesson. Liáofǎ names a method of treatment, while liáoxiào is the effect that the treatment produces; one is the approach, the other the result.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Medical and measurement words share this lesson. Liáofǎ names a method of treatment, while lyao shyao is the effect that the treatment produces; one is the approach, the other the result.",
+          "audio": "exam-l7-l65-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这种疗法的疗效很好。",
+          "pinyin": "Zhè zhǒng liáofǎ de liáoxiào hěn hǎo.",
+          "translation": "This treatment has a very good effect.",
+          "audio": "exam-l7-l65-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "A milestone is lǐchéngbēi, originally a marker placed beside a road. In modern writing it signals an important stage reached in a long process of work or growth.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A milestone is lee cheng bay, originally a marker placed beside a road. In modern writing it signals an important stage reached in a long process of work or growth.",
+          "audio": "exam-l7-l65-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "这是公司发展的里程碑。",
+          "pinyin": "Zhè shì gōngsī fāzhǎn de lǐchéngbēi.",
+          "translation": "This is a milestone in the company's development.",
+          "audio": "exam-l7-l65-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "A crack in a wall is a lièfèng, while the animal a hunter follows is lièwù. The two expressions share a sound but belong to entirely different kinds of story.",
+          "pinyin": "",
+          "translation": "",
+          "say": "A crack in a wall is a lyeh feng, while the animal a hunter follows is lyeh woo. The two expressions share a sound but belong to entirely different kinds of story.",
+          "audio": "exam-l7-l65-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "猎人跟着猎物走进了森林。",
+          "pinyin": "Lièrén gēn zhe lièwù zǒu jìn le sēnlín.",
+          "translation": "The hunter followed the prey into the forest.",
+          "audio": "exam-l7-l65-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "The word lìlǜ means interest rate and appears in finance reports almost every day. Pair it naturally with verbs for raising, lowering or adjusting to sound like a native speaker.",
+          "pinyin": "",
+          "translation": "",
+          "say": "The word lee lyoo means interest rate and appears in finance reports almost every day. Pair it naturally with verbs for raising, lowering or adjusting to sound like a native speaker.",
+          "audio": "exam-l7-l65-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "银行降低了贷款利率。",
+          "pinyin": "Yínháng jiàngdī le dàikuǎn lìlǜ.",
+          "translation": "The bank lowered the loan interest rate.",
+          "audio": "exam-l7-l65-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "When weighing a choice, lìbì names the gains and losses on both sides. It is a compact way to discuss pros and cons without listing every detail at length.",
+          "pinyin": "",
+          "translation": "",
+          "say": "When weighing a choice, lee bee names the gains and losses on both sides. It is a compact way to discuss pros and cons without listing every detail at length.",
+          "audio": "exam-l7-l65-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "做任何事都要先考虑利弊。",
+          "pinyin": "Zuò rènhé shì dōu yào xiān kǎolǜ lìbì.",
+          "translation": "Whatever you do, consider the pros and cons first.",
+          "audio": "exam-l7-l65-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "Finally, liáokuò describes land or sky stretching far into the distance. It is grander than an ordinary word for wide and suits landscapes, open water and wide plains.",
+          "pinyin": "",
+          "translation": "",
+          "say": "Finally, lyao kwoh describes land or sky stretching far into the distance. It is grander than an ordinary word for wide and suits landscapes, open water and wide plains.",
+          "audio": "exam-l7-l65-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "眼前是一片辽阔的草原。",
+          "pinyin": "Yǎnqián shì yí piàn liáokuò de cǎoyuán.",
+          "translation": "Before us lay a vast grassland.",
+          "audio": "exam-l7-l65-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "疗法",
+          "pinyin": "liáofǎ",
+          "english": "a form of therapy; a method of treatment",
+          "audio": "exam-l7-l65-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "了结",
+          "pinyin": "liǎojié",
+          "english": "to settle a matter; to bring it to an end",
+          "audio": "exam-l7-l65-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "辽阔",
+          "pinyin": "liáokuò",
+          "english": "vast; stretching over a great area",
+          "audio": "exam-l7-l65-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "料理",
+          "pinyin": "liàolǐ",
+          "english": "to handle or manage; a style of cooking",
+          "audio": "exam-l7-l65-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "寥寥无几",
+          "pinyin": "liáoliáo-wújǐ",
+          "english": "very few; hardly any people or things",
+          "audio": "exam-l7-l65-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "疗效",
+          "pinyin": "liáoxiào",
+          "english": "the effect of a treatment; how well it works",
+          "audio": "exam-l7-l65-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "疗养",
+          "pinyin": "liáoyǎng",
+          "english": "to recuperate; to rest and regain health",
+          "audio": "exam-l7-l65-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "利弊",
+          "pinyin": "lìbì",
+          "english": "pros and cons; gains and losses on both sides",
+          "audio": "exam-l7-l65-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "力不从心",
+          "pinyin": "lìbùcóngxīn",
+          "english": "unable to do as one wishes despite wanting to",
+          "audio": "exam-l7-l65-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "理睬",
+          "pinyin": "lǐcǎi",
+          "english": "to pay attention to; to take notice of",
+          "audio": "exam-l7-l65-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "历程",
+          "pinyin": "lìchéng",
+          "english": "a course of events; a long journey or process",
+          "audio": "exam-l7-l65-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "里程碑",
+          "pinyin": "lǐchéngbēi",
+          "english": "a milestone; an important stage in a process",
+          "audio": "exam-l7-l65-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "历代",
+          "pinyin": "lìdài",
+          "english": "successive dynasties; past historical periods",
+          "audio": "exam-l7-l65-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "裂",
+          "pinyin": "liè",
+          "english": "to crack; to split apart",
+          "audio": "exam-l7-l65-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "裂缝",
+          "pinyin": "lièfèng",
+          "english": "a crack; a narrow opening in a surface",
+          "audio": "exam-l7-l65-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "裂痕",
+          "pinyin": "lièhén",
+          "english": "a crack or rift left after something splits",
+          "audio": "exam-l7-l65-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "列举",
+          "pinyin": "lièjǔ",
+          "english": "to enumerate; to list items one by one",
+          "audio": "exam-l7-l65-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "猎人",
+          "pinyin": "lièrén",
+          "english": "a hunter; a person who hunts animals",
+          "audio": "exam-l7-l65-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "烈日",
+          "pinyin": "lièrì",
+          "english": "a scorching sun; fierce midday heat",
+          "audio": "exam-l7-l65-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "劣势",
+          "pinyin": "lièshì",
+          "english": "a disadvantage; a weaker position",
+          "audio": "exam-l7-l65-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "烈士",
+          "pinyin": "lièshì",
+          "english": "a martyr; one who died for a cause",
+          "audio": "exam-l7-l65-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "猎物",
+          "pinyin": "lièwù",
+          "english": "prey; an animal hunted for food",
+          "audio": "exam-l7-l65-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "劣质",
+          "pinyin": "lièzhì",
+          "english": "poor quality; below the usual standard",
+          "audio": "exam-l7-l65-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "咧嘴",
+          "pinyin": "liězuǐ",
+          "english": "to grin; to stretch the mouth into a smile",
+          "audio": "exam-l7-l65-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "立法",
+          "pinyin": "lìfǎ",
+          "english": "to legislate; to enact a law",
+          "audio": "exam-l7-l65-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "立方",
+          "pinyin": "lìfāng",
+          "english": "a cube; a cubed shape",
+          "audio": "exam-l7-l65-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "立方米",
+          "pinyin": "lìfāngmǐ",
+          "english": "a cubic meter; a unit of volume",
+          "audio": "exam-l7-l65-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "礼服",
+          "pinyin": "lǐfú",
+          "english": "formal attire; ceremonial clothing",
+          "audio": "exam-l7-l65-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "立功",
+          "pinyin": "lìgōng",
+          "english": "to perform a meritorious service",
+          "audio": "exam-l7-l65-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "利害",
+          "pinyin": "lìhài",
+          "english": "gains and losses; the interests at stake",
+          "audio": "exam-l7-l65-v30.mp3"
+        },
+        {
+          "id": "v31",
+          "hanzi": "理会",
+          "pinyin": "lǐhuì",
+          "english": "to pay attention; to understand a point",
+          "audio": "exam-l7-l65-v31.mp3"
+        },
+        {
+          "id": "v32",
+          "hanzi": "立交桥",
+          "pinyin": "lìjiāoqiáo",
+          "english": "an overpass; a flyover for traffic",
+          "audio": "exam-l7-l65-v32.mp3"
+        },
+        {
+          "id": "v33",
+          "hanzi": "历届",
+          "pinyin": "lìjiè",
+          "english": "all previous sessions; successive meetings",
+          "audio": "exam-l7-l65-v33.mp3"
+        },
+        {
+          "id": "v34",
+          "hanzi": "礼节",
+          "pinyin": "lǐjié",
+          "english": "etiquette; polite forms of behaviour",
+          "audio": "exam-l7-l65-v34.mp3"
+        },
+        {
+          "id": "v35",
+          "hanzi": "历来",
+          "pinyin": "lìlái",
+          "english": "always; from ancient times until now",
+          "audio": "exam-l7-l65-v35.mp3"
+        },
+        {
+          "id": "v36",
+          "hanzi": "莅临",
+          "pinyin": "lìlín",
+          "english": "to attend an event; to grace it with presence",
+          "audio": "exam-l7-l65-v36.mp3"
+        },
+        {
+          "id": "v37",
+          "hanzi": "利率",
+          "pinyin": "lìlǜ",
+          "english": "interest rate; the cost of borrowing money",
+          "audio": "exam-l7-l65-v37.mp3"
+        },
+        {
+          "id": "v38",
+          "hanzi": "黎明",
+          "pinyin": "límíng",
+          "english": "dawn; the first light of day",
+          "audio": "exam-l7-l65-v38.mp3"
+        },
+        {
+          "id": "v39",
+          "hanzi": "临",
+          "pinyin": "lín",
+          "english": "to face; to be about to; to arrive at",
+          "audio": "exam-l7-l65-v39.mp3"
+        },
+        {
+          "id": "v40",
+          "hanzi": "拎",
+          "pinyin": "līn",
+          "english": "to carry something in the hand; to lift up",
+          "audio": "exam-l7-l65-v40.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这种疗法很有效。",
+          "pinyin": "Zhè zhǒng liáofǎ hěn yǒuxiào.",
+          "english": "This form of therapy is very effective.",
+          "audio": "exam-l7-l65-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "那件事终于了结了。",
+          "pinyin": "Nà jiàn shì zhōngyú liǎojié le.",
+          "english": "That matter has finally been settled.",
+          "audio": "exam-l7-l65-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这一带草原非常辽阔。",
+          "pinyin": "Zhè yí dài cǎoyuán fēicháng liáokuò.",
+          "english": "The grassland here is extremely vast.",
+          "audio": "exam-l7-l65-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "会场里的人寥寥无几。",
+          "pinyin": "Huìchǎng li de rén liáoliáo-wújǐ.",
+          "english": "There are very few people in the meeting hall.",
+          "audio": "exam-l7-l65-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "新药的疗效不错。",
+          "pinyin": "Xīn yào de liáoxiào búcuò.",
+          "english": "The new drug's efficacy is quite good.",
+          "audio": "exam-l7-l65-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他打算去海边疗养。",
+          "pinyin": "Tā dǎsuàn qù hǎibiān liáoyǎng.",
+          "english": "He plans to go to the seaside to recuperate.",
+          "audio": "exam-l7-l65-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "做决定前要权衡利弊。",
+          "pinyin": "Zuò juédìng qián yào quánhéng lìbì.",
+          "english": "Weigh the pros and cons before making a decision.",
+          "audio": "exam-l7-l65-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "他年纪大了，常有力不从心的感觉。",
+          "pinyin": "Tā niánjì dà le, cháng yǒu lìbùcóngxīn de gǎnjué.",
+          "english": "He is getting on in years and often feels unable to do as he wishes.",
+          "audio": "exam-l7-l65-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "这是公司发展的里程碑。",
+          "pinyin": "Zhè shì gōngsī fāzhǎn de lǐchéngbēi.",
+          "english": "This is a milestone in the company's development.",
+          "audio": "exam-l7-l65-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "墙上有一道裂缝。",
+          "pinyin": "Qiáng shang yǒu yí dào lièfèng.",
+          "english": "There is a crack in the wall.",
+          "audio": "exam-l7-l65-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "猎人追踪猎物进山了。",
+          "pinyin": "Lièrén zhuīzōng lièwù jìn shān le.",
+          "english": "The hunter tracked the prey into the mountains.",
+          "audio": "exam-l7-l65-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "银行今天调整了利率。",
+          "pinyin": "Yínháng jīntiān tiáozhěng le lìlǜ.",
+          "english": "The bank adjusted the interest rate today.",
+          "audio": "exam-l7-l65-s12.mp3"
+        }
+      ]
+    }
+  ]
+}

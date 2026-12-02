@@ -1,0 +1,2036 @@
+{
+  "level": 6,
+  "unitId": "hsk6-u1",
+  "lessons": [
+    {
+      "id": "exam-l6-l41",
+      "title": "Everyday Matters and Fine Details",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "In this lesson shìxiàng (事项) means a concrete matter or item on an agenda. It often follows a number word: yí xiàng (one item). A common collocation is zhòngyào shìxiàng, an important matter.",
+          "say": "In this lesson shih-syang (事项) means a concrete matter or item on an agenda. It often follows a number word: yee syang (one item). A common collocation is jong-yau shih-syang, an important matter.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l41-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "这些事项中，安全是首要的。",
+          "pinyin": "zhèxiē shìxiàng zhōng, ānquán shì shǒuyào de.",
+          "translation": "Among these matters, safety is the foremost.",
+          "audio": "exam-l6-l41-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "shìyí (适宜) means suitable or fitting, and is used mostly of weather, timing and conditions. It sounds more formal than héshì and turns up in public notices.",
+          "say": "shih-yee (适宜) means suitable or fitting, and is used mostly of weather, timing and conditions. It sounds more formal than huh-shih and turns up in public notices.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l41-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "气温适宜，适合在水面划船。",
+          "pinyin": "qìwēn shìyí, shìhé zài shuǐmiàn huáchuán.",
+          "translation": "The temperature is suitable for boating on the water.",
+          "audio": "exam-l6-l41-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "shōucáng (收藏) is to collect things as a hobby, while shōugòu (收购) is to buy in bulk, often by a company. The objects differ: art versus goods.",
+          "say": "sho-tsang (收藏) is to collect things as a hobby, while sho-go (收购) is to buy in bulk, often by a company. The objects differ: art versus goods.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l41-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "爷爷收藏书画，公司收购旧书。",
+          "pinyin": "yéye shōucáng shūhuà, gōngsī shōugòu jiù shū.",
+          "translation": "Grandpa collects calligraphy and paintings; the company buys old books.",
+          "audio": "exam-l6-l41-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "shòumìng (寿命) is lifespan or service life and applies to people, animals and machines alike. The phrase shòumìng cháng means long-lived.",
+          "say": "sho-ming (寿命) is lifespan or service life and applies to people, animals and machines alike. The phrase sho-ming chang means long-lived.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l41-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "这本书的寿命很长。",
+          "pinyin": "zhè běn shū de shòumìng hěn cháng.",
+          "translation": "This book has a long service life.",
+          "audio": "exam-l6-l41-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "shù (竖) means vertical or to stand something upright; shǒushì (手势) is a hand gesture. The collocation shù qǐ means to set something up straight.",
+          "say": "shoo (竖) means vertical or to stand something upright; sho-shih (手势) is a hand gesture. The collocation shoo chee means to set something up straight.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l41-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他竖起手指，做了一个手势。",
+          "pinyin": "tā shù qǐ shǒuzhǐ, zuò le yí ge shǒushì.",
+          "translation": "He raised a finger and made a gesture.",
+          "audio": "exam-l6-l41-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "shīzi (狮子) is lion, and shízú (十足) means complete or full, as in gànjìn shízú, full of drive. Register note: shízú is slightly literary.",
+          "say": "shih-dzuh (狮子) is lion, and shih-dzoo (十足) means complete or full, as in gan-jin shih-dzoo, full of drive. Register note: shih-dzoo is slightly literary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l41-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "狮子看起来精神十足。",
+          "pinyin": "shīzi kànqǐlái jīngshén shízú.",
+          "translation": "The lion looks full of spirit.",
+          "audio": "exam-l6-l41-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "事项",
+          "pinyin": "shìxiàng",
+          "english": "matter; item to be handled",
+          "audio": "exam-l6-l41-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "适宜",
+          "pinyin": "shìyí",
+          "english": "suitable; fitting",
+          "audio": "exam-l6-l41-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "石油",
+          "pinyin": "shíyóu",
+          "english": "petroleum; crude oil",
+          "audio": "exam-l6-l41-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "食欲",
+          "pinyin": "shíyù",
+          "english": "appetite",
+          "audio": "exam-l6-l41-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "实质",
+          "pinyin": "shízhì",
+          "english": "substance; real essence",
+          "audio": "exam-l6-l41-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "狮子",
+          "pinyin": "shīzi",
+          "english": "lion",
+          "audio": "exam-l6-l41-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "十足",
+          "pinyin": "shízú",
+          "english": "fully; total of intensity",
+          "audio": "exam-l6-l41-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "手臂",
+          "pinyin": "shǒubì",
+          "english": "arm",
+          "audio": "exam-l6-l41-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "收藏",
+          "pinyin": "shōucáng",
+          "english": "to collect as a hobby",
+          "audio": "exam-l6-l41-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "手法",
+          "pinyin": "shǒufǎ",
+          "english": "technique; method",
+          "audio": "exam-l6-l41-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "收购",
+          "pinyin": "shōugòu",
+          "english": "to purchase in bulk; acquisition",
+          "audio": "exam-l6-l41-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "寿命",
+          "pinyin": "shòumìng",
+          "english": "lifespan; service life",
+          "audio": "exam-l6-l41-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "收取",
+          "pinyin": "shōuqǔ",
+          "english": "to collect or charge fees",
+          "audio": "exam-l6-l41-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "手势",
+          "pinyin": "shǒushì",
+          "english": "hand gesture",
+          "audio": "exam-l6-l41-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "首要",
+          "pinyin": "shǒuyào",
+          "english": "foremost; primary",
+          "audio": "exam-l6-l41-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "收益",
+          "pinyin": "shōuyì",
+          "english": "return; profit",
+          "audio": "exam-l6-l41-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "受灾",
+          "pinyin": "shòuzāi",
+          "english": "to be hit by a disaster",
+          "audio": "exam-l6-l41-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "竖",
+          "pinyin": "shù",
+          "english": "vertical; to erect",
+          "audio": "exam-l6-l41-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "属",
+          "pinyin": "shǔ",
+          "english": "to belong to; category",
+          "audio": "exam-l6-l41-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "衰老",
+          "pinyin": "shuāilǎo",
+          "english": "to grow old; senescent",
+          "audio": "exam-l6-l41-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "率领",
+          "pinyin": "shuàilǐng",
+          "english": "to lead or command a group",
+          "audio": "exam-l6-l41-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "率先",
+          "pinyin": "shuàixiān",
+          "english": "to take the lead; first",
+          "audio": "exam-l6-l41-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "输出",
+          "pinyin": "shūchū",
+          "english": "to export; output",
+          "audio": "exam-l6-l41-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "书画",
+          "pinyin": "shūhuà",
+          "english": "calligraphy and painting",
+          "audio": "exam-l6-l41-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "水稻",
+          "pinyin": "shuǐdào",
+          "english": "rice crop; paddy",
+          "audio": "exam-l6-l41-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "水库",
+          "pinyin": "shuǐkù",
+          "english": "reservoir",
+          "audio": "exam-l6-l41-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "水流",
+          "pinyin": "shuǐliú",
+          "english": "current; flow of water",
+          "audio": "exam-l6-l41-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "水面",
+          "pinyin": "shuǐmiàn",
+          "english": "water surface",
+          "audio": "exam-l6-l41-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "水泥",
+          "pinyin": "shuǐní",
+          "english": "cement",
+          "audio": "exam-l6-l41-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "书籍",
+          "pinyin": "shūjí",
+          "english": "books as a body of work",
+          "audio": "exam-l6-l41-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "这些事项中，安全是首要问题。",
+          "pinyin": "zhèxiē shìxiàng zhōng, ānquán shì shǒuyào wèntí.",
+          "english": "Among these matters, safety is the foremost issue.",
+          "audio": "exam-l6-l41-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "气温适宜，适合在水面划船。",
+          "pinyin": "qìwēn shìyí, shìhé zài shuǐmiàn huáchuán.",
+          "english": "The temperature is suitable for boating on the water.",
+          "audio": "exam-l6-l41-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "石油价格上涨，影响了收益。",
+          "pinyin": "shíyóu jiàgé shàngzhǎng, yǐngxiǎng le shōuyì.",
+          "english": "Rising oil prices affected the returns.",
+          "audio": "exam-l6-l41-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他胃口好，食欲十足。",
+          "pinyin": "tā wèikǒu hǎo, shíyù shízú.",
+          "english": "He has a good appetite and eats heartily.",
+          "audio": "exam-l6-l41-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "透过现象看本质，才能抓住实质。",
+          "pinyin": "tòuguò xiànxiàng kàn běnzhì, cáinéng zhuā zhù shízhì.",
+          "english": "Only by seeing through appearances can we grasp the essence.",
+          "audio": "exam-l6-l41-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "狮子扑过来，他抬起手臂挡住。",
+          "pinyin": "shīzi pū guòlái, tā tái qǐ shǒubì dǎng zhù.",
+          "english": "The lion leapt over; he raised an arm to block it.",
+          "audio": "exam-l6-l41-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "老人收藏了不少书画作品。",
+          "pinyin": "lǎorén shōucáng le bù shǎo shūhuà zuòpǐn.",
+          "english": "The old man has collected many calligraphy and painting works.",
+          "audio": "exam-l6-l41-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "她用独特的手法完成了收购。",
+          "pinyin": "tā yòng dúte de shǒufǎ wánchéng le shōugòu.",
+          "english": "She completed the acquisition with a distinctive technique.",
+          "audio": "exam-l6-l41-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "水库的水泥堤坝很牢固。",
+          "pinyin": "shuǐkù de shuǐní dībà hěn láogù.",
+          "english": "The cement dam of the reservoir is very solid.",
+          "audio": "exam-l6-l41-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "水流湍急，水稻田需要引水。",
+          "pinyin": "shuǐliú tuānjí, shuǐdào tián xūyào yǐnshuǐ.",
+          "english": "The current is swift, so the rice field needs water channeled in.",
+          "audio": "exam-l6-l41-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "书籍能延长人的精神寿命。",
+          "pinyin": "shūjí néng yáncháng rén de jīngshén shòumìng.",
+          "english": "Books can extend a person's spiritual life.",
+          "audio": "exam-l6-l41-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他竖起一根手指，做了一个手势。",
+          "pinyin": "tā shù qǐ yì gēn shǒuzhǐ, zuò le yí ge shǒushì.",
+          "english": "He held up one finger and made a gesture.",
+          "audio": "exam-l6-l41-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l42",
+      "title": "Goals, Figures and Sudden Moments",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "shùlì (树立) means to establish something abstract, such as a goal, an example or an image. It pairs naturally with mùbiāo (goal) and bǎngyàng (role model).",
+          "say": "shoo-lee (树立) means to establish something abstract, such as a goal, an example or an image. It pairs naturally with mou-byau (goal) and bang-yang (role model).",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l42-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他树立了目标，也写成了书面计划。",
+          "pinyin": "tā shùlì le mùbiāo, yě xiě chéng le shūmiàn jìhuà.",
+          "translation": "He set a goal and also wrote it into a written plan.",
+          "audio": "exam-l6-l42-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "shūmiàn (书面) means in writing and modifies documents, language or promises. Its opposite is kǒutóu, verbal, so shūmiàn chéngnuò is a written promise.",
+          "say": "shoo-myen (书面) means in writing and modifies documents, language or promises. Its opposite is koh-tou, verbal, so shoo-myen cheng-nwo is a written promise.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l42-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "书面说明比口头约定更清楚。",
+          "pinyin": "shūmiàn shuōmíng bǐ kǒutóu yuēdìng gèng qīngchu.",
+          "translation": "Written explanations are clearer than verbal agreements.",
+          "audio": "exam-l6-l42-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "shùmù (数目) is a neutral word for a count or amount. Use it for figures, whereas shùzì points to the digits themselves. A small shùmù can still matter.",
+          "say": "shoo-moo (数目) is a neutral word for a count or amount. Use it for figures, whereas shoo-dzuh points to the digits themselves. A small shoo-moo can still matter.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l42-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "数目虽小，思路却很重要。",
+          "pinyin": "shùmù suī xiǎo, sīlù què hěn zhòngyào.",
+          "translation": "Though the number is small, the approach is very important.",
+          "audio": "exam-l6-l42-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "shùnjiān (瞬间) originally a Buddhist term now means an instant. It is common in descriptive prose, as in shùnjiān, the lights came on.",
+          "say": "shwun-jyen (瞬间) originally a Buddhist term now means an instant. It is common in descriptive prose, as in shwun-jyen, the lights came on.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l42-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "瞬间，灯光照亮了水面。",
+          "pinyin": "shùnjiān, dēngguāng zhàoliàng le shuǐmiàn.",
+          "translation": "In an instant, the lamplight lit up the water surface.",
+          "audio": "exam-l6-l42-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "suī (虽) introduces a concession and is usually answered by 但 or 却 in the main clause. The pattern suī... què... reads formal and balanced.",
+          "say": "swai (虽) introduces a concession and is usually answered by 但 or 却 in the main clause. The pattern swai... chyueh... reads formal and balanced.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l42-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "虽天气不好，大家还是出发了。",
+          "pinyin": "suī tiānqì bù hǎo, dàjiā háishì chūfā le.",
+          "translation": "Although the weather was poor, everyone still set off.",
+          "audio": "exam-l6-l42-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "tàng (烫) describes something too hot to touch, or the act of ironing clothes. Register note: it is everyday and slightly informal, not a scientific word.",
+          "say": "tang (烫) describes something too hot to touch, or the act of ironing clothes. Register note: it is everyday and slightly informal, not a scientific word.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l42-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "水太烫，我等一会儿再喝。",
+          "pinyin": "shuǐ tài tàng, wǒ děng yíhuìr zài hē.",
+          "translation": "The water is too hot; I'll wait a while before drinking.",
+          "audio": "exam-l6-l42-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "树立",
+          "pinyin": "shùlì",
+          "english": "to establish an idea or example",
+          "audio": "exam-l6-l42-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "书面",
+          "pinyin": "shūmiàn",
+          "english": "written; in writing",
+          "audio": "exam-l6-l42-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "数目",
+          "pinyin": "shùmù",
+          "english": "number; amount",
+          "audio": "exam-l6-l42-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "瞬间",
+          "pinyin": "shùnjiān",
+          "english": "instant; moment",
+          "audio": "exam-l6-l42-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "薯片",
+          "pinyin": "shǔpiàn",
+          "english": "potato chips",
+          "audio": "exam-l6-l42-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "输送",
+          "pinyin": "shūsòng",
+          "english": "to transport; convey",
+          "audio": "exam-l6-l42-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "书写",
+          "pinyin": "shūxiě",
+          "english": "to write; inscribe",
+          "audio": "exam-l6-l42-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "数字化",
+          "pinyin": "shùzìhuà",
+          "english": "digitization; to digitize",
+          "audio": "exam-l6-l42-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "思路",
+          "pinyin": "sīlù",
+          "english": "train of thought; approach",
+          "audio": "exam-l6-l42-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "思念",
+          "pinyin": "sīniàn",
+          "english": "to miss; long for",
+          "audio": "exam-l6-l42-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "死亡",
+          "pinyin": "sǐwáng",
+          "english": "death; to die",
+          "audio": "exam-l6-l42-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "松",
+          "pinyin": "sōng",
+          "english": "loose; to loosen",
+          "audio": "exam-l6-l42-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "艘",
+          "pinyin": "sōu",
+          "english": "measure word for ships",
+          "audio": "exam-l6-l42-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "搜集",
+          "pinyin": "sōují",
+          "english": "to gather; collect information",
+          "audio": "exam-l6-l42-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "算了",
+          "pinyin": "suànle",
+          "english": "forget it; never mind",
+          "audio": "exam-l6-l42-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "算是",
+          "pinyin": "suànshì",
+          "english": "to count as; be considered",
+          "audio": "exam-l6-l42-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "虽",
+          "pinyin": "suī",
+          "english": "although; though",
+          "audio": "exam-l6-l42-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "岁数",
+          "pinyin": "suìshu",
+          "english": "age; years old",
+          "audio": "exam-l6-l42-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "岁月",
+          "pinyin": "suìyuè",
+          "english": "years; times poetically",
+          "audio": "exam-l6-l42-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "损坏",
+          "pinyin": "sǔnhuài",
+          "english": "to damage; break",
+          "audio": "exam-l6-l42-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "损伤",
+          "pinyin": "sǔnshāng",
+          "english": "to harm; injury",
+          "audio": "exam-l6-l42-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "所",
+          "pinyin": "suǒ",
+          "english": "place; noun-forming particle",
+          "audio": "exam-l6-l42-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "塑造",
+          "pinyin": "sùzào",
+          "english": "to shape; mold a character",
+          "audio": "exam-l6-l42-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "素质",
+          "pinyin": "sùzhì",
+          "english": "quality; personal caliber",
+          "audio": "exam-l6-l42-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "塔",
+          "pinyin": "tǎ",
+          "english": "tower; pagoda",
+          "audio": "exam-l6-l42-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "台风",
+          "pinyin": "táifēng",
+          "english": "typhoon",
+          "audio": "exam-l6-l42-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "太空",
+          "pinyin": "tàikōng",
+          "english": "outer space",
+          "audio": "exam-l6-l42-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "台球",
+          "pinyin": "táiqiú",
+          "english": "billiards",
+          "audio": "exam-l6-l42-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "太阳能",
+          "pinyin": "tàiyángnéng",
+          "english": "solar energy",
+          "audio": "exam-l6-l42-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "烫",
+          "pinyin": "tàng",
+          "english": "scalding hot; to iron",
+          "audio": "exam-l6-l42-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他树立目标，并写成书面计划。",
+          "pinyin": "tā shùlì mùbiāo, bìng xiě chéng shūmiàn jìhuà.",
+          "english": "He set a goal and wrote it into a written plan.",
+          "audio": "exam-l6-l42-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "数据在瞬间被数字化处理。",
+          "pinyin": "shùjù zài shùnjiān bèi shùzìhuà chǔlǐ.",
+          "english": "The data was digitized in an instant.",
+          "audio": "exam-l6-l42-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "数目虽小，思路却很重要。",
+          "pinyin": "shùmù suī xiǎo, sīlù què hěn zhòngyào.",
+          "english": "Though the number is small, the approach matters a great deal.",
+          "audio": "exam-l6-l42-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "她思念远方的亲人。",
+          "pinyin": "tā sīniàn yuǎnfāng de qīnrén.",
+          "english": "She misses her loved ones far away.",
+          "audio": "exam-l6-l42-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "一艘船在台风中前进。",
+          "pinyin": "yì sōu chuán zài táifēng zhōng qiánjìn.",
+          "english": "A ship moves forward through the typhoon.",
+          "audio": "exam-l6-l42-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "火箭把物资输送到太空。",
+          "pinyin": "huǒjiàn bǎ wùzī shūsòng dào tàikōng.",
+          "english": "The rocket transports supplies into space.",
+          "audio": "exam-l6-l42-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "他搜集了不少太阳能资料。",
+          "pinyin": "tā sōují le bù shǎo tàiyángnéng zīliào.",
+          "english": "He gathered a good deal of solar energy material.",
+          "audio": "exam-l6-l42-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这台机器损坏了，算是报废。",
+          "pinyin": "zhè tái jīqì sǔnhuài le, suànshì bàofèi.",
+          "english": "This machine is damaged, so it counts as scrap.",
+          "audio": "exam-l6-l42-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "算了，别再追究他的损伤。",
+          "pinyin": "suànle, bié zài zhuījiū tā de sǔnshāng.",
+          "english": "Forget it; don't go on pursuing his injury.",
+          "audio": "exam-l6-l42-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这座塔是当地的代表。",
+          "pinyin": "zhè zuò tǎ shì dāngdì de dàibiǎo.",
+          "english": "This tower is a local landmark.",
+          "audio": "exam-l6-l42-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他书写认真，素质很高。",
+          "pinyin": "tā shūxiě rènzhēn, sùzhì hěn gāo.",
+          "english": "He writes carefully and has high personal caliber.",
+          "audio": "exam-l6-l42-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这碗汤很烫，薯片放在旁边。",
+          "pinyin": "zhè wǎn tāng hěn tàng, shǔpiàn fàng zài pángbiān.",
+          "english": "This bowl of soup is scalding; the chips sit aside.",
+          "audio": "exam-l6-l42-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l43",
+      "title": "Talk, Talent and Tasty Things",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "tánlùn (谈论) is to chat about a topic, while tánpàn (谈判) is formal negotiation. Register matters: use tánpàn for business or diplomacy, tánlùn for everyday talk.",
+          "say": "tan-lwun (谈论) is to chat about a topic, while tan-pan (谈判) is formal negotiation. Register matters: use tan-pan for business or diplomacy, tan-lwun for everyday talk.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l43-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他们谈论了谈判的细节。",
+          "pinyin": "tāmen tánlùn le tánpàn de xìjié.",
+          "translation": "They discussed the details of the negotiation.",
+          "audio": "exam-l6-l43-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "tànsuǒ (探索) suggests exploring unknown territory or ideas; tàntǎo (探讨) is probing a question in depth. Both are at home in academic prose.",
+          "say": "tan-swoh (探索) suggests exploring unknown territory or ideas; tan-tau (探讨) is probing a question in depth. Both are at home in academic prose.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l43-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "我们探讨如何探索新的方法。",
+          "pinyin": "wǒmen tàntǎo rúhé tànsuǒ xīn de fāngfǎ.",
+          "translation": "We examined how to explore new methods.",
+          "audio": "exam-l6-l43-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "táoqì (淘气) describes a lively, slightly naughty child. Its tone is affectionate rather than severe, so a parent may say it with a smile.",
+          "say": "tau-chee (淘气) describes a lively, slightly naughty child. Its tone is affectionate rather than severe, so a parent may say it with a smile.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l43-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "这孩子有点淘气，但很可爱。",
+          "pinyin": "zhè háizi yǒudiǎn táoqì, dàn hěn kě'ài.",
+          "translation": "This child is a bit naughty but very lovable.",
+          "audio": "exam-l6-l43-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "tèdì (特地) and tèyì (特意) both mean specially, but tèdì stresses the trip or trouble taken, as in tèdì lái, while tèyì stresses intention.",
+          "say": "tuh-dee (特地) and tuh-yee (特意) both mean specially, but tuh-dee stresses the trip or trouble taken, as in tuh-dee ly, while tuh-yee stresses intention.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l43-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "妈妈特地做了汤圆。",
+          "pinyin": "māma tèdì zuò le tāngyuán.",
+          "translation": "Mom made sweet rice dumplings specially.",
+          "audio": "exam-l6-l43-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "tiāncái (天才) is a genius and tiānzhēn (天真) means innocent or naive. Note the shared tiān; one praises talent, the other describes simplicity.",
+          "say": "tyen-tsai (天才) is a genius and tyen-jen (天真) means innocent or naive. Note the shared tyen; one praises talent, the other describes simplicity.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l43-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "他是个天才，想法却很天真。",
+          "pinyin": "tā shì ge tiāncái, xiǎngfǎ què hěn tiānzhēn.",
+          "translation": "He is a genius, yet his ideas are quite naive.",
+          "audio": "exam-l6-l43-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "tiānrán (天然) means natural, and tiānránqì (天然气) is natural gas. The added qì turns the adjective into the name of a substance.",
+          "say": "tyen-ran (天然) means natural, and tyen-ran-chee (天然气) is natural gas. The added chee turns the adjective into the name of a substance.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l43-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "这里用天然气，不用煤。",
+          "pinyin": "zhèlǐ yòng tiānránqì, bú yòng méi.",
+          "translation": "Here we use natural gas, not coal.",
+          "audio": "exam-l6-l43-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "糖果",
+          "pinyin": "tángguǒ",
+          "english": "candy; sweets",
+          "audio": "exam-l6-l43-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "汤圆",
+          "pinyin": "tāngyuán",
+          "english": "sweet rice dumplings in soup",
+          "audio": "exam-l6-l43-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "谈论",
+          "pinyin": "tánlùn",
+          "english": "to discuss; talk about",
+          "audio": "exam-l6-l43-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "谈判",
+          "pinyin": "tánpàn",
+          "english": "to negotiate",
+          "audio": "exam-l6-l43-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "探索",
+          "pinyin": "tànsuǒ",
+          "english": "to explore",
+          "audio": "exam-l6-l43-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "探讨",
+          "pinyin": "tàntǎo",
+          "english": "to probe; discuss in depth",
+          "audio": "exam-l6-l43-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "弹性",
+          "pinyin": "tánxìng",
+          "english": "elasticity; flexibility",
+          "audio": "exam-l6-l43-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "逃",
+          "pinyin": "táo",
+          "english": "to escape; flee",
+          "audio": "exam-l6-l43-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "掏",
+          "pinyin": "tāo",
+          "english": "to pull out; dig out",
+          "audio": "exam-l6-l43-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "套餐",
+          "pinyin": "tàocān",
+          "english": "set meal; combo",
+          "audio": "exam-l6-l43-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "逃跑",
+          "pinyin": "táopǎo",
+          "english": "to run away",
+          "audio": "exam-l6-l43-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "淘气",
+          "pinyin": "táoqì",
+          "english": "mischievous; naughty",
+          "audio": "exam-l6-l43-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "淘汰",
+          "pinyin": "táotài",
+          "english": "to eliminate; phase out",
+          "audio": "exam-l6-l43-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "踏实",
+          "pinyin": "tāshi",
+          "english": "steady; down-to-earth",
+          "audio": "exam-l6-l43-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "特",
+          "pinyin": "tè",
+          "english": "especially; special",
+          "audio": "exam-l6-l43-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "特长",
+          "pinyin": "tècháng",
+          "english": "special skill; strong point",
+          "audio": "exam-l6-l43-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "特地",
+          "pinyin": "tèdì",
+          "english": "specially; for a purpose",
+          "audio": "exam-l6-l43-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "特定",
+          "pinyin": "tèdìng",
+          "english": "specific; fixed",
+          "audio": "exam-l6-l43-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "特性",
+          "pinyin": "tèxìng",
+          "english": "characteristic; property",
+          "audio": "exam-l6-l43-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "特意",
+          "pinyin": "tèyì",
+          "english": "intentionally; specially",
+          "audio": "exam-l6-l43-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "田",
+          "pinyin": "tián",
+          "english": "field; farmland",
+          "audio": "exam-l6-l43-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "添",
+          "pinyin": "tiān",
+          "english": "to add; supplement",
+          "audio": "exam-l6-l43-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "天才",
+          "pinyin": "tiāncái",
+          "english": "genius; natural talent",
+          "audio": "exam-l6-l43-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "添加",
+          "pinyin": "tiānjiā",
+          "english": "to add; append",
+          "audio": "exam-l6-l43-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "田径",
+          "pinyin": "tiánjìng",
+          "english": "track and field athletics",
+          "audio": "exam-l6-l43-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "天然",
+          "pinyin": "tiānrán",
+          "english": "natural; naturally occurring",
+          "audio": "exam-l6-l43-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "天然气",
+          "pinyin": "tiānránqì",
+          "english": "natural gas",
+          "audio": "exam-l6-l43-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "天文",
+          "pinyin": "tiānwén",
+          "english": "astronomy",
+          "audio": "exam-l6-l43-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "天下",
+          "pinyin": "tiānxià",
+          "english": "the world; under heaven",
+          "audio": "exam-l6-l43-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "天真",
+          "pinyin": "tiānzhēn",
+          "english": "naive; innocent",
+          "audio": "exam-l6-l43-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "孩子吃了糖果和汤圆。",
+          "pinyin": "háizi chī le tángguǒ hé tāngyuán.",
+          "english": "The child ate candy and sweet rice dumplings.",
+          "audio": "exam-l6-l43-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "大家谈论着谈判的结果。",
+          "pinyin": "dàjiā tánlùn zhe tánpàn de jiéguǒ.",
+          "english": "Everyone discussed the outcome of the negotiation.",
+          "audio": "exam-l6-l43-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "科学家探索宇宙，探讨天文。",
+          "pinyin": "kēxuéjiā tànsuǒ yǔzhòu, tàntǎo tiānwén.",
+          "english": "Scientists explore the universe and study astronomy.",
+          "audio": "exam-l6-l43-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "这种材料的弹性很好。",
+          "pinyin": "zhè zhǒng cáiliào de tánxìng hěn hǎo.",
+          "english": "This material has good elasticity.",
+          "audio": "exam-l6-l43-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "小偷逃跑了，警察在后面追。",
+          "pinyin": "xiǎotōu táopǎo le, jǐngchá zài hòumiàn zhuī.",
+          "english": "The thief ran away and the police chased after him.",
+          "audio": "exam-l6-l43-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "他从口袋里掏出一把钥匙。",
+          "pinyin": "tā cóng kǒudai lǐ tāo chū yì bǎ yàoshi.",
+          "english": "He pulled a key out of his pocket.",
+          "audio": "exam-l6-l43-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "这份套餐很实惠。",
+          "pinyin": "zhè fèn tàocān hěn shíhuì.",
+          "english": "This set meal is a good deal.",
+          "audio": "exam-l6-l43-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "那个孩子有点淘气。",
+          "pinyin": "nàge háizi yǒudiǎn táoqì.",
+          "english": "That child is a little mischievous.",
+          "audio": "exam-l6-l43-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "公司淘汰了旧设备。",
+          "pinyin": "gōngsī táotài le jiù shèbèi.",
+          "english": "The company phased out the old equipment.",
+          "audio": "exam-l6-l43-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "他做事踏实，还添了新设备。",
+          "pinyin": "tā zuòshì tāshi, hái tiān le xīn shèbèi.",
+          "english": "He works steadily and has added new equipment.",
+          "audio": "exam-l6-l43-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "这孩子是天才，特长很多。",
+          "pinyin": "zhè háizi shì tiāncái, tècháng hěn duō.",
+          "english": "This child is a genius with many special talents.",
+          "audio": "exam-l6-l43-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他们特地来到田里，添加天然气设备。",
+          "pinyin": "tāmen tèdì láidào tián lǐ, tiānjiā tiānránqì shèbèi.",
+          "english": "They came specially to the field to install natural gas equipment.",
+          "audio": "exam-l6-l43-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l44",
+      "title": "Systems, Signals and Clear Surfaces",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "tiáojié (调节) means to adjust or regulate to a suitable level. Common collocations are tiáojié wēndù, adjust the temperature, and tiáojié qíngxù, steady one's mood.",
+          "say": "tyau-jyeh (调节) means to adjust or regulate to a suitable level. Common collocations are tyau-jyeh wen-doo, adjust the temperature, and tyau-jyeh ching-syu, steady one's mood.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l44-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "空调把温度调节得刚刚好。",
+          "pinyin": "kōngtiáo bǎ wēndù tiáojié de gānggāng hǎo.",
+          "translation": "The air conditioner adjusted the temperature just right.",
+          "audio": "exam-l6-l44-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "tīnghuà (听话) means obedient; tīngqǔ (听取) means to listen to and take in opinions. The shared tīng points back to hearing, but one describes a child and the other a leader.",
+          "say": "ting-hwah (听话) means obedient; ting-chew (听取) means to listen to and take in opinions. The shared ting points back to hearing, but one describes a child and the other a leader.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l44-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "孩子听话，经理听取了意见。",
+          "pinyin": "háizi tīnghuà, jīnglǐ tīngqǔ le yìjiàn.",
+          "translation": "The child was obedient; the manager listened to the opinions.",
+          "audio": "exam-l6-l44-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "tíshì (提示) is a reminder or prompt; tíqǔ (提取) is to extract or withdraw. Both are common in banking and official procedures.",
+          "say": "tee-shih (提示) is a reminder or prompt; tee-chew (提取) is to extract or withdraw. Both are common in banking and official procedures.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l44-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "取款机提示我提取现金。",
+          "pinyin": "qǔkuǎnjī tíshì wǒ tíqǔ xiànjīn.",
+          "translation": "The cash machine prompted me to withdraw cash.",
+          "audio": "exam-l6-l44-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "tóng (铜) is copper and tóngpái (铜牌) is a bronze medal. By contrast tóngbàn (companion) and tóngháng (colleague) use a different tóng meaning same.",
+          "say": "tong (铜) is copper and tong-pai (铜牌) is a bronze medal. By contrast tong-ban (同伴) and tong-hang (同行) use a different tong meaning same.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l44-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "同伴拿了铜牌，同行都来了。",
+          "pinyin": "tóngbàn ná le tóngpái, tóngháng dōu lái le.",
+          "translation": "My companion won a bronze medal; colleagues all came.",
+          "audio": "exam-l6-l44-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "tōnghuà (通话) is a phone call, tōngfēng (通风) is ventilation and tōngxìn (通信) is communication. Each begins with tōng, meaning through.",
+          "say": "tong-hwah (通话) is a phone call, tong-feng (通风) is ventilation and tong-shin (通信) is communication. Each begins with tong, meaning through.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l44-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "通话的时候房间很通风。",
+          "pinyin": "tōnghuà de shíhou fángjiān hěn tōngfēng.",
+          "translation": "During the call the room is well ventilated.",
+          "audio": "exam-l6-l44-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "tòumíng (透明) means transparent, and is also used of open governance; tòuguò (透过) means through. Register note: both are neutral and widely understood.",
+          "say": "to-ming (透明) means transparent, and is also used of open governance; to-gwoh (透过) means through. Register note: both are neutral and widely understood.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l44-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "透过玻璃，光穿过透明的水杯。",
+          "pinyin": "tòuguò bōli, guāng chuānguò tòumíng de shuǐbēi.",
+          "translation": "Through the glass, light passes through the transparent cup.",
+          "audio": "exam-l6-l44-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "调节",
+          "pinyin": "tiáojié",
+          "english": "to regulate; adjust",
+          "audio": "exam-l6-l44-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "跳水",
+          "pinyin": "tiàoshuǐ",
+          "english": "diving as a sport",
+          "audio": "exam-l6-l44-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "题材",
+          "pinyin": "tícái",
+          "english": "subject matter; theme",
+          "audio": "exam-l6-l44-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "体操",
+          "pinyin": "tǐcāo",
+          "english": "gymnastics",
+          "audio": "exam-l6-l44-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "贴近",
+          "pinyin": "tiējìn",
+          "english": "to get close to; near",
+          "audio": "exam-l6-l44-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "体积",
+          "pinyin": "tǐjī",
+          "english": "volume; bulk",
+          "audio": "exam-l6-l44-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "听话",
+          "pinyin": "tīnghuà",
+          "english": "obedient; well-behaved",
+          "audio": "exam-l6-l44-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "听觉",
+          "pinyin": "tīngjué",
+          "english": "hearing; sense of hearing",
+          "audio": "exam-l6-l44-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "听取",
+          "pinyin": "tīngqǔ",
+          "english": "to listen to and accept",
+          "audio": "exam-l6-l44-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "提取",
+          "pinyin": "tíqǔ",
+          "english": "to extract; withdraw",
+          "audio": "exam-l6-l44-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "提示",
+          "pinyin": "tíshì",
+          "english": "to prompt; reminder",
+          "audio": "exam-l6-l44-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "体系",
+          "pinyin": "tǐxì",
+          "english": "system; framework",
+          "audio": "exam-l6-l44-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "铜",
+          "pinyin": "tóng",
+          "english": "copper",
+          "audio": "exam-l6-l44-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "同伴",
+          "pinyin": "tóngbàn",
+          "english": "companion; fellow",
+          "audio": "exam-l6-l44-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "通道",
+          "pinyin": "tōngdào",
+          "english": "passage; channel",
+          "audio": "exam-l6-l44-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "通风",
+          "pinyin": "tōngfēng",
+          "english": "ventilation; to air out",
+          "audio": "exam-l6-l44-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "同行",
+          "pinyin": "tóngháng",
+          "english": "colleague; same trade",
+          "audio": "exam-l6-l44-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "童话",
+          "pinyin": "tónghuà",
+          "english": "fairy tale",
+          "audio": "exam-l6-l44-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "通话",
+          "pinyin": "tōnghuà",
+          "english": "phone call; to call",
+          "audio": "exam-l6-l44-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "痛快",
+          "pinyin": "tòngkuài",
+          "english": "thoroughly; delighted",
+          "audio": "exam-l6-l44-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "同类",
+          "pinyin": "tónglèi",
+          "english": "same kind; similar",
+          "audio": "exam-l6-l44-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "铜牌",
+          "pinyin": "tóngpái",
+          "english": "bronze medal",
+          "audio": "exam-l6-l44-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "通信",
+          "pinyin": "tōngxìn",
+          "english": "communication; to communicate",
+          "audio": "exam-l6-l44-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "通讯",
+          "pinyin": "tōngxùn",
+          "english": "news report; dispatch",
+          "audio": "exam-l6-l44-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "通用",
+          "pinyin": "tōngyòng",
+          "english": "universal; in common use",
+          "audio": "exam-l6-l44-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "透",
+          "pinyin": "tòu",
+          "english": "to penetrate; thoroughly",
+          "audio": "exam-l6-l44-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "偷",
+          "pinyin": "tōu",
+          "english": "to steal; secretly",
+          "audio": "exam-l6-l44-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "透过",
+          "pinyin": "tòuguò",
+          "english": "through; via",
+          "audio": "exam-l6-l44-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "透露",
+          "pinyin": "tòulù",
+          "english": "to reveal; disclose",
+          "audio": "exam-l6-l44-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "透明",
+          "pinyin": "tòumíng",
+          "english": "transparent; open",
+          "audio": "exam-l6-l44-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "空调可以调节温度。",
+          "pinyin": "kōngtiáo kěyǐ tiáojié wēndù.",
+          "english": "Air conditioning can regulate the temperature.",
+          "audio": "exam-l6-l44-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "她既跳水又练体操。",
+          "pinyin": "tā jì tiàoshuǐ yòu liàn tǐcāo.",
+          "english": "She both dives and practices gymnastics.",
+          "audio": "exam-l6-l44-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "这部电影的题材来自童话。",
+          "pinyin": "zhè bù diànyǐng de tícái láizì tónghuà.",
+          "english": "This film's subject matter comes from a fairy tale.",
+          "audio": "exam-l6-l44-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "小屋贴近河边，体积不大。",
+          "pinyin": "xiǎowū tiējìn hébiān, tǐjī bú dà.",
+          "english": "The hut sits close to the river and is not large.",
+          "audio": "exam-l6-l44-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "这孩子听话，听觉也灵敏。",
+          "pinyin": "zhè háizi tīnghuà, tīngjué yě língmǐn.",
+          "english": "This child is obedient and has keen hearing.",
+          "audio": "exam-l6-l44-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "经理听取了大家的意见。",
+          "pinyin": "jīnglǐ tīngqǔ le dàjiā de yìjiàn.",
+          "english": "The manager listened to everyone's opinions.",
+          "audio": "exam-l6-l44-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "取款机提示你提取现金。",
+          "pinyin": "qǔkuǎnjī tíshì nǐ tíqǔ xiànjīn.",
+          "english": "The cash machine prompts you to withdraw cash.",
+          "audio": "exam-l6-l44-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "这套体系让通道更畅通。",
+          "pinyin": "zhè tào tǐxì ràng tōngdào gèng chàngtōng.",
+          "english": "This system makes the passage flow more smoothly.",
+          "audio": "exam-l6-l44-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "铜牌是铜做的。",
+          "pinyin": "tóngpái shì tóng zuò de.",
+          "english": "The bronze medal is made of copper.",
+          "audio": "exam-l6-l44-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "同伴在通话，房间很通风。",
+          "pinyin": "tóngbàn zài tōnghuà, fángjiān hěn tōngfēng.",
+          "english": "My companion is on a call and the room is well ventilated.",
+          "audio": "exam-l6-l44-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "同行送来童话，大家很痛快。",
+          "pinyin": "tóngháng sòng lái tónghuà, dàjiā hěn tòngkuài.",
+          "english": "A colleague brought fairy tales, and everyone was delighted.",
+          "audio": "exam-l6-l44-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "这种透明材料很通用。",
+          "pinyin": "zhè zhǒng tòumíng cáiliào hěn tōngyòng.",
+          "english": "This transparent material is universally useful.",
+          "audio": "exam-l6-l44-s12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exam-l6-l45",
+      "title": "Votes, Voyages and Breakthroughs",
+      "lecture": [
+        {
+          "id": "b1",
+          "language": "en",
+          "text": "tóunǎo (头脑) literally head-brain, means mind or wits. Keep a clear tóunǎo: tóunǎo qīngxǐng. It can also describe someone quick-witted.",
+          "say": "to-nau (头脑) literally head-brain, means mind or wits. Keep a clear to-nau: to-nau ching-shing. It can also describe someone quick-witted.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l45-b1.mp3"
+        },
+        {
+          "id": "b2",
+          "language": "zh",
+          "text": "他头脑冷静，才做成投资。",
+          "pinyin": "tā tóunǎo lěngjìng, cái zuòchéng tóuzī.",
+          "translation": "He kept a cool head, and so the investment succeeded.",
+          "audio": "exam-l6-l45-b2.mp3"
+        },
+        {
+          "id": "b3",
+          "language": "en",
+          "text": "tóusù (投诉) is to file a complaint; tóupiào (投票) is to vote. Both begin with tóu, to throw or cast: casting a ballot, lodging a complaint.",
+          "say": "to-soo (投诉) is to file a complaint; to-pyau (投票) is to vote. Both begin with to, to throw or cast: casting a ballot, lodging a complaint.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l45-b3.mp3"
+        },
+        {
+          "id": "b4",
+          "language": "zh",
+          "text": "顾客投诉后，大家投票表决。",
+          "pinyin": "gùkè tóusù hòu, dàjiā tóupiào biǎojué.",
+          "translation": "After the customer complained, everyone voted.",
+          "audio": "exam-l6-l45-b4.mp3"
+        },
+        {
+          "id": "b5",
+          "language": "en",
+          "text": "tuán (团) builds words of gathering: tuánjié (unity), tuántǐ (group), tuányuán (reunion). The core sense is round and together.",
+          "say": "twan (团) builds words of gathering: twan-jyeh (unity), twan-tee (group), twan-ywen (reunion). The core sense is round and together.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l45-b5.mp3"
+        },
+        {
+          "id": "b6",
+          "language": "zh",
+          "text": "团体团结，家人团圆。",
+          "pinyin": "tuántǐ tuánjié, jiārén tuányuán.",
+          "translation": "The group is united and the family is reunited.",
+          "audio": "exam-l6-l45-b6.mp3"
+        },
+        {
+          "id": "b7",
+          "language": "en",
+          "text": "tuī (推) means to push, giving tuīcè (infer), tuīxiāo (promote sales) and tuīxíng (implement). Note tuì (退) is retreat, as in tuìshuì, tax refund.",
+          "say": "twai (推) means to push, giving twai-tsuh (infer), twai-syau (promote sales) and twai-shing (implement). Note twai (退) is retreat, as in twai-shwee, tax refund.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l45-b7.mp3"
+        },
+        {
+          "id": "b8",
+          "language": "zh",
+          "text": "徒弟学推销，政策在推行。",
+          "pinyin": "túdì xué tuīxiāo, zhèngcè zài tuīxíng.",
+          "translation": "The apprentice learns sales promotion; the policy is being implemented.",
+          "audio": "exam-l6-l45-b8.mp3"
+        },
+        {
+          "id": "b9",
+          "language": "en",
+          "text": "tū (突) means sudden, as in tūfā (break out) and tūpò (break through). Register note: these are neutral and common in news reporting.",
+          "say": "too (突) means sudden, as in too-fah (break out) and too-pwoh (break through). Register note: these are neutral and common in news reporting.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l45-b9.mp3"
+        },
+        {
+          "id": "b10",
+          "language": "zh",
+          "text": "突发状况终于被突破了。",
+          "pinyin": "tūfā zhuàngkuàng zhōngyú bèi tūpò le.",
+          "translation": "The sudden situation was finally broken through.",
+          "audio": "exam-l6-l45-b10.mp3"
+        },
+        {
+          "id": "b11",
+          "language": "en",
+          "text": "tuō (拖) means to drag or delay, giving tuōyán (procrastinate) and tuōyùn (check luggage). The latter is everyday travel vocabulary.",
+          "say": "twoh (拖) means to drag or delay, giving twoh-yen (procrastinate) and twoh-ywun (check luggage). The latter is everyday travel vocabulary.",
+          "pinyin": "",
+          "translation": "",
+          "audio": "exam-l6-l45-b11.mp3"
+        },
+        {
+          "id": "b12",
+          "language": "zh",
+          "text": "别拖延，快去托运。",
+          "pinyin": "bié tuōyán, kuài qù tuōyùn.",
+          "translation": "Don't delay; go and check in your luggage quickly.",
+          "audio": "exam-l6-l45-b12.mp3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "v1",
+          "hanzi": "头脑",
+          "pinyin": "tóunǎo",
+          "english": "mind; brain; wits",
+          "audio": "exam-l6-l45-v1.mp3"
+        },
+        {
+          "id": "v2",
+          "hanzi": "投票",
+          "pinyin": "tóupiào",
+          "english": "to vote; ballot",
+          "audio": "exam-l6-l45-v2.mp3"
+        },
+        {
+          "id": "v3",
+          "hanzi": "投诉",
+          "pinyin": "tóusù",
+          "english": "to complain; file a complaint",
+          "audio": "exam-l6-l45-v3.mp3"
+        },
+        {
+          "id": "v4",
+          "hanzi": "偷偷",
+          "pinyin": "tōutōu",
+          "english": "secretly; stealthily",
+          "audio": "exam-l6-l45-v4.mp3"
+        },
+        {
+          "id": "v5",
+          "hanzi": "投资",
+          "pinyin": "tóuzī",
+          "english": "to invest; investment",
+          "audio": "exam-l6-l45-v5.mp3"
+        },
+        {
+          "id": "v6",
+          "hanzi": "吐",
+          "pinyin": "tù",
+          "english": "to vomit; spit out",
+          "audio": "exam-l6-l45-v6.mp3"
+        },
+        {
+          "id": "v7",
+          "hanzi": "吐",
+          "pinyin": "tǔ",
+          "english": "to spit; utter",
+          "audio": "exam-l6-l45-v7.mp3"
+        },
+        {
+          "id": "v8",
+          "hanzi": "图案",
+          "pinyin": "tú'àn",
+          "english": "design; pattern",
+          "audio": "exam-l6-l45-v8.mp3"
+        },
+        {
+          "id": "v9",
+          "hanzi": "团结",
+          "pinyin": "tuánjié",
+          "english": "to unite; unity",
+          "audio": "exam-l6-l45-v9.mp3"
+        },
+        {
+          "id": "v10",
+          "hanzi": "团体",
+          "pinyin": "tuántǐ",
+          "english": "group; organization",
+          "audio": "exam-l6-l45-v10.mp3"
+        },
+        {
+          "id": "v11",
+          "hanzi": "团圆",
+          "pinyin": "tuányuán",
+          "english": "family reunion",
+          "audio": "exam-l6-l45-v11.mp3"
+        },
+        {
+          "id": "v12",
+          "hanzi": "图表",
+          "pinyin": "túbiǎo",
+          "english": "chart; diagram",
+          "audio": "exam-l6-l45-v12.mp3"
+        },
+        {
+          "id": "v13",
+          "hanzi": "徒弟",
+          "pinyin": "túdì",
+          "english": "apprentice; disciple",
+          "audio": "exam-l6-l45-v13.mp3"
+        },
+        {
+          "id": "v14",
+          "hanzi": "突发",
+          "pinyin": "tūfā",
+          "english": "sudden; break out",
+          "audio": "exam-l6-l45-v14.mp3"
+        },
+        {
+          "id": "v15",
+          "hanzi": "推测",
+          "pinyin": "tuīcè",
+          "english": "to infer; speculate",
+          "audio": "exam-l6-l45-v15.mp3"
+        },
+        {
+          "id": "v16",
+          "hanzi": "退税",
+          "pinyin": "tuìshuì",
+          "english": "tax refund; to refund tax",
+          "audio": "exam-l6-l45-v16.mp3"
+        },
+        {
+          "id": "v17",
+          "hanzi": "推销",
+          "pinyin": "tuīxiāo",
+          "english": "to promote sales",
+          "audio": "exam-l6-l45-v17.mp3"
+        },
+        {
+          "id": "v18",
+          "hanzi": "推行",
+          "pinyin": "tuīxíng",
+          "english": "to implement a policy",
+          "audio": "exam-l6-l45-v18.mp3"
+        },
+        {
+          "id": "v19",
+          "hanzi": "途径",
+          "pinyin": "tújìng",
+          "english": "route; way; approach",
+          "audio": "exam-l6-l45-v19.mp3"
+        },
+        {
+          "id": "v20",
+          "hanzi": "吞",
+          "pinyin": "tūn",
+          "english": "to swallow",
+          "audio": "exam-l6-l45-v20.mp3"
+        },
+        {
+          "id": "v21",
+          "hanzi": "拖",
+          "pinyin": "tuō",
+          "english": "to drag; to delay",
+          "audio": "exam-l6-l45-v21.mp3"
+        },
+        {
+          "id": "v22",
+          "hanzi": "拖延",
+          "pinyin": "tuōyán",
+          "english": "to procrastinate; delay",
+          "audio": "exam-l6-l45-v22.mp3"
+        },
+        {
+          "id": "v23",
+          "hanzi": "托运",
+          "pinyin": "tuōyùn",
+          "english": "to check in luggage",
+          "audio": "exam-l6-l45-v23.mp3"
+        },
+        {
+          "id": "v24",
+          "hanzi": "突破",
+          "pinyin": "tūpò",
+          "english": "to break through; breakthrough",
+          "audio": "exam-l6-l45-v24.mp3"
+        },
+        {
+          "id": "v25",
+          "hanzi": "土壤",
+          "pinyin": "tǔrǎng",
+          "english": "soil",
+          "audio": "exam-l6-l45-v25.mp3"
+        },
+        {
+          "id": "v26",
+          "hanzi": "图像",
+          "pinyin": "túxiàng",
+          "english": "image; picture",
+          "audio": "exam-l6-l45-v26.mp3"
+        },
+        {
+          "id": "v27",
+          "hanzi": "挖",
+          "pinyin": "wā",
+          "english": "to dig",
+          "audio": "exam-l6-l45-v27.mp3"
+        },
+        {
+          "id": "v28",
+          "hanzi": "哇",
+          "pinyin": "wā",
+          "english": "wow; sound of crying",
+          "audio": "exam-l6-l45-v28.mp3"
+        },
+        {
+          "id": "v29",
+          "hanzi": "歪",
+          "pinyin": "wāi",
+          "english": "crooked; askew",
+          "audio": "exam-l6-l45-v29.mp3"
+        },
+        {
+          "id": "v30",
+          "hanzi": "外表",
+          "pinyin": "wàibiǎo",
+          "english": "appearance; outward look",
+          "audio": "exam-l6-l45-v30.mp3"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "hanzi": "他头脑清醒，做了投资决定。",
+          "pinyin": "tā tóunǎo qīngxǐng, zuò le tóuzī juédìng.",
+          "english": "He kept a clear head and made an investment decision.",
+          "audio": "exam-l6-l45-s1.mp3"
+        },
+        {
+          "id": "s2",
+          "hanzi": "大家投票选出代表。",
+          "pinyin": "dàjiā tóupiào xuǎn chū dàibiǎo.",
+          "english": "Everyone voted to elect a representative.",
+          "audio": "exam-l6-l45-s2.mp3"
+        },
+        {
+          "id": "s3",
+          "hanzi": "顾客投诉了服务态度。",
+          "pinyin": "gùkè tóusù le fúwù tàidù.",
+          "english": "The customer complained about the service attitude.",
+          "audio": "exam-l6-l45-s3.mp3"
+        },
+        {
+          "id": "s4",
+          "hanzi": "他偷偷地吐了出来。",
+          "pinyin": "tā tōutōu de tù le chūlái.",
+          "english": "He secretly vomited it out.",
+          "audio": "exam-l6-l45-s4.mp3"
+        },
+        {
+          "id": "s5",
+          "hanzi": "请把图案画在图表上。",
+          "pinyin": "qǐng bǎ tú'àn huà zài túbiǎo shàng.",
+          "english": "Please draw the design on the chart.",
+          "audio": "exam-l6-l45-s5.mp3"
+        },
+        {
+          "id": "s6",
+          "hanzi": "团体很团结，家人也团圆。",
+          "pinyin": "tuántǐ hěn tuánjié, jiārén yě tuányuán.",
+          "english": "The group is united and the family is reunited.",
+          "audio": "exam-l6-l45-s6.mp3"
+        },
+        {
+          "id": "s7",
+          "hanzi": "徒弟学习推销和退税。",
+          "pinyin": "túdì xuéxí tuīxiāo hé tuìshuì.",
+          "english": "The apprentice learns sales promotion and tax refunds.",
+          "audio": "exam-l6-l45-s7.mp3"
+        },
+        {
+          "id": "s8",
+          "hanzi": "情况突发，难以推测。",
+          "pinyin": "qíngkuàng tūfā, nán yǐ tuīcè.",
+          "english": "The situation broke out suddenly and is hard to infer.",
+          "audio": "exam-l6-l45-s8.mp3"
+        },
+        {
+          "id": "s9",
+          "hanzi": "新政策正在推行。",
+          "pinyin": "xīn zhèngcè zhèngzài tuīxíng.",
+          "english": "The new policy is being implemented.",
+          "audio": "exam-l6-l45-s9.mp3"
+        },
+        {
+          "id": "s10",
+          "hanzi": "这是解决问题的途径。",
+          "pinyin": "zhè shì jiějué wèntí de tújìng.",
+          "english": "This is the way to solve the problem.",
+          "audio": "exam-l6-l45-s10.mp3"
+        },
+        {
+          "id": "s11",
+          "hanzi": "他吞下药，却拖延了托运。",
+          "pinyin": "tā tūn xià yào, què tuōyán le tuōyùn.",
+          "english": "He swallowed the medicine but delayed the luggage check-in.",
+          "audio": "exam-l6-l45-s11.mp3"
+        },
+        {
+          "id": "s12",
+          "hanzi": "他挖开土壤，发现图像有点歪。",
+          "pinyin": "tā wā kāi tǔrǎng, fāxiàn túxiàng yǒudiǎn wāi.",
+          "english": "He dug into the soil and found the image a bit crooked.",
+          "audio": "exam-l6-l45-s12.mp3"
+        }
+      ]
+    }
+  ]
+}
